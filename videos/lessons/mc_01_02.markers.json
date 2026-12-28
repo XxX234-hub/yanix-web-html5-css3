@@ -1,21 +1,21 @@
 {
-  "schema_version": "3.0",
+  "schema_version": "6.0",
   "video_id": "mc_01_02",
   "lessonId": "mc_01_02",
   "code": "微课 1-2",
-  "title": "微课 1-2 · 任务实现：创建第一个 HTML5 网页",
+  "title": "微课 1-2 · 为什么新手写的第一个网页，90% 一打开全变火星文乱码？",
   "task_number": 1,
   "section": "1.3",
   "page": 6,
   "theme_id": "t01",
-  "theme_name": "建筑白蓝图",
+  "theme_name": "Vibe 6.0 · 暗暖建筑蓝图多巴胺",
   "hall_name": "启程山门",
-  "verify_badge": "HTML5 SKELETON · UTF-8 OK ✓",
+  "verify_badge": "VIBE 6.0 · UTF-8 & HTML5 OK ✓",
   "video_file": "mc_01_02.mp4",
   "vtt_file": "mc_01_02.vtt",
   "poster_file": "/videos/posters/mc_01_02.jpg",
-  "duration_sec": 172.483,
-  "durationSec": 172.483,
+  "duration_sec": 74.6,
+  "durationSec": 74.6,
   "fps": 60,
   "width": 1920,
   "height": 1080,
@@ -25,76 +25,103 @@
       "id": "act-1",
       "act": 1,
       "code": "01",
-      "label": "第 1 幕 · 效果钩子与类比",
-      "short_label": "效果钩子与类比",
-      "title": "效果钩子与类比",
+      "label": "第 1 幕 · 乱码悬案",
+      "short_label": "乱码悬案",
+      "title": "失调的 3D 密码解码轮盘与火星文爆发",
       "start": 0.0,
       "startSec": 0.0,
-      "end": 29.589,
-      "endSec": 29.589,
-      "color": "#F43F5E",
+      "end": 10.507,
+      "endSec": 10.507,
+      "color": "#FB7185",
       "beats": [
         "b01",
-        "b02",
-        "b03"
+        "b02"
       ]
     },
     {
       "id": "act-2",
       "act": 2,
       "code": "02",
-      "label": "第 2 幕 · 中文 VS Code 真机实操",
-      "short_label": "中文 VS Code 实操",
-      "title": "中文 VS Code 实操",
-      "start": 29.589,
-      "startSec": 29.589,
-      "end": 123.145,
-      "endSec": 123.145,
-      "color": "#F59E0B",
+      "label": "第 2 幕 · 芯片合闸",
+      "short_label": "芯片合闸",
+      "title": "UTF-8 金芯片落槽，全盘一秒校准汉字",
+      "start": 10.507,
+      "startSec": 10.507,
+      "end": 21.671,
+      "endSec": 21.671,
+      "color": "#FACC15",
       "beats": [
-        "b04",
-        "b05",
-        "b06",
-        "b07",
-        "b08",
-        "b09",
-        "b10",
-        "b11",
-        "b12"
+        "b03",
+        "b04"
       ]
     },
     {
       "id": "act-3",
       "act": 3,
       "code": "03",
-      "label": "第 3 幕 · 新手翻车排雷剧场",
-      "short_label": "翻车排雷剧场",
-      "title": "翻车排雷剧场",
-      "start": 123.145,
-      "startSec": 123.145,
-      "end": 146.621,
-      "endSec": 146.621,
-      "color": "#2563EB",
+      "label": "第 3 幕 · 多米诺骨架",
+      "short_label": "多米诺骨架",
+      "title": "Emmet 感叹号一秒展开 10 层 3D HTML5 骨架",
+      "start": 21.671,
+      "startSec": 21.671,
+      "end": 34.238,
+      "endSec": 34.238,
+      "color": "#38BDF8",
       "beats": [
-        "b13",
-        "b14"
+        "b05",
+        "b06"
       ]
     },
     {
       "id": "act-4",
       "act": 4,
       "code": "04",
-      "label": "第 4 幕 · 现代前端升维彩蛋",
-      "short_label": "现代升维彩蛋",
-      "title": "现代升维彩蛋",
-      "start": 146.621,
-      "startSec": 146.621,
-      "end": 172.483,
-      "endSec": 172.483,
-      "color": "#10B981",
+      "label": "第 4 幕 · 双舱分工",
+      "short_label": "双舱分工",
+      "title": "<head> 幕后配电箱 vs <body> 白纸展厅",
+      "start": 34.238,
+      "startSec": 34.238,
+      "end": 45.079,
+      "endSec": 45.079,
+      "color": "#7DD3FC",
       "beats": [
-        "b15",
-        "b16"
+        "b07",
+        "b08"
+      ]
+    },
+    {
+      "id": "act-5",
+      "act": 5,
+      "code": "05",
+      "label": "第 5 幕 · 碰撞排雷",
+      "short_label": "碰撞排雷",
+      "title": "全角宽块 ＜p＞ 卡死撞火花 vs 半角钥匙 <p> 咔哒解锁",
+      "start": 45.079,
+      "startSec": 45.079,
+      "end": 61.423,
+      "endSec": 61.423,
+      "color": "#FB7185",
+      "beats": [
+        "b09",
+        "b10",
+        "b11"
+      ]
+    },
+    {
+      "id": "act-6",
+      "act": 6,
+      "code": "06",
+      "label": "第 6 幕 · 首网页诞生",
+      "short_label": "首网页诞生",
+      "title": "Go Live 点亮拟真 Chrome 与人生第一页代码",
+      "start": 61.423,
+      "startSec": 61.423,
+      "end": 74.6,
+      "endSec": 74.6,
+      "color": "#34D399",
+      "beats": [
+        "b12",
+        "b13"
       ]
     }
   ],
@@ -103,158 +130,185 @@
       "id": "act-1",
       "act": 1,
       "code": "01",
-      "label": "第 1 幕 · 效果钩子与类比",
-      "short_label": "效果钩子与类比",
-      "title": "效果钩子与类比",
+      "label": "第 1 幕 · 乱码悬案",
+      "short_label": "乱码悬案",
+      "title": "失调的 3D 密码解码轮盘与火星文爆发",
       "start": 0.0,
       "startSec": 0.0,
-      "end": 29.589,
-      "endSec": 29.589,
-      "color": "#F43F5E",
+      "end": 10.507,
+      "endSec": 10.507,
+      "color": "#FB7185",
       "beats": [
         "b01",
-        "b02",
-        "b03"
+        "b02"
       ]
     },
     {
       "id": "act-2",
       "act": 2,
       "code": "02",
-      "label": "第 2 幕 · 中文 VS Code 真机实操",
-      "short_label": "中文 VS Code 实操",
-      "title": "中文 VS Code 实操",
-      "start": 29.589,
-      "startSec": 29.589,
-      "end": 123.145,
-      "endSec": 123.145,
-      "color": "#F59E0B",
+      "label": "第 2 幕 · 芯片合闸",
+      "short_label": "芯片合闸",
+      "title": "UTF-8 金芯片落槽，全盘一秒校准汉字",
+      "start": 10.507,
+      "startSec": 10.507,
+      "end": 21.671,
+      "endSec": 21.671,
+      "color": "#FACC15",
       "beats": [
-        "b04",
-        "b05",
-        "b06",
-        "b07",
-        "b08",
-        "b09",
-        "b10",
-        "b11",
-        "b12"
+        "b03",
+        "b04"
       ]
     },
     {
       "id": "act-3",
       "act": 3,
       "code": "03",
-      "label": "第 3 幕 · 新手翻车排雷剧场",
-      "short_label": "翻车排雷剧场",
-      "title": "翻车排雷剧场",
-      "start": 123.145,
-      "startSec": 123.145,
-      "end": 146.621,
-      "endSec": 146.621,
-      "color": "#2563EB",
+      "label": "第 3 幕 · 多米诺骨架",
+      "short_label": "多米诺骨架",
+      "title": "Emmet 感叹号一秒展开 10 层 3D HTML5 骨架",
+      "start": 21.671,
+      "startSec": 21.671,
+      "end": 34.238,
+      "endSec": 34.238,
+      "color": "#38BDF8",
       "beats": [
-        "b13",
-        "b14"
+        "b05",
+        "b06"
       ]
     },
     {
       "id": "act-4",
       "act": 4,
       "code": "04",
-      "label": "第 4 幕 · 现代前端升维彩蛋",
-      "short_label": "现代升维彩蛋",
-      "title": "现代升维彩蛋",
-      "start": 146.621,
-      "startSec": 146.621,
-      "end": 172.483,
-      "endSec": 172.483,
-      "color": "#10B981",
+      "label": "第 4 幕 · 双舱分工",
+      "short_label": "双舱分工",
+      "title": "<head> 幕后配电箱 vs <body> 白纸展厅",
+      "start": 34.238,
+      "startSec": 34.238,
+      "end": 45.079,
+      "endSec": 45.079,
+      "color": "#7DD3FC",
       "beats": [
-        "b15",
-        "b16"
+        "b07",
+        "b08"
+      ]
+    },
+    {
+      "id": "act-5",
+      "act": 5,
+      "code": "05",
+      "label": "第 5 幕 · 碰撞排雷",
+      "short_label": "碰撞排雷",
+      "title": "全角宽块 ＜p＞ 卡死撞火花 vs 半角钥匙 <p> 咔哒解锁",
+      "start": 45.079,
+      "startSec": 45.079,
+      "end": 61.423,
+      "endSec": 61.423,
+      "color": "#FB7185",
+      "beats": [
+        "b09",
+        "b10",
+        "b11"
+      ]
+    },
+    {
+      "id": "act-6",
+      "act": 6,
+      "code": "06",
+      "label": "第 6 幕 · 首网页诞生",
+      "short_label": "首网页诞生",
+      "title": "Go Live 点亮拟真 Chrome 与人生第一页代码",
+      "start": 61.423,
+      "startSec": 61.423,
+      "end": 74.6,
+      "endSec": 74.6,
+      "color": "#34D399",
+      "beats": [
+        "b12",
+        "b13"
       ]
     }
   ],
   "checkpoints": [
     {
       "id": "cp-01-02-1",
-      "atSec": 122.64,
-      "triggerSec": 122.64,
-      "ratio": 0.711,
-      "title": "防乱码声明",
-      "conceptTag": "防乱码声明",
-      "question": "为了让网页里的中文字体正常显示而不出现火星文乱码，应在 <head> 中写入哪一行？",
+      "atSec": 21.46,
+      "triggerSec": 21.46,
+      "ratio": 0.2877,
+      "title": "UTF-8防乱码护身符",
+      "conceptTag": "UTF-8防乱码护身符",
+      "question": "新手打开第一个中文网页时满屏火星文乱码，应在 <head> 顶部写入哪一行来彻底锁定汉字编码？",
       "options": [
         "<meta charset=\"utf-8\">",
         "<charset=\"chinese\">",
         "<body lang=\"utf-8\">"
       ],
       "correctIndex": 0,
-      "correctFeedback": "精准锁定！<meta charset=\"utf-8\"> 就是防止中文乱码的护身符。",
-      "praise": "精准锁定！<meta charset=\"utf-8\"> 就是防止中文乱码的护身符。",
-      "wrongHint": "点拨：字符集必须写在 <head> 里的 <meta> 标签中，标准属性是 charset=\"utf-8\"。",
-      "hint": "点拨：字符集必须写在 <head> 里的 <meta> 标签中，标准属性是 charset=\"utf-8\"。",
+      "correctFeedback": "精准合闸！<meta charset=\"utf-8\"> 就是防止中文变火星文的黄金护身符，应紧跟在 <head> 之后。",
+      "praise": "精准合闸！<meta charset=\"utf-8\"> 就是防止中文变火星文的黄金护身符，应紧跟在 <head> 之后。",
+      "wrongHint": "点拨：字符集声明必须放在 <head> 区的 <meta> 标签内，标准写法为 <meta charset=\"utf-8\">。",
+      "hint": "点拨：字符集声明必须放在 <head> 区的 <meta> 标签内，标准写法为 <meta charset=\"utf-8\">。",
       "sandboxFile": "chapter01/example01.html"
     },
     {
       "id": "cp-01-02-2",
-      "atSec": 132.07,
-      "triggerSec": 132.07,
-      "ratio": 0.7657,
-      "title": "head 与 body 分工",
-      "conceptTag": "head 与 body 分工",
-      "question": "原书 example01.html 中，标签页标题“第一个网页”和正文“只争朝夕，不负韶华。”分别应写在？",
-      "options": [
-        "都写在 <body> 里面",
-        "标题写在 <head> 的 <title> 里，正文写在 <body> 的 <p> 里",
-        "标题写在 <p> 里，正文写在 <head> 里"
-      ],
-      "correctIndex": 1,
-      "correctFeedback": "思路清晰！<head> 管标签页标题等元信息，<body> 才是用户看到的页面主体。",
-      "praise": "思路清晰！<head> 管标签页标题等元信息，<body> 才是用户看到的页面主体。",
-      "wrongHint": "点拨：<title> 必须放在 <head> 内供浏览器标签页显示，正文段落 <p> 放在 <body> 内。",
-      "hint": "点拨：<title> 必须放在 <head> 内供浏览器标签页显示，正文段落 <p> 放在 <body> 内。",
-      "sandboxFile": "chapter01/example01.html"
-    },
-    {
-      "id": "cp-01-02-3",
-      "atSec": 142.4,
-      "triggerSec": 142.4,
-      "ratio": 0.8256,
-      "title": "新手排雷",
-      "conceptTag": "新手排雷",
-      "question": "小明写完 HTML 在浏览器里发现标签原样显示成了纯文本，最可能的原因是？",
-      "options": [
-        "误用中文输入法敲了全角尖括号或存成了 .txt 后缀",
-        "电脑屏幕分辨率太高",
-        "没有在正文最后加句号"
-      ],
-      "correctIndex": 0,
-      "correctFeedback": "排雷高手！英文半角符号 + .html 后缀是写网页的两条铁律。",
-      "praise": "排雷高手！英文半角符号 + .html 后缀是写网页的两条铁律。",
-      "wrongHint": "点拨：浏览器只解析英文半角 < > 且文件扩展名必须是 .html，全角符号或 .txt 会原样输出。",
-      "hint": "点拨：浏览器只解析英文半角 < > 且文件扩展名必须是 .html，全角符号或 .txt 会原样输出。",
-      "sandboxFile": "chapter01/example01.html"
-    },
-    {
-      "id": "cp-01-02-4",
-      "atSec": 156.97,
-      "triggerSec": 156.97,
-      "ratio": 0.9101,
-      "title": "Emmet 提速",
-      "conceptTag": "Emmet 提速",
-      "question": "在现代 VS Code 的空白 .html 文件中，输入哪个英文符号再按 Tab/回车可一键生成 HTML5 标准骨架？",
+      "atSec": 34.03,
+      "triggerSec": 34.03,
+      "ratio": 0.4562,
+      "title": "Emmet与HTML5声明",
+      "conceptTag": "Emmet与HTML5声明",
+      "question": "在中文版 VS Code 的空白 example01.html 文件中，键入哪个英文符号再按 Tab 可 0.1 秒铺出含 <!DOCTYPE html> 的标准骨架？",
       "options": [
         "?",
         "!",
         "@"
       ],
       "correctIndex": 1,
-      "correctFeedback": "高效起飞！英文感叹号 ! + Tab 是前端人每天都在用的 Emmet 神技。",
-      "praise": "高效起飞！英文感叹号 ! + Tab 是前端人每天都在用的 Emmet 神技。",
-      "wrongHint": "点拨：切换到英文输入法，敲一个半角感叹号 ! 再按 Tab，就能瞬间生成完整骨架。",
-      "hint": "点拨：切换到英文输入法，敲一个半角感叹号 ! 再按 Tab，就能瞬间生成完整骨架。",
+      "correctFeedback": "起飞加速！英文半角感叹号 ! + Tab 是前端日常高频使用的 Emmet 骨架展开神技。",
+      "praise": "起飞加速！英文半角感叹号 ! + Tab 是前端日常高频使用的 Emmet 骨架展开神技。",
+      "wrongHint": "点拨：先切英文输入法，敲一个半角感叹号 ! 再按 Tab 或回车，即可一键生成完整 HTML5 骨架。",
+      "hint": "点拨：先切英文输入法，敲一个半角感叹号 ! 再按 Tab 或回车，即可一键生成完整 HTML5 骨架。",
+      "sandboxFile": "chapter01/example01.html"
+    },
+    {
+      "id": "cp-01-02-3",
+      "atSec": 44.87,
+      "triggerSec": 44.87,
+      "ratio": 0.6015,
+      "title": "head与body分工",
+      "conceptTag": "head与body分工",
+      "question": "在原书 P8 example01.html 中，顶栏标签页名称“第一个网页”与白纸正文“只争朝夕，不负韶华。”分别应写入哪里？",
+      "options": [
+        "全部直接写在 <body> 中",
+        "标签页名称写在 <head> 的 <title> 内，正文写在 <body> 的 <p> 内",
+        "标签页名称写在 <p> 内，正文写在 <head> 的 <meta> 内"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "分区清晰！<head> 是幕后配电箱（含编码与 <title>），<body> 才是浏览器白纸上用户可见的正文展厅。",
+      "praise": "分区清晰！<head> 是幕后配电箱（含编码与 <title>），<body> 才是浏览器白纸上用户可见的正文展厅。",
+      "wrongHint": "点拨：<title> 负责浏览器顶部标签页名称，位于 <head> 内；正文段落 <p> 必须放在 <body> 内。",
+      "hint": "点拨：<title> 负责浏览器顶部标签页名称，位于 <head> 内；正文段落 <p> 必须放在 <body> 内。",
+      "sandboxFile": "chapter01/example01.html"
+    },
+    {
+      "id": "cp-01-02-4",
+      "atSec": 61.21,
+      "triggerSec": 61.21,
+      "ratio": 0.8205,
+      "title": "全角符号与保存排雷",
+      "conceptTag": "全角符号与保存排雷",
+      "question": "小明写完 example01.html 用浏览器打开，发现页面原样打印出了 ＜p＞只争朝夕＜/p＞，最可能踩了哪颗雷？",
+      "options": [
+        "误用中文输入法敲出了全角尖括号 ＜ ＞（或文件被错存成了 .txt 后缀）",
+        "没有额外新建外部 style.css 样式文件",
+        "正文句子结尾多写了一个中文句号"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "排雷专家！HTML 标签符号必须严格使用英文半角 < >，且文件后缀为 .html，改完按 Ctrl+S 保存。",
+      "praise": "排雷专家！HTML 标签符号必须严格使用英文半角 < >，且文件后缀为 .html，改完按 Ctrl+S 保存。",
+      "wrongHint": "点拨：浏览器插槽只认英文半角尖括号 < >，中文全角宽块 ＜ ＞ 会卡死失效而被当作普通文字原样打印。",
+      "hint": "点拨：浏览器插槽只认英文半角尖括号 < >，中文全角宽块 ＜ ＞ 会卡死失效而被当作普通文字原样打印。",
       "sandboxFile": "chapter01/example01.html"
     }
   ],
@@ -263,208 +317,159 @@
     {
       "beat_id": "b01",
       "act": 1,
-      "scene": "t1_act1_hook",
-      "code_anchor": "overview",
-      "start": 0.6,
-      "end": 6.539,
-      "summary": "三分钟后，你就能亲手在浏览器里点亮你的第一个 HTML5 网页！"
+      "start": 1.2,
+      "end": 5.67,
+      "summary": "为什么新手写的第一个中文网页，九成一打开全变火星文乱码？"
     },
     {
       "beat_id": "b02",
       "act": 1,
-      "scene": "t1_act1_analogy",
-      "code_anchor": "web_standard",
-      "start": 7.039,
-      "end": 18.535,
-      "summary": "别被代码吓到，做网页就像盖房子：HTML 搭钢筋骨架，CSS 负责刷漆装修，JavaScript 让开关动起来。"
+      "start": 6.02,
+      "end": 10.177,
+      "summary": "真不是电脑中了病毒，而是浏览器拿错了你的汉字密码本！"
     },
     {
       "beat_id": "b03",
-      "act": 1,
-      "scene": "t1_act1_bridge",
-      "code_anchor": "task01_goal",
-      "start": 19.085,
-      "end": 28.909,
-      "summary": "今天咱们跟着原书任务一，用行业标配的中文版 VS Code，从零新建 chapter01 和 example01.html。"
+      "act": 2,
+      "start": 10.627,
+      "end": 15.566,
+      "summary": "文件用 UTF-8 存盘，浏览器却胡乱猜码表，中文立刻崩成乱码。"
     },
     {
       "beat_id": "b04",
       "act": 2,
-      "scene": "t1_act2_open_vscode",
-      "code_anchor": "step_create_file",
-      "start": 29.589,
-      "end": 38.401,
-      "summary": "看左边，这就是装好简体中文包的 VS Code 深色现代界面，干净护眼，和专业程序员用的一模一样。"
+      "start": 15.916,
+      "end": 21.341,
+      "summary": "把这枚 UTF-8 金芯片压进 head 顶部，轮盘一秒校准，稳稳锁死中文！"
     },
     {
       "beat_id": "b05",
-      "act": 2,
-      "scene": "t1_act2_new_file",
-      "code_anchor": "filename_example01",
-      "start": 38.881,
-      "end": 48.805,
-      "summary": "我们在 chapter01 文件夹下新建网页文件，严格按原书起名 example01.html，后缀必须是点 html。"
+      "act": 3,
+      "start": 21.791,
+      "end": 28.595,
+      "summary": "中文 VS Code 建好 chapter01 和 example01.html，英文敲感叹号按 Tab。"
     },
     {
       "beat_id": "b06",
-      "act": 2,
-      "scene": "t1_act2_emmet_bang",
-      "code_anchor": "emmet_bang",
-      "start": 49.325,
-      "end": 58.497,
-      "summary": "接下来见证第一个魔法：切到英文输入法，只敲一个感叹号 !，再按一下 Tab 键——哗啦，整套 HTML5 骨架一秒生成！"
+      "act": 3,
+      "start": 28.945,
+      "end": 33.908,
+      "summary": "0.1 秒铺出骨架，首行声明启用 HTML5 标准解析！"
     },
     {
       "beat_id": "b07",
-      "act": 2,
-      "scene": "t1_act2_anatomy_doctype",
-      "code_anchor": "line_doctype",
-      "start": 59.117,
-      "end": 70.776,
-      "summary": "快速认清这几行：第一行 <!DOCTYPE html> 是浏览器身份证，声明这是 HTML5；下面的 UTF-8 是中文防乱码护身符。"
+      "act": 4,
+      "start": 34.358,
+      "end": 39.57,
+      "summary": "head 是幕后配电箱，专管防乱码编码和顶栏 title 网页标题。"
     },
     {
       "beat_id": "b08",
-      "act": 2,
-      "scene": "t1_act2_head_body",
-      "code_anchor": "line_head_body",
-      "start": 71.276,
-      "end": 81.744,
-      "summary": "记住黄金二分法：<head> 里放给浏览器看的幕后配置，比如标签页标题；<body> 里才是用户肉眼看见的网页舞台。"
+      "act": 4,
+      "start": 39.92,
+      "end": 44.749,
+      "summary": "body 才是白纸展厅，写进成对 p 标签里的正文，才会真正显示出来。"
     },
     {
       "beat_id": "b09",
-      "act": 2,
-      "scene": "t1_act2_type_title",
-      "code_anchor": "line_title",
-      "start": 82.244,
-      "end": 90.288,
-      "summary": "咱们把 <title> 里面的默认英文改成“第一个网页”，待会儿它就会稳稳显示在浏览器最顶部的标签栏上。"
+      "act": 5,
+      "start": 45.199,
+      "end": 50.34,
+      "summary": "最毒新手坑来了：中文全角尖括号，直接卡死插槽，代码原样打印！"
     },
     {
       "beat_id": "b10",
-      "act": 2,
-      "scene": "t1_act2_type_p",
-      "code_anchor": "line_p",
-      "start": 90.768,
-      "end": 101.069,
-      "summary": "接着来到 <body> 里，敲一对段落标签 <p>，写上原书的寄语：“只争朝夕，不负韶华。”——注意结束标签自带斜杠。"
+      "act": 5,
+      "start": 50.69,
+      "end": 54.8,
+      "summary": "标签符号务必切英文半角，严丝合缝，咔哒解锁！"
     },
     {
       "beat_id": "b11",
-      "act": 2,
-      "scene": "t1_act2_save_live",
-      "code_anchor": "live_server_preview",
-      "start": 101.569,
-      "end": 112.545,
-      "summary": "按下 Ctrl + S 保存，点右下角 Go Live 启动本地服务！看右屏 Chrome，标签页和正文瞬间同步亮起来了！"
+      "act": 5,
+      "start": 55.15,
+      "end": 61.093,
+      "summary": "千万别错存成 txt 隐藏后缀，改完按 Ctrl S 保存，页面才会实时刷新。"
     },
     {
       "beat_id": "b12",
-      "act": 2,
-      "scene": "t1_act2_url_loopback",
-      "code_anchor": "url_127",
-      "start": 113.065,
-      "end": 122.425,
-      "summary": "顺便瞄一眼地址栏里的 127.0.0.1，它就是本机回环 IP 地址，相当于你的电脑自己当服务器，给你实时预览网页。"
+      "act": 6,
+      "start": 61.543,
+      "end": 66.727,
+      "summary": "点下 Go Live，顶栏亮起第一个网页，正文跃出只争朝夕，不负韶华！"
     },
     {
       "beat_id": "b13",
-      "act": 3,
-      "scene": "t1_act3_pitfall_fullwidth",
-      "code_anchor": "pitfall_fullwidth",
-      "start": 123.145,
-      "end": 134.513,
-      "summary": "等等！新手九成都会踩第一个坑：忘了切输入法，把标签敲成了中文全角尖括号，结果浏览器直接把代码印在了屏幕上！"
-    },
-    {
-      "beat_id": "b14",
-      "act": 3,
-      "scene": "t1_act3_fix_autosave",
-      "code_anchor": "pitfall_autosave",
-      "start": 135.063,
-      "end": 145.901,
-      "summary": "切回英文半角尖括号一秒恢复正常！顺手点开左上角“文件”，勾选“自动保存”，以后改完代码再也不用怕忘按保存了。"
-    },
-    {
-      "beat_id": "b15",
-      "act": 4,
-      "scene": "t1_act4_emmet_pro",
-      "code_anchor": "modern_emmet",
-      "start": 146.621,
-      "end": 157.193,
-      "summary": "最后送你两个现代提速彩蛋：写复杂结构也不用死敲，像这样用 Emmet 缩写敲一行，按 Tab 瞬间展开一整张名片！"
-    },
-    {
-      "beat_id": "b16",
-      "act": 4,
-      "scene": "t1_act4_ai_close",
-      "code_anchor": "modern_ai_mindset",
-      "start": 157.693,
-      "end": 170.333,
-      "summary": "在 AI 时代，你不需要背下所有标签，但看懂了网页骨架，就能精准指挥 AI 帮你改页面。去右侧实训区动手试一试吧，任务一通关！"
+      "act": 6,
+      "start": 67.177,
+      "end": 72.216,
+      "summary": "盯紧编码、半角与保存，今天，你正式写出人生第一页代码。"
     }
   ],
   "interactive_checkpoints": [
     {
       "id": "cp-01-02-1",
-      "time_sec": 122.64,
-      "title": "防乱码声明",
-      "prompt": "为了让网页里的中文字体正常显示而不出现火星文乱码，应在 <head> 中写入哪一行？",
+      "time_sec": 21.46,
+      "title": "UTF-8防乱码护身符",
+      "prompt": "新手打开第一个中文网页时满屏火星文乱码，应在 <head> 顶部写入哪一行来彻底锁定汉字编码？",
       "filename": "chapter01/example01.html",
-      "code_before": "＜p＞只争朝夕，不负韶华。＜/p＞",
-      "code_after": "<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>第一个网页</title>\n</head>\n<body>\n  <p>只争朝夕，不负韶华。</p>\n</body>\n</html>",
+      "code_before": "<head>\n  <title>第一个网页</title>\n</head>\n<body>\n  ＜p＞只争朝夕，不负韶华。＜/p＞\n</body>",
+      "code_after": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>第一个网页</title>\n\t</head>\n\t<body>\n\t\t<p>只争朝夕，不负韶华。</p>\n\t</body>\n</html>",
       "highlight_lines": [
+        1,
         4,
         5,
         8
       ],
-      "verify_badge": "HTML5 SKELETON · UTF-8 OK ✓"
+      "verify_badge": "VIBE 6.0 · UTF-8 & HTML5 OK ✓"
     },
     {
       "id": "cp-01-02-2",
-      "time_sec": 132.07,
-      "title": "head 与 body 分工",
-      "prompt": "原书 example01.html 中，标签页标题“第一个网页”和正文“只争朝夕，不负韶华。”分别应写在？",
+      "time_sec": 34.03,
+      "title": "Emmet与HTML5声明",
+      "prompt": "在中文版 VS Code 的空白 example01.html 文件中，键入哪个英文符号再按 Tab 可 0.1 秒铺出含 <!DOCTYPE html> 的标准骨架？",
       "filename": "chapter01/example01.html",
-      "code_before": "＜p＞只争朝夕，不负韶华。＜/p＞",
-      "code_after": "<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>第一个网页</title>\n</head>\n<body>\n  <p>只争朝夕，不负韶华。</p>\n</body>\n</html>",
+      "code_before": "<head>\n  <title>第一个网页</title>\n</head>\n<body>\n  ＜p＞只争朝夕，不负韶华。＜/p＞\n</body>",
+      "code_after": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>第一个网页</title>\n\t</head>\n\t<body>\n\t\t<p>只争朝夕，不负韶华。</p>\n\t</body>\n</html>",
       "highlight_lines": [
+        1,
         4,
         5,
         8
       ],
-      "verify_badge": "HTML5 SKELETON · UTF-8 OK ✓"
+      "verify_badge": "VIBE 6.0 · UTF-8 & HTML5 OK ✓"
     },
     {
       "id": "cp-01-02-3",
-      "time_sec": 142.4,
-      "title": "新手排雷",
-      "prompt": "小明写完 HTML 在浏览器里发现标签原样显示成了纯文本，最可能的原因是？",
+      "time_sec": 44.87,
+      "title": "head与body分工",
+      "prompt": "在原书 P8 example01.html 中，顶栏标签页名称“第一个网页”与白纸正文“只争朝夕，不负韶华。”分别应写入哪里？",
       "filename": "chapter01/example01.html",
-      "code_before": "＜p＞只争朝夕，不负韶华。＜/p＞",
-      "code_after": "<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>第一个网页</title>\n</head>\n<body>\n  <p>只争朝夕，不负韶华。</p>\n</body>\n</html>",
+      "code_before": "<head>\n  <title>第一个网页</title>\n</head>\n<body>\n  ＜p＞只争朝夕，不负韶华。＜/p＞\n</body>",
+      "code_after": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>第一个网页</title>\n\t</head>\n\t<body>\n\t\t<p>只争朝夕，不负韶华。</p>\n\t</body>\n</html>",
       "highlight_lines": [
+        1,
         4,
         5,
         8
       ],
-      "verify_badge": "HTML5 SKELETON · UTF-8 OK ✓"
+      "verify_badge": "VIBE 6.0 · UTF-8 & HTML5 OK ✓"
     },
     {
       "id": "cp-01-02-4",
-      "time_sec": 156.97,
-      "title": "Emmet 提速",
-      "prompt": "在现代 VS Code 的空白 .html 文件中，输入哪个英文符号再按 Tab/回车可一键生成 HTML5 标准骨架？",
+      "time_sec": 61.21,
+      "title": "全角符号与保存排雷",
+      "prompt": "小明写完 example01.html 用浏览器打开，发现页面原样打印出了 ＜p＞只争朝夕＜/p＞，最可能踩了哪颗雷？",
       "filename": "chapter01/example01.html",
-      "code_before": "＜p＞只争朝夕，不负韶华。＜/p＞",
-      "code_after": "<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>第一个网页</title>\n</head>\n<body>\n  <p>只争朝夕，不负韶华。</p>\n</body>\n</html>",
+      "code_before": "<head>\n  <title>第一个网页</title>\n</head>\n<body>\n  ＜p＞只争朝夕，不负韶华。＜/p＞\n</body>",
+      "code_after": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>第一个网页</title>\n\t</head>\n\t<body>\n\t\t<p>只争朝夕，不负韶华。</p>\n\t</body>\n</html>",
       "highlight_lines": [
+        1,
         4,
         5,
         8
       ],
-      "verify_badge": "HTML5 SKELETON · UTF-8 OK ✓"
+      "verify_badge": "VIBE 6.0 · UTF-8 & HTML5 OK ✓"
     }
   ]
 }

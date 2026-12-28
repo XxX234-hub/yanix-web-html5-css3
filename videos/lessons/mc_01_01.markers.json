@@ -1,21 +1,21 @@
 {
-  "schema_version": "3.0",
+  "schema_version": "6.0",
   "video_id": "mc_01_01",
   "lessonId": "mc_01_01",
   "code": "微课 1-1",
-  "title": "微课 1-1 · Web前端开发的前世今生",
+  "title": "微课 1-1 · 打开任意网站按下 F12，其实你正在拆解三座隐形工厂",
   "task_number": 1,
   "section": "1.1 / 1.2.1",
   "page": 2,
   "theme_id": "t01",
-  "theme_name": "建筑白蓝图",
+  "theme_name": "Yanix Vibe 6.0 · 暗暖建筑蓝图多巴胺",
   "hall_name": "启程山门",
-  "verify_badge": "WEB STANDARDS · W3C 3-LAYER ✓",
+  "verify_badge": "VIBE 6.0 · CH01 ARCHITECTURAL BLUEPRINT",
   "video_file": "mc_01_01.mp4",
   "vtt_file": "mc_01_01.vtt",
   "poster_file": "/videos/posters/mc_01_01.jpg",
-  "duration_sec": 43.644,
-  "durationSec": 43.644,
+  "duration_sec": 72.006,
+  "durationSec": 72.006,
   "fps": 60,
   "width": 1920,
   "height": 1080,
@@ -25,65 +25,103 @@
       "id": "act-1",
       "act": 1,
       "code": "01",
-      "label": "第 1 幕 · 5 秒真实翻车钩子",
-      "short_label": "翻车钩子",
-      "title": "翻车钩子",
+      "label": "第 1 幕 · 按下 F12，透视网页摩天大楼",
+      "short_label": "X光破冰",
+      "title": "X光破冰",
       "start": 0.0,
       "startSec": 0.0,
-      "end": 6.416,
-      "endSec": 6.416,
-      "color": "#F43F5E",
+      "end": 11.552,
+      "endSec": 11.552,
+      "color": "#38BDF8",
       "beats": [
-        "b01"
+        "b01",
+        "b02"
       ]
     },
     {
       "id": "act-2",
       "act": 2,
       "code": "02",
-      "label": "第 2 幕 · 生活大白话神比喻",
-      "short_label": "生活神比喻",
-      "title": "生活神比喻",
-      "start": 6.416,
-      "startSec": 6.416,
-      "end": 14.423,
-      "endSec": 14.423,
-      "color": "#F59E0B",
+      "label": "第 2 幕 · 剥离 JS 电力与 CSS 幕墙，露出 HTML 钢筋骨架",
+      "short_label": "剥皮解体",
+      "title": "剥皮解体",
+      "start": 11.552,
+      "startSec": 11.552,
+      "end": 25.435,
+      "endSec": 25.435,
+      "color": "#A78BFA",
       "beats": [
-        "b02"
+        "b03",
+        "b04",
+        "b05"
       ]
     },
     {
       "id": "act-3",
       "act": 3,
       "code": "03",
-      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
-      "short_label": "代码实操",
-      "title": "代码实操",
-      "start": 14.423,
-      "startSec": 14.423,
-      "end": 34.531,
-      "endSec": 34.531,
-      "color": "#2563EB",
+      "label": "第 3 幕 · 1989 CERN 起源到 1994 W3C 标准齿轮流水线",
+      "short_label": "标准定型",
+      "title": "标准定型",
+      "start": 25.435,
+      "startSec": 25.435,
+      "end": 36.93,
+      "endSec": 36.93,
+      "color": "#FACC15",
       "beats": [
-        "b03",
-        "b04"
+        "b06",
+        "b07"
       ]
     },
     {
       "id": "act-4",
       "act": 4,
       "code": "04",
-      "label": "第 4 幕 · 排雷对决与现代升维",
-      "short_label": "排雷升维",
-      "title": "排雷升维",
-      "start": 34.531,
-      "startSec": 34.531,
-      "end": 43.644,
-      "endSec": 43.644,
-      "color": "#10B981",
+      "label": "第 4 幕 · URL 门牌寻址与三大浏览器同频翻译",
+      "short_label": "跨端同译",
+      "title": "跨端同译",
+      "start": 36.93,
+      "startSec": 36.93,
+      "end": 46.366,
+      "endSec": 46.366,
+      "color": "#34D399",
       "beats": [
-        "b05"
+        "b08",
+        "b09"
+      ]
+    },
+    {
+      "id": "act-5",
+      "act": 5,
+      "code": "05",
+      "label": "第 5 幕 · 2014 HTML5 跨平台与中文 VS Code 工具进化",
+      "short_label": "现代跃迁",
+      "title": "现代跃迁",
+      "start": 46.366,
+      "startSec": 46.366,
+      "end": 58.987,
+      "endSec": 58.987,
+      "color": "#38BDF8",
+      "beats": [
+        "b10",
+        "b11"
+      ]
+    },
+    {
+      "id": "act-6",
+      "act": 6,
+      "code": "06",
+      "label": "第 6 幕 · 三层吊装苏醒与数字建筑师宣言",
+      "short_label": "逆向合体",
+      "title": "逆向合体",
+      "start": 58.987,
+      "startSec": 58.987,
+      "end": 72.006,
+      "endSec": 72.006,
+      "color": "#FACC15",
+      "beats": [
+        "b12",
+        "b13"
       ]
     }
   ],
@@ -92,225 +130,346 @@
       "id": "act-1",
       "act": 1,
       "code": "01",
-      "label": "第 1 幕 · 5 秒真实翻车钩子",
-      "short_label": "翻车钩子",
-      "title": "翻车钩子",
+      "label": "第 1 幕 · 按下 F12，透视网页摩天大楼",
+      "short_label": "X光破冰",
+      "title": "X光破冰",
       "start": 0.0,
       "startSec": 0.0,
-      "end": 6.416,
-      "endSec": 6.416,
-      "color": "#F43F5E",
+      "end": 11.552,
+      "endSec": 11.552,
+      "color": "#38BDF8",
       "beats": [
-        "b01"
+        "b01",
+        "b02"
       ]
     },
     {
       "id": "act-2",
       "act": 2,
       "code": "02",
-      "label": "第 2 幕 · 生活大白话神比喻",
-      "short_label": "生活神比喻",
-      "title": "生活神比喻",
-      "start": 6.416,
-      "startSec": 6.416,
-      "end": 14.423,
-      "endSec": 14.423,
-      "color": "#F59E0B",
+      "label": "第 2 幕 · 剥离 JS 电力与 CSS 幕墙，露出 HTML 钢筋骨架",
+      "short_label": "剥皮解体",
+      "title": "剥皮解体",
+      "start": 11.552,
+      "startSec": 11.552,
+      "end": 25.435,
+      "endSec": 25.435,
+      "color": "#A78BFA",
       "beats": [
-        "b02"
+        "b03",
+        "b04",
+        "b05"
       ]
     },
     {
       "id": "act-3",
       "act": 3,
       "code": "03",
-      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
-      "short_label": "代码实操",
-      "title": "代码实操",
-      "start": 14.423,
-      "startSec": 14.423,
-      "end": 34.531,
-      "endSec": 34.531,
-      "color": "#2563EB",
+      "label": "第 3 幕 · 1989 CERN 起源到 1994 W3C 标准齿轮流水线",
+      "short_label": "标准定型",
+      "title": "标准定型",
+      "start": 25.435,
+      "startSec": 25.435,
+      "end": 36.93,
+      "endSec": 36.93,
+      "color": "#FACC15",
       "beats": [
-        "b03",
-        "b04"
+        "b06",
+        "b07"
       ]
     },
     {
       "id": "act-4",
       "act": 4,
       "code": "04",
-      "label": "第 4 幕 · 排雷对决与现代升维",
-      "short_label": "排雷升维",
-      "title": "排雷升维",
-      "start": 34.531,
-      "startSec": 34.531,
-      "end": 43.644,
-      "endSec": 43.644,
-      "color": "#10B981",
+      "label": "第 4 幕 · URL 门牌寻址与三大浏览器同频翻译",
+      "short_label": "跨端同译",
+      "title": "跨端同译",
+      "start": 36.93,
+      "startSec": 36.93,
+      "end": 46.366,
+      "endSec": 46.366,
+      "color": "#34D399",
       "beats": [
-        "b05"
+        "b08",
+        "b09"
+      ]
+    },
+    {
+      "id": "act-5",
+      "act": 5,
+      "code": "05",
+      "label": "第 5 幕 · 2014 HTML5 跨平台与中文 VS Code 工具进化",
+      "short_label": "现代跃迁",
+      "title": "现代跃迁",
+      "start": 46.366,
+      "startSec": 46.366,
+      "end": 58.987,
+      "endSec": 58.987,
+      "color": "#38BDF8",
+      "beats": [
+        "b10",
+        "b11"
+      ]
+    },
+    {
+      "id": "act-6",
+      "act": 6,
+      "code": "06",
+      "label": "第 6 幕 · 三层吊装苏醒与数字建筑师宣言",
+      "short_label": "逆向合体",
+      "title": "逆向合体",
+      "start": 58.987,
+      "startSec": 58.987,
+      "end": 72.006,
+      "endSec": 72.006,
+      "color": "#FACC15",
+      "beats": [
+        "b12",
+        "b13"
       ]
     }
   ],
   "checkpoints": [
     {
       "id": "cp-01-01-1",
-      "atSec": 13.92,
-      "triggerSec": 13.92,
-      "ratio": 0.3189,
-      "title": "前端三层结构",
-      "conceptTag": "前端三层结构",
-      "question": "把网页比作盖房子时，负责“立钢筋骨架、放文字图片内容”的核心语言是？",
+      "atSec": 25.23,
+      "triggerSec": 25.23,
+      "ratio": 0.3504,
+      "title": "Web标准三层架构",
+      "conceptTag": "Web标准三层架构",
+      "question": "拆解网页大楼时，撤走 CSS 玻璃幕墙与 JS 电力层后，撑起整座网页内容地基的“钢筋毛坯骨架”对应哪种标准？",
       "options": [
-        "HTML",
-        "CSS",
-        "Photoshop"
+        "结构标准 HTML（超文本标记语言）",
+        "表现标准 CSS（样式表）",
+        "行为标准 JavaScript"
       ],
       "correctIndex": 0,
-      "correctFeedback": "判断很准！HTML 专职搭网页内容骨架，CSS 管颜值装修，JS 管交互动作。",
-      "praise": "判断很准！HTML 专职搭网页内容骨架，CSS 管颜值装修，JS 管交互动作。",
-      "wrongHint": "提示：HTML（超文本标记语言）负责搭建内容骨架，CSS 负责外观样式，Photoshop 只是图片设计软件。",
-      "hint": "提示：HTML（超文本标记语言）负责搭建内容骨架，CSS 负责外观样式，Photoshop 只是图片设计软件。",
+      "correctFeedback": "判断精准！HTML 是结构标准，负责立起网页内容的钢筋骨架；CSS 管外观装修，JS 管动态交互。",
+      "praise": "判断精准！HTML 是结构标准，负责立起网页内容的钢筋骨架；CSS 管外观装修，JS 管动态交互。",
+      "wrongHint": "点拨：原书 1.2.2 明确划分 Web 标准三大构成——结构标准对应 HTML，表现对应 CSS，行为对应 JavaScript。",
+      "hint": "点拨：原书 1.2.2 明确划分 Web 标准三大构成——结构标准对应 HTML，表现对应 CSS，行为对应 JavaScript。",
       "sandboxFile": "chapter01/example01.html"
     },
     {
       "id": "cp-01-01-2",
-      "atSec": 25.48,
-      "triggerSec": 25.48,
-      "ratio": 0.5838,
-      "title": "URL 概念",
-      "conceptTag": "URL 概念",
-      "question": "浏览器地址栏里输入的网址（URL），它的中文全称是？",
+      "atSec": 36.72,
+      "triggerSec": 36.72,
+      "ratio": 0.51,
+      "title": "W3C与标准制定",
+      "conceptTag": "W3C与标准制定",
+      "question": "1994 年成立并制定统一 Web 标准、终结各家浏览器显示混乱局面的国际组织是？",
       "options": [
-        "超文本传输协议",
-        "统一资源定位符",
-        "超文本标记语言"
+        "W3C（万维网联盟）",
+        "Adobe 视觉协会",
+        "HTTP 硬件联盟"
       ],
-      "correctIndex": 1,
-      "correctFeedback": "稳稳记住！URL 是统一资源定位符，HTTP 才是超文本传输协议，HTML 是超文本标记语言。",
-      "praise": "稳稳记住！URL 是统一资源定位符，HTTP 才是超文本传输协议，HTML 是超文本标记语言。",
-      "wrongHint": "小口诀：L 是 Locator（定位符）对应 URL；P 是 Protocol（协议）对应 HTTP。",
-      "hint": "小口诀：L 是 Locator（定位符）对应 URL；P 是 Protocol（协议）对应 HTTP。",
+      "correctIndex": 0,
+      "correctFeedback": "记忆牢固！W3C 确立了全球统一的 Web 标准，让同一份 HTML 代码能在各浏览器稳定呈现。",
+      "praise": "记忆牢固！W3C 确立了全球统一的 Web 标准，让同一份 HTML 代码能在各浏览器稳定呈现。",
+      "wrongHint": "点拨：World Wide Web Consortium（W3C 万维网联盟）于 1994 年成立，专职制定和维护 Web 标准。",
+      "hint": "点拨：World Wide Web Consortium（W3C 万维网联盟）于 1994 年成立，专职制定和维护 Web 标准。",
       "sandboxFile": "chapter01/example01.html"
     },
     {
       "id": "cp-01-01-3",
-      "atSec": 37.53,
-      "triggerSec": 37.53,
-      "ratio": 0.8599,
-      "title": "HTML5 特性",
-      "conceptTag": "HTML5 特性",
-      "question": "关于 HTML5 的说法，以下哪一项是正确的？",
+      "atSec": 41.78,
+      "triggerSec": 41.78,
+      "ratio": 0.5802,
+      "title": "URL概念辨析",
+      "conceptTag": "URL概念辨析",
+      "question": "浏览器地址栏里用来精准定位互联网网页资源的门牌号 URL，它的中文全称是？",
       "options": [
-        "必须购买付费软件才能编写 HTML5 网页",
-        "HTML5 具备良好的跨平台移植性，纯文本编辑器即可编写",
-        "HTML5 代码在浏览器中无法查看源代码"
+        "超文本传输协议",
+        "统一资源定位符",
+        "文件传输协议"
       ],
       "correctIndex": 1,
-      "correctFeedback": "太棒了！HTML5 本质是开放的纯文本规范，记事本或免费 VS Code 都能写，且全平台通用。",
-      "praise": "太棒了！HTML5 本质是开放的纯文本规范，记事本或免费 VS Code 都能写，且全平台通用。",
-      "wrongHint": "点拨：HTML5 是开放跨平台标准，免费编辑器就能写，且浏览器右键可直接查看网页源代码。",
-      "hint": "点拨：HTML5 是开放跨平台标准，免费编辑器就能写，且浏览器右键可直接查看网页源代码。",
+      "correctFeedback": "一眼锁定！URL 是统一资源定位符，与每台主机唯一的 IP 地址共同帮浏览器找到目标网页。",
+      "praise": "一眼锁定！URL 是统一资源定位符，与每台主机唯一的 IP 地址共同帮浏览器找到目标网页。",
+      "wrongHint": "点拨：对应原书 P9 习题第 2 题——URL（Uniform Resource Locator）中文为“统一资源定位符”。",
+      "hint": "点拨：对应原书 P9 习题第 2 题——URL（Uniform Resource Locator）中文为“统一资源定位符”。",
+      "sandboxFile": "chapter01/example01.html"
+    },
+    {
+      "id": "cp-01-01-4",
+      "atSec": 58.78,
+      "triggerSec": 58.78,
+      "ratio": 0.8163,
+      "title": "HTML5与编辑工具",
+      "conceptTag": "HTML5与编辑工具",
+      "question": "关于 HTML5 与现代网页开发工具，下列说法正确的是？",
+      "options": [
+        "必须购买昂贵的 3D 建模软件才能编写 HTML5 页面",
+        "HTML5 具备良好跨平台移植性，使用免费的中文版 VS Code 即可编写单文件 example01.html",
+        "同一套 HTML5 代码只能在 Chrome 中打开，无法在 Edge 或火狐中运行"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "通透掌握！HTML5 开放跨平台，免费 VS Code 就能写，且 Chrome、Edge、火狐均可按标准一致解析。",
+      "praise": "通透掌握！HTML5 开放跨平台，免费 VS Code 就能写，且 Chrome、Edge、火狐均可按标准一致解析。",
+      "wrongHint": "点拨：对应原书 P5 与 P9 习题——HTML5 跨平台移植性强，VS Code / HBuilderX / Sublime Text 等纯文本编辑器均可开发。",
+      "hint": "点拨：对应原书 P5 与 P9 习题——HTML5 跨平台移植性强，VS Code / HBuilderX / Sublime Text 等纯文本编辑器均可开发。",
       "sandboxFile": "chapter01/example01.html"
     }
   ],
-  "checkpointCount": 3,
+  "checkpointCount": 4,
   "code_anchors": [
     {
       "beat_id": "b01",
       "act": 1,
-      "prosody": "hook",
-      "visual_type": "hook",
-      "scene": "mc_01_01_hook_01",
-      "start": 0.35,
-      "end": 6.286,
-      "summary": "为什么同一个网址，电脑和手机点开都不变形？秘密藏在前端三剑客的分工里。"
+      "start": 1.2,
+      "end": 5.922,
+      "summary": "你每天刷的酷炫网站，按下 F12，其实是在给摩天大楼拍 X 光！"
     },
     {
       "beat_id": "b02",
       "act": 1,
-      "prosody": "analogy",
-      "visual_type": "analogy",
-      "scene": "mc_01_01_analogy_02",
-      "start": 6.566,
-      "end": 14.233,
-      "summary": "把做网页想成盖房子：HTML 搭钢筋骨架，CSS 刷漆软装，JavaScript 接通智能开关。"
+      "start": 6.272,
+      "end": 11.222,
+      "summary": "表面是一张客户端网页，拆开竟藏着三座精密咬合的隐形工厂。"
     },
     {
       "beat_id": "b03",
       "act": 2,
-      "prosody": "demo",
-      "visual_type": "demo",
-      "scene": "mc_01_01_demo_03",
-      "start": 14.573,
-      "end": 23.783,
-      "summary": "浏览器像施工队，读到 <h1> 就竖起大标题，读到 CSS 就涂上颜色，1991 年至今一路演进到 HTML5。"
+      "start": 11.672,
+      "end": 15.793,
+      "summary": "先拔掉 JS 霓虹电力层，互动按钮瞬间断电。"
     },
     {
       "beat_id": "b04",
       "act": 2,
-      "prosody": "demo",
-      "visual_type": "demo",
-      "scene": "mc_01_01_demo_detail",
-      "start": 24.103,
-      "end": 34.361,
-      "summary": "拆解原书实操细节：打开任何网站，浏览器都在同时解析三层代码：HTML 搭钢筋骨架，CSS 刷墙面装修，JavaScript 装开关与动效。"
+      "start": 16.143,
+      "end": 20.035,
+      "summary": "再掀开 CSS 玻璃幕墙，配色和排版全部撤走。"
     },
     {
       "beat_id": "b05",
+      "act": 2,
+      "start": 20.385,
+      "end": 25.105,
+      "summary": "裸露的钢筋骨架就是 HTML——纯文本标记，撑起整座地基！"
+    },
+    {
+      "beat_id": "b06",
+      "act": 3,
+      "start": 25.555,
+      "end": 30.924,
+      "summary": "1989 年 CERN 构想万维网，91 年诞生首个纯文本网站。"
+    },
+    {
+      "beat_id": "b07",
+      "act": 3,
+      "start": 31.274,
+      "end": 36.6,
+      "summary": "94 年 W3C 成立，把结构、表现、行为锁成全球 Web 标准！"
+    },
+    {
+      "beat_id": "b08",
       "act": 4,
-      "prosody": "punch",
-      "visual_type": "modern",
-      "scene": "mc_01_01_modern_04",
-      "start": 34.681,
-      "end": 42.164,
-      "summary": "记住 W3C 结构、表现、行为分离，你不仅能写网页，还能精准指挥 AI 生成页面。"
+      "start": 37.05,
+      "end": 41.656,
+      "summary": "地址栏的 URL 是精准门牌，循着唯一 IP 找回网页。"
+    },
+    {
+      "beat_id": "b09",
+      "act": 4,
+      "start": 42.006,
+      "end": 46.036,
+      "summary": "无论 Chrome、Edge 或火狐，按标准齿轮翻译，分毫不差。"
+    },
+    {
+      "beat_id": "b10",
+      "act": 5,
+      "start": 46.486,
+      "end": 51.889,
+      "summary": "2014 年 HTML5 定标，一套骨架打通电脑、手机和小程序。"
+    },
+    {
+      "beat_id": "b11",
+      "act": 5,
+      "start": 52.239,
+      "end": 58.657,
+      "summary": "装上免费中文 VS Code，建好 chapter01 和 example01.html 就能开干！"
+    },
+    {
+      "beat_id": "b12",
+      "act": 6,
+      "start": 59.107,
+      "end": 65.249,
+      "summary": "逆向吊装合体：HTML 立骨，CSS 贴幕，JS 通电，大楼苏醒！"
+    },
+    {
+      "beat_id": "b13",
+      "act": 6,
+      "start": 65.699,
+      "end": 69.606,
+      "summary": "你不是在敲枯燥代码，而是在建造数字世界第一座建筑。"
     }
   ],
   "interactive_checkpoints": [
     {
       "id": "cp-01-01-1",
-      "time_sec": 13.92,
-      "title": "前端三层结构",
-      "prompt": "把网页比作盖房子时，负责“立钢筋骨架、放文字图片内容”的核心语言是？",
+      "time_sec": 25.23,
+      "title": "Web标准三层架构",
+      "prompt": "拆解网页大楼时，撤走 CSS 玻璃幕墙与 JS 电力层后，撑起整座网页内容地基的“钢筋毛坯骨架”对应哪种标准？",
       "filename": "chapter01/example01.html",
-      "code_before": "<!-- 纯文本，毫无结构 -->\n未来信息学院 欢迎访问",
-      "code_after": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<body>\n  <h1>未来信息学院</h1>\n  <p>HTML搭骨架 · CSS做装修</p>\n</body>\n</html>",
+      "code_before": "只争朝夕，不负韶华。",
+      "code_after": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>第一个网页</title>\n\t</head>\n\t<body>\n\t\t<p>只争朝夕，不负韶华。</p>\n\t</body>\n</html>",
       "highlight_lines": [
+        1,
         4,
-        5
+        5,
+        8
       ],
-      "verify_badge": "WEB STANDARDS · W3C 3-LAYER ✓"
+      "verify_badge": "VIBE 6.0 · CH01 ARCHITECTURAL BLUEPRINT"
     },
     {
       "id": "cp-01-01-2",
-      "time_sec": 25.48,
-      "title": "URL 概念",
-      "prompt": "浏览器地址栏里输入的网址（URL），它的中文全称是？",
+      "time_sec": 36.72,
+      "title": "W3C与标准制定",
+      "prompt": "1994 年成立并制定统一 Web 标准、终结各家浏览器显示混乱局面的国际组织是？",
       "filename": "chapter01/example01.html",
-      "code_before": "<!-- 纯文本，毫无结构 -->\n未来信息学院 欢迎访问",
-      "code_after": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<body>\n  <h1>未来信息学院</h1>\n  <p>HTML搭骨架 · CSS做装修</p>\n</body>\n</html>",
+      "code_before": "只争朝夕，不负韶华。",
+      "code_after": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>第一个网页</title>\n\t</head>\n\t<body>\n\t\t<p>只争朝夕，不负韶华。</p>\n\t</body>\n</html>",
       "highlight_lines": [
+        1,
         4,
-        5
+        5,
+        8
       ],
-      "verify_badge": "WEB STANDARDS · W3C 3-LAYER ✓"
+      "verify_badge": "VIBE 6.0 · CH01 ARCHITECTURAL BLUEPRINT"
     },
     {
       "id": "cp-01-01-3",
-      "time_sec": 37.53,
-      "title": "HTML5 特性",
-      "prompt": "关于 HTML5 的说法，以下哪一项是正确的？",
+      "time_sec": 41.78,
+      "title": "URL概念辨析",
+      "prompt": "浏览器地址栏里用来精准定位互联网网页资源的门牌号 URL，它的中文全称是？",
       "filename": "chapter01/example01.html",
-      "code_before": "<!-- 纯文本，毫无结构 -->\n未来信息学院 欢迎访问",
-      "code_after": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<body>\n  <h1>未来信息学院</h1>\n  <p>HTML搭骨架 · CSS做装修</p>\n</body>\n</html>",
+      "code_before": "只争朝夕，不负韶华。",
+      "code_after": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>第一个网页</title>\n\t</head>\n\t<body>\n\t\t<p>只争朝夕，不负韶华。</p>\n\t</body>\n</html>",
       "highlight_lines": [
+        1,
         4,
-        5
+        5,
+        8
       ],
-      "verify_badge": "WEB STANDARDS · W3C 3-LAYER ✓"
+      "verify_badge": "VIBE 6.0 · CH01 ARCHITECTURAL BLUEPRINT"
+    },
+    {
+      "id": "cp-01-01-4",
+      "time_sec": 58.78,
+      "title": "HTML5与编辑工具",
+      "prompt": "关于 HTML5 与现代网页开发工具，下列说法正确的是？",
+      "filename": "chapter01/example01.html",
+      "code_before": "只争朝夕，不负韶华。",
+      "code_after": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>第一个网页</title>\n\t</head>\n\t<body>\n\t\t<p>只争朝夕，不负韶华。</p>\n\t</body>\n</html>",
+      "highlight_lines": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "verify_badge": "VIBE 6.0 · CH01 ARCHITECTURAL BLUEPRINT"
     }
   ]
 }
