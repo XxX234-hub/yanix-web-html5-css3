@@ -1,21 +1,21 @@
 {
-  "schema_version": "3.0",
+  "schema_version": "4.0",
   "video_id": "mc_02_02",
   "lessonId": "mc_02_02",
   "code": "微课 2-2",
-  "title": "微课 2-2 · HTML文本标记",
+  "title": "微课 2-2 · 为什么你敲的 100 个回车，浏览器全当空气？",
   "task_number": 2,
   "section": "2.2.3",
   "page": 16,
   "theme_id": "t02",
-  "theme_name": "新中式松墨卷轴",
+  "theme_name": "Cinema Grade 4.0 · 暗室光学实验室",
   "hall_name": "临水听书斋",
-  "verify_badge": "SEMANTIC TEXT · H1-H6 & P ✓",
+  "verify_badge": "CINEMA 4.0 · SEMANTIC TEXT ✓",
   "video_file": "mc_02_02.mp4",
   "vtt_file": "mc_02_02.vtt",
   "poster_file": "/videos/posters/mc_02_02.jpg",
-  "duration_sec": 46.994,
-  "durationSec": 46.994,
+  "duration_sec": 76.063,
+  "durationSec": 76.063,
   "fps": 60,
   "width": 1920,
   "height": 1080,
@@ -25,65 +25,103 @@
       "id": "act-1",
       "act": 1,
       "code": "01",
-      "label": "第 1 幕 · 5 秒真实翻车钩子",
-      "short_label": "翻车钩子",
-      "title": "翻车钩子",
+      "label": "第 1 幕 · 100 个回车蒸发悬念",
+      "short_label": "回车蒸发",
+      "title": "回车蒸发",
       "start": 0.0,
       "startSec": 0.0,
-      "end": 6.635,
-      "endSec": 6.635,
-      "color": "#F43F5E",
+      "end": 10.5,
+      "endSec": 10.5,
+      "color": "#FF4B5C",
       "beats": [
-        "b01"
+        "b01",
+        "b02"
       ]
     },
     {
       "id": "act-2",
       "act": 2,
       "code": "02",
-      "label": "第 2 幕 · 核心原理多巴胺剧场",
-      "short_label": "核心原理",
-      "title": "核心原理",
-      "start": 6.635,
-      "startSec": 6.635,
-      "end": 17.017,
-      "endSec": 17.017,
-      "color": "#F59E0B",
+      "label": "第 2 幕 · 1991 空白折叠底层原理",
+      "short_label": "空白折叠",
+      "title": "空白折叠",
+      "start": 10.5,
+      "startSec": 10.5,
+      "end": 27.2,
+      "endSec": 27.2,
+      "color": "#56E1FF",
       "beats": [
-        "b02"
+        "b03",
+        "b04",
+        "b05"
       ]
     },
     {
       "id": "act-3",
       "act": 3,
       "code": "03",
-      "label": "第 3 幕 · 原书源码动态演播",
-      "short_label": "动态演播",
-      "title": "动态演播",
-      "start": 17.017,
-      "startSec": 17.017,
-      "end": 36.954,
-      "endSec": 36.954,
-      "color": "#2563EB",
+      "label": "第 3 幕 · 六级标题反常识与 SEO 语义",
+      "short_label": "标题语义",
+      "title": "标题语义",
+      "start": 27.2,
+      "startSec": 27.2,
+      "end": 43.85,
+      "endSec": 43.85,
+      "color": "#FFB84D",
       "beats": [
-        "b03",
-        "b04"
+        "b06",
+        "b07",
+        "b08"
       ]
     },
     {
       "id": "act-4",
       "act": 4,
       "code": "04",
-      "label": "第 4 幕 · 排雷对决与核验收官",
-      "short_label": "排雷收官",
-      "title": "排雷收官",
-      "start": 36.954,
-      "startSec": 36.954,
-      "end": 46.994,
-      "endSec": 46.994,
-      "color": "#10B981",
+      "label": "第 4 幕 · 3D 代码台 <p>/<br>/<hr> 实操",
+      "short_label": "段落折行",
+      "title": "段落折行",
+      "start": 43.85,
+      "startSec": 43.85,
+      "end": 57.0,
+      "endSec": 57.0,
+      "color": "#38BDF8",
       "beats": [
-        "b05"
+        "b09",
+        "b10"
+      ]
+    },
+    {
+      "id": "act-5",
+      "act": 5,
+      "code": "05",
+      "label": "第 5 幕 · &nbsp;/&copy; 与魔鬼分号排雷",
+      "short_label": "字符实体",
+      "title": "字符实体",
+      "start": 57.0,
+      "startSec": 57.0,
+      "end": 66.1,
+      "endSec": 66.1,
+      "color": "#F97316",
+      "beats": [
+        "b11",
+        "b12"
+      ]
+    },
+    {
+      "id": "act-6",
+      "act": 6,
+      "code": "06",
+      "label": "第 6 幕 · 零 CSS 蜕变与核心金句",
+      "short_label": "蜕变收官",
+      "title": "蜕变收官",
+      "start": 66.1,
+      "startSec": 66.1,
+      "end": 76.063,
+      "endSec": 76.063,
+      "color": "#2CE59B",
+      "beats": [
+        "b13"
       ]
     }
   ],
@@ -92,213 +130,346 @@
       "id": "act-1",
       "act": 1,
       "code": "01",
-      "label": "第 1 幕 · 5 秒真实翻车钩子",
-      "short_label": "翻车钩子",
-      "title": "翻车钩子",
+      "label": "第 1 幕 · 100 个回车蒸发悬念",
+      "short_label": "回车蒸发",
+      "title": "回车蒸发",
       "start": 0.0,
       "startSec": 0.0,
-      "end": 6.635,
-      "endSec": 6.635,
-      "color": "#F43F5E",
+      "end": 10.5,
+      "endSec": 10.5,
+      "color": "#FF4B5C",
       "beats": [
-        "b01"
+        "b01",
+        "b02"
       ]
     },
     {
       "id": "act-2",
       "act": 2,
       "code": "02",
-      "label": "第 2 幕 · 核心原理多巴胺剧场",
-      "short_label": "核心原理",
-      "title": "核心原理",
-      "start": 6.635,
-      "startSec": 6.635,
-      "end": 17.017,
-      "endSec": 17.017,
-      "color": "#F59E0B",
+      "label": "第 2 幕 · 1991 空白折叠底层原理",
+      "short_label": "空白折叠",
+      "title": "空白折叠",
+      "start": 10.5,
+      "startSec": 10.5,
+      "end": 27.2,
+      "endSec": 27.2,
+      "color": "#56E1FF",
       "beats": [
-        "b02"
+        "b03",
+        "b04",
+        "b05"
       ]
     },
     {
       "id": "act-3",
       "act": 3,
       "code": "03",
-      "label": "第 3 幕 · 原书源码动态演播",
-      "short_label": "动态演播",
-      "title": "动态演播",
-      "start": 17.017,
-      "startSec": 17.017,
-      "end": 36.954,
-      "endSec": 36.954,
-      "color": "#2563EB",
+      "label": "第 3 幕 · 六级标题反常识与 SEO 语义",
+      "short_label": "标题语义",
+      "title": "标题语义",
+      "start": 27.2,
+      "startSec": 27.2,
+      "end": 43.85,
+      "endSec": 43.85,
+      "color": "#FFB84D",
       "beats": [
-        "b03",
-        "b04"
+        "b06",
+        "b07",
+        "b08"
       ]
     },
     {
       "id": "act-4",
       "act": 4,
       "code": "04",
-      "label": "第 4 幕 · 排雷对决与核验收官",
-      "short_label": "排雷收官",
-      "title": "排雷收官",
-      "start": 36.954,
-      "startSec": 36.954,
-      "end": 46.994,
-      "endSec": 46.994,
-      "color": "#10B981",
+      "label": "第 4 幕 · 3D 代码台 <p>/<br>/<hr> 实操",
+      "short_label": "段落折行",
+      "title": "段落折行",
+      "start": 43.85,
+      "startSec": 43.85,
+      "end": 57.0,
+      "endSec": 57.0,
+      "color": "#38BDF8",
       "beats": [
-        "b05"
+        "b09",
+        "b10"
+      ]
+    },
+    {
+      "id": "act-5",
+      "act": 5,
+      "code": "05",
+      "label": "第 5 幕 · &nbsp;/&copy; 与魔鬼分号排雷",
+      "short_label": "字符实体",
+      "title": "字符实体",
+      "start": 57.0,
+      "startSec": 57.0,
+      "end": 66.1,
+      "endSec": 66.1,
+      "color": "#F97316",
+      "beats": [
+        "b11",
+        "b12"
+      ]
+    },
+    {
+      "id": "act-6",
+      "act": 6,
+      "code": "06",
+      "label": "第 6 幕 · 零 CSS 蜕变与核心金句",
+      "short_label": "蜕变收官",
+      "title": "蜕变收官",
+      "start": 66.1,
+      "startSec": 66.1,
+      "end": 76.063,
+      "endSec": 76.063,
+      "color": "#2CE59B",
+      "beats": [
+        "b13"
       ]
     }
   ],
   "checkpoints": [
     {
       "id": "cp-02-02-1",
-      "atSec": 16.52,
-      "triggerSec": 16.52,
-      "ratio": 0.3515,
-      "title": "标题层级",
-      "conceptTag": "标题层级",
-      "question": "在 HTML 的 6 级标题标记中，默认字号最大、语义权重最高的是？",
+      "atSec": 26.8,
+      "triggerSec": 26.8,
+      "ratio": 0.3523,
+      "title": "空白折叠原理",
+      "conceptTag": "空白折叠",
+      "question": "在 HTML 代码里连续敲 100 个回车和空格，浏览器默认会如何渲染？",
       "options": [
-        "<h1>",
-        "<h6>",
-        "<h0>"
+        "合并折叠成 1 个普通空格",
+        "自动换 100 行",
+        "触发语法报错并白屏"
       ],
       "correctIndex": 0,
-      "correctFeedback": "答对了！h1 最大、h6 最小，而且 HTML 里不存在 <h0>。",
-      "praise": "答对了！h1 最大、h6 最小，而且 HTML 里不存在 <h0>。",
-      "wrongHint": "点拨：标题级别从 1 到 6 依次递减，数字越小级别越高，所以 <h1> 最大。",
-      "hint": "点拨：标题级别从 1 到 6 依次递减，数字越小级别越高，所以 <h1> 最大。",
-      "sandboxFile": "chapter02/example06.html"
+      "correctFeedback": "完全正确！1991 年确立的空白折叠机制会把连续回车和空格压成 1 个空格，把折行权交还给屏幕。",
+      "praise": "完全正确！1991 年确立的空白折叠机制会把连续回车和空格压成 1 个空格，把折行权交还给屏幕。",
+      "wrongHint": "点拨：浏览器根本不认键盘回车，它会把一切连续回车与空格折叠成 1 个空格，只认 HTML 标签指令。",
+      "hint": "点拨：浏览器根本不认键盘回车，它会把一切连续回车与空格折叠成 1 个空格，只认 HTML 标签指令。",
+      "sandboxFile": "chapter02/example02.html"
     },
     {
       "id": "cp-02-02-2",
-      "atSec": 27.98,
-      "triggerSec": 27.98,
-      "ratio": 0.5954,
-      "title": "换行与段落",
-      "conceptTag": "换行与段落",
-      "question": "在写四句古诗时，希望句与句之间紧挨着换行而不产生大段距，应使用？",
+      "atSec": 43.2,
+      "triggerSec": 43.2,
+      "ratio": 0.568,
+      "title": "标题层级反常识",
+      "conceptTag": "标题语义",
+      "question": "关于原书例 2-2 的 <h1>~<h6> 标题标记，以下说法完全正确的是？",
+      "options": [
+        "<h6> 默认字号(10.7px)比普通正文 <p>(16px)更小",
+        "为了把字变粗变大可以随便到处写 <h1>",
+        "HTML 存在 <h0> 作为最大级标题"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "洞察透彻！<h6> 确实比正文 <p> 还小，标题标签是给搜索引擎看的语义骨架，一页应只放 1 个 <h1>。",
+      "praise": "洞察透彻！<h6> 确实比正文 <p> 还小，标题标签是给搜索引擎看的语义骨架，一页应只放 1 个 <h1>。",
+      "wrongHint": "点拨：标题从 h1(32px) 到 h6(10.7px) 递减，h6 比 16px 正文更小；绝不要把标题当调字号工具。",
+      "hint": "点拨：标题从 h1(32px) 到 h6(10.7px) 递减，h6 比 16px 正文更小；绝不要把标题当调字号工具。",
+      "sandboxFile": "chapter02/example02.html"
+    },
+    {
+      "id": "cp-02-02-3",
+      "atSec": 56.5,
+      "triggerSec": 56.5,
+      "ratio": 0.7428,
+      "title": "古诗换行与分隔线",
+      "conceptTag": "单标记排版",
+      "question": "原书例 2-5 排陆游《冬夜读书示子聿》时，用于四句诗紧挨着强制换行的单标记是？",
       "options": [
         "<hr>",
         "<br>",
         "<enter>"
       ],
       "correctIndex": 1,
-      "correctFeedback": "非常精准！<br> 是强制换行单标记，排古诗、地址最顺手。",
-      "praise": "非常精准！<br> 是强制换行单标记，排古诗、地址最顺手。",
-      "wrongHint": "点拨：<hr> 画水平线，<enter> 不是合法标签，段内紧换行用 <br>。",
-      "hint": "点拨：<hr> 画水平线，<enter> 不是合法标签，段内紧换行用 <br>。",
-      "sandboxFile": "chapter02/example06.html"
+      "correctFeedback": "非常精准！<br> 实现段内紧凑换行，<hr> 切出水平分隔线，纯单文件 0 CSS 即可层次分明。",
+      "praise": "非常精准！<br> 实现段内紧凑换行，<hr> 切出水平分隔线，纯单文件 0 CSS 即可层次分明。",
+      "wrongHint": "点拨：<hr> 画水平线，<enter> 不是合法 HTML 标签，段内紧换行用 <br>。",
+      "hint": "点拨：<hr> 画水平线，<enter> 不是合法 HTML 标签，段内紧换行用 <br>。",
+      "sandboxFile": "chapter02/example05.html"
     },
     {
-      "id": "cp-02-02-3",
-      "atSec": 39.95,
-      "triggerSec": 39.95,
-      "ratio": 0.8501,
-      "title": "字符实体",
+      "id": "cp-02-02-4",
+      "atSec": 65.8,
+      "triggerSec": 65.8,
+      "ratio": 0.8651,
+      "title": "字符实体与分号",
       "conceptTag": "字符实体",
-      "question": "要在网页底部输出标准版权符号 ©，原书例 2-7 使用的 HTML 字符代码是？",
+      "question": "要在网页输出连续空格与标准版权符号 ©，原书例 2-7 的正确写法是？",
       "options": [
-        "&nbsp;",
-        "&copy;",
-        "&reg;"
+        "&nbsp; 与 &copy;（必须带结尾英文分号）",
+        "&nbsp 与 &copy（分号可省略）",
+        "<space> 与 <copyright>"
       ],
-      "correctIndex": 1,
-      "correctFeedback": "记住太牢了！&copy; 出 ©，&nbsp; 出空格，末尾分号千万别漏。",
-      "praise": "记住太牢了！&copy; 出 ©，&nbsp; 出空格，末尾分号千万别漏。",
-      "wrongHint": "点拨：copyright 的缩写就是 &copy;；&nbsp; 用来输出连续空格。",
-      "hint": "点拨：copyright 的缩写就是 &copy;；&nbsp; 用来输出连续空格。",
-      "sandboxFile": "chapter02/example06.html"
+      "correctIndex": 0,
+      "correctFeedback": "满分通关！&nbsp; 强制空格、&copy; 输出 ©，严守大小写与末尾英文分号绝不翻车。",
+      "praise": "满分通关！&nbsp; 强制空格、&copy; 输出 ©，严守大小写与末尾英文分号绝不翻车。",
+      "wrongHint": "点拨：字符实体必须以 & 开头、英文分号 ; 结尾，漏写分号会导致源码原样暴露崩成乱码。",
+      "hint": "点拨：字符实体必须以 & 开头、英文分号 ; 结尾，漏写分号会导致源码原样暴露崩成乱码。",
+      "sandboxFile": "chapter02/example07.html"
     }
   ],
-  "checkpointCount": 3,
+  "checkpointCount": 4,
   "code_anchors": [
     {
       "beat_id": "b01",
       "act": 1,
-      "start": 0.35,
-      "end": 6.495,
-      "summary": "在编辑器里疯狂敲了十个回车和空格，刷新网页一看，怎么全挤成密密麻麻的一长串？"
+      "start": 1.45,
+      "end": 6.289,
+      "summary": "你在代码里连敲一百个回车，刷新浏览器，字却死死挤成一坨？"
     },
     {
       "beat_id": "b02",
-      "act": 2,
-      "start": 6.775,
-      "end": 16.837,
-      "summary": "因为浏览器根本不认键盘回车，它只认排版标签！看原书例 2-2 的六级标题阶梯：h1 最大如报刊主标题，一路降到 h6 甚至比正文 p 还小。"
+      "act": 1,
+      "start": 6.609,
+      "end": 10.241,
+      "summary": "不是编辑器坏了——浏览器，根本把回车当空气。"
     },
     {
       "beat_id": "b03",
-      "act": 3,
-      "start": 17.157,
-      "end": 27.068,
-      "summary": "想把文章分自然段，必须用成对的 <p> 标签自带上下留白；而像原书例 2-5 陆游的古诗四句要紧凑换行，就在每句末尾放单标签 <br>。"
+      "act": 2,
+      "start": 10.691,
+      "end": 16.096,
+      "summary": "这叫空白折叠，是一九九一年万维网诞生时就写死的底层铁律。"
     },
     {
       "beat_id": "b04",
-      "act": 3,
-      "start": 27.368,
-      "end": 36.794,
-      "summary": "再给标题和正文之间切入一条 <hr> 水平分隔线，整份 example02 到 example05 纯 HTML 单文件，零 CSS 也能层次分明！"
+      "act": 2,
+      "start": 16.396,
+      "end": 21.682,
+      "summary": "当年屏幕宽窄不一，硬照着作者的回车折行，窄屏立刻锯齿错乱。"
     },
     {
       "beat_id": "b05",
+      "act": 2,
+      "start": 21.982,
+      "end": 26.933,
+      "summary": "所以浏览器把连续回车和空格压成一个空格——它只认标签指令。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 3,
+      "start": 27.393,
+      "end": 32.155,
+      "summary": "看原书例二之二，同样一句序章，六级标题在纵深里层层递减。"
+    },
+    {
+      "beat_id": "b07",
+      "act": 3,
+      "start": 32.455,
+      "end": 37.598,
+      "summary": "反常识的是：h6 只有十点七像素，竟然比普通正文 p 标签还要小！"
+    },
+    {
+      "beat_id": "b08",
+      "act": 3,
+      "start": 37.938,
+      "end": 43.598,
+      "summary": "记住，标题是给爬虫看的语义骨架，绝不是调字号的工具，一页只放一个 h1。"
+    },
+    {
+      "beat_id": "b09",
       "act": 4,
-      "start": 37.094,
-      "end": 45.634,
-      "summary": "切记两条语义铁律：一页只放一个 <h1> 主标题，千万别为加粗随便乱用 <h3>；想连打多个空格记得写 &nbsp; 实体符！"
+      "start": 44.048,
+      "end": 50.517,
+      "summary": "纯 HTML 单文件就能优雅排版：一对 p 标签，给学院简介撑出段落呼吸。"
+    },
+    {
+      "beat_id": "b10",
+      "act": 4,
+      "start": 50.837,
+      "end": 56.752,
+      "summary": "排陆游四句古诗，句尾加 br 单标签精准折行，再切一道 hr 分隔线！"
+    },
+    {
+      "beat_id": "b11",
+      "act": 5,
+      "start": 57.212,
+      "end": 61.711,
+      "summary": "想强行打空格或版权符号？用 &nbsp; 和 &copy; 实体符。"
+    },
+    {
+      "beat_id": "b12",
+      "act": 5,
+      "start": 61.971,
+      "end": 65.865,
+      "summary": "盯紧末尾的英文分号，漏写一个，瞬间崩成乱码！"
+    },
+    {
+      "beat_id": "b13",
+      "act": 6,
+      "start": 66.345,
+      "end": 73.463,
+      "summary": "零行 CSS，只靠四个标签，字墙瞬间蜕变。记住：回车留给自己看，标签才是给浏览器的指令。"
     }
   ],
   "interactive_checkpoints": [
     {
       "id": "cp-02-02-1",
-      "time_sec": 16.52,
-      "title": "标题层级",
-      "prompt": "在 HTML 的 6 级标题标记中，默认字号最大、语义权重最高的是？",
-      "filename": "chapter02/example06.html",
-      "code_before": "第一行文字\n第二行文字      中间十个空格",
-      "code_after": "<h1>未来信息学院</h1>\n<h2>办学特色</h2>\n<p>以服务发展为宗旨，<br>以促进就业为导向。</p>\n<p><strong>德技双馨</strong> · <em>产教融合</em></p>",
+      "time_sec": 26.8,
+      "title": "空白折叠原理",
+      "prompt": "在 HTML 代码里连续敲 100 个回车和空格，浏览器默认会如何渲染？",
+      "filename": "chapter02/example02.html",
+      "code_before": "古人学问无遗力，\n\n\n少壮工夫老始成。",
+      "code_after": "<h1>冬夜读书示子聿</h1>\n<hr>\n<h3>[宋] 陆游</h3>\n<p>古人学问无遗力，<br>少壮工夫老始成。<br>纸上得来终觉浅，<br>绝知此事要躬行。</p>\n<p>&nbsp;&nbsp;版权所有&copy;未来信息学院</p>",
       "highlight_lines": [
         1,
-        3,
-        4
+        2,
+        4,
+        5
       ],
-      "verify_badge": "SEMANTIC TEXT · H1-H6 & P ✓"
+      "verify_badge": "CINEMA 4.0 · SEMANTIC TEXT ✓"
     },
     {
       "id": "cp-02-02-2",
-      "time_sec": 27.98,
-      "title": "换行与段落",
-      "prompt": "在写四句古诗时，希望句与句之间紧挨着换行而不产生大段距，应使用？",
-      "filename": "chapter02/example06.html",
-      "code_before": "第一行文字\n第二行文字      中间十个空格",
-      "code_after": "<h1>未来信息学院</h1>\n<h2>办学特色</h2>\n<p>以服务发展为宗旨，<br>以促进就业为导向。</p>\n<p><strong>德技双馨</strong> · <em>产教融合</em></p>",
+      "time_sec": 43.2,
+      "title": "标题层级反常识",
+      "prompt": "关于原书例 2-2 的 <h1>~<h6> 标题标记，以下说法完全正确的是？",
+      "filename": "chapter02/example02.html",
+      "code_before": "古人学问无遗力，\n\n\n少壮工夫老始成。",
+      "code_after": "<h1>冬夜读书示子聿</h1>\n<hr>\n<h3>[宋] 陆游</h3>\n<p>古人学问无遗力，<br>少壮工夫老始成。<br>纸上得来终觉浅，<br>绝知此事要躬行。</p>\n<p>&nbsp;&nbsp;版权所有&copy;未来信息学院</p>",
       "highlight_lines": [
         1,
-        3,
-        4
+        2,
+        4,
+        5
       ],
-      "verify_badge": "SEMANTIC TEXT · H1-H6 & P ✓"
+      "verify_badge": "CINEMA 4.0 · SEMANTIC TEXT ✓"
     },
     {
       "id": "cp-02-02-3",
-      "time_sec": 39.95,
-      "title": "字符实体",
-      "prompt": "要在网页底部输出标准版权符号 ©，原书例 2-7 使用的 HTML 字符代码是？",
-      "filename": "chapter02/example06.html",
-      "code_before": "第一行文字\n第二行文字      中间十个空格",
-      "code_after": "<h1>未来信息学院</h1>\n<h2>办学特色</h2>\n<p>以服务发展为宗旨，<br>以促进就业为导向。</p>\n<p><strong>德技双馨</strong> · <em>产教融合</em></p>",
+      "time_sec": 56.5,
+      "title": "古诗换行与分隔线",
+      "prompt": "原书例 2-5 排陆游《冬夜读书示子聿》时，用于四句诗紧挨着强制换行的单标记是？",
+      "filename": "chapter02/example05.html",
+      "code_before": "古人学问无遗力，\n\n\n少壮工夫老始成。",
+      "code_after": "<h1>冬夜读书示子聿</h1>\n<hr>\n<h3>[宋] 陆游</h3>\n<p>古人学问无遗力，<br>少壮工夫老始成。<br>纸上得来终觉浅，<br>绝知此事要躬行。</p>\n<p>&nbsp;&nbsp;版权所有&copy;未来信息学院</p>",
       "highlight_lines": [
         1,
-        3,
-        4
+        2,
+        4,
+        5
       ],
-      "verify_badge": "SEMANTIC TEXT · H1-H6 & P ✓"
+      "verify_badge": "CINEMA 4.0 · SEMANTIC TEXT ✓"
+    },
+    {
+      "id": "cp-02-02-4",
+      "time_sec": 65.8,
+      "title": "字符实体与分号",
+      "prompt": "要在网页输出连续空格与标准版权符号 ©，原书例 2-7 的正确写法是？",
+      "filename": "chapter02/example07.html",
+      "code_before": "古人学问无遗力，\n\n\n少壮工夫老始成。",
+      "code_after": "<h1>冬夜读书示子聿</h1>\n<hr>\n<h3>[宋] 陆游</h3>\n<p>古人学问无遗力，<br>少壮工夫老始成。<br>纸上得来终觉浅，<br>绝知此事要躬行。</p>\n<p>&nbsp;&nbsp;版权所有&copy;未来信息学院</p>",
+      "highlight_lines": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "verify_badge": "CINEMA 4.0 · SEMANTIC TEXT ✓"
     }
   ]
 }
