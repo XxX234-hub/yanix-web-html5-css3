@@ -1,0 +1,1142 @@
+{
+  "task_number": 8,
+  "task_id": "task08",
+  "title": "任务8 制作学生问卷调查表单",
+  "short_title": "制作学生问卷调查表单",
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 127,
+    "end": 140
+  },
+  "source_pages": [
+    {
+      "page": 127,
+      "file": "862ef024ae5d36b3362f2c0a6759bd1d.jpg",
+      "summary": "任务8扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 128,
+      "file": "cbb6dd2faaf828b5306a451ff0d9752c.jpg",
+      "summary": "8.1 任务描述（图8-1学生问卷调查表单）、8.2 知识准备、8.2.1 认识表单（含微课8-1）"
+    },
+    {
+      "page": 129,
+      "file": "ba591474a705c7aa2c1ca53ca10c41c0.jpg",
+      "summary": "8.2.1 续（图8-2登录表单三组成）、8.2.2 表单标记 <form>、8.2.3 表单控件（图8-3）"
+    },
+    {
+      "page": 130,
+      "file": "688c02caca24d7b956a624260bead5d0.jpg",
+      "summary": "1. <input>控件（含微课8-2、表8-1 type属性、表8-2 其他属性）、例8-1开头与图8-4"
+    },
+    {
+      "page": 131,
+      "file": "fe6a4677fc598fd7b2fa8bc9aeea3c86.jpg",
+      "summary": "例8-1（example01.html）结尾、2. <textarea>控件（含微课8-3、图8-5）、例8-2开头"
+    },
+    {
+      "page": 132,
+      "file": "940ce386faa1c2fa1c620730fd0e1be3.jpg",
+      "summary": "例8-2（example02.html）结尾、3. <select>控件（含微课8-4、图8-6）、例8-3开头"
+    },
+    {
+      "page": 133,
+      "file": "c1b88e28010be815153eba174ff0dda4.jpg",
+      "summary": "例8-3（example03.html）结尾、8.2.4 使用CSS定义表单样式（含微课8-5、图8-7）、例8-4 login.html 开头"
+    },
+    {
+      "page": 134,
+      "file": "ee480c209fc74d0b86a73a5a89c4896f.jpg",
+      "summary": "例8-4（login.html）完整 CSS 与 HTML 代码"
+    },
+    {
+      "page": 135,
+      "file": "caefa503eff45d1d6482d44e04867a42.jpg",
+      "summary": "定义表单样式3条注意、8.3 任务实现（含微课8-6）、8.3.1 survey.html 结构开头"
+    },
+    {
+      "page": 136,
+      "file": "e749e2a66dda0d334af52a97c3cb7811.jpg",
+      "summary": "8.3.1 survey.html 结构结尾与图8-8 无样式结构效果"
+    },
+    {
+      "page": 137,
+      "file": "44d6772e0f8fa5945844e11e0d5b50bd.jpg",
+      "summary": "8.3.2 survey.html 内部 CSS 样式表（全局清零、.bg、form、p span、p input、p input.spe）"
+    },
+    {
+      "page": 138,
+      "file": "78b1a197b91999f00186aa5978dd4232.jpg",
+      "summary": "8.3.2 样式结尾（p select、.btn input）、任务小结与图8-9知识导图、习题8 单选1–2"
+    },
+    {
+      "page": 139,
+      "file": "b537849681f79f1e651211fdd32e042c.jpg",
+      "summary": "习题8 单选3–10、判断题1开头"
+    },
+    {
+      "page": 140,
+      "file": "38a1f2f2f7dd6cb80a67f9d14ec3cee0.jpg",
+      "summary": "习题8 判断1–4、实训8（含二维码8-7与图8-10交规考试答卷）、扩展阅读：表单验证"
+    }
+  ],
+  "scenario_intro": "李华今天在网上填写了一个调查问卷，于是他向张老师请教如何创建调查问卷？张老师告诉他，创建调查问卷就是创建表单。本任务我们和李华一起来学习表单的创建。表单是 HTML 的一个重要部分，主要用于采集和提交用户输入的信息，它是 Web 前端实现人机交互必不可少的元素。通过本任务，同学们可以掌握表单的创建和样式设置方法，能轻松制作网页中类似的表单。",
+  "learning_objectives": [
+    "掌握创建表单的 HTML 标记；",
+    "掌握创建表单的常用控件；",
+    "掌握表单的 CSS 样式设置方法；",
+    "养成理论联系实际，求真务实的职业精神。"
+  ],
+  "fresh_analogy": {
+    "title": "快递寄件单 + 多功能填空卡",
+    "analogy": "网页表单就像你寄快递时填的那张快递单：<form> 是整张快递单纸（上面写着收件地址 action 和寄送方式 method：get 像明信片贴在外面人人能看，post 像装进密封信封保密又能装大件）；单行文本框、密码框、单选、多选、下拉菜单、多行留言区就是单子上的一个个填空栏；最后按“提交”就像把填好的单子交给快递员发给后台服务器！",
+    "plain_summary": "外框用 <form> 指定发去哪（action）和怎么发（get/post），里面靠全能变形金刚 <input>（改 type 变身文本框/密码/单选/多选/数字/日期/按钮）配 <textarea> 大段写字和 <select> 下拉菜单，再用 CSS 整齐对齐。",
+    "key_mapping": [
+      {
+        "concept": "<form action method>",
+        "life_object": "快递单外框 + 收件地址 + 寄送方式",
+        "explanation": "action 决定数据寄到哪个服务器地址；method=\"get\" 像明信片会露在网址栏里，method=\"post\" 像密封信封更保密且不限长度。"
+      },
+      {
+        "concept": "<input type=\"...\">",
+        "life_object": "万能变形空格",
+        "explanation": "一个单标签靠改 type 属性就能变身十几种控件：text 普通写字、password 变星号密文、radio 单选圆点、checkbox 多选方框、number 数字、date 日历、submit 提交。"
+      },
+      {
+        "concept": "同组 radio 的 name",
+        "life_object": "互斥开关的“同一根电线”",
+        "explanation": "“男”和“女”两个单选按钮必须写相同的 name=\"gender\"，浏览器才知道它们是一对互斥选项，点一个另一个自动取消！"
+      },
+      {
+        "concept": "<textarea> / <select>",
+        "life_object": "大段作文格 / 折叠下拉选单",
+        "explanation": "写大段建议用 <textarea>，从省市列表里挑一项用 <select> 包 <option>。"
+      },
+      {
+        "concept": "required / placeholder",
+        "life_object": "必填红星拦截 / 浅灰铅笔底纹",
+        "explanation": "required 防止用户留空直接提交；placeholder 提供浅灰示范字，一打字就自动消失。"
+      }
+    ]
+  },
+  "key_takeaways": [
+    "一个完整表单由三部分组成：表单域（<form>）、提示信息文字、表单控件（<input>/<textarea>/<select>）。",
+    "<form> 的 method 默认值是 get（参数会明文暴露在网址栏），提交密码或长内容必须改用 post。",
+    "单选按钮（type=\"radio\"）要想实现“只能选一个”的互斥效果，同一组选项的 name 属性必须完全一致！",
+    "HTML5 布尔属性可以简写：checked=\"checked\" → checked、readonly=\"readonly\" → readonly、required=\"required\" → required。",
+    "做表单对齐秘诀：把左侧提示文字包在 <span> 里，设 display: inline-block; 加固定 width，右边所有输入框瞬间对齐成一条直线！"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 8-1",
+      "title": "表单及表单标记",
+      "type": "video",
+      "page": 128,
+      "file": "cbb6dd2faaf828b5306a451ff0d9752c.jpg",
+      "section": "8.2.1 认识表单 / 8.2.2 表单标记"
+    },
+    {
+      "code": "微课 8-2",
+      "title": "input控件",
+      "type": "video",
+      "page": 130,
+      "file": "688c02caca24d7b956a624260bead5d0.jpg",
+      "section": "8.2.3 表单控件"
+    },
+    {
+      "code": "微课 8-3",
+      "title": "textarea控件",
+      "type": "video",
+      "page": 131,
+      "file": "fe6a4677fc598fd7b2fa8bc9aeea3c86.jpg",
+      "section": "8.2.3 表单控件"
+    },
+    {
+      "code": "微课 8-4",
+      "title": "select控件",
+      "type": "video",
+      "page": 132,
+      "file": "940ce386faa1c2fa1c620730fd0e1be3.jpg",
+      "section": "8.2.3 表单控件"
+    },
+    {
+      "code": "微课 8-5",
+      "title": "使用CSS定义表单样式",
+      "type": "video",
+      "page": 133,
+      "file": "c1b88e28010be815153eba174ff0dda4.jpg",
+      "section": "8.2.4 使用 CSS 定义表单样式"
+    },
+    {
+      "code": "微课 8-6",
+      "title": "任务实现",
+      "type": "video",
+      "page": 135,
+      "file": "caefa503eff45d1d6482d44e04867a42.jpg",
+      "section": "8.3 任务实现"
+    },
+    {
+      "code": "8-7",
+      "title": "实训 8 参考步骤",
+      "type": "practice_guide_qr",
+      "page": 140,
+      "file": "38a1f2f2f7dd6cb80a67f9d14ec3cee0.jpg",
+      "section": "实训 8"
+    }
+  ],
+  "required_assets": [
+    {
+      "path": "images/1.jpg",
+      "used_in": [
+        "login.html (例8-4)"
+      ],
+      "description": "登录表单用户名输入框左侧内置小人头图标（16×16px，白底或浅灰底，定位在 5px center）",
+      "recommended_size": "16x16px"
+    },
+    {
+      "path": "images/2.jpg",
+      "used_in": [
+        "login.html (例8-4)"
+      ],
+      "description": "登录表单密码输入框左侧内置小锁图标（16×16px，白底或浅灰底，定位在 5px center）",
+      "recommended_size": "16x16px"
+    },
+    {
+      "path": "images/bg3.jpg",
+      "used_in": [
+        "survey.html (8.3 任务实现)"
+      ],
+      "description": "学生问卷调查表淡暖色调装饰背景图（800×500px，顶部含“学生问卷调查”标题与古典花纹）",
+      "recommended_size": "800x500px"
+    }
+  ],
+  "book_errata": [
+    {
+      "page": 130,
+      "location": "8.2.3 表单控件 → 1. <input>控件 语法格式框",
+      "original_text": "<input type=\"控件类型\"",
+      "corrected_text": "<input type=\"控件类型\">",
+      "note": "原书印刷漏掉了末尾闭合尖括号 `>`；HTML 单标签必须用 `>` 正确闭合。"
+    },
+    {
+      "page": 135,
+      "location": "8.3.1 survey.html 电话输入框属性",
+      "original_text": "<input type=\"tel\" name=\"telphone\" required>",
+      "corrected_text": "<input type=\"tel\" name=\"telephone\" required>",
+      "note": "原书将英文 telephone 拼漏了一个字母 e 写成了 telphone；虽然不影响浏览器运行，但建议规范拼写为 telephone（或 phone）。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "8.1",
+      "title": "8.1 任务描述",
+      "page": 128,
+      "book_text": "制作学生问卷调查表单，浏览效果如图 8-1 所示，具体要求如下：\n（1）定义表单域。\n（2）使用表单控件定义各输入控件。\n（3）使用 <input> 标记的按钮属性定义提交和重置按钮。\n（4）通过 CSS 整体控制表单样式。",
+      "figures": [
+        {
+          "id": "图8-1",
+          "caption": "学生问卷调查表单",
+          "detail": "地址栏 127.0.0.1:8848/chapter08/survey.html，800×500px 居中暖灰米色背景卡片（bg3.jpg），包含姓名、电话、性别单选、上网时间数字框、出生日期日历、家庭收入、籍贯下拉菜单、特长复选框以及橙色“提交”“重置”按钮。"
+        }
+      ]
+    },
+    {
+      "id": "8.2",
+      "title": "8.2 知识准备",
+      "page": 128,
+      "subsections": [
+        {
+          "id": "8.2.1",
+          "title": "8.2.1 认识表单",
+          "pages": [
+            128,
+            129
+          ],
+          "summary": "表单是实现浏览者与网站服务器之间信息交互的网页对象，允许用户输入并提交信息。一个完整表单通常由表单域、提示信息和表单控件 3 部分构成。",
+          "key_points": [
+            {
+              "term": "（1）表单域（<form>标记）",
+              "desc": "表示包含框，即盛放所有表单控件的容器。"
+            },
+            {
+              "term": "（2）提示信息",
+              "desc": "表单控件周围用于提示用户应该填什么的说明文字（如“用户名：”“密码：”）。"
+            },
+            {
+              "term": "（3）表单控件（<input>等）",
+              "desc": "用户真正打字、勾选或点击的交互部件，如文本框、密码框、单选按钮、复选框和按钮等。"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图8-2",
+              "caption": "登录表单"
+            }
+          ]
+        },
+        {
+          "id": "8.2.2",
+          "title": "8.2.2 表单标记",
+          "page": 129,
+          "summary": "<form> 是双标记，用来包裹整个表单，核心常用属性为 name、action、method。",
+          "syntax": "<form name=\"表单名称\" action=\"URL\" method=\"提交方式\">\n  ...\n</form>",
+          "key_points": [
+            {
+              "term": "name 属性",
+              "desc": "指定表单名称，用于区分同一页面中的多个表单。"
+            },
+            {
+              "term": "action 属性",
+              "desc": "指定接收并处理表单数据的服务器 URL 地址（本地演示常写 \"#\" 或空字符串 \"\"）。"
+            },
+            {
+              "term": "method 属性",
+              "desc": "指定数据提交方式，取值为 get 或 post。默认是 get（数据会直接拼在浏览器地址栏后面，保密性差且有长度限制）；post 保密性更好且无数据量限制，适合登录密码和长问卷提交。"
+            }
+          ],
+          "key_notes": [
+            "<form> 本身在网页上看不出外观变化，必须在 <form> 和 </form> 之间放入具体控件表单才有意义。"
+          ]
+        },
+        {
+          "id": "8.2.3",
+          "title": "8.2.3 表单控件",
+          "pages": [
+            129,
+            130,
+            131,
+            132,
+            133
+          ],
+          "summary": "重点掌握三大表单控件家族：最核心的全能单标记 <input>、多行文本框 <textarea>、以及下拉选择菜单 <select> + <option>。",
+          "table_8_1": [
+            {
+              "type": "text",
+              "desc": "单行文本框（输入姓名、用户名等）"
+            },
+            {
+              "type": "password",
+              "desc": "密码框（输入内容自动掩码成黑点或星号）"
+            },
+            {
+              "type": "radio",
+              "desc": "单选按钮（同组设相同 name 实现多选一互斥）"
+            },
+            {
+              "type": "checkbox",
+              "desc": "复选框（允许同时勾选多项）"
+            },
+            {
+              "type": "button",
+              "desc": "普通按钮（本身不提交，常配合 JavaScript 触发功能）"
+            },
+            {
+              "type": "submit",
+              "desc": "提交按钮（触发浏览器校验并把表单数据发给 action 地址）"
+            },
+            {
+              "type": "reset",
+              "desc": "重置按钮（一键把表单恢复到刚打开时的初始状态）"
+            },
+            {
+              "type": "number",
+              "desc": "HTML5 数值输入框（只能填数字，可配 min/max/step 与上下微调箭头）"
+            },
+            {
+              "type": "date",
+              "desc": "HTML5 日期输入框（自动弹出日历选择器，格式 YYYY-MM-DD）"
+            },
+            {
+              "type": "tel",
+              "desc": "HTML5 电话号码输入框（在手机端会自动弹起纯数字拨号键盘）"
+            }
+          ],
+          "table_8_2": [
+            {
+              "attr": "name",
+              "value": "用户自定义",
+              "desc": "控件名称（提交给后端的字段名，也是单选按钮分组互斥的依据）"
+            },
+            {
+              "attr": "value",
+              "value": "用户自定义",
+              "desc": "控件默认文本值，或按钮上显示的文字"
+            },
+            {
+              "attr": "readonly",
+              "value": "readonly",
+              "desc": "设为只读（能看不能改，可简写为 readonly）"
+            },
+            {
+              "attr": "checked",
+              "value": "checked",
+              "desc": "设置单选/复选框默认选中（可简写为 checked）"
+            },
+            {
+              "attr": "min、max、step",
+              "value": "数值",
+              "desc": "限制数字/日期的最小值、最大值及每次增减步长"
+            },
+            {
+              "attr": "placeholder",
+              "value": "字符串",
+              "desc": "输入框为空时显示的浅灰色提示字"
+            },
+            {
+              "attr": "required",
+              "value": "required",
+              "desc": "标记必填项，留空点提交会被浏览器自动拦截提示"
+            }
+          ],
+          "key_notes": [
+            "<textarea cols=\"每行字符数\" rows=\"显示行数\">文本内容</textarea> 是双标记；由于不同浏览器对 cols/rows 的像素宽窄有差异，实际开发更推荐用 CSS 的 width 和 height 控制大小。",
+            "<select> 内部至少要包含一对 <option>；给某个 <option> 加 selected=\"selected\"（HTML5 可简写 selected）即可让它成为默认选中项。"
+          ],
+          "figures": [
+            {
+              "id": "图8-3",
+              "caption": "登录表单中的控件"
+            },
+            {
+              "id": "图8-4",
+              "caption": "登录表单"
+            },
+            {
+              "id": "图8-5",
+              "caption": "<textarea>控件"
+            },
+            {
+              "id": "图8-6",
+              "caption": "<select>控件"
+            }
+          ]
+        },
+        {
+          "id": "8.2.4",
+          "title": "8.2.4 使用 CSS 定义表单样式",
+          "pages": [
+            133,
+            134,
+            135
+          ],
+          "summary": "利用 CSS 控制表单容器居中圆角、用 display: inline-block 对齐左侧提示文字、用左内边距配背景图把小图标嵌进输入框里，并美化提交按钮。",
+          "key_notes": [
+            "（1）form 是块元素，重置页面默认样式时应一并清除 form、input、select、p 的 margin 与 padding。",
+            "（2）<input> 默认自带丑陋边框，定义彩色按钮时通常先用 border: 0 清除默认边框再重绘。",
+            "（3）单行文本框和密码框通常要设 2~3px 内边距 padding，避免用户打的字紧紧贴在框线上。"
+          ],
+          "figures": [
+            {
+              "id": "图8-7",
+              "caption": "使用CSS定义表单样式"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8.3",
+      "title": "8.3 任务实现",
+      "pages": [
+        135,
+        136,
+        137,
+        138
+      ],
+      "subsections": [
+        {
+          "id": "8.3.1",
+          "title": "8.3.1 搭建学生问卷调查表单页面结构",
+          "pages": [
+            135,
+            136
+          ],
+          "summary": "在 chapter08 中新建 survey.html，最外层用 <div class=\"bg\"> 承接装饰背景图，内部 <form> 按每行一个 <p> 排布 8 个采集项（姓名、电话、性别单选、上网时间数字框、出生日期、家庭收入、籍贯下拉、特长复选）和 1 行提交/重置按钮。",
+          "figures": [
+            {
+              "id": "图8-8",
+              "caption": "学生问卷调查表单页面结构"
+            }
+          ]
+        },
+        {
+          "id": "8.3.2",
+          "title": "8.3.2 使用 CSS 定义学生问卷调查表单页面样式",
+          "pages": [
+            137,
+            138
+          ],
+          "summary": "精确运用盒模型让 form（width:600px + padding-left:200px = 800px，height:420px + padding-top:80px = 500px）恰好避开背景图顶部标题花纹；用 p span { width: 75px; display: inline-block; } 齐刷刷对齐所有左侧标签；用 p input.spe 单独缩小单选/复选框尺寸为 15×15px 并 vertical-align: middle 垂直对齐，最后把提交和重置按钮涂成亮橙色圆角按钮。"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "example01",
+      "book_label": "例8-1 使用 <input> 控件创建登录表单",
+      "project_folder": "chapter08",
+      "filename": "example01.html",
+      "pages": [
+        130,
+        131
+      ],
+      "description": "使用 <form> 包裹单行文本框、密码框、提交按钮（登录）与普通按钮（注册），演示最基础的表单骨架。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>登录表单</title>\n</head>\n<body>\n\t<form action=\"\" method=\"get\">\n\t\t<p><span>用户名：</span>\n\t\t\t<input name=\"txtUsername\" type=\"text\">\n\t\t</p>\n\t\t<p><span>密码：</span>\n\t\t\t<input name=\"txtPwd\" type=\"password\">\n\t\t</p>\n\t\t<p>\n\t\t\t<input name=\"btnLogin\" type=\"submit\" value=\"登录\">\n\t\t\t<input name=\"btnReg\" type=\"button\" value=\"注册\">\n\t\t</p>\n\t</form>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t<form action=\"\" method=\"get\">",
+          "comment": "定义表单域；真实网站登录因为含密码，实际项目应改成 method=\"post\"。"
+        },
+        {
+          "line": 10,
+          "code": "\t\t\t<input name=\"txtUsername\" type=\"text\">",
+          "comment": "type=\"text\" 创建单行文本框，用来输入用户名。"
+        },
+        {
+          "line": 13,
+          "code": "\t\t\t<input name=\"txtPwd\" type=\"password\">",
+          "comment": "type=\"password\" 创建密码框，输入字符会自动变成圆点遮挡防偷窥。"
+        },
+        {
+          "line": 16,
+          "code": "\t\t\t<input name=\"btnLogin\" type=\"submit\" value=\"登录\">",
+          "comment": "type=\"submit\" 提交按钮，value 决定按钮表面显示的文字。"
+        },
+        {
+          "line": 17,
+          "code": "\t\t\t<input name=\"btnReg\" type=\"button\" value=\"注册\">",
+          "comment": "type=\"button\" 普通按钮，默认点击无动作，通常留给 JavaScript 绑定跳转或弹窗。"
+        }
+      ],
+      "code_number": "例 8-1",
+      "section_code": "8.2.3",
+      "title": "使用 <input> 控件创建登录表单",
+      "file_name": "example01.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example02",
+      "book_label": "例8-2 使用 <textarea> 控件添加多行文本框",
+      "project_folder": "chapter08",
+      "filename": "example02.html",
+      "pages": [
+        131,
+        132
+      ],
+      "description": "创建 50 列 10 行的必填意见建议多行文本域，搭配提交和重置按钮。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>textarea控件</title>\n</head>\n<body>\n\t<form action=\"#\" method=\"get\">\n\t\t<p>您的建议：</p>\n\t\t<textarea name=\"suggest\" cols=\"50\" rows=\"10\" required></textarea><br>\n\t\t<input type=\"submit\" value=\"提交\">\n\t\t<input type=\"reset\" value=\"重置\">\n\t</form>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 10,
+          "code": "\t\t<textarea name=\"suggest\" cols=\"50\" rows=\"10\" required></textarea><br>",
+          "comment": "多行文本框：宽约 50 字符、高 10 行，带 required 必填校验；注意成对标签之间不要乱敲空格换行，否则框里会多出空白字符！"
+        },
+        {
+          "line": 12,
+          "code": "\t\t<input type=\"reset\" value=\"重置\">",
+          "comment": "重置按钮：点一下立刻清空文本框回到初始状态。"
+        }
+      ],
+      "code_number": "例 8-2",
+      "section_code": "8.2.3",
+      "title": "使用 <textarea> 控件添加多行文本框",
+      "file_name": "example02.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example03",
+      "book_label": "例8-3 使用 <select> 控件创建下拉列表",
+      "project_folder": "chapter08",
+      "filename": "example03.html",
+      "pages": [
+        132,
+        133
+      ],
+      "description": "创建“希望工作的城市”下拉菜单，并通过 selected=\"selected\" 默认选中北京市。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>select控件</title>\n</head>\n<body>\n\t希望工作的城市：\n\t<select>\n\t\t<option selected=\"selected\">北京市</option>\n\t\t<option>上海市</option>\n\t\t<option>青岛市</option>\n\t\t<option>济南市</option>\n\t</select>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 9,
+          "code": "\t<select>",
+          "comment": "定义下拉列表框外壳。"
+        },
+        {
+          "line": 10,
+          "code": "\t\t<option selected=\"selected\">北京市</option>",
+          "comment": "selected=\"selected\" 让“北京市”在页面一打开就默认被选中（HTML5 中也可简写成 selected）。"
+        }
+      ],
+      "code_number": "例 8-3",
+      "section_code": "8.2.3",
+      "title": "使用 <select> 控件创建下拉列表",
+      "file_name": "example03.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "login",
+      "book_label": "例8-4 使用 CSS 美化登录表单",
+      "project_folder": "chapter08",
+      "filename": "login.html",
+      "pages": [
+        133,
+        134
+      ],
+      "description": "为例 8-1 的登录表单添加浅蓝圆角卡片、行内块标签右对齐、输入框内嵌图标以及双色按钮样式。",
+      "required_assets": [
+        "images/1.jpg",
+        "images/2.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>登录表单</title>\n\t<style type=\"text/css\">\n\t\tbody,form,input,p {                  /* 重置浏览器的默认样式 */\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t\tborder: 0;\n\t\t}\n\t\tbody {                               /* 全局控制 */\n\t\t\tfont-family: \"微软雅黑\";\n\t\t\tfont-size: 14px;\n\t\t}\n\t\tform {                               /* 表单的样式 */\n\t\t\twidth: 320px;\n\t\t\theight: 150px;\n\t\t\tpadding-top: 20px;\n\t\t\tmargin: 50px auto;\n\t\t\tbackground: #d2f8ff;\n\t\t\tborder-radius: 20px;             /* 设置圆角半径 */\n\t\t\tborder: 1px solid #3bb7ea;\n\t\t}\n\t\tp {\n\t\t\tmargin-top: 15px;\n\t\t\ttext-align: center;\n\t\t}\n\t\tp span {                             /* 提示文本的样式 */\n\t\t\tdisplay: inline-block;           /* 行元素转换为行内块元素，可以设置宽度 */\n\t\t\twidth: 70px;\n\t\t\ttext-align: right;               /* 文本右对齐 */\n\t\t}\n\t\t.num,.pass {                         /* 两个文本框的样式 */\n\t\t\twidth: 152px;\n\t\t\theight: 18px;\n\t\t\tborder: 1px solid #38a1bf;\n\t\t\tpadding: 2px 2px 2px 22px;\n\t\t}\n\t\t.num {                               /* 设置第一个文本框的背景 */\n\t\t\tbackground: url(images/1.jpg) no-repeat 5px center #FFF;\n\t\t}\n\t\t.pass {                              /* 设置第二个文本框的背景 */\n\t\t\tbackground: url(images/2.jpg) no-repeat 5px center #FFF;\n\t\t}\n\t\t.btn1,.btn2 {                        /* 设置两个按钮的样式 */\n\t\t\twidth: 60px;\n\t\t\theight: 25px;\n\t\t\tborder: 1px solid #6b5d50;\n\t\t\tborder-radius: 3px;\n\t\t\tmargin-top: 10px;\n\t\t}\n\t\t.btn1 {                              /* 设置第一个按钮的背景色 */\n\t\t\tbackground: #3bb7ea;\n\t\t}\n\t\t.btn2 {                              /* 设置第二个按钮的背景色 */\n\t\t\tbackground: #fb8c16;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<form action=\"\" method=\"get\">\n\t\t<p><span>用户名：</span>\n\t\t\t<input name=\"txtUsername\" type=\"text\" class=\"num\">\n\t\t</p>\n\t\t<p><span>密码：</span>\n\t\t\t<input name=\"txtPwd\" type=\"password\" class=\"pass\">\n\t\t</p>\n\t\t<p>\n\t\t\t<input name=\"btnLogin\" type=\"submit\" value=\"登录\" class=\"btn1\">\n\t\t\t<input name=\"btnReg\" type=\"button\" value=\"注册\" class=\"btn2\">\n\t\t</p>\n\t</form>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 30,
+          "code": "\t\t\tdisplay: inline-block;",
+          "comment": "表单排版灵魂技巧！<span> 默认是行内元素设 width 不生效，转成 inline-block 就能统一设 70px 宽度！"
+        },
+        {
+          "line": 32,
+          "code": "\t\t\ttext-align: right;",
+          "comment": "把“用户名：”和“密码：”都向右靠齐，冒号上下笔直成一线！"
+        },
+        {
+          "line": 38,
+          "code": "\t\t\tpadding: 2px 2px 2px 22px;",
+          "comment": "左侧专门多留 22px 内边距，给背景小图标腾出地盘，防止打的字盖住小图标！"
+        },
+        {
+          "line": 41,
+          "code": "\t\t\tbackground: url(images/1.jpg) no-repeat 5px center #FFF;",
+          "comment": "把小图标钉在输入框左边距 5px、垂直居中的位置，同时底色设为纯白。"
+        }
+      ],
+      "code_number": "例 8-4",
+      "section_code": "8.2.4",
+      "title": "使用 CSS 美化登录表单",
+      "file_name": "login.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "survey",
+      "book_label": "8.3 任务实现：制作学生问卷调查表单（核心主案例）",
+      "project_folder": "chapter08",
+      "filename": "survey.html",
+      "pages": [
+        135,
+        136,
+        137,
+        138
+      ],
+      "description": "任务 8 最终成品：综合运用 text、tel、radio、number、date、select、checkbox、submit、reset 九类控件与精确盒模型 CSS 样式打造完整学生问卷调查表。",
+      "required_assets": [
+        "images/bg3.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学生问卷调查</title>\n\t<style type=\"text/css\">\n\t\tbody, form, input, select, p { /* 修改页面的默认样式 */\n\t\t\tpadding: 0;\n\t\t\tmargin: 0;\n\t\t\tborder: 0;\n\t\t}\n\t\tbody { /* 全局控制 */\n\t\t\tfont-size: 14px;\n\t\t\tfont-family: \"微软雅黑\";\n\t\t}\n\t\t.bg {\n\t\t\twidth: 800px;\n\t\t\theight: 500px;\n\t\t\tmargin: 20px auto;\n\t\t\tbackground: url(images/bg3.jpg) no-repeat;\n\t\t}\n\t\tform {\n\t\t\twidth: 600px;\n\t\t\theight: 420px;\n\t\t\tpadding-left: 200px;       /* 使文字内容向右移动 */\n\t\t\tpadding-top: 80px;\n\t\t}\n\t\t.red {\n\t\t\tcolor: #F00;\n\t\t\tfont-weight: bold;\n\t\t}\n\t\tp {\n\t\t\tmargin-top: 12px;\n\t\t}\n\t\tp span {\n\t\t\twidth: 75px;\n\t\t\tdisplay: inline-block;     /* 将行内元素转换为行内块元素 */\n\t\t\ttext-align: left;\n\t\t}\n\t\tp input {\n\t\t\twidth: 200px;\n\t\t\theight: 15px;\n\t\t\tline-height: 15px;\n\t\t\tborder: 1px solid #d4cdba;\n\t\t\tpadding: 2px;              /* 设置输入框与输入内容之间的距离 */\n\t\t}\n\t\tp input.spe {\n\t\t\twidth: 15px;\n\t\t\theight: 15px;\n\t\t\tborder: 0;\n\t\t\tpadding: 0;\n\t\t\tvertical-align: middle;\n\t\t}\n\t\tp select {\n\t\t\twidth: 200px;\n\t\t\theight: 22px;\n\t\t\tline-height: 22px;\n\t\t\tborder: 1px solid #d4cdba;\n\t\t}\n\t\t.btn input {                   /* 设置两个按钮的宽度、高度、边距及边框等 */\n\t\t\twidth: 80px;\n\t\t\theight: 30px;\n\t\t\tbackground: #ffaa00;\n\t\t\tmargin-top: 10px;\n\t\t\tmargin-left: 80px;\n\t\t\tborder-radius: 3px;        /* 设置圆角半径 */\n\t\t\tfont-size: 14px;\n\t\t\tcolor: #fff;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"bg\">\n\t\t<form action=\"#\" method=\"get\">\n\t\t\t<p class=\"red\">请如实填写下面的内容</p>\n\t\t\t<p><span>姓名：</span>\n\t\t\t\t<input type=\"text\" name=\"txtName\" required>\n\t\t\t\t（要填真实姓名）\n\t\t\t</p>\n\t\t\t<p><span>电话：</span>\n\t\t\t\t<input type=\"tel\" name=\"telphone\" required>\n\t\t\t</p>\n\t\t\t<p><span>性别：</span>\n\t\t\t\t<input type=\"radio\" name=\"gender\" checked class=\"spe\">男\n\t\t\t\t<input type=\"radio\" name=\"gender\" class=\"spe\">女\n\t\t\t</p>\n\t\t\t<p><span>上网时间：</span>\n\t\t\t\t<input type=\"number\" name=\"hour\" value=\"2\" min=\"0\" max=\"24\">\n\t\t\t\t（每天平均上网时间，单位：小时）\n\t\t\t</p>\n\t\t\t<p><span>出生日期：</span>\n\t\t\t\t<input type=\"date\" name=\"birthday\" value=\"2007-10-01\">\n\t\t\t</p>\n\t\t\t<p><span>家庭收入：</span>\n\t\t\t\t<input type=\"number\" name=\"income\" placeholder=\"8000\">\n\t\t\t\t（家庭月收入，单位：元）\n\t\t\t</p>\n\t\t\t<p><span>籍贯：</span>\n\t\t\t\t<select>\n\t\t\t\t\t<option>江苏省</option>\n\t\t\t\t\t<option selected=\"selected\">山东省</option>\n\t\t\t\t\t<option>湖北省</option>\n\t\t\t\t\t<option>浙江省</option>\n\t\t\t\t</select>\n\t\t\t</p>\n\t\t\t<p><span>特长：</span>\n\t\t\t\t<input type=\"checkbox\" name=\"music\" class=\"spe\">音乐\n\t\t\t\t<input type=\"checkbox\" name=\"internet\" class=\"spe\">上网\n\t\t\t\t<input type=\"checkbox\" name=\"movie\" class=\"spe\">看电影\n\t\t\t\t<input type=\"checkbox\" name=\"xiaqi\" class=\"spe\">下棋\n\t\t\t</p>\n\t\t\t<p class=\"btn\">\n\t\t\t\t<input type=\"submit\" value=\"提交\">\n\t\t\t\t<input type=\"reset\" value=\"重置\">\n\t\t\t</p>\n\t\t</form>\n\t</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 22,
+          "code": "\t\tform { width: 600px; height: 420px; padding-left: 200px; padding-top: 80px; }",
+          "comment": "呼应任务4盒模型精算！600+200=800px，420+80=500px，刚好严丝合缝贴合 .bg 800×500 的底图并让出顶部标题区！"
+        },
+        {
+          "line": 46,
+          "code": "\t\tp input.spe { width: 15px; height: 15px; border: 0; padding: 0; vertical-align: middle; }",
+          "comment": "避坑关键！因为上面把所有 p input 设成了 200px 宽，必须单独给单选/复选框加 .spe 类改回 15×15px，不然圆点会拉得巨大无比！"
+        },
+        {
+          "line": 75,
+          "code": "\t\t\t\t<input type=\"text\" name=\"txtName\" required>",
+          "comment": "required 必填校验：如果没填姓名就点提交，浏览器会自动弹出提示拦截。"
+        },
+        {
+          "line": 82,
+          "code": "\t\t\t\t<input type=\"radio\" name=\"gender\" checked class=\"spe\">男",
+          "comment": "男女两个 radio 的 name 都是 gender，才能保证只能二选一；checked 表示默认选中“男”。"
+        },
+        {
+          "line": 86,
+          "code": "\t\t\t\t<input type=\"number\" name=\"hour\" value=\"2\" min=\"0\" max=\"24\">",
+          "comment": "限定每天上网时间只能在 0 到 24 小时之间，默认值 2。"
+        },
+        {
+          "line": 90,
+          "code": "\t\t\t\t<input type=\"date\" name=\"birthday\" value=\"2007-10-01\">",
+          "comment": "HTML5 原生日历控件，点右侧图标可直接选年月日。"
+        },
+        {
+          "line": 93,
+          "code": "\t\t\t\t<input type=\"number\" name=\"income\" placeholder=\"8000\">",
+          "comment": "placeholder=\"8000\" 只做浅灰示范字，不会当作真实数据提交。"
+        }
+      ],
+      "auto_check_rules": [
+        {
+          "id": "has_form",
+          "label": "使用 <form> 表单域包裹全部控件",
+          "check": "form exists"
+        },
+        {
+          "id": "has_required",
+          "label": "姓名与电话字段启用 required 必填校验",
+          "check": "input[required].length >= 2"
+        },
+        {
+          "id": "has_radio_same_name",
+          "label": "性别单选按钮使用相同 name 实现互斥",
+          "check": "radio same name"
+        },
+        {
+          "id": "has_select_option",
+          "label": "籍贯下拉列表包含 <select> 与默认选中 <option>",
+          "check": "select option[selected] exists"
+        },
+        {
+          "id": "has_submit_reset",
+          "label": "同时具备提交（submit）与重置（reset）按钮",
+          "check": "input[type=submit] && input[type=reset]"
+        }
+      ],
+      "code_number": "任务 8.3 实现",
+      "section_code": "8.3",
+      "title": "制作学生问卷调查表单",
+      "file_name": "survey.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    }
+  ],
+  "lab_config": {
+    "lab_type": "interactive-form-sandbox",
+    "title": "表单控件组装 + 5 行 JS 校验实验室",
+    "subtitle": "实时试填九大 HTML5 控件、调整表单对齐宽度并体验 5 行 JavaScript 交互校验",
+    "default_preset_id": "task08-book-survey",
+    "presets": [
+      {
+        "id": "task08-book-survey",
+        "example_id": "survey",
+        "name": "原书 P135–138 · survey.html（学生问卷调查表）",
+        "file_name": "survey.html",
+        "css_file_name": "",
+        "description": "亲自试填每一个 HTML5 控件，拖动滑块体会左侧 span 宽度与输入框尺寸的精妙对齐，再试着留空姓名直接点“提交”触发原生校验！",
+        "default_xray_on": false,
+        "has_box_sizing_toggle": false,
+        "assets_included": [
+          "bg3.jpg"
+        ],
+        "sliders": [
+          {
+            "id": "label-width",
+            "label": "左侧标签宽度 (p span width)",
+            "cssProperty": "width",
+            "cssSelector": "p span",
+            "unit": "px",
+            "min": 50,
+            "max": 130,
+            "step": 5,
+            "defaultValue": 75,
+            "plainTip": "调节左侧“姓名：”“上网时间：”所占宽度，保证最长的四个字不换行",
+            "highlightKeyword": "width:"
+          },
+          {
+            "id": "input-width",
+            "label": "输入框宽度 (p input width)",
+            "cssProperty": "width",
+            "cssSelector": "p input",
+            "unit": "px",
+            "min": 140,
+            "max": 320,
+            "step": 10,
+            "defaultValue": 200,
+            "plainTip": "统一控制文本框、日期框和数字框的宽度（.spe 单选复选框不受影响）",
+            "highlightKeyword": "width:"
+          },
+          {
+            "id": "row-gap",
+            "label": "行间距 (p margin-top)",
+            "cssProperty": "margin-top",
+            "cssSelector": "p",
+            "unit": "px",
+            "min": 4,
+            "max": 28,
+            "step": 2,
+            "defaultValue": 12,
+            "plainTip": "拉开每道题之间的呼吸间距，填表更轻松",
+            "highlightKeyword": "margin-top:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t8-form",
+            "label": "包含完整 <form> 表单域",
+            "hint": "<form action=\"#\" method=\"get\">",
+            "type": "tag-exists",
+            "selector": "form"
+          },
+          {
+            "id": "t8-required",
+            "label": "保留 required 必填属性",
+            "hint": "确保姓名或电话输入框有 required",
+            "type": "source-contains",
+            "expected": "required"
+          },
+          {
+            "id": "t8-inline-block",
+            "label": "使用 display: inline-block 对齐左侧标签",
+            "hint": "在 p span 中保留 display: inline-block",
+            "type": "css-exact",
+            "selector": "p span",
+            "property": "display",
+            "expected": "inline-block"
+          },
+          {
+            "id": "t8-gap",
+            "label": "挑战：把表单行间距调宽到 ≥ 16px 更舒展",
+            "hint": "拖动「行间距」滑块到 16px 以上",
+            "type": "css-range",
+            "selector": "p",
+            "property": "marginTop",
+            "min": 16
+          }
+        ],
+        "has_external_css": false
+      },
+      {
+        "id": "task08-book-login",
+        "example_id": "login",
+        "name": "原书例 8-4 · login.html（图标内嵌登录框）",
+        "file_name": "login.html",
+        "css_file_name": "",
+        "description": "学习用 padding-left + background-position 在输入框内部嵌小图标，以及按钮配色与圆角。",
+        "default_xray_on": false,
+        "has_box_sizing_toggle": false,
+        "assets_included": [
+          "1.jpg",
+          "2.jpg"
+        ],
+        "sliders": [
+          {
+            "id": "login-radius",
+            "label": "卡片圆角 (form border-radius)",
+            "cssProperty": "border-radius",
+            "cssSelector": "form",
+            "unit": "px",
+            "min": 0,
+            "max": 36,
+            "step": 2,
+            "defaultValue": 20,
+            "plainTip": "原书 20px 圆角卡片",
+            "highlightKeyword": "border-radius:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t8-login-pwd",
+            "label": "包含密码输入框 type=\"password\"",
+            "hint": "保留密码框",
+            "type": "tag-exists",
+            "selector": "input[type='password']"
+          }
+        ],
+        "has_external_css": false
+      }
+    ]
+  },
+  "task_summary": {
+    "pages": [
+      138
+    ],
+    "text": "本任务围绕学生问卷调查表单的制作，介绍了表单的创建，主要包括表单相关标记以及如何使用 CSS 定义表单的样式，最后综合利用这些知识完成了学生问卷调查表单的制作。",
+    "mindmap": {
+      "root": "任务8 制作学生问卷调查表单",
+      "branches": [
+        {
+          "name": "表单标记",
+          "items": [
+            "<form> — name属性、action属性、method属性"
+          ]
+        },
+        {
+          "name": "表单控件",
+          "items": [
+            "<input> — type属性、value属性、placeholder属性、required属性",
+            "<textarea> — cols属性、rows属性",
+            "<select> — <option> — selected属性"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "pages": [
+      138,
+      139,
+      140
+    ],
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "下面关于表单的叙述错误的是（ ）。",
+        "options": {
+          "A": "表单是用户与网站实现交互的重要手段",
+          "B": "表单可以收集用户的信息",
+          "C": "表单是网页上的一个特定区域",
+          "D": "表单是由一对<table>标记组成的"
+        },
+        "answer": "D",
+        "explanation": "表单是由一对 <form></form> 标记组成的，<table> 是任务 7 学过的“表格”标记，千万别把“表格”和“表单”搞混！"
+      },
+      {
+        "number": 2,
+        "question": "要建立一个输入单行文字的文本框，下面代码正确的是（ ）。",
+        "options": {
+          "A": "<input>",
+          "B": "<input type=\"text\">",
+          "C": "<input type=\"radio\">",
+          "D": "<input type=\"password\">"
+        },
+        "answer": "B",
+        "explanation": "标准规范创建单行文本框必须写 <input type=\"text\">（尽管省略 type 时浏览器也默认按 text 渲染，但规范书写与标准考试一律选 B）。"
+      },
+      {
+        "number": 3,
+        "question": "要建立一个密码框，<input> 标记的 type 属性的属性值应该等于（ ）。",
+        "options": {
+          "A": "password",
+          "B": "radio",
+          "C": "text",
+          "D": "image"
+        },
+        "answer": "A",
+        "explanation": "password 英文就是“密码”，设置 type=\"password\" 后输入的字符会被自动遮盖为小黑点。"
+      },
+      {
+        "number": 4,
+        "question": "下面这段代码中，哪种颜色为加载页面后默认选中的颜色？（ ）\n<form>\n  红色<input type=\"checkbox\" checked=\"checked\">\n  黄色<input type=\"checkbox\">\n  蓝色<input type=\"checkbox\">\n  白色<input type=\"checkbox\">\n</form>",
+        "options": {
+          "A": "红色",
+          "B": "黄色",
+          "C": "蓝色",
+          "D": "白色"
+        },
+        "answer": "A",
+        "explanation": "只有“红色”后面的复选框带了 checked=\"checked\" 属性，所以页面一打开只有红色默认被打勾。"
+      },
+      {
+        "number": 5,
+        "question": "关于下列代码片段分析正确的是（ ）。\n<form name=\"form\" action=\"register.html\" method=\"post\">\n  ...\n</form>",
+        "options": {
+          "A": "表单的名称是 form",
+          "B": "表单的数据提交的位置是 post",
+          "C": "表单提交的数据将会出现在地址栏中",
+          "D": "提交表单后，用户输入的数据会附加在 URL 之后"
+        },
+        "answer": "A",
+        "explanation": "name=\"form\" 说明表单名称是 form！排雷：提交位置是 action 指定的 register.html（不是 post）；C 和 D 描述的都是 method=\"get\" 的行为，而本题是 method=\"post\"。"
+      },
+      {
+        "number": 6,
+        "question": "创建一个多行文本框所需的标记是（ ）。",
+        "options": {
+          "A": "<input>",
+          "B": "<select>",
+          "C": "<option>",
+          "D": "<textarea>"
+        },
+        "answer": "D",
+        "explanation": "textarea 字面就是“文本区域”，专门用于输入个人简历、建议留言等大段多行文字。"
+      },
+      {
+        "number": 7,
+        "question": "创建下拉列表，下面标记正确的是（ ）。",
+        "options": {
+          "A": "<select></select>",
+          "B": "<option></option>",
+          "C": "<select><option></option></select>",
+          "D": "<option><select></option>"
+        },
+        "answer": "C",
+        "explanation": "下拉列表必须用外层 <select> 包裹内层 <option> 选项，且每对 <select> 内至少包含一对 <option>。"
+      },
+      {
+        "number": 8,
+        "question": "在 HTML 中，关于表单提交方式说法错误的是（ ）。",
+        "options": {
+          "A": "action 属性用来设置表单的提交方式",
+          "B": "表单提交有 get 和 post 两种方式",
+          "C": "post 方式比 get 方式安全",
+          "D": "用 post 方式提交的数据不会显示在地址栏，而用 get 方式时会显示"
+        },
+        "answer": "A",
+        "explanation": "设置表单提交方式（get/post）的属性是 method！action 属性用来设置接收表单数据的目标服务器 URL 地址。"
+      },
+      {
+        "number": 9,
+        "question": "在 HTML 中，将表单中 input 元素的 type 属性值设置为哪个选项，可用于创建重置按钮？（ ）",
+        "options": {
+          "A": "reset",
+          "B": "set",
+          "C": "button",
+          "D": "image"
+        },
+        "answer": "A",
+        "explanation": "reset 就是“重置/清零”的意思，点击 <input type=\"reset\"> 会将同一 <form> 内所有控件恢复为初始值。"
+      },
+      {
+        "number": 10,
+        "question": "在 HTML 中，表单中的 input 元素的 type 属性值不可以是（ ）。",
+        "options": {
+          "A": "password",
+          "B": "radiobutton",
+          "C": "text",
+          "D": "submit"
+        },
+        "answer": "B",
+        "explanation": "单选按钮的合法 type 值是简短的 radio，HTML 中没有 radiobutton 这个属性值！"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "在 HTML 中，<form> 标记用于定义表单域，即创建一个表单，以实现网站对用户信息的收集和传递。",
+        "answer": true,
+        "explanation": "正确！<form> 是整个表单的容器域，所有需要一起打包提交的控件都要放在它里面。"
+      },
+      {
+        "number": 2,
+        "statement": "在 HTML5 中，checked=\"checked\" 可以简写为 checked，readonly=\"readonly\" 可以简写为 readonly。",
+        "answer": true,
+        "explanation": "正确！HTML5 中这类开关型布尔属性（checked、readonly、required、selected、disabled）只要写属性名即可生效。"
+      },
+      {
+        "number": 3,
+        "statement": "<form> 标记的 method 属性默认值为 post。",
+        "answer": false,
+        "explanation": "错误！method 属性的默认值是 get，不是 post！涉及隐私或大段内容时必须手动写上 method=\"post\"。"
+      },
+      {
+        "number": 4,
+        "statement": "将 <input> 标记的 type 属性设置为 text 时，该控件既可以用于输入多行文本，也可以用于输入单行文本。",
+        "answer": false,
+        "explanation": "错误！type=\"text\" 只能输入单行文本（按回车会直接触发表单提交）；输入多行文本必须使用 <textarea>。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训8",
+    "pages": [
+      140
+    ],
+    "qr_code_label": "8-7: 实训8参考步骤",
+    "objectives": [
+      "练习创建表单的各种标记的用法。",
+      "掌握使用 CSS 定义表单样式的方法。"
+    ],
+    "tasks": [
+      "制作简单的交规考试答卷页面（图 8-10，chapter08/exercise01.html）：包含标题“交规考试选择题”、第 1 题单选题（当交通信号灯为红灯时，应怎样做？A:停车 B:前行 C:下车 D:跳车）、第 2 题多选题（驾驶机动车行经下列哪种路段可以超车？A:主要街道 B:高架路 C:人行横道 D:环城高速）以及提交按钮。"
+    ],
+    "summary_questions": [
+      {
+        "q": "写出常用的表单控件及其各自的作用。",
+        "a": "<input type=\"text\"> 单行文本输入；type=\"password\" 密码密文输入；type=\"radio\" 单选；type=\"checkbox\" 多选；type=\"number/date/tel\" 数字/日期/电话专用输入；type=\"submit/reset/button\" 提交/重置/普通按钮；<textarea> 大段多行文本输入；<select>+<option> 下拉选项菜单。"
+      }
+    ],
+    "starter_filename": "exercise01.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>交规考试</title>\n\t<style type=\"text/css\">\n\t\tbody {\n\t\t\tfont-family: \"微软雅黑\", sans-serif;\n\t\t\tfont-size: 14px;\n\t\t\tcolor: #333;\n\t\t\tpadding: 24px;\n\t\t}\n\t\tform {\n\t\t\tmax-width: 520px;\n\t\t\tpadding: 20px 24px;\n\t\t\tborder: 1px solid #ddd;\n\t\t\tborder-radius: 8px;\n\t\t\tbackground: #fafafa;\n\t\t}\n\t\th3 { margin-top: 0; }\n\t\t.question { margin-bottom: 16px; }\n\t\t.question label { display: block; margin: 6px 0; cursor: pointer; }\n\t\tinput[type=\"submit\"] {\n\t\t\tpadding: 6px 20px;\n\t\t\tbackground: #2f6f5e;\n\t\t\tcolor: #fff;\n\t\t\tborder: 0;\n\t\t\tborder-radius: 4px;\n\t\t\tcursor: pointer;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<form action=\"#\" method=\"post\">\n\t\t<h3>交规考试选择题</h3>\n\t\t<div class=\"question\">\n\t\t\t<p>1. 当交通信号灯为红灯时，应怎样做？（单选题）</p>\n\t\t\t<label><input type=\"radio\" name=\"q1\" value=\"A\"> A: 停车</label>\n\t\t\t<label><input type=\"radio\" name=\"q1\" value=\"B\"> B: 前行</label>\n\t\t\t<label><input type=\"radio\" name=\"q1\" value=\"C\"> C: 下车</label>\n\t\t\t<label><input type=\"radio\" name=\"q1\" value=\"D\"> D: 跳车</label>\n\t\t</div>\n\t\t<div class=\"question\">\n\t\t\t<p>2. 驾驶机动车行经下列哪种路段可以超车？（多选题）</p>\n\t\t\t<label><input type=\"checkbox\" name=\"q2\" value=\"A\"> A: 主要街道</label>\n\t\t\t<label><input type=\"checkbox\" name=\"q2\" value=\"B\"> B: 高架路</label>\n\t\t\t<label><input type=\"checkbox\" name=\"q2\" value=\"C\"> C: 人行横道</label>\n\t\t\t<label><input type=\"checkbox\" name=\"q2\" value=\"D\"> D: 环城高速</label>\n\t\t</div>\n\t\t<input type=\"submit\" value=\"提交\">\n\t</form>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "第 1 题四个单选按钮必须设置相同的 name 属性（如 name=\"q1\"）才能互斥",
+      "第 2 题使用 type=\"checkbox\" 支持同时勾选多项",
+      "包含 <form> 表单域与提交按钮 <input type=\"submit\">"
+    ]
+  },
+  "extended_reading": {
+    "title": "表单验证",
+    "pages": [
+      140
+    ],
+    "summary": "表单收集姓名、邮箱、电话时，用户难免输漏一位手机号或填错邮箱格式。我们可以在数据提交到服务器之前，利用 HTML5 原生验证属性（required/min/max/pattern）和 JavaScript 对数据进行前端检查——这就是表单验证，确认无误后再发送给服务器，既省流量又立刻给用户友好提示。",
+    "rules": [
+      "第一道防线（HTML5 零代码）：利用 required（必填）、type=\"email/number/tel\"、min/max 拦住最基础的空值和越界。",
+      "第二道防线（JavaScript 动态验证）：在表单 submit 事件中用几行 JS 检查手机号是否 11 位、两次密码是否一致，给出清晰的中文纠错提示。",
+      "安全底线：前端验证是为了体验好，真实上线项目后端服务器同样必须再校验一遍！"
+    ]
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_08_radio_not_exclusive",
+      "title": "单选按钮“男”和“女”竟然能同时选中，取消不掉！",
+      "bad_code": "<input type=\"radio\" name=\"male\">男\n<input type=\"radio\" name=\"female\">女 <!-- name 不同！ -->",
+      "good_code": "<input type=\"radio\" name=\"gender\" value=\"male\" checked>男\n<input type=\"radio\" name=\"gender\" value=\"female\">女",
+      "symptom": "点了“男”又点“女”，结果两个圆点全亮了，彻底变成复选框。",
+      "fix_tip": "同一组单选按钮必须拥有一模一样的 `name` 属性（如都叫 `gender`），浏览器才把它们当成互斥的一组！"
+    },
+    {
+      "id": "pitfall_08_checkbox_stretched",
+      "title": "统一给 input 设了 width: 200px，结果单选圆点和复选框被撑歪了！",
+      "bad_code": "p input {\n  width: 200px;\n  height: 22px;\n} /* 连 radio 和 checkbox 都被撑成 200px 宽！ */",
+      "good_code": "/* 方法1（原书）：加 .spe 覆盖 */\np input.spe { width: 15px; height: 15px; vertical-align: middle; }\n/* 方法2（现代）：用属性选择器精准隔离 */\ninput[type=\"text\"], input[type=\"tel\"], input[type=\"number\"], input[type=\"date\"] { width: 200px; }",
+      "symptom": "单选框和“男”“女”两个字隔了十万八千里，排版全乱。",
+      "fix_tip": "不要粗暴地用 `input { width: 200px }` 一刀切！要么像原书给单选/复选加 `.spe` 重设 15px，要么用属性选择器 `input[type=\"text\"]` 精准选中文本输入框。"
+    },
+    {
+      "id": "pitfall_08_span_width_ignored",
+      "title": "给左侧提示文字 <span> 设了 width: 75px，却完全没对齐！",
+      "bad_code": "p span {\n  width: 75px;\n} /* <span> 是行内元素，直接设 width 无效！ */",
+      "good_code": "p span {\n  display: inline-block;\n  width: 75px;\n}",
+      "symptom": "“姓名：”短，“上网时间：”长，右边输入框参差不齐像锯齿。",
+      "fix_tip": "<span> 天生是行内元素，不支持设宽高；必须加一句 `display: inline-block;` 变身行内块元素，宽度才会立刻生效！"
+    },
+    {
+      "id": "pitfall_08_textarea_whitespace",
+      "title": "<textarea> 点进去光标不在开头，莫名其妙多了好多空格！",
+      "bad_code": "<textarea rows=\"5\" cols=\"40\">\n    \n</textarea> <!-- 中间换行和缩进都会被当成默认文字！ -->",
+      "good_code": "<textarea rows=\"5\" cols=\"40\" placeholder=\"请输入您的建议...\"></textarea>",
+      "symptom": "用户一点击多行文本框，光标跑到第二行中间去了，甚至绕过了 required 必填校验。",
+      "fix_tip": "<textarea> 和 </textarea> 之间必须紧挨着写，不要敲回车或缩进；提示语请写在 placeholder 属性里！"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "js_bridge_5lines_validation",
+      "category": "轻量 JS 敲门砖（5 行彩蛋）",
+      "title": "5 行极简 JavaScript：拦截表单提交并弹出中文友好提示",
+      "summary": "呼应原书 p140 扩展阅读《表单验证》与全书第五轨道！只需在 </body> 前加 5 行极简 JS，就能在用户点击“提交”时阻止页面乱刷新、检查手机号是否为 11 位，并弹出清晰反馈，让静态表单瞬间“活”过来！",
+      "code": "<script>\n  document.querySelector('form').addEventListener('submit', (e) => {\n    e.preventDefault(); // 拦截默认整页刷新\n    const phone = document.querySelector('input[type=\"tel\"]').value.trim();\n    alert(/^1\\d{10}$/.test(phone) ? '问卷提交成功！感谢参与' : '请填写正确的 11 位手机号');\n  });\n</script>"
+    },
+    {
+      "id": "label_click_accessibility",
+      "category": "现代交互体验升级",
+      "title": "用 `<label>` 包住单选/复选框，点文字也能秒选中！",
+      "summary": "原书直接把“男”“音乐”裸写在 `<input>` 旁边，用户必须精准点中 15×15px 的小圆点，手机上极其难按。现代写法用 `<label><input type=\"radio\" name=\"gender\" value=\"男\"> 男</label>` 一包，点击文字就能直接勾选！",
+      "code": "<label><input type=\"radio\" name=\"gender\" value=\"男\" checked> 男</label>\n<label><input type=\"radio\" name=\"gender\" value=\"女\"> 女</label>"
+    },
+    {
+      "id": "focus_and_accent_color",
+      "category": "现代 CSS 颜值提速",
+      "title": "两行 CSS 让输入框高亮聚焦 + 统一单选复选框品牌色",
+      "summary": "现代 CSS 用 `:focus-visible` 给当前正在打字的输入框亮起柔和边框光环，用 `accent-color` 一键把浏览器默认的丑蓝色小圆点/勾选框统一变成书院专属赤陶/松绿主题色！",
+      "code": "input:focus-visible, select:focus-visible {\n  outline: 2px solid #c45732;\n  border-color: transparent;\n}\ninput[type=\"radio\"], input[type=\"checkbox\"] {\n  accent-color: #c45732;\n}"
+    },
+    {
+      "id": "ai_mindset_task08",
+      "category": "AI 时代前端心法",
+      "title": "用 3 句结构化指令让 AI 生成零 Bug 调查问卷",
+      "summary": "指挥 AI 写表单时，明确说出 3 个底层要求即可一次通过：① 所有控件必须配 `<label>` 且单选同组同 `name`；② 关键字段加 HTML5 `required` + 合适的 `type`（tel/number/date）；③ 用 Flexbox/Grid 对齐并适配 375px 手机单列布局。"
+    }
+  ]
+}

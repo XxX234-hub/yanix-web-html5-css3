@@ -1,0 +1,331 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_05_01",
+  "lessonId": "mc_05_01",
+  "code": "微课 5-1",
+  "title": "微课 5-1 · 无序列表样式设置",
+  "task_number": 5,
+  "section": "5.2.1",
+  "page": 88,
+  "theme_id": "t05",
+  "theme_name": "瑞士网格导航台",
+  "hall_name": "观澜六角亭",
+  "verify_badge": "LIST-STYLE: NONE · RESET ✓",
+  "video_file": "mc_05_01.mp4",
+  "vtt_file": "mc_05_01.vtt",
+  "poster_file": "/videos/posters/mc_05_01.jpg",
+  "duration_sec": 52.411,
+  "durationSec": 52.411,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.269,
+      "endSec": 6.269,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.269,
+      "startSec": 6.269,
+      "end": 12.62,
+      "endSec": 12.62,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 12.62,
+      "startSec": 12.62,
+      "end": 28.823,
+      "endSec": 28.823,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 28.823,
+      "startSec": 28.823,
+      "end": 52.411,
+      "endSec": 52.411,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.269,
+      "endSec": 6.269,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.269,
+      "startSec": 6.269,
+      "end": 12.62,
+      "endSec": 12.62,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 12.62,
+      "startSec": 12.62,
+      "end": 28.823,
+      "endSec": 28.823,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 28.823,
+      "startSec": 28.823,
+      "end": 52.411,
+      "endSec": 52.411,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-05-01-1",
+      "atSec": 12.12,
+      "triggerSec": 12.12,
+      "ratio": 0.2312,
+      "title": "去除项目符号",
+      "conceptTag": "去除项目符号",
+      "question": "制作网站导航条时，去掉无序列表 <ul> 默认黑色圆点使用的 CSS 属性是？",
+      "options": [
+        "list-style: none;",
+        "text-decoration: none;",
+        "border: none;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "稳如磐石！list-style: none 去列表圆点，text-decoration: none 去链接下画线。",
+      "praise": "稳如磐石！list-style: none 去列表圆点，text-decoration: none 去链接下画线。",
+      "wrongHint": "点拨：这是原书习题 5 单选第 1 题！控制列表项目符号的属性是 list-style（或 list-style-type）。",
+      "hint": "点拨：这是原书习题 5 单选第 1 题！控制列表项目符号的属性是 list-style（或 list-style-type）。",
+      "sandboxFile": "chapter05/example01.html"
+    },
+    {
+      "id": "cp-05-01-2",
+      "atSec": 21.53,
+      "triggerSec": 21.53,
+      "ratio": 0.4108,
+      "title": "背景图标避压字",
+      "conceptTag": "背景图标避压字",
+      "question": "原书例 5-1 给 <li> 设置了左侧小箭头背景图后，为了防止文字和箭头重叠在一起，必须配合？",
+      "options": [
+        "padding-left",
+        "margin-top",
+        "font-weight"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "细节控满分！padding-left 把文字向右推开，留出背景图展示的专属位置。",
+      "praise": "细节控满分！padding-left 把文字向右推开，留出背景图展示的专属位置。",
+      "wrongHint": "点拨：背景图贴在盒子最左侧内边缘，只有加 padding-left 才能把文字往右让开。",
+      "hint": "点拨：背景图贴在盒子最左侧内边缘，只有加 padding-left 才能把文字往右让开。",
+      "sandboxFile": "chapter05/example01.html"
+    },
+    {
+      "id": "cp-05-01-3",
+      "atSec": 31.82,
+      "triggerSec": 31.82,
+      "ratio": 0.6071,
+      "title": "列表背景定位",
+      "conceptTag": "列表背景定位",
+      "question": "给 <li> 背景小图标写 background: url(images/arrow.jpg) no-repeat left center;，其中 left center 的作用是？",
+      "options": [
+        "把图标靠左放置，并在该行垂直居中对齐",
+        "让图标铺满整个列表行",
+        "把图标移到屏幕最右边"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "像素级精准！水平靠左、垂直居中，新闻条目立刻齐刷刷。",
+      "praise": "像素级精准！水平靠左、垂直居中，新闻条目立刻齐刷刷。",
+      "wrongHint": "点拨：background-position 两个关键词分别是水平方向（left 靠左）和垂直方向（center 居中）。",
+      "hint": "点拨：background-position 两个关键词分别是水平方向（left 靠左）和垂直方向（center 居中）。",
+      "sandboxFile": "chapter05/example01.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_05_01_hook_01",
+      "start": 0.35,
+      "end": 6.139,
+      "summary": "用 ul 做网站导航，前面死活挂着一排大黑点，左边还莫名其妙空出一大截？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_05_01_analogy_02",
+      "start": 6.419,
+      "end": 12.43,
+      "summary": "那是浏览器给无序列表自带的默认装扮，开工做导航前，先来一套两行清场术。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_01_demo_03",
+      "start": 12.77,
+      "end": 20.27,
+      "summary": "第一行 list-style: none 抹掉圆点，第二行 margin 和 padding 全部清零，列表立刻干净得像一张白纸。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_01_demo_detail",
+      "start": 20.59,
+      "end": 28.653,
+      "summary": "拆解原书实操细节：做导航条和精致新闻列表的第一步，就是清零浏览器给 ul 默认加的实心圆点和左内边距。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_05_01_pitfall_check",
+      "start": 28.973,
+      "end": 44.103,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“浏览器给 ul 默认自带小黑点 list-style 和左侧 40px 缩进”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_05_01_modern_04",
+      "start": 44.443,
+      "end": 50.931,
+      "summary": "记住也可以用 list-style-image 换自定义小图标，但做横排导航条，永远先清零再排兵布阵。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-05-01-1",
+      "time_sec": 12.12,
+      "title": "去除项目符号",
+      "prompt": "制作网站导航条时，去掉无序列表 <ul> 默认黑色圆点使用的 CSS 属性是？",
+      "filename": "chapter05/example01.html",
+      "code_before": "<ul><li>首页</li><li>学院简介</li></ul> <!-- 自带黑点+左偏 -->",
+      "code_after": "ul {\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "LIST-STYLE: NONE · RESET ✓"
+    },
+    {
+      "id": "cp-05-01-2",
+      "time_sec": 21.53,
+      "title": "背景图标避压字",
+      "prompt": "原书例 5-1 给 <li> 设置了左侧小箭头背景图后，为了防止文字和箭头重叠在一起，必须配合？",
+      "filename": "chapter05/example01.html",
+      "code_before": "<ul><li>首页</li><li>学院简介</li></ul> <!-- 自带黑点+左偏 -->",
+      "code_after": "ul {\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "LIST-STYLE: NONE · RESET ✓"
+    },
+    {
+      "id": "cp-05-01-3",
+      "time_sec": 31.82,
+      "title": "列表背景定位",
+      "prompt": "给 <li> 背景小图标写 background: url(images/arrow.jpg) no-repeat left center;，其中 left center 的作用是？",
+      "filename": "chapter05/example01.html",
+      "code_before": "<ul><li>首页</li><li>学院简介</li></ul> <!-- 自带黑点+左偏 -->",
+      "code_after": "ul {\n  list-style: none;\n  margin: 0;\n  padding: 0;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "LIST-STYLE: NONE · RESET ✓"
+    }
+  ]
+}

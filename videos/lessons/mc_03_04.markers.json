@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_03_04",
+  "lessonId": "mc_03_04",
+  "code": "微课 3-4",
+  "title": "微课 3-4 · CSS常用文本属性",
+  "task_number": 3,
+  "section": "3.2.4",
+  "page": 52,
+  "theme_id": "t03",
+  "theme_name": "色谱激光靶场",
+  "hall_name": "渡桥小轩",
+  "verify_badge": "TYPOGRAPHY · 2EM + 1.75 LH ✓",
+  "video_file": "mc_03_04.mp4",
+  "vtt_file": "mc_03_04.vtt",
+  "poster_file": "/videos/posters/mc_03_04.jpg",
+  "duration_sec": 40.827,
+  "durationSec": 40.827,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.796,
+      "endSec": 5.796,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.796,
+      "startSec": 5.796,
+      "end": 15.247,
+      "endSec": 15.247,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.247,
+      "startSec": 15.247,
+      "end": 33.983,
+      "endSec": 33.983,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.983,
+      "startSec": 33.983,
+      "end": 40.827,
+      "endSec": 40.827,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.796,
+      "endSec": 5.796,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.796,
+      "startSec": 5.796,
+      "end": 15.247,
+      "endSec": 15.247,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.247,
+      "startSec": 15.247,
+      "end": 33.983,
+      "endSec": 33.983,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.983,
+      "startSec": 33.983,
+      "end": 40.827,
+      "endSec": 40.827,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-03-04-1",
+      "atSec": 14.75,
+      "triggerSec": 14.75,
+      "ratio": 0.3613,
+      "title": "首行缩进",
+      "conceptTag": "首行缩进",
+      "question": "制作中文新闻正文时，无论字号改成多大都要精确实现“首行空两格”，应写哪句 CSS？",
+      "options": [
+        "text-indent: 2em;",
+        "text-align: 2px;",
+        "letter-spacing: 2em;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "专业排版手！2em 会自动跟随当前字号缩放，永远正好缩进两个汉字。",
+      "praise": "专业排版手！2em 会自动跟随当前字号缩放，永远正好缩进两个汉字。",
+      "wrongHint": "点拨：text-indent 控制首行缩进，em 是相对当前字号的倍率单位，letter-spacing 是字间距。",
+      "hint": "点拨：text-indent 控制首行缩进，em 是相对当前字号的倍率单位，letter-spacing 是字间距。",
+      "sandboxFile": "chapter03/example9.html"
+    },
+    {
+      "id": "cp-03-04-2",
+      "atSec": 25.55,
+      "triggerSec": 25.55,
+      "ratio": 0.6258,
+      "title": "行高与装饰",
+      "conceptTag": "行高与装饰",
+      "question": "想去掉超链接默认自带的蓝色下画线，需要设置哪个属性？",
+      "options": [
+        "text-decoration: none;",
+        "font-style: none;",
+        "line-height: 0;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "干脆利落！text-decoration: none 是做现代导航按钮的起手式。",
+      "praise": "干脆利落！text-decoration: none 是做现代导航按钮的起手式。",
+      "wrongHint": "点拨：text-decoration 控制下画线（underline）、删除线（line-through）和无修饰（none）。",
+      "hint": "点拨：text-decoration 控制下画线（underline）、删除线（line-through）和无修饰（none）。",
+      "sandboxFile": "chapter03/example9.html"
+    },
+    {
+      "id": "cp-03-04-3",
+      "atSec": 36.33,
+      "triggerSec": 36.33,
+      "ratio": 0.8899,
+      "title": "文字阴影参数",
+      "conceptTag": "文字阴影参数",
+      "question": "在 text-shadow: 4px 6px 3px #666; 中，第 1 个值和第 3 个值分别控制？",
+      "options": [
+        "水平阴影偏移 和 模糊半径",
+        "文字字号 和 阴影颜色",
+        "垂直阴影偏移 和 透明度"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "顺序记得分毫不差！口诀：先横(X)、再竖(Y)、三模糊、四颜色。",
+      "praise": "顺序记得分毫不差！口诀：先横(X)、再竖(Y)、三模糊、四颜色。",
+      "wrongHint": "点拨：text-shadow 四个参数顺序固定为：水平偏移、垂直偏移、模糊半径、阴影颜色。",
+      "hint": "点拨：text-shadow 四个参数顺序固定为：水平偏移、垂直偏移、模糊半径、阴影颜色。",
+      "sandboxFile": "chapter03/example9.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_03_04_hook_01",
+      "start": 0.35,
+      "end": 5.666,
+      "summary": "同样一段学院简介，为什么有的网页看三秒就犯困，有的却像精装书一样好读？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_03_04_analogy_02",
+      "start": 5.946,
+      "end": 15.057,
+      "summary": "中文阅读只需记住排版三件套：16 像素字号打底，1.75 倍行高留出空气，text-indent 2em 精准空出两个汉字。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_03_04_demo_03",
+      "start": 15.397,
+      "end": 22.81,
+      "summary": "特别妙的是 2em 单位，它会跟着当前字号自动伸缩，字变大缩进也跟着变宽，绝不用手算像素。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_03_04_demo_detail",
+      "start": 23.13,
+      "end": 33.812,
+      "summary": "拆解原书实操细节：中文网页常用 \"Microsoft YaHei\", sans-serif 兜底字体栈；color 支持英文名、十六进制 #FF5C5C 与 rgb()。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_03_04_modern_04",
+      "start": 34.133,
+      "end": 39.347,
+      "summary": "加上 font-family 无衬线兜底字体，电脑手机都锐利舒适，文本排版一关稳过。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-03-04-1",
+      "time_sec": 14.75,
+      "title": "首行缩进",
+      "prompt": "制作中文新闻正文时，无论字号改成多大都要精确实现“首行空两格”，应写哪句 CSS？",
+      "filename": "chapter03/example9.html",
+      "code_before": "p { font-size: 12px; line-height: 1.1; }",
+      "code_after": "p {\n  font-family: \"Microsoft YaHei\", sans-serif;\n  font-size: 16px;\n  line-height: 1.75;\n  text-indent: 2em;\n  color: #E8E0D4;\n}",
+      "highlight_lines": [
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "TYPOGRAPHY · 2EM + 1.75 LH ✓"
+    },
+    {
+      "id": "cp-03-04-2",
+      "time_sec": 25.55,
+      "title": "行高与装饰",
+      "prompt": "想去掉超链接默认自带的蓝色下画线，需要设置哪个属性？",
+      "filename": "chapter03/example9.html",
+      "code_before": "p { font-size: 12px; line-height: 1.1; }",
+      "code_after": "p {\n  font-family: \"Microsoft YaHei\", sans-serif;\n  font-size: 16px;\n  line-height: 1.75;\n  text-indent: 2em;\n  color: #E8E0D4;\n}",
+      "highlight_lines": [
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "TYPOGRAPHY · 2EM + 1.75 LH ✓"
+    },
+    {
+      "id": "cp-03-04-3",
+      "time_sec": 36.33,
+      "title": "文字阴影参数",
+      "prompt": "在 text-shadow: 4px 6px 3px #666; 中，第 1 个值和第 3 个值分别控制？",
+      "filename": "chapter03/example9.html",
+      "code_before": "p { font-size: 12px; line-height: 1.1; }",
+      "code_after": "p {\n  font-family: \"Microsoft YaHei\", sans-serif;\n  font-size: 16px;\n  line-height: 1.75;\n  text-indent: 2em;\n  color: #E8E0D4;\n}",
+      "highlight_lines": [
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "TYPOGRAPHY · 2EM + 1.75 LH ✓"
+    }
+  ]
+}

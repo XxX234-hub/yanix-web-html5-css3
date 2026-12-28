@@ -1,0 +1,301 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_06_01",
+  "lessonId": "mc_06_01",
+  "code": "微课 6-1",
+  "title": "微课 6-1 · 元素的浮动",
+  "task_number": 6,
+  "section": "6.2.1",
+  "page": 100,
+  "theme_id": "t06",
+  "theme_name": "报刊浮力实验室",
+  "hall_name": "东麓长廊馆",
+  "verify_badge": "CLEAR FLOAT · NO COLLAPSE ✓",
+  "video_file": "mc_06_01.mp4",
+  "vtt_file": "mc_06_01.vtt",
+  "poster_file": "/videos/posters/mc_06_01.jpg",
+  "duration_sec": 56.001,
+  "durationSec": 56.001,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 8.286,
+      "endSec": 8.286,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 核心原理多巴胺剧场",
+      "short_label": "核心原理",
+      "title": "核心原理",
+      "start": 8.286,
+      "startSec": 8.286,
+      "end": 23.265,
+      "endSec": 23.265,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 原书源码动态演播",
+      "short_label": "动态演播",
+      "title": "动态演播",
+      "start": 23.265,
+      "startSec": 23.265,
+      "end": 45.341,
+      "endSec": 45.341,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与核验收官",
+      "short_label": "排雷收官",
+      "title": "排雷收官",
+      "start": 45.341,
+      "startSec": 45.341,
+      "end": 56.001,
+      "endSec": 56.001,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 8.286,
+      "endSec": 8.286,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 核心原理多巴胺剧场",
+      "short_label": "核心原理",
+      "title": "核心原理",
+      "start": 8.286,
+      "startSec": 8.286,
+      "end": 23.265,
+      "endSec": 23.265,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 原书源码动态演播",
+      "short_label": "动态演播",
+      "title": "动态演播",
+      "start": 23.265,
+      "startSec": 23.265,
+      "end": 45.341,
+      "endSec": 45.341,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与核验收官",
+      "short_label": "排雷收官",
+      "title": "排雷收官",
+      "start": 45.341,
+      "startSec": 45.341,
+      "end": 56.001,
+      "endSec": 56.001,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-06-01-1",
+      "atSec": 22.77,
+      "triggerSec": 22.77,
+      "ratio": 0.4066,
+      "title": "float 取值",
+      "conceptTag": "float 取值",
+      "question": "以下哪一个选项不属于 CSS float 属性的合法常用值？",
+      "options": [
+        "left",
+        "right",
+        "center"
+      ],
+      "correctIndex": 2,
+      "correctFeedback": "避雷成功！CSS 里根本没有 float: center，水平居中请找 margin: 0 auto 或 Flex。",
+      "praise": "避雷成功！CSS 里根本没有 float: center，水平居中请找 margin: 0 auto 或 Flex。",
+      "wrongHint": "点拨：这是原书习题 6 单选第 1 题！float 只有 left、right 和 none，没有 center。",
+      "hint": "点拨：这是原书习题 6 单选第 1 题！float 只有 left、right 和 none，没有 center。",
+      "sandboxFile": "chapter06/example03.html"
+    },
+    {
+      "id": "cp-06-01-2",
+      "atSec": 35.41,
+      "triggerSec": 35.41,
+      "ratio": 0.6323,
+      "title": "挽救父盒塌陷",
+      "conceptTag": "挽救父盒塌陷",
+      "question": "父容器未写 height 且内部两个子盒都设置了 float: left，导致父容器高度塌陷为 0px，给父容器加哪行最直接有效？",
+      "options": [
+        "overflow: hidden;",
+        "float: none;",
+        "text-align: center;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "精准施救！overflow: hidden 或 display: flow-root 触发 BFC，父盒瞬间回血。",
+      "praise": "精准施救！overflow: hidden 或 display: flow-root 触发 BFC，父盒瞬间回血。",
+      "wrongHint": "点拨：这是原书例 6-3 和习题 6 核心考点！给父盒加 overflow: hidden 可清除子元素浮动引起的塌陷。",
+      "hint": "点拨：这是原书例 6-3 和习题 6 核心考点！给父盒加 overflow: hidden 可清除子元素浮动引起的塌陷。",
+      "sandboxFile": "chapter06/example03.html"
+    },
+    {
+      "id": "cp-06-01-3",
+      "atSec": 48.34,
+      "triggerSec": 48.34,
+      "ratio": 0.8632,
+      "title": "clear 属性",
+      "conceptTag": "clear 属性",
+      "question": "上方两张卡片左浮动后，下方的普通段落 <p> 跑上去紧贴卡片右侧，应给该 <p> 加上？",
+      "options": [
+        "clear: both;",
+        "clear: float;",
+        "margin: auto;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "药到病除！clear: both 告诉浏览器“我左右两侧都不许贴浮动元素，老老实实另起一行”。",
+      "praise": "药到病除！clear: both 告诉浏览器“我左右两侧都不许贴浮动元素，老老实实另起一行”。",
+      "wrongHint": "点拨：clear 的标准值是 left / right / both，没有 clear: float 这种写法。",
+      "hint": "点拨：clear 的标准值是 left / right / both，没有 clear: float 这种写法。",
+      "sandboxFile": "chapter06/example03.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "start": 0.35,
+      "end": 8.146,
+      "summary": "两个 div 像铅砖一样上下叠着排不横，好不容易加上 float: left 排横了，蓝色父盒子怎么原地蒸发瘪成了零像素？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 2,
+      "start": 8.426,
+      "end": 23.065,
+      "summary": "盯紧反重力实验舱！给原书例 6-1 的红绿小盒拴上 float: left 氦气球，它们立刻升空脱标横向靠齐；但盒子里没了重力支撑，蓝色父盒高度瞬间从 240 塌成 0 像素红灯报警！"
+    },
+    {
+      "beat_id": "b03",
+      "act": 3,
+      "start": 23.405,
+      "end": 35.596,
+      "summary": "看原书例 6-3 单文件内嵌 style 的神级一招：给父容器 .box 加上 overflow: hidden 拉链，一秒激活 BFC 结界，蓝色父盒嘭地弹回 120 像素稳稳兜住两个浮空小盒！"
+    },
+    {
+      "beat_id": "b04",
+      "act": 3,
+      "start": 35.916,
+      "end": 45.181,
+      "summary": "如果后面紧跟着普通段落不想被浮动文字环绕，按原书例 6-2 给段落补一句 clear: both，它就立刻老老实实另起新行。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "start": 45.481,
+      "end": 54.641,
+      "summary": "记住浮动黄金搭档：横排用 float: left，防塌陷用 overflow: hidden，现代 CSS 还能写 display: flow-root 一行优雅收尾！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-06-01-1",
+      "time_sec": 22.77,
+      "title": "float 取值",
+      "prompt": "以下哪一个选项不属于 CSS float 属性的合法常用值？",
+      "filename": "chapter06/example03.html",
+      "code_before": ".parent { border: 2px solid #C84B31; } /* 高度塌陷成 0px! */\n.child { float: left; width: 120px; height: 80px; }",
+      "code_after": ".parent {\n  border: 2px solid #1E2D3D;\n  overflow: hidden; /* 触发 BFC 清除浮动塌陷 */\n}\n.child {\n  float: left;\n  width: 140px; height: 76px;\n}",
+      "highlight_lines": [
+        3,
+        6
+      ],
+      "verify_badge": "CLEAR FLOAT · NO COLLAPSE ✓"
+    },
+    {
+      "id": "cp-06-01-2",
+      "time_sec": 35.41,
+      "title": "挽救父盒塌陷",
+      "prompt": "父容器未写 height 且内部两个子盒都设置了 float: left，导致父容器高度塌陷为 0px，给父容器加哪行最直接有效？",
+      "filename": "chapter06/example03.html",
+      "code_before": ".parent { border: 2px solid #C84B31; } /* 高度塌陷成 0px! */\n.child { float: left; width: 120px; height: 80px; }",
+      "code_after": ".parent {\n  border: 2px solid #1E2D3D;\n  overflow: hidden; /* 触发 BFC 清除浮动塌陷 */\n}\n.child {\n  float: left;\n  width: 140px; height: 76px;\n}",
+      "highlight_lines": [
+        3,
+        6
+      ],
+      "verify_badge": "CLEAR FLOAT · NO COLLAPSE ✓"
+    },
+    {
+      "id": "cp-06-01-3",
+      "time_sec": 48.34,
+      "title": "clear 属性",
+      "prompt": "上方两张卡片左浮动后，下方的普通段落 <p> 跑上去紧贴卡片右侧，应给该 <p> 加上？",
+      "filename": "chapter06/example03.html",
+      "code_before": ".parent { border: 2px solid #C84B31; } /* 高度塌陷成 0px! */\n.child { float: left; width: 120px; height: 80px; }",
+      "code_after": ".parent {\n  border: 2px solid #1E2D3D;\n  overflow: hidden; /* 触发 BFC 清除浮动塌陷 */\n}\n.child {\n  float: left;\n  width: 140px; height: 76px;\n}",
+      "highlight_lines": [
+        3,
+        6
+      ],
+      "verify_badge": "CLEAR FLOAT · NO COLLAPSE ✓"
+    }
+  ]
+}

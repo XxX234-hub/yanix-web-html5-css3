@@ -1,0 +1,452 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_04_02",
+  "lessonId": "mc_04_02",
+  "code": "微课 4-2",
+  "title": "微课 4-2 · 盒子模型的相关属性",
+  "task_number": 4,
+  "section": "4.2.2",
+  "page": 69,
+  "theme_id": "t04",
+  "theme_name": "Figma 像素标尺室",
+  "hall_name": "盒模型四水归堂",
+  "verify_badge": "BOX PROPS · CENTER + SHADOW ✓",
+  "video_file": "mc_04_02.mp4",
+  "vtt_file": "mc_04_02.vtt",
+  "poster_file": "/videos/posters/mc_04_02.jpg",
+  "duration_sec": 169.583,
+  "durationSec": 169.583,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 效果钩子与类比",
+      "short_label": "效果钩子与类比",
+      "title": "效果钩子与类比",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 24.382,
+      "endSec": 24.382,
+      "color": "#F43F5E",
+      "beats": [
+        "b01",
+        "b02"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 中文 VS Code 真机实操",
+      "short_label": "中文 VS Code 实操",
+      "title": "中文 VS Code 实操",
+      "start": 24.382,
+      "startSec": 24.382,
+      "end": 109.551,
+      "endSec": 109.551,
+      "color": "#F59E0B",
+      "beats": [
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 新手翻车排雷剧场",
+      "short_label": "翻车排雷剧场",
+      "title": "翻车排雷剧场",
+      "start": 109.551,
+      "startSec": 109.551,
+      "end": 132.954,
+      "endSec": 132.954,
+      "color": "#2563EB",
+      "beats": [
+        "b10",
+        "b11"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 现代前端升维彩蛋",
+      "short_label": "现代升维彩蛋",
+      "title": "现代升维彩蛋",
+      "start": 132.954,
+      "startSec": 132.954,
+      "end": 169.583,
+      "endSec": 169.583,
+      "color": "#10B981",
+      "beats": [
+        "b12",
+        "b13",
+        "b14"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 效果钩子与类比",
+      "short_label": "效果钩子与类比",
+      "title": "效果钩子与类比",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 24.382,
+      "endSec": 24.382,
+      "color": "#F43F5E",
+      "beats": [
+        "b01",
+        "b02"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 中文 VS Code 真机实操",
+      "short_label": "中文 VS Code 实操",
+      "title": "中文 VS Code 实操",
+      "start": 24.382,
+      "startSec": 24.382,
+      "end": 109.551,
+      "endSec": 109.551,
+      "color": "#F59E0B",
+      "beats": [
+        "b03",
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 新手翻车排雷剧场",
+      "short_label": "翻车排雷剧场",
+      "title": "翻车排雷剧场",
+      "start": 109.551,
+      "startSec": 109.551,
+      "end": 132.954,
+      "endSec": 132.954,
+      "color": "#2563EB",
+      "beats": [
+        "b10",
+        "b11"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 现代前端升维彩蛋",
+      "short_label": "现代升维彩蛋",
+      "title": "现代升维彩蛋",
+      "start": 132.954,
+      "startSec": 132.954,
+      "end": 169.583,
+      "endSec": 169.583,
+      "color": "#10B981",
+      "beats": [
+        "b12",
+        "b13",
+        "b14"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-04-02-1",
+      "atSec": 109.05,
+      "triggerSec": 109.05,
+      "ratio": 0.643,
+      "title": "边框必写属性",
+      "conceptTag": "边框必写属性",
+      "question": "小张写了 border-top-width: 10px; border-top-color: red;，结果页面一条红线都没出现，原因是漏写了？",
+      "options": [
+        "border-top-style: solid;",
+        "border-radius: 10px;",
+        "margin-top: 10px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "一眼揪出真凶！border-style 默认是 none，不设线型边框绝不会露面。",
+      "praise": "一眼揪出真凶！border-style 默认是 none，不设线型边框绝不会露面。",
+      "wrongHint": "点拨：这是原书习题 4 单选第 1 题原题考点！边框必须指定线型（如 solid / dashed）才会显示。",
+      "hint": "点拨：这是原书习题 4 单选第 1 题原题考点！边框必须指定线型（如 solid / dashed）才会显示。",
+      "sandboxFile": "chapter04/example02.html"
+    },
+    {
+      "id": "cp-04-02-2",
+      "atSec": 118.44,
+      "triggerSec": 118.44,
+      "ratio": 0.6984,
+      "title": "四值简写顺序",
+      "conceptTag": "四值简写顺序",
+      "question": "设置 padding: 10px 20px 30px 40px; 时，盒子右侧内边距和底部内边距分别是？",
+      "options": [
+        "右 20px、下 30px",
+        "右 40px、下 20px",
+        "右 10px、下 40px"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "顺时针法则纯熟于心！12点上10 -> 3点右20 -> 6点下30 -> 9点左40。",
+      "praise": "顺时针法则纯熟于心！12点上10 -> 3点右20 -> 6点下30 -> 9点左40。",
+      "wrongHint": "点拨：四个值严格按时钟顺时针：上(10)、右(20)、下(30)、左(40)。",
+      "hint": "点拨：四个值严格按时钟顺时针：上(10)、右(20)、下(30)、左(40)。",
+      "sandboxFile": "chapter04/example02.html"
+    },
+    {
+      "id": "cp-04-02-3",
+      "atSec": 128.74,
+      "triggerSec": 128.74,
+      "ratio": 0.7592,
+      "title": "水平居中条件",
+      "conceptTag": "水平居中条件",
+      "question": "想用 margin: 0 auto; 让一个 <div> 卡片在页面水平居中，必须同时满足的前提是？",
+      "options": [
+        "给该块级元素设置明确的 width 宽度",
+        "给它设置 float: left",
+        "把它的颜色设成白色"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "精准到位！如果不设宽度，块元素默认占满 100%，左右也就没有多余空间可居中。",
+      "praise": "精准到位！如果不设宽度，块元素默认占满 100%，左右也就没有多余空间可居中。",
+      "wrongHint": "点拨：块级元素默认宽 100%，必须指定一个具体 width，浏览器才知道把剩余空白平分给左右 auto。",
+      "hint": "点拨：块级元素默认宽 100%，必须指定一个具体 width，浏览器才知道把剩余空白平分给左右 auto。",
+      "sandboxFile": "chapter04/example02.html"
+    },
+    {
+      "id": "cp-04-02-4",
+      "atSec": 147.61,
+      "triggerSec": 147.61,
+      "ratio": 0.8704,
+      "title": "现代锁宽",
+      "conceptTag": "现代锁宽",
+      "question": "给总宽 900px 的卡片加大 padding 到 30px 仍希望总宽牢牢锁在 900px 不撑爆，应设置？",
+      "options": [
+        "box-sizing: border-box;",
+        "box-sizing: content-box;",
+        "overflow: auto;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "锁宽大师认证！border-box 让 width 直接代表包含内边距与边框在内的最终总宽。",
+      "praise": "锁宽大师认证！border-box 让 width 直接代表包含内边距与边框在内的最终总宽。",
+      "wrongHint": "点拨：content-box 会把 padding 加在外面导致撑爆；border-box 会把 padding 和 border 包进 width 内。",
+      "hint": "点拨：content-box 会把 padding 加在外面导致撑爆；border-box 会把 padding 和 border 包进 width 内。",
+      "sandboxFile": "chapter04/example02.html"
+    }
+  ],
+  "checkpointCount": 4,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "scene": "t4_act1_hook",
+      "code_anchor": "task04_overview",
+      "start": 0.6,
+      "end": 9.98,
+      "summary": "为什么专业网页看着清爽有呼吸感，而自己写的文字总挤成一团？秘密就藏在 CSS 最核心的“盒子模型”里！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "scene": "t4_act1_frame_analogy",
+      "code_anchor": "box_four_layers",
+      "start": 10.48,
+      "end": 23.732,
+      "summary": "把网页里的每个模块想象成一幅装裱画：画芯是内容 Content，内衬白边是 padding，画框木条是 border，两幅画之间的社交距离就是 margin！"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "scene": "t4_act2_example01_base",
+      "code_anchor": "ex01_content",
+      "start": 24.382,
+      "end": 34.657,
+      "summary": "切到中文 VS Code 真机实操！先做原书例四之一：创建一个 200 乘 200 的灰色盒子，现在文字紧紧贴在最左上角。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "scene": "t4_act2_padding_border",
+      "code_anchor": "ex01_padding_border",
+      "start": 35.137,
+      "end": 47.002,
+      "summary": "加上 padding: 20px 和 5px 红色实线边框，保存刷新！看 Figma 标尺：背景色自动铺满了内边距，文字立刻有了呼吸感。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 2,
+      "scene": "t4_act2_margin_formula",
+      "code_anchor": "ex01_total_310",
+      "start": 47.502,
+      "end": 59.822,
+      "summary": "再加 30px 外边距把盒子推离边缘。敲黑板看必考公式：左右都要乘二，200 加 40 加 10 再加 60，实际占宽整整 310px！"
+    },
+    {
+      "beat_id": "b06",
+      "act": 2,
+      "scene": "t4_act2_radius_shadow",
+      "code_anchor": "ex02_radius_shadow",
+      "start": 60.382,
+      "end": 71.491,
+      "summary": "想要现代卡片质感？补两行神仙属性：border-radius 切出 15px 柔和圆角，box-shadow 投出立体外阴影，瞬间脱胎换骨。"
+    },
+    {
+      "beat_id": "b07",
+      "act": 2,
+      "scene": "t4_act2_intr_bg_center",
+      "code_anchor": "intr_bg_margin_auto",
+      "start": 71.991,
+      "end": 84.366,
+      "summary": "现在落地原书核心案例：未来信息学院介绍页 intr.html！先给 body 铺上淡雅祥云底纹，再用 margin: 0 auto 让白色主卡片稳稳水平居中。"
+    },
+    {
+      "beat_id": "b08",
+      "act": 2,
+      "scene": "t4_act2_intr_858_calc",
+      "code_anchor": "intr_width_858",
+      "start": 84.866,
+      "end": 97.239,
+      "summary": "注意原书最妙的一笔：要求卡片总宽 900px，扣掉左右内边距 40px 和左右边框 2px，所以内容宽度精确写成 858px，严丝合缝！"
+    },
+    {
+      "beat_id": "b09",
+      "act": 2,
+      "scene": "t4_act2_intr_typography",
+      "code_anchor": "intr_p_style",
+      "start": 97.739,
+      "end": 108.831,
+      "summary": "最后给标题设行高 40px 居中，给正文加上首行缩进两字和 20px 段间距，按 Ctrl + S——一张出版级学院介绍页彻底完工！"
+    },
+    {
+      "beat_id": "b10",
+      "act": 3,
+      "scene": "t4_act3_pitfall_explode",
+      "code_anchor": "pitfall_942_explode",
+      "start": 109.551,
+      "end": 121.355,
+      "summary": "停！看看前端史上头号惨案：如果直接偷懒写 width: 900px，一加内边距和边框，盒子立刻往外长胖成 942px，把布局全撑歪！"
+    },
+    {
+      "beat_id": "b11",
+      "act": 3,
+      "scene": "t4_act3_pitfall_margin_border",
+      "code_anchor": "pitfall_margin_border",
+      "start": 121.905,
+      "end": 132.234,
+      "summary": "顺便再排两个高频雷：margin: 0 auto 必须配合明确宽度才能居中；写 border 千万别漏掉 solid 线型，不然边框会隐身哦！"
+    },
+    {
+      "beat_id": "b12",
+      "act": 4,
+      "scene": "t4_act4_border_box",
+      "code_anchor": "modern_border_box",
+      "start": 132.954,
+      "end": 145.354,
+      "summary": "觉得每次拿 900 减 42 太反人类？现代 CSS 一行代码彻底解放你：加上 box-sizing: border-box;，内边距和边框全部往里算，死死锁住 900px！"
+    },
+    {
+      "beat_id": "b13",
+      "act": 4,
+      "scene": "t4_act4_flex_responsive",
+      "code_anchor": "modern_flex_mobile",
+      "start": 145.874,
+      "end": 156.674,
+      "summary": "再把固定宽升级成 max-width: 900px 配上 display: flex，电脑宽屏和手机竖屏一套代码通吃，再也不怕横向滚动条。"
+    },
+    {
+      "beat_id": "b14",
+      "act": 4,
+      "scene": "t4_act4_seal_close",
+      "code_anchor": "modern_lab_cta",
+      "start": 157.174,
+      "end": 167.434,
+      "summary": "现在打开页面里的中文 X 光透视镜，亲手拖一拖 padding 和 border-box 滑块感受一下吧——恭喜你，任务四圆满通关！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-04-02-1",
+      "time_sec": 109.05,
+      "title": "边框必写属性",
+      "prompt": "小张写了 border-top-width: 10px; border-top-color: red;，结果页面一条红线都没出现，原因是漏写了？",
+      "filename": "chapter04/example02.html",
+      "code_before": ".card { border: 2px #4A7C6F; margin: 0 auto; } /* 隐身且不居中 */",
+      "code_after": ".card {\n  width: 420px;\n  padding: 18px 24px;\n  border: 2px solid #4A7C6F;\n  border-radius: 14px;\n  margin: 24px auto;\n  box-shadow: 0 10px 24px rgba(34,64,56,0.14);\n}",
+      "highlight_lines": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "verify_badge": "BOX PROPS · CENTER + SHADOW ✓"
+    },
+    {
+      "id": "cp-04-02-2",
+      "time_sec": 118.44,
+      "title": "四值简写顺序",
+      "prompt": "设置 padding: 10px 20px 30px 40px; 时，盒子右侧内边距和底部内边距分别是？",
+      "filename": "chapter04/example02.html",
+      "code_before": ".card { border: 2px #4A7C6F; margin: 0 auto; } /* 隐身且不居中 */",
+      "code_after": ".card {\n  width: 420px;\n  padding: 18px 24px;\n  border: 2px solid #4A7C6F;\n  border-radius: 14px;\n  margin: 24px auto;\n  box-shadow: 0 10px 24px rgba(34,64,56,0.14);\n}",
+      "highlight_lines": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "verify_badge": "BOX PROPS · CENTER + SHADOW ✓"
+    },
+    {
+      "id": "cp-04-02-3",
+      "time_sec": 128.74,
+      "title": "水平居中条件",
+      "prompt": "想用 margin: 0 auto; 让一个 <div> 卡片在页面水平居中，必须同时满足的前提是？",
+      "filename": "chapter04/example02.html",
+      "code_before": ".card { border: 2px #4A7C6F; margin: 0 auto; } /* 隐身且不居中 */",
+      "code_after": ".card {\n  width: 420px;\n  padding: 18px 24px;\n  border: 2px solid #4A7C6F;\n  border-radius: 14px;\n  margin: 24px auto;\n  box-shadow: 0 10px 24px rgba(34,64,56,0.14);\n}",
+      "highlight_lines": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "verify_badge": "BOX PROPS · CENTER + SHADOW ✓"
+    },
+    {
+      "id": "cp-04-02-4",
+      "time_sec": 147.61,
+      "title": "现代锁宽",
+      "prompt": "给总宽 900px 的卡片加大 padding 到 30px 仍希望总宽牢牢锁在 900px 不撑爆，应设置？",
+      "filename": "chapter04/example02.html",
+      "code_before": ".card { border: 2px #4A7C6F; margin: 0 auto; } /* 隐身且不居中 */",
+      "code_after": ".card {\n  width: 420px;\n  padding: 18px 24px;\n  border: 2px solid #4A7C6F;\n  border-radius: 14px;\n  margin: 24px auto;\n  box-shadow: 0 10px 24px rgba(34,64,56,0.14);\n}",
+      "highlight_lines": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "verify_badge": "BOX PROPS · CENTER + SHADOW ✓"
+    }
+  ]
+}

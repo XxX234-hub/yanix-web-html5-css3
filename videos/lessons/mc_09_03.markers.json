@@ -1,0 +1,378 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_09_03",
+  "lessonId": "mc_09_03",
+  "code": "微课 9-3",
+  "title": "微课 9-3 · 变形属性",
+  "task_number": 9,
+  "section": "9.2.2",
+  "page": 148,
+  "theme_id": "t09",
+  "theme_name": "暗房光学示波器",
+  "hall_name": "西岭藏书轩",
+  "verify_badge": "TRANSFORM 2D · 60FPS GPU ✓",
+  "video_file": "mc_09_03.mp4",
+  "vtt_file": "mc_09_03.vtt",
+  "poster_file": "/videos/posters/mc_09_03.jpg",
+  "duration_sec": 63.533,
+  "durationSec": 63.533,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.56,
+      "endSec": 6.56,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.56,
+      "startSec": 6.56,
+      "end": 17.216,
+      "endSec": 17.216,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.216,
+      "startSec": 17.216,
+      "end": 44.717,
+      "endSec": 44.717,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04",
+        "b05"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 44.717,
+      "startSec": 44.717,
+      "end": 63.533,
+      "endSec": 63.533,
+      "color": "#10B981",
+      "beats": [
+        "b06",
+        "b07"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.56,
+      "endSec": 6.56,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.56,
+      "startSec": 6.56,
+      "end": 17.216,
+      "endSec": 17.216,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.216,
+      "startSec": 17.216,
+      "end": 44.717,
+      "endSec": 44.717,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04",
+        "b05"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 44.717,
+      "startSec": 44.717,
+      "end": 63.533,
+      "endSec": 63.533,
+      "color": "#10B981",
+      "beats": [
+        "b06",
+        "b07"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-09-03-1",
+      "atSec": 16.72,
+      "triggerSec": 16.72,
+      "ratio": 0.2632,
+      "title": "缩放函数",
+      "conceptTag": "缩放函数",
+      "question": "在 CSS3 变形中，把图片等比放大到原来的 1.1 倍，正确的写法是？",
+      "options": [
+        "transform: scale(1.1);",
+        "transform: rotate(1.1);",
+        "transform: translate(1.1);"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "秒答！scale 管缩放且不带单位，1.1 即放大 10%。",
+      "praise": "秒答！scale 管缩放且不带单位，1.1 即放大 10%。",
+      "wrongHint": "点拨：scale 是缩放倍数，rotate 是旋转（需 deg），translate 是平移（需 px 或 %）。",
+      "hint": "点拨：scale 是缩放倍数，rotate 是旋转（需 deg），translate 是平移（需 px 或 %）。",
+      "sandboxFile": "chapter09/example08.html"
+    },
+    {
+      "id": "cp-09-03-2",
+      "atSec": 27.67,
+      "triggerSec": 27.67,
+      "ratio": 0.4355,
+      "title": "旋转角度",
+      "conceptTag": "旋转角度",
+      "question": "指定元素顺时针旋转 18° 的 2D 变形代码应写成？",
+      "options": [
+        "transform: rotate(18deg);",
+        "transform: rotate(18px);",
+        "transform: skew(18deg);"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "原书习题 9 单选第 2 题满分拿下！deg 角度单位和正值顺时针记太牢了。",
+      "praise": "原书习题 9 单选第 2 题满分拿下！deg 角度单位和正值顺时针记太牢了。",
+      "wrongHint": "点拨：旋转函数是 rotate()，单位必须是 deg（角度），正值顺时针，负值逆时针。",
+      "hint": "点拨：旋转函数是 rotate()，单位必须是 deg（角度），正值顺时针，负值逆时针。",
+      "sandboxFile": "chapter09/example08.html"
+    },
+    {
+      "id": "cp-09-03-3",
+      "atSec": 39.77,
+      "triggerSec": 39.77,
+      "ratio": 0.626,
+      "title": "框内放大防溢出",
+      "conceptTag": "框内放大防溢出",
+      "question": "做商品图悬停 scale(1.15) 框内放大效果时，为了防止放大后的图片冲出圆角相框盖住文字，父相框必须加？",
+      "options": [
+        "overflow: hidden;",
+        "z-index: -1;",
+        "display: inline;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "完美收口！overflow: hidden 把超出的边角锁在圆角框内，商品质感拉满。",
+      "praise": "完美收口！overflow: hidden 把超出的边角锁在圆角框内，商品质感拉满。",
+      "wrongHint": "点拨：给包裹图片的父盒子设置 overflow: hidden;，放大超出的部分就会被干净裁切在框内。",
+      "hint": "点拨：给包裹图片的父盒子设置 overflow: hidden;，放大超出的部分就会被干净裁切在框内。",
+      "sandboxFile": "chapter09/example08.html"
+    },
+    {
+      "id": "cp-09-03-4",
+      "atSec": 52.24,
+      "triggerSec": 52.24,
+      "ratio": 0.8222,
+      "title": "组合变换语法",
+      "conceptTag": "组合变换语法",
+      "question": "想让卡片悬停时同时向上浮起 6px 并放大 1.05 倍，正确写法是？",
+      "options": [
+        "transform: translateY(-6px) scale(1.05);",
+        "分两行写 transform: translateY(-6px); 和 transform: scale(1.05);",
+        "transform: up(6px) big(1.05);"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "避开覆盖神坑！多个变形函数用空格写在同一条 transform 规则里才全部生效。",
+      "praise": "避开覆盖神坑！多个变形函数用空格写在同一条 transform 规则里才全部生效。",
+      "wrongHint": "点拨：同一选择器里写两次 transform，后面一条会彻底覆盖前面一条，必须用空格合并在一行。",
+      "hint": "点拨：同一选择器里写两次 transform，后面一条会彻底覆盖前面一条，必须用空格合并在一行。",
+      "sandboxFile": "chapter09/example08.html"
+    }
+  ],
+  "checkpointCount": 4,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_09_03_hook_01",
+      "start": 0.35,
+      "end": 6.43,
+      "summary": "做照片墙悬停放大，鼠标一放上去，旁边整排图片怎么跟着乱挤乱跳像地震一样？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_09_03_analogy_02",
+      "start": 6.71,
+      "end": 17.026,
+      "summary": "因为改 width 就像往排队的队伍里硬塞胖子，全员都得重排；而 CSS3 的 transform 就像在暗房里动相机镜头，只变画面、绝不碰邻居座位！"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_09_03_demo_03",
+      "start": 17.366,
+      "end": 25.832,
+      "summary": "看原书 9.2.2 的四大 2D 变形招式：第一招 translate(100px, 30px)，把元素精准向右挪 100、向下挪 30，不改变文档流占位。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_09_03_demo_04",
+      "start": 26.132,
+      "end": 34.967,
+      "summary": "第二招 scale(1.08) 中心无损放大，不带像素单位；第三招 rotate(1.5deg) 轻转胶片角度；第四招 skew 做斜切张力。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_09_03_demo_05",
+      "start": 35.267,
+      "end": 44.527,
+      "summary": "最爽的是组合技！用空格把上浮、放大和微旋写进同一行 transform，再配右侧贝塞尔曲线示波器的先快后慢阻尼，卡片瞬间有了实体浮起手感。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_09_03_pitfall_06",
+      "start": 44.867,
+      "end": 52.417,
+      "summary": "避开经典大坑：绝不要分两行写两个 transform，否则后一行会直接把前一行覆盖抹掉，必须空格连写在一行！"
+    },
+    {
+      "beat_id": "b07",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_09_03_modern_07",
+      "start": 52.757,
+      "end": 62.033,
+      "summary": "更妙的是 transform 与 opacity 是唯二直通浏览器显卡合成的属性，丝滑 60 帧零卡顿，暗房光学示波器核验通过！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-09-03-1",
+      "time_sec": 16.72,
+      "title": "缩放函数",
+      "prompt": "在 CSS3 变形中，把图片等比放大到原来的 1.1 倍，正确的写法是？",
+      "filename": "chapter09/example08.html",
+      "code_before": "/* 翻车：直接改 width 放大，旁边整排卡片全被挤歪抖动! */\n.photo:hover {\n  width: 260px; height: 180px;\n}",
+      "code_after": "/* 1. 原书例 9-5：translate(x, y) 精准平移 */\n#box2 { transform: translate(100px, 30px); }\n/* 2. 暗房影廊组合技：放大 + 微旋 + 上浮，零重排 60fps! */\n.photo-card {\n  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);\n}\n.photo-card:hover {\n  transform: translateY(-8px) scale(1.08) rotate(1.5deg);\n}",
+      "highlight_lines": [
+        2,
+        5,
+        8
+      ],
+      "verify_badge": "TRANSFORM 2D · 60FPS GPU ✓"
+    },
+    {
+      "id": "cp-09-03-2",
+      "time_sec": 27.67,
+      "title": "旋转角度",
+      "prompt": "指定元素顺时针旋转 18° 的 2D 变形代码应写成？",
+      "filename": "chapter09/example08.html",
+      "code_before": "/* 翻车：直接改 width 放大，旁边整排卡片全被挤歪抖动! */\n.photo:hover {\n  width: 260px; height: 180px;\n}",
+      "code_after": "/* 1. 原书例 9-5：translate(x, y) 精准平移 */\n#box2 { transform: translate(100px, 30px); }\n/* 2. 暗房影廊组合技：放大 + 微旋 + 上浮，零重排 60fps! */\n.photo-card {\n  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);\n}\n.photo-card:hover {\n  transform: translateY(-8px) scale(1.08) rotate(1.5deg);\n}",
+      "highlight_lines": [
+        2,
+        5,
+        8
+      ],
+      "verify_badge": "TRANSFORM 2D · 60FPS GPU ✓"
+    },
+    {
+      "id": "cp-09-03-3",
+      "time_sec": 39.77,
+      "title": "框内放大防溢出",
+      "prompt": "做商品图悬停 scale(1.15) 框内放大效果时，为了防止放大后的图片冲出圆角相框盖住文字，父相框必须加？",
+      "filename": "chapter09/example08.html",
+      "code_before": "/* 翻车：直接改 width 放大，旁边整排卡片全被挤歪抖动! */\n.photo:hover {\n  width: 260px; height: 180px;\n}",
+      "code_after": "/* 1. 原书例 9-5：translate(x, y) 精准平移 */\n#box2 { transform: translate(100px, 30px); }\n/* 2. 暗房影廊组合技：放大 + 微旋 + 上浮，零重排 60fps! */\n.photo-card {\n  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);\n}\n.photo-card:hover {\n  transform: translateY(-8px) scale(1.08) rotate(1.5deg);\n}",
+      "highlight_lines": [
+        2,
+        5,
+        8
+      ],
+      "verify_badge": "TRANSFORM 2D · 60FPS GPU ✓"
+    },
+    {
+      "id": "cp-09-03-4",
+      "time_sec": 52.24,
+      "title": "组合变换语法",
+      "prompt": "想让卡片悬停时同时向上浮起 6px 并放大 1.05 倍，正确写法是？",
+      "filename": "chapter09/example08.html",
+      "code_before": "/* 翻车：直接改 width 放大，旁边整排卡片全被挤歪抖动! */\n.photo:hover {\n  width: 260px; height: 180px;\n}",
+      "code_after": "/* 1. 原书例 9-5：translate(x, y) 精准平移 */\n#box2 { transform: translate(100px, 30px); }\n/* 2. 暗房影廊组合技：放大 + 微旋 + 上浮，零重排 60fps! */\n.photo-card {\n  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);\n}\n.photo-card:hover {\n  transform: translateY(-8px) scale(1.08) rotate(1.5deg);\n}",
+      "highlight_lines": [
+        2,
+        5,
+        8
+      ],
+      "verify_badge": "TRANSFORM 2D · 60FPS GPU ✓"
+    }
+  ]
+}

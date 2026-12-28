@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_10_01",
+  "lessonId": "mc_10_01",
+  "code": "微课 10-1",
+  "title": "微课 10-1 · 单列布局",
+  "task_number": 10,
+  "section": "10.2.1",
+  "page": 158,
+  "theme_id": "t10",
+  "theme_name": "建筑总图蓝晒室",
+  "hall_name": "东崖听松阁",
+  "verify_badge": "1-COL MASTERPLAN · CENTERED ✓",
+  "video_file": "mc_10_01.mp4",
+  "vtt_file": "mc_10_01.vtt",
+  "poster_file": "/videos/posters/mc_10_01.jpg",
+  "duration_sec": 42.232,
+  "durationSec": 42.232,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.757,
+      "endSec": 6.757,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.757,
+      "startSec": 6.757,
+      "end": 14.883,
+      "endSec": 14.883,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.883,
+      "startSec": 14.883,
+      "end": 34.849,
+      "endSec": 34.849,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.849,
+      "startSec": 34.849,
+      "end": 42.232,
+      "endSec": 42.232,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.757,
+      "endSec": 6.757,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.757,
+      "startSec": 6.757,
+      "end": 14.883,
+      "endSec": 14.883,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.883,
+      "startSec": 14.883,
+      "end": 34.849,
+      "endSec": 34.849,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.849,
+      "startSec": 34.849,
+      "end": 42.232,
+      "endSec": 42.232,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-10-01-1",
+      "atSec": 14.38,
+      "triggerSec": 14.38,
+      "ratio": 0.3405,
+      "title": "HTML5 页眉与页脚",
+      "conceptTag": "HTML5 页眉与页脚",
+      "question": "在 HTML5 语义布局中，分别用来包裹“页面头部”和“页面底部版权信息”的标记是？",
+      "options": [
+        "<header> 和 <footer>",
+        "<head> 和 <bottom>",
+        "<top> 和 <end>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "一眼分辨！<head> 是文档元信息区，<header> 才是页面里看得见的头部区域。",
+      "praise": "一眼分辨！<head> 是文档元信息区，<header> 才是页面里看得见的头部区域。",
+      "wrongHint": "点拨：原书习题 10 单选第 1 和第 3 题核心考点：页眉用 <header>，页脚用 <footer>。",
+      "hint": "点拨：原书习题 10 单选第 1 和第 3 题核心考点：页眉用 <header>，页脚用 <footer>。",
+      "sandboxFile": "chapter10/example01.html"
+    },
+    {
+      "id": "cp-10-01-2",
+      "atSec": 25.86,
+      "triggerSec": 25.86,
+      "ratio": 0.6123,
+      "title": "单列无需浮动",
+      "conceptTag": "单列无需浮动",
+      "question": "判断题：实现网页单列垂直布局时，不需要对区块设置浮动，块级元素会自然竖直排列。这种说法？",
+      "options": [
+        "正确",
+        "错误，必须全部加 float: top",
+        "错误，必须用表格嵌套"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "判断精准！单列布局直接顺应块元素的自然标准流，无需浮动。",
+      "praise": "判断精准！单列布局直接顺应块元素的自然标准流，无需浮动。",
+      "wrongHint": "点拨：原书习题 10 判断第 1 题原题！块元素天然独占一行自上而下排布，单列布局完全不必浮动。",
+      "hint": "点拨：原书习题 10 判断第 1 题原题！块元素天然独占一行自上而下排布，单列布局完全不必浮动。",
+      "sandboxFile": "chapter10/example01.html"
+    },
+    {
+      "id": "cp-10-01-3",
+      "atSec": 37.43,
+      "triggerSec": 37.43,
+      "ratio": 0.8863,
+      "title": "语义化导航",
+      "conceptTag": "语义化导航",
+      "question": "HTML5 语义化标签中，专门用于定义页面主导航链接区块的是？",
+      "options": [
+        "<nav>",
+        "<aside>",
+        "<article>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "满分通关！<nav> 管主导航，<aside> 管侧边栏，<article> 管独立文章。",
+      "praise": "满分通关！<nav> 管主导航，<aside> 管侧边栏，<article> 管独立文章。",
+      "wrongHint": "点拨：原书习题 10 单选第 2 题原题：<nav>（navigation）专门标识页面导航链接区域。",
+      "hint": "点拨：原书习题 10 单选第 2 题原题：<nav>（navigation）专门标识页面导航链接区域。",
+      "sandboxFile": "chapter10/example01.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_10_01_hook_01",
+      "start": 0.35,
+      "end": 6.627,
+      "summary": "宽屏电脑打开你的网页，一行字从最左拉到最右得摇头看？因为少了一道居中总框！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_10_01_analogy_02",
+      "start": 6.907,
+      "end": 14.693,
+      "summary": "单列布局就像建筑中轴线：头、身、脚从上往下稳稳居中排开，适合博客、专题页和手机阅读。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_10_01_demo_03",
+      "start": 15.033,
+      "end": 22.795,
+      "summary": "原书固定 width: 1000px，现代升级写 width: 92% 加 max-width: 1080px 和 margin: 0 auto，宽屏居中、窄屏自带边距。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_10_01_demo_detail",
+      "start": 23.115,
+      "end": 34.679,
+      "summary": "拆解原书实操细节：HTML5 推出了 <header>、<nav>、<main>、<aside>、<section>、<footer> 等自带含义的布局块，代码读起来像建筑蓝图！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_10_01_modern_04",
+      "start": 34.999,
+      "end": 40.752,
+      "summary": "所有多列复杂版式，本质上都是先定好这道居中总轴，再往里面切房间。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-10-01-1",
+      "time_sec": 14.38,
+      "title": "HTML5 页眉与页脚",
+      "prompt": "在 HTML5 语义布局中，分别用来包裹“页面头部”和“页面底部版权信息”的标记是？",
+      "filename": "chapter10/example01.html",
+      "code_before": ".wrap { width: 100%; } /* 4K 屏上拉成超长扁条 */",
+      "code_after": ".wrap {\n  width: 92%;\n  max-width: 1080px;\n  margin: 0 auto;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "1-COL MASTERPLAN · CENTERED ✓"
+    },
+    {
+      "id": "cp-10-01-2",
+      "time_sec": 25.86,
+      "title": "单列无需浮动",
+      "prompt": "判断题：实现网页单列垂直布局时，不需要对区块设置浮动，块级元素会自然竖直排列。这种说法？",
+      "filename": "chapter10/example01.html",
+      "code_before": ".wrap { width: 100%; } /* 4K 屏上拉成超长扁条 */",
+      "code_after": ".wrap {\n  width: 92%;\n  max-width: 1080px;\n  margin: 0 auto;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "1-COL MASTERPLAN · CENTERED ✓"
+    },
+    {
+      "id": "cp-10-01-3",
+      "time_sec": 37.43,
+      "title": "语义化导航",
+      "prompt": "HTML5 语义化标签中，专门用于定义页面主导航链接区块的是？",
+      "filename": "chapter10/example01.html",
+      "code_before": ".wrap { width: 100%; } /* 4K 屏上拉成超长扁条 */",
+      "code_after": ".wrap {\n  width: 92%;\n  max-width: 1080px;\n  margin: 0 auto;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "1-COL MASTERPLAN · CENTERED ✓"
+    }
+  ]
+}

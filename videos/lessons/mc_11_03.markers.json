@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_03",
+  "lessonId": "mc_11_03",
+  "code": "微课 11-3",
+  "title": "微课 11-3 · 制作主页上部",
+  "task_number": 11,
+  "section": "11.4",
+  "page": 178,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 制作主页上部 ✓",
+  "video_file": "mc_11_03.mp4",
+  "vtt_file": "mc_11_03.vtt",
+  "poster_file": "/videos/posters/mc_11_03.jpg",
+  "duration_sec": 43.327,
+  "durationSec": 43.327,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.425,
+      "endSec": 5.425,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.425,
+      "startSec": 5.425,
+      "end": 15.743,
+      "endSec": 15.743,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.743,
+      "startSec": 15.743,
+      "end": 35.288,
+      "endSec": 35.288,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.288,
+      "startSec": 35.288,
+      "end": 43.327,
+      "endSec": 43.327,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.425,
+      "endSec": 5.425,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.425,
+      "startSec": 5.425,
+      "end": 15.743,
+      "endSec": 15.743,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.743,
+      "startSec": 15.743,
+      "end": 35.288,
+      "endSec": 35.288,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.288,
+      "startSec": 35.288,
+      "end": 43.327,
+      "endSec": 43.327,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-03-1",
+      "atSec": 15.24,
+      "triggerSec": 15.24,
+      "ratio": 0.3517,
+      "title": "Logo 交互惯例",
+      "conceptTag": "Logo 交互惯例",
+      "question": "官网页眉左上角的学院校徽 Logo，最符合用户直觉的交互设计是？",
+      "options": [
+        "用 <a href=\"index.html\"> 包裹 <img>，点击随时返回首页",
+        "放一张不可点击的纯静态图片",
+        "点击后直接关闭浏览器窗口"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "产品体验满分！点左上角 Logo 回首页是全互联网用户的共同肌肉记忆。",
+      "praise": "产品体验满分！点左上角 Logo 回首页是全互联网用户的共同肌肉记忆。",
+      "wrongHint": "点拨：将校徽图片嵌套在 <a href=\"index.html\"> 内，访客无论逛到哪个深层子页都能一键回家。",
+      "hint": "点拨：将校徽图片嵌套在 <a href=\"index.html\"> 内，访客无论逛到哪个深层子页都能一键回家。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-03-2",
+      "atSec": 26.49,
+      "triggerSec": 26.49,
+      "ratio": 0.6114,
+      "title": "消除图片底缝",
+      "conceptTag": "消除图片底缝",
+      "question": "导航栏下面紧放一张满宽校园 Banner 图，图下方却凭空出现一条 3px 细白缝，最简洁的 CSS 修复是给该 <img> 加？",
+      "options": [
+        "display: block;",
+        "margin-bottom: 10px;",
+        "opacity: 0.9;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "老练前端的秒杀技巧！display: block 解除行内基线对齐，神秘底缝瞬间消失。",
+      "praise": "老练前端的秒杀技巧！display: block 解除行内基线对齐，神秘底缝瞬间消失。",
+      "wrongHint": "点拨：<img> 默认是行内替换元素，底部会预留字母 g/y 的下伸基线空隙，设为 display: block; 即可彻底消除。",
+      "hint": "点拨：<img> 默认是行内替换元素，底部会预留字母 g/y 的下伸基线空隙，设为 display: block; 即可彻底消除。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-03-3",
+      "atSec": 38.1,
+      "triggerSec": 38.1,
+      "ratio": 0.8794,
+      "title": "母版复用思维",
+      "conceptTag": "母版复用思维",
+      "question": "制作好主页上部（页眉 + 导航条）后，newsList.html、newsDetail.html、video.html 三个子页面应该？",
+      "options": [
+        "复用同一套页眉、导航 HTML 结构与公共 CSS，仅切换当前项高亮",
+        "每个页面重新发明一套完全不同的配色和导航菜单",
+        "子页面不要放导航栏，让用户自己按浏览器后退键"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "整站一致性拿捏！统一的导航外壳让用户永远不迷路。",
+      "praise": "整站一致性拿捏！统一的导航外壳让用户永远不迷路。",
+      "wrongHint": "点拨：全站复用统一的头部和页脚样式表，既保证品牌视觉统一，又极大节省开发时间。",
+      "hint": "点拨：全站复用统一的头部和页脚样式表，既保证品牌视觉统一，又极大节省开发时间。",
+      "sandboxFile": "chapter11/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_03_hook_01",
+      "start": 0.35,
+      "end": 5.295,
+      "summary": "官网门面第一步：Logo 栏 + 导航条 + 视觉 Banner 如何一气呵成？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_03_analogy_02",
+      "start": 5.575,
+      "end": 15.553,
+      "summary": "门面三件套装配：顶部通栏管左校徽标题 + 右搜索框，主导航条管Flex 居中 + 悬停亮底，Hero 横幅负责object-fit: cover 满幅铺陈。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_03_demo_03",
+      "start": 15.893,
+      "end": 26.022,
+      "summary": "正式装配学院主页上部！顶栏用 Flex 两端对齐左校徽右搜索，紧接通栏主导航和满幅滨海校区横幅，前三秒的官网高级感瞬间立住。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_03_demo_detail",
+      "start": 26.362,
+      "end": 35.118,
+      "summary": "拆解原书实操细节：主页上部是访客第一眼的“门面”：左侧放可点击回首页的校徽 Logo，右侧放站内搜索表单与快捷服务入口。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_03_modern_04",
+      "start": 35.438,
+      "end": 41.827,
+      "summary": "主页上部是用户停留的前三秒门面，校徽清晰、导航居中、横幅不拉伸就是满分开局。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-03-1",
+      "time_sec": 15.24,
+      "title": "Logo 交互惯例",
+      "prompt": "官网页眉左上角的学院校徽 Logo，最符合用户直觉的交互设计是？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 散装 Logo 与拉伸变形大图 -->",
+      "code_after": "<header class=\"top-bar\">\n  <div class=\"inner flex-between\">\n    <img src=\"images/logo.png\" alt=\"校徽\"> <h1>未来信息学院</h1>\n    <input class=\"search\" placeholder=\"搜索学院资讯...\">\n  </div>\n</header>\n<section class=\"banner\"></section>",
+      "highlight_lines": [
+        2,
+        3,
+        7
+      ],
+      "verify_badge": "TASK 11 · 制作主页上部 ✓"
+    },
+    {
+      "id": "cp-11-03-2",
+      "time_sec": 26.49,
+      "title": "消除图片底缝",
+      "prompt": "导航栏下面紧放一张满宽校园 Banner 图，图下方却凭空出现一条 3px 细白缝，最简洁的 CSS 修复是给该 <img> 加？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 散装 Logo 与拉伸变形大图 -->",
+      "code_after": "<header class=\"top-bar\">\n  <div class=\"inner flex-between\">\n    <img src=\"images/logo.png\" alt=\"校徽\"> <h1>未来信息学院</h1>\n    <input class=\"search\" placeholder=\"搜索学院资讯...\">\n  </div>\n</header>\n<section class=\"banner\"></section>",
+      "highlight_lines": [
+        2,
+        3,
+        7
+      ],
+      "verify_badge": "TASK 11 · 制作主页上部 ✓"
+    },
+    {
+      "id": "cp-11-03-3",
+      "time_sec": 38.1,
+      "title": "母版复用思维",
+      "prompt": "制作好主页上部（页眉 + 导航条）后，newsList.html、newsDetail.html、video.html 三个子页面应该？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 散装 Logo 与拉伸变形大图 -->",
+      "code_after": "<header class=\"top-bar\">\n  <div class=\"inner flex-between\">\n    <img src=\"images/logo.png\" alt=\"校徽\"> <h1>未来信息学院</h1>\n    <input class=\"search\" placeholder=\"搜索学院资讯...\">\n  </div>\n</header>\n<section class=\"banner\"></section>",
+      "highlight_lines": [
+        2,
+        3,
+        7
+      ],
+      "verify_badge": "TASK 11 · 制作主页上部 ✓"
+    }
+  ]
+}

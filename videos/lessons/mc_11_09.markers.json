@@ -1,0 +1,316 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_09",
+  "lessonId": "mc_11_09",
+  "code": "微课 11-9",
+  "title": "微课 11-9 · 制作新闻列表页",
+  "task_number": 11,
+  "section": "11.5",
+  "page": 194,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 制作新闻列表页 ✓",
+  "video_file": "mc_11_09.mp4",
+  "vtt_file": "mc_11_09.vtt",
+  "poster_file": "/videos/posters/mc_11_09.jpg",
+  "duration_sec": 46.137,
+  "durationSec": 46.137,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.083,
+      "endSec": 5.083,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.083,
+      "startSec": 5.083,
+      "end": 14.632,
+      "endSec": 14.632,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.632,
+      "startSec": 14.632,
+      "end": 36.531,
+      "endSec": 36.531,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 36.531,
+      "startSec": 36.531,
+      "end": 46.137,
+      "endSec": 46.137,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.083,
+      "endSec": 5.083,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.083,
+      "startSec": 5.083,
+      "end": 14.632,
+      "endSec": 14.632,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.632,
+      "startSec": 14.632,
+      "end": 36.531,
+      "endSec": 36.531,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 36.531,
+      "startSec": 36.531,
+      "end": 46.137,
+      "endSec": 46.137,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-09-1",
+      "atSec": 14.13,
+      "triggerSec": 14.13,
+      "ratio": 0.3063,
+      "title": "多样式表加载顺序",
+      "conceptTag": "多样式表加载顺序",
+      "question": "newsList.html 需要复用公共头尾样式 index.css，同时用 list.css 微调覆盖二级页专属样式，两个 <link> 的正确先后顺序是？",
+      "options": [
+        "先链入 css/index.css，再链入 css/list.css",
+        "先链入 css/list.css，再链入 css/index.css",
+        "一个 HTML 文件里只能写一个 <link> 标签"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "层叠顺序拿捏极准！后加载的页面专属样式可以顺利覆盖先加载的公共基础样式。",
+      "praise": "层叠顺序拿捏极准！后加载的页面专属样式可以顺利覆盖先加载的公共基础样式。",
+      "wrongHint": "点拨：一个页面可引入多个外部 CSS，相同权重下“后来居上”，所以公共样式在前、专属样式在后。",
+      "hint": "点拨：一个页面可引入多个外部 CSS，相同权重下“后来居上”，所以公共样式在前、专属样式在后。",
+      "sandboxFile": "chapter11/newsList.html"
+    },
+    {
+      "id": "cp-11-09-2",
+      "atSec": 26.68,
+      "triggerSec": 26.68,
+      "ratio": 0.5783,
+      "title": "面包屑符号实体",
+      "conceptTag": "面包屑符号实体",
+      "question": "在面包屑导航“首页 > 学院新闻”中，为了规范输出大于号 > 而不与 HTML 标签尖括号混淆，推荐使用字符实体？",
+      "options": [
+        "&gt;",
+        "&lt;",
+        "&copy;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "细节无懈可击！gt = greater than（>），lt = less than（<）。",
+      "praise": "细节无懈可击！gt = greater than（>），lt = less than（<）。",
+      "wrongHint": "点拨：&gt; 表示大于号 >，&lt; 表示小于号 <，写面包屑或展示代码符号时非常规范。",
+      "hint": "点拨：&gt; 表示大于号 >，&lt; 表示小于号 <，写面包屑或展示代码符号时非常规范。",
+      "sandboxFile": "chapter11/newsList.html"
+    },
+    {
+      "id": "cp-11-09-3",
+      "atSec": 39.53,
+      "triggerSec": 39.53,
+      "ratio": 0.8568,
+      "title": "当前分页高亮",
+      "conceptTag": "当前分页高亮",
+      "question": "分页栏中想让第 1 页按钮常亮品牌蓝底白字以标明当前页，最清晰的 HTML + CSS 做法是？",
+      "options": [
+        "给第 1 页按钮加 class=\"current\" 并在 CSS 中写 .pagination a.current",
+        "把其他页码全部删掉",
+        "把第 1 页文字删成空白"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "标准组件状态管理！加激活类标识当前页，用户一目了然。",
+      "praise": "标准组件状态管理！加激活类标识当前页，用户一目了然。",
+      "wrongHint": "点拨：用 .current 或 .active 标识当前页态，是所有导航、分页与选项卡的通用模式。",
+      "hint": "点拨：用 .current 或 .active 标识当前页态，是所有导航、分页与选项卡的通用模式。",
+      "sandboxFile": "chapter11/newsList.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_09_hook_01",
+      "start": 0.35,
+      "end": 4.953,
+      "summary": "点进“更多>>”来到新闻列表页，怎么做出面包屑导航和分页栏？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_09_analogy_02",
+      "start": 5.233,
+      "end": 14.442,
+      "summary": "子页导航三要素：面包屑管首页 › 学院新闻，左栏栏目树管复用任务 5 垂直导航，底部分页器负责上一页 · 1 2 3 · 下一页。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_09_demo_03",
+      "start": 14.782,
+      "end": 24.036,
+      "summary": "点开新闻列表页，核心补齐三件套：顶上面包屑指明坐标，左侧竖栏切栏目，底部装上高亮当前页的分页器，直接复用主页样式零重复劳动。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_09_demo_detail",
+      "start": 24.376,
+      "end": 36.361,
+      "summary": "拆解原书实操细节：二级页面不要重头写页眉页脚！直接在 <head> 里先后链入 css/index.css（管全站头尾）和 css/list.css（管二级页二列主体）！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_09_modern_04",
+      "start": 36.681,
+      "end": 44.637,
+      "summary": "子页复用同一份头部页脚与 style.css，开发速度翻倍且全站体验浑然一体。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-09-1",
+      "time_sec": 14.13,
+      "title": "多样式表加载顺序",
+      "prompt": "newsList.html 需要复用公共头尾样式 index.css，同时用 list.css 微调覆盖二级页专属样式，两个 <link> 的正确先后顺序是？",
+      "filename": "chapter11/newsList.html",
+      "code_before": "<!-- 没有面包屑和分页，点进来找不到回去的路 -->",
+      "code_after": "<nav class=\"crumb\">首页 &rsaquo; <span>学院新闻</span></nav>\n<div class=\"pager\">\n  <a href=\"#\">上一页</a><a class=\"cur\">1</a><a href=\"#\">2</a><a href=\"#\">下一页</a>\n</div>",
+      "highlight_lines": [
+        1,
+        3
+      ],
+      "verify_badge": "TASK 11 · 制作新闻列表页 ✓"
+    },
+    {
+      "id": "cp-11-09-2",
+      "time_sec": 26.68,
+      "title": "面包屑符号实体",
+      "prompt": "在面包屑导航“首页 > 学院新闻”中，为了规范输出大于号 > 而不与 HTML 标签尖括号混淆，推荐使用字符实体？",
+      "filename": "chapter11/newsList.html",
+      "code_before": "<!-- 没有面包屑和分页，点进来找不到回去的路 -->",
+      "code_after": "<nav class=\"crumb\">首页 &rsaquo; <span>学院新闻</span></nav>\n<div class=\"pager\">\n  <a href=\"#\">上一页</a><a class=\"cur\">1</a><a href=\"#\">2</a><a href=\"#\">下一页</a>\n</div>",
+      "highlight_lines": [
+        1,
+        3
+      ],
+      "verify_badge": "TASK 11 · 制作新闻列表页 ✓"
+    },
+    {
+      "id": "cp-11-09-3",
+      "time_sec": 39.53,
+      "title": "当前分页高亮",
+      "prompt": "分页栏中想让第 1 页按钮常亮品牌蓝底白字以标明当前页，最清晰的 HTML + CSS 做法是？",
+      "filename": "chapter11/newsList.html",
+      "code_before": "<!-- 没有面包屑和分页，点进来找不到回去的路 -->",
+      "code_after": "<nav class=\"crumb\">首页 &rsaquo; <span>学院新闻</span></nav>\n<div class=\"pager\">\n  <a href=\"#\">上一页</a><a class=\"cur\">1</a><a href=\"#\">2</a><a href=\"#\">下一页</a>\n</div>",
+      "highlight_lines": [
+        1,
+        3
+      ],
+      "verify_badge": "TASK 11 · 制作新闻列表页 ✓"
+    }
+  ]
+}

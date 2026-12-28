@@ -1,0 +1,304 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_11",
+  "lessonId": "mc_11_11",
+  "code": "微课 11-11",
+  "title": "微课 11-11 · 制作视频宣传页 + 5行JS与免费上线",
+  "task_number": 11,
+  "section": "11.7",
+  "page": 201,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 制作视频宣传页 + 5行JS与免 ✓",
+  "video_file": "mc_11_11.mp4",
+  "vtt_file": "mc_11_11.vtt",
+  "poster_file": "/videos/posters/mc_11_11.jpg",
+  "duration_sec": 43.684,
+  "durationSec": 43.684,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.624,
+      "endSec": 6.624,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.624,
+      "startSec": 6.624,
+      "end": 20.543,
+      "endSec": 20.543,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 20.543,
+      "startSec": 20.543,
+      "end": 34.685,
+      "endSec": 34.685,
+      "color": "#2563EB",
+      "beats": [
+        "b03"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.685,
+      "startSec": 34.685,
+      "end": 43.684,
+      "endSec": 43.684,
+      "color": "#10B981",
+      "beats": [
+        "b04"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.624,
+      "endSec": 6.624,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.624,
+      "startSec": 6.624,
+      "end": 20.543,
+      "endSec": 20.543,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 20.543,
+      "startSec": 20.543,
+      "end": 34.685,
+      "endSec": 34.685,
+      "color": "#2563EB",
+      "beats": [
+        "b03"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.685,
+      "startSec": 34.685,
+      "end": 43.684,
+      "endSec": 43.684,
+      "color": "#10B981",
+      "beats": [
+        "b04"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-11-1",
+      "atSec": 20.04,
+      "triggerSec": 20.04,
+      "ratio": 0.4587,
+      "title": "video 播放控件",
+      "conceptTag": "video 播放控件",
+      "question": "在 HTML5 视频宣传页中，给 <video> 标签添加哪个属性才能显示播放/暂停按钮和进度条控件？",
+      "options": [
+        "controls",
+        "player",
+        "showbar"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "秒杀原书任务 11 单选第 4 题！controls 一行唤出完整浏览器原生播放器控件。",
+      "praise": "秒杀原书任务 11 单选第 4 题！controls 一行唤出完整浏览器原生播放器控件。",
+      "wrongHint": "点拨：HTML5 媒体标签的标准控件属性是 controls（漏写的话视频只显示一幅静帧，没法点播放）。",
+      "hint": "点拨：HTML5 媒体标签的标准控件属性是 controls（漏写的话视频只显示一幅静帧，没法点播放）。",
+      "sandboxFile": "chapter11/video.html"
+    },
+    {
+      "id": "cp-11-11-2",
+      "atSec": 28.32,
+      "triggerSec": 28.32,
+      "ratio": 0.6483,
+      "title": "自动播放策略",
+      "conceptTag": "自动播放策略",
+      "question": "为了避免被现代浏览器安全策略拦截，给 <video> 开启 autoplay 自动播放时，必须同时搭配的属性是？",
+      "options": [
+        "muted",
+        "loud",
+        "hidden"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "完美避开线上大坑！autoplay + muted 静音自动播，既合规又流畅。",
+      "praise": "完美避开线上大坑！autoplay + muted 静音自动播，既合规又流畅。",
+      "wrongHint": "点拨：现代浏览器禁止未交互前突然有声自动播放，必须加上 muted 静音属性才会自动起播。",
+      "hint": "点拨：现代浏览器禁止未交互前突然有声自动播放，必须加上 muted 静音属性才会自动起播。",
+      "sandboxFile": "chapter11/video.html"
+    },
+    {
+      "id": "cp-11-11-3",
+      "atSec": 37.69,
+      "triggerSec": 37.69,
+      "ratio": 0.8628,
+      "title": "HTML5 媒体格式",
+      "conceptTag": "HTML5 媒体格式",
+      "question": "关于 HTML5 原生多媒体标签，以下说法正确的是？",
+      "options": [
+        "<video> 支持 MP4/WebM/Ogg，<audio> 支持 MP3/Ogg/WAV，且可用 poster 设封面图",
+        "必须安装 Adobe Flash 插件才能播放 <video>",
+        "<audio> 不能使用 controls 属性"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "全书 57 节微课完美收官！HTML5 原生音视频标准掌握得滴水不漏！",
+      "praise": "全书 57 节微课完美收官！HTML5 原生音视频标准掌握得滴水不漏！",
+      "wrongHint": "点拨：原书任务 11 判断第 1 题知识点：<video> 与 <audio> 均为 HTML5 原生免插件媒体标签。",
+      "hint": "点拨：原书任务 11 判断第 1 题知识点：<video> 与 <audio> 均为 HTML5 原生免插件媒体标签。",
+      "sandboxFile": "chapter11/video.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_11_hook_01",
+      "start": 0.35,
+      "end": 6.494,
+      "summary": "给学院做原生 HTML5 视频宣传页，再教你 5 行 JS 切换昼夜皮肤并免费上线！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_11_analogy_02",
+      "start": 6.774,
+      "end": 20.353,
+      "summary": "全书大成收官三件套：<video controls>管原生播放器 + poster 封面，5 行 JS 暗黑切换管classList.toggle 一键换肤，3 分钟免费上线负责GitHub Pages / EdgeOne 全球可访。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_11_demo_03",
+      "start": 20.693,
+      "end": 34.495,
+      "summary": "最后一节大成收官！用原生 video 标签配 controls 和 poster 封面点亮视频宣传页，加一行 JS classList toggle 实现昼夜一键换肤，最后上传免费静态托管，你的第一座完整学院官网正式向全世界开放！"
+    },
+    {
+      "beat_id": "b04",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_11_modern_04",
+      "start": 34.835,
+      "end": 42.184,
+      "summary": "恭喜完成全书 11 任务 / 57 微课闭环！打包整站免费部署上线，亮出你的第一份前端作品！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-11-1",
+      "time_sec": 20.04,
+      "title": "video 播放控件",
+      "prompt": "在 HTML5 视频宣传页中，给 <video> 标签添加哪个属性才能显示播放/暂停按钮和进度条控件？",
+      "filename": "chapter11/video.html",
+      "code_before": "<video src=\"promo.mp4\"></video> <!-- 没控制条播不了! -->",
+      "code_after": "<video src=\"media/campus.mp4\" poster=\"images/binhai.jpg\" controls playsinline></video>\n<script>\n  btn.onclick = () => document.body.classList.toggle('light');\n</script>",
+      "highlight_lines": [
+        1,
+        3
+      ],
+      "verify_badge": "TASK 11 · 制作视频宣传页 + 5行JS与免 ✓"
+    },
+    {
+      "id": "cp-11-11-2",
+      "time_sec": 28.32,
+      "title": "自动播放策略",
+      "prompt": "为了避免被现代浏览器安全策略拦截，给 <video> 开启 autoplay 自动播放时，必须同时搭配的属性是？",
+      "filename": "chapter11/video.html",
+      "code_before": "<video src=\"promo.mp4\"></video> <!-- 没控制条播不了! -->",
+      "code_after": "<video src=\"media/campus.mp4\" poster=\"images/binhai.jpg\" controls playsinline></video>\n<script>\n  btn.onclick = () => document.body.classList.toggle('light');\n</script>",
+      "highlight_lines": [
+        1,
+        3
+      ],
+      "verify_badge": "TASK 11 · 制作视频宣传页 + 5行JS与免 ✓"
+    },
+    {
+      "id": "cp-11-11-3",
+      "time_sec": 37.69,
+      "title": "HTML5 媒体格式",
+      "prompt": "关于 HTML5 原生多媒体标签，以下说法正确的是？",
+      "filename": "chapter11/video.html",
+      "code_before": "<video src=\"promo.mp4\"></video> <!-- 没控制条播不了! -->",
+      "code_after": "<video src=\"media/campus.mp4\" poster=\"images/binhai.jpg\" controls playsinline></video>\n<script>\n  btn.onclick = () => document.body.classList.toggle('light');\n</script>",
+      "highlight_lines": [
+        1,
+        3
+      ],
+      "verify_badge": "TASK 11 · 制作视频宣传页 + 5行JS与免 ✓"
+    }
+  ]
+}

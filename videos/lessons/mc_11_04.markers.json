@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_04",
+  "lessonId": "mc_11_04",
+  "code": "微课 11-4",
+  "title": "微课 11-4 · 制作主体部分第一行",
+  "task_number": 11,
+  "section": "11.4",
+  "page": 182,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 制作主体部分第一行 ✓",
+  "video_file": "mc_11_04.mp4",
+  "vtt_file": "mc_11_04.vtt",
+  "poster_file": "/videos/posters/mc_11_04.jpg",
+  "duration_sec": 48.6,
+  "durationSec": 48.6,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.226,
+      "endSec": 5.226,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.226,
+      "startSec": 5.226,
+      "end": 17.709,
+      "endSec": 17.709,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.709,
+      "startSec": 17.709,
+      "end": 39.66,
+      "endSec": 39.66,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 39.66,
+      "startSec": 39.66,
+      "end": 48.6,
+      "endSec": 48.6,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.226,
+      "endSec": 5.226,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.226,
+      "startSec": 5.226,
+      "end": 17.709,
+      "endSec": 17.709,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.709,
+      "startSec": 17.709,
+      "end": 39.66,
+      "endSec": 39.66,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 39.66,
+      "startSec": 39.66,
+      "end": 48.6,
+      "endSec": 48.6,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-04-1",
+      "atSec": 17.21,
+      "triggerSec": 17.21,
+      "ratio": 0.3541,
+      "title": "单行省略号三件套",
+      "conceptTag": "单行省略号三件套",
+      "question": "主体第 1 行新闻列表中，让超长标题不换行并在末尾自动出现“...”必须同时搭配的三个 CSS 属性是？",
+      "options": [
+        "white-space: nowrap; overflow: hidden; text-overflow: ellipsis;",
+        "display: block; float: left; clear: both;",
+        "text-indent: 2em; line-height: 28px; color: #333;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "再次精准命中任务 11 单选第 3 题原题！记住必须同时给标题限定宽度。",
+      "praise": "再次精准命中任务 11 单选第 3 题原题！记住必须同时给标题限定宽度。",
+      "wrongHint": "点拨：三件套缺一不可：强制单行(white-space: nowrap) + 隐藏溢出(overflow: hidden) + 省略号(text-overflow: ellipsis)。",
+      "hint": "点拨：三件套缺一不可：强制单行(white-space: nowrap) + 隐藏溢出(overflow: hidden) + 省略号(text-overflow: ellipsis)。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-04-2",
+      "atSec": 29.78,
+      "triggerSec": 29.78,
+      "ratio": 0.6128,
+      "title": "焦点图文字条",
+      "conceptTag": "焦点图文字条",
+      "question": "把新闻标题条叠在焦点照片底部且不把照片顶下去，采用的定位组合是？",
+      "options": [
+        "照片容器 position: relative; + 标题条 position: absolute; bottom: 0;",
+        "照片容器 float: left; + 标题条 margin-top: 200px;",
+        "两者都写 display: inline;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "子绝父相炉火纯青！配合 rgba 半透明黑底，白字清晰又高级。",
+      "praise": "子绝父相炉火纯青！配合 rgba 半透明黑底，白字清晰又高级。",
+      "wrongHint": "点拨：让文字条浮在图片正上方且贴住图片底边，标准解法是父相子绝 + bottom: 0。",
+      "hint": "点拨：让文字条浮在图片正上方且贴住图片底边，标准解法是父相子绝 + bottom: 0。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-04-3",
+      "atSec": 42.66,
+      "triggerSec": 42.66,
+      "ratio": 0.8778,
+      "title": "图片等比铺满",
+      "conceptTag": "图片等比铺满",
+      "question": "当左右两栏等高伸缩时，为保证左侧焦点照片始终铺满框内又绝不拉扁人物比例，现代 CSS 首选属性是？",
+      "options": [
+        "object-fit: cover;",
+        "border-radius: 50%;",
+        "opacity: 0.5;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "现代前端利器！object-fit: cover 让 <img> 像背景 cover 一样智能等比裁切铺满。",
+      "praise": "现代前端利器！object-fit: cover 让 <img> 像背景 cover 一样智能等比裁切铺满。",
+      "wrongHint": "点拨：对 <img> 标签使用 object-fit: cover; 就能既填满指定宽高又保持原图纵横比。",
+      "hint": "点拨：对 <img> 标签使用 object-fit: cover; 就能既填满指定宽高又保持原图纵横比。",
+      "sandboxFile": "chapter11/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_04_hook_01",
+      "start": 0.35,
+      "end": 5.096,
+      "summary": "焦点新闻图 + 要闻速递双栏并排，怎么做到严丝合缝不参差？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_04_analogy_02",
+      "start": 5.376,
+      "end": 17.519,
+      "summary": "第一行双核信息流：左侧 460px管焦点图 + 底部半透明标题遮罩，右侧 1fr管学院要闻列表 + 日期右对齐，align-items: stretch负责左右天然等高齐平。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_04_demo_03",
+      "start": 17.859,
+      "end": 28.417,
+      "summary": "装入主体第一行：左边放 460 像素焦点大图加半透明标题幕布，右边 1 fr 排满学院要闻和右对齐日期，Grid 天然等高，绝不参差不齐。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_04_demo_detail",
+      "start": 28.757,
+      "end": 39.49,
+      "summary": "拆解原书实操细节：主体第 1 行是整站信息密度最高的 C 位：左侧放大幅校园活动焦点图配底部半透明标题条，右侧接入任务 6 打磨的新闻列表模块。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_04_modern_04",
+      "start": 39.81,
+      "end": 47.1,
+      "summary": "Grid 双列天然等高，左图配底部渐变遮罩，右列配清晰日期要闻，一眼直击首页核心。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-04-1",
+      "time_sec": 17.21,
+      "title": "单行省略号三件套",
+      "prompt": "主体第 1 行新闻列表中，让超长标题不换行并在末尾自动出现“...”必须同时搭配的三个 CSS 属性是？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 左图高 280px、右表高 340px 参差不齐 -->",
+      "code_after": ".row-1 {\n  display: grid;\n  grid-template-columns: 460px 1fr;\n  gap: 24px;\n  align-items: stretch;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        5
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第一行 ✓"
+    },
+    {
+      "id": "cp-11-04-2",
+      "time_sec": 29.78,
+      "title": "焦点图文字条",
+      "prompt": "把新闻标题条叠在焦点照片底部且不把照片顶下去，采用的定位组合是？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 左图高 280px、右表高 340px 参差不齐 -->",
+      "code_after": ".row-1 {\n  display: grid;\n  grid-template-columns: 460px 1fr;\n  gap: 24px;\n  align-items: stretch;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        5
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第一行 ✓"
+    },
+    {
+      "id": "cp-11-04-3",
+      "time_sec": 42.66,
+      "title": "图片等比铺满",
+      "prompt": "当左右两栏等高伸缩时，为保证左侧焦点照片始终铺满框内又绝不拉扁人物比例，现代 CSS 首选属性是？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 左图高 280px、右表高 340px 参差不齐 -->",
+      "code_after": ".row-1 {\n  display: grid;\n  grid-template-columns: 460px 1fr;\n  gap: 24px;\n  align-items: stretch;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        5
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第一行 ✓"
+    }
+  ]
+}

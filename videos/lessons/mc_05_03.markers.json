@@ -1,0 +1,382 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_05_03",
+  "lessonId": "mc_05_03",
+  "code": "微课 5-3",
+  "title": "微课 5-3 · 元素的类型与转换",
+  "task_number": 5,
+  "section": "5.2.3",
+  "page": 91,
+  "theme_id": "t05",
+  "theme_name": "瑞士网格导航台",
+  "hall_name": "观澜六角亭",
+  "verify_badge": "DISPLAY CONVERT · 120×42PX ✓",
+  "video_file": "mc_05_03.mp4",
+  "vtt_file": "mc_05_03.vtt",
+  "poster_file": "/videos/posters/mc_05_03.jpg",
+  "duration_sec": 59.952,
+  "durationSec": 59.952,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.803,
+      "endSec": 6.803,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.803,
+      "startSec": 6.803,
+      "end": 17.131,
+      "endSec": 17.131,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.131,
+      "startSec": 17.131,
+      "end": 41.156,
+      "endSec": 41.156,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04",
+        "b05"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 41.156,
+      "startSec": 41.156,
+      "end": 59.952,
+      "endSec": 59.952,
+      "color": "#10B981",
+      "beats": [
+        "b06",
+        "b07"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.803,
+      "endSec": 6.803,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.803,
+      "startSec": 6.803,
+      "end": 17.131,
+      "endSec": 17.131,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.131,
+      "startSec": 17.131,
+      "end": 41.156,
+      "endSec": 41.156,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04",
+        "b05"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 41.156,
+      "startSec": 41.156,
+      "end": 59.952,
+      "endSec": 59.952,
+      "color": "#10B981",
+      "beats": [
+        "b06",
+        "b07"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-05-03-1",
+      "atSec": 16.63,
+      "triggerSec": 16.63,
+      "ratio": 0.2774,
+      "title": "行内元素特性",
+      "conceptTag": "行内元素特性",
+      "question": "默认状态下，给以下哪个元素直接设置 width: 200px; height: 50px; 是无效的？",
+      "options": [
+        "<a>",
+        "<div>",
+        "<p>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "火眼金睛！<a> 是典型的行内元素，必须转换 display 后宽高才生效。",
+      "praise": "火眼金睛！<a> 是典型的行内元素，必须转换 display 后宽高才生效。",
+      "wrongHint": "点拨：div 和 p 是块级元素天生支持宽高；a 和 span 是行内元素，默认忽略 width/height。",
+      "hint": "点拨：div 和 p 是块级元素天生支持宽高；a 和 span 是行内元素，默认忽略 width/height。",
+      "sandboxFile": "chapter05/example03.html"
+    },
+    {
+      "id": "cp-05-03-2",
+      "atSec": 26.26,
+      "triggerSec": 26.26,
+      "ratio": 0.438,
+      "title": "display 转换",
+      "conceptTag": "display 转换",
+      "question": "想把多个 <a> 按钮排在同一横行上，同时每个按钮都能精确设定宽 110px、高 42px，应设置？",
+      "options": [
+        "display: inline-block;",
+        "display: inline;",
+        "display: none;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "完美解！inline-block 兼得“同行并排”和“可调宽高”两大超能力。",
+      "praise": "完美解！inline-block 兼得“同行并排”和“可调宽高”两大超能力。",
+      "wrongHint": "点拨：inline 不能调宽高，none 会直接隐藏消失，只有 inline-block 既横排又认宽高。",
+      "hint": "点拨：inline 不能调宽高，none 会直接隐藏消失，只有 inline-block 既横排又认宽高。",
+      "sandboxFile": "chapter05/example03.html"
+    },
+    {
+      "id": "cp-05-03-3",
+      "atSec": 36.83,
+      "triggerSec": 36.83,
+      "ratio": 0.6143,
+      "title": "单行垂直居中",
+      "conceptTag": "单行垂直居中",
+      "question": "一个导航按钮高度 height: 42px;，要让里面的单行文字在垂直方向正好居中，最经典的配合属性是？",
+      "options": [
+        "line-height: 42px;",
+        "text-indent: 42px;",
+        "padding-top: 42px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "前端肌肉记忆达成！单行文字 line-height 等于 height，稳稳居中。",
+      "praise": "前端肌肉记忆达成！单行文字 line-height 等于 height，稳稳居中。",
+      "wrongHint": "点拨：行高等于盒子高度时，浏览器会把多余行距均分到文字上下方，实现精准垂直居中。",
+      "hint": "点拨：行高等于盒子高度时，浏览器会把多余行距均分到文字上下方，实现精准垂直居中。",
+      "sandboxFile": "chapter05/example03.html"
+    },
+    {
+      "id": "cp-05-03-4",
+      "atSec": 48.67,
+      "triggerSec": 48.67,
+      "ratio": 0.8118,
+      "title": "块转行内",
+      "conceptTag": "块转行内",
+      "question": "下列 CSS 代码中，可以把块级元素 <div> 转换为行内元素的是？",
+      "options": [
+        "display: inline;",
+        "display: block;",
+        "float: inline;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "原书习题 5 原题秒杀！块转行内用 display: inline;，行内转块用 display: block;。",
+      "praise": "原书习题 5 原题秒杀！块转行内用 display: inline;，行内转块用 display: block;。",
+      "wrongHint": "点拨：元素类型转换统一靠 display 属性，inline 代表行内元素，block 代表块级元素。",
+      "hint": "点拨：元素类型转换统一靠 display 属性，inline 代表行内元素，block 代表块级元素。",
+      "sandboxFile": "chapter05/example03.html"
+    }
+  ],
+  "checkpointCount": 4,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_05_03_hook_01",
+      "start": 0.35,
+      "end": 6.673,
+      "summary": "给导航里的 a 按钮写了宽 120、高 42，刷新一看它怎么还是干瘪一小条，纹丝不动？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_05_03_analogy_02",
+      "start": 6.953,
+      "end": 16.941,
+      "summary": "因为 HTML 元素分三种建筑形态：块元素 div 是独栋别墅，独占一行能设宽高；行内元素 a 像排排坐的文字，天生不认宽高！"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_03_demo_03",
+      "start": 17.281,
+      "end": 22.91,
+      "summary": "看原书 5.2.3 的变形魔法：只要加一句 display 属性，任意元素都能一秒切换身份！"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_03_demo_04",
+      "start": 23.21,
+      "end": 31.576,
+      "summary": "盯紧右侧瑞士网格轨道：改成 display: block 它就变独栋竖排，适合做侧边栏；改成 inline-block 它就变联排商铺！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_03_demo_05",
+      "start": 31.896,
+      "end": 40.986,
+      "summary": "联排商铺同时拥有两个超能力：既能乖乖横向排成一排，刚才失效的宽 120、高 42 和 line-height 垂直居中也全瞬间复活！"
+    },
+    {
+      "beat_id": "b06",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_05_03_pitfall_06",
+      "start": 41.306,
+      "end": 49.123,
+      "summary": "记一条排雷细节：inline-block 按钮之间常会冒出 4 像素神秘小缝隙，那是代码里的回车换行被当成了空格。"
+    },
+    {
+      "beat_id": "b07",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_05_03_modern_07",
+      "start": 49.463,
+      "end": 58.452,
+      "summary": "现代 CSS 一行彻底根治：直接给父级导航栏加 display: flex 配上 gap 间距，横排对齐、零缝隙、手机还能自动换行！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-05-03-1",
+      "time_sec": 16.63,
+      "title": "行内元素特性",
+      "prompt": "默认状态下，给以下哪个元素直接设置 width: 200px; height: 50px; 是无效的？",
+      "filename": "chapter05/example03.html",
+      "code_before": "/* 翻车：a 是行内元素，宽高完全无效! */\n.nav a {\n  width: 120px; height: 42px;\n  background: #1B2A4A; color: #FFF;\n}",
+      "code_after": "/* 1. 转换类型：行内变行内块，宽高立刻生效! */\n.nav a {\n  display: inline-block;\n  width: 120px;\n  height: 42px;\n  line-height: 42px;\n  text-align: center;\n  background: #1B2A4A;\n  color: #FFFFFF;\n  text-decoration: none;\n}\n/* 2. 现代导航条终极一行：display: flex; gap: 12px; */",
+      "highlight_lines": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "verify_badge": "DISPLAY CONVERT · 120×42PX ✓"
+    },
+    {
+      "id": "cp-05-03-2",
+      "time_sec": 26.26,
+      "title": "display 转换",
+      "prompt": "想把多个 <a> 按钮排在同一横行上，同时每个按钮都能精确设定宽 110px、高 42px，应设置？",
+      "filename": "chapter05/example03.html",
+      "code_before": "/* 翻车：a 是行内元素，宽高完全无效! */\n.nav a {\n  width: 120px; height: 42px;\n  background: #1B2A4A; color: #FFF;\n}",
+      "code_after": "/* 1. 转换类型：行内变行内块，宽高立刻生效! */\n.nav a {\n  display: inline-block;\n  width: 120px;\n  height: 42px;\n  line-height: 42px;\n  text-align: center;\n  background: #1B2A4A;\n  color: #FFFFFF;\n  text-decoration: none;\n}\n/* 2. 现代导航条终极一行：display: flex; gap: 12px; */",
+      "highlight_lines": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "verify_badge": "DISPLAY CONVERT · 120×42PX ✓"
+    },
+    {
+      "id": "cp-05-03-3",
+      "time_sec": 36.83,
+      "title": "单行垂直居中",
+      "prompt": "一个导航按钮高度 height: 42px;，要让里面的单行文字在垂直方向正好居中，最经典的配合属性是？",
+      "filename": "chapter05/example03.html",
+      "code_before": "/* 翻车：a 是行内元素，宽高完全无效! */\n.nav a {\n  width: 120px; height: 42px;\n  background: #1B2A4A; color: #FFF;\n}",
+      "code_after": "/* 1. 转换类型：行内变行内块，宽高立刻生效! */\n.nav a {\n  display: inline-block;\n  width: 120px;\n  height: 42px;\n  line-height: 42px;\n  text-align: center;\n  background: #1B2A4A;\n  color: #FFFFFF;\n  text-decoration: none;\n}\n/* 2. 现代导航条终极一行：display: flex; gap: 12px; */",
+      "highlight_lines": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "verify_badge": "DISPLAY CONVERT · 120×42PX ✓"
+    },
+    {
+      "id": "cp-05-03-4",
+      "time_sec": 48.67,
+      "title": "块转行内",
+      "prompt": "下列 CSS 代码中，可以把块级元素 <div> 转换为行内元素的是？",
+      "filename": "chapter05/example03.html",
+      "code_before": "/* 翻车：a 是行内元素，宽高完全无效! */\n.nav a {\n  width: 120px; height: 42px;\n  background: #1B2A4A; color: #FFF;\n}",
+      "code_after": "/* 1. 转换类型：行内变行内块，宽高立刻生效! */\n.nav a {\n  display: inline-block;\n  width: 120px;\n  height: 42px;\n  line-height: 42px;\n  text-align: center;\n  background: #1B2A4A;\n  color: #FFFFFF;\n  text-decoration: none;\n}\n/* 2. 现代导航条终极一行：display: flex; gap: 12px; */",
+      "highlight_lines": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "verify_badge": "DISPLAY CONVERT · 120×42PX ✓"
+    }
+  ]
+}

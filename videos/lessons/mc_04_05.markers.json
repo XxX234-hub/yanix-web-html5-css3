@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_04_05",
+  "lessonId": "mc_04_05",
+  "code": "微课 4-5",
+  "title": "微课 4-5 · 任务实现：学院介绍页面 intr.html",
+  "task_number": 4,
+  "section": "4.3",
+  "page": 81,
+  "theme_id": "t04",
+  "theme_name": "Figma 像素标尺室",
+  "hall_name": "盒模型四水归堂",
+  "verify_badge": "INTR.HTML · 900PX EXACT ✓",
+  "video_file": "mc_04_05.mp4",
+  "vtt_file": "mc_04_05.vtt",
+  "poster_file": "/videos/posters/mc_04_05.jpg",
+  "duration_sec": 44.899,
+  "durationSec": 44.899,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.378,
+      "endSec": 6.378,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.378,
+      "startSec": 6.378,
+      "end": 13.765,
+      "endSec": 13.765,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.765,
+      "startSec": 13.765,
+      "end": 35.236,
+      "endSec": 35.236,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.236,
+      "startSec": 35.236,
+      "end": 44.899,
+      "endSec": 44.899,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.378,
+      "endSec": 6.378,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.378,
+      "startSec": 6.378,
+      "end": 13.765,
+      "endSec": 13.765,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.765,
+      "startSec": 13.765,
+      "end": 35.236,
+      "endSec": 35.236,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.236,
+      "startSec": 35.236,
+      "end": 44.899,
+      "endSec": 44.899,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-04-05-1",
+      "atSec": 13.27,
+      "triggerSec": 13.27,
+      "ratio": 0.2956,
+      "title": "858px 由来",
+      "conceptTag": "858px 由来",
+      "question": "原书 4.3 学院介绍页要求卡片总宽 900px，设置了 padding: 20px 和 border: 1px solid #CCC，所以源码里的 width 写了？",
+      "options": [
+        "858px",
+        "879px",
+        "900px"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "算得滴水不漏！900 - 20×2 - 1×2 = 858px，全书最经典的盒模型精算题。",
+      "praise": "算得滴水不漏！900 - 20×2 - 1×2 = 858px，全书最经典的盒模型精算题。",
+      "wrongHint": "点拨：标准盒模型要扣除左右两边各 20px 的 padding（共 40）和左右各 1px 的 border（共 2），900-42=858px。",
+      "hint": "点拨：标准盒模型要扣除左右两边各 20px 的 padding（共 40）和左右各 1px 的 border（共 2），900-42=858px。",
+      "sandboxFile": "chapter04/intr.html"
+    },
+    {
+      "id": "cp-04-05-2",
+      "atSec": 25.57,
+      "triggerSec": 25.57,
+      "ratio": 0.5695,
+      "title": "标题下划线留白",
+      "conceptTag": "标题下划线留白",
+      "question": "给 <h2> 加了 border-bottom: 1px dashed #CCC;，想让标题文字和虚线之间拉开 12px 距离，应该加？",
+      "options": [
+        "padding-bottom: 12px;",
+        "margin-bottom: 12px;",
+        "border-width: 12px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "精准掌控！padding-bottom 拉开文字到边框的内距，margin-bottom 拉开边框到下方段落的外距。",
+      "praise": "精准掌控！padding-bottom 拉开文字到边框的内距，margin-bottom 拉开边框到下方段落的外距。",
+      "wrongHint": "点拨：虚线是边框 border，文字在边框里面，所以文字与边框之间的距离属于内边距 padding-bottom。",
+      "hint": "点拨：虚线是边框 border，文字在边框里面，所以文字与边框之间的距离属于内边距 padding-bottom。",
+      "sandboxFile": "chapter04/intr.html"
+    },
+    {
+      "id": "cp-04-05-3",
+      "atSec": 38.24,
+      "triggerSec": 38.24,
+      "ratio": 0.8517,
+      "title": "响应式版心升级",
+      "conceptTag": "响应式版心升级",
+      "question": "把固定 width: 900px 升级为哪种写法，才能既在电脑端保持 900px 居中、又在手机端绝不出现横向滚动条？",
+      "options": [
+        "max-width: 900px; width: 92%;",
+        "min-width: 900px;",
+        "width: 9000px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "现代响应式思维秒懂！max-width 封顶、百分比自适应，一步告别横向溢出。",
+      "praise": "现代响应式思维秒懂！max-width 封顶、百分比自适应，一步告别横向溢出。",
+      "wrongHint": "点拨：min-width 会强迫手机也撑到 900px 导致滚动条；max-width: 900px 配百分比宽就能弹性适配。",
+      "hint": "点拨：min-width 会强迫手机也撑到 900px 导致滚动条；max-width: 900px 配百分比宽就能弹性适配。",
+      "sandboxFile": "chapter04/intr.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_04_05_hook_01",
+      "start": 0.35,
+      "end": 6.248,
+      "summary": "任务要求学院卡片总宽 900 像素，为什么原书代码偏偏写了个奇怪的 858 像素？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_04_05_analogy_02",
+      "start": 6.528,
+      "end": 13.575,
+      "summary": "因为默认标准盒模型是往外长胖的：900 减掉左右内边距 40、再减左右边框两像素，正好剩 858 像素。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_04_05_demo_03",
+      "start": 13.915,
+      "end": 23.138,
+      "summary": "给 body 铺祥云底纹，卡片 margin: 0 auto 居中，段落缩进 2em 行高 25px，整张学院页立马清爽如印刷品。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_04_05_demo_detail",
+      "start": 23.458,
+      "end": 35.066,
+      "summary": "拆解原书实操细节：把整张成品拆成三层：body 铺满祥云底纹 images/bodybg.jpg；中间是一张总宽精确 900px 的纯白居中卡片；卡片内排标题与 4 段介绍。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_04_05_modern_04",
+      "start": 35.386,
+      "end": 43.419,
+      "summary": "现代 CSS 一行 box-sizing: border-box 彻底终结心算，写 900px 就稳稳锁死 900px！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-04-05-1",
+      "time_sec": 13.27,
+      "title": "858px 由来",
+      "prompt": "原书 4.3 学院介绍页要求卡片总宽 900px，设置了 padding: 20px 和 border: 1px solid #CCC，所以源码里的 width 写了？",
+      "filename": "chapter04/intr.html",
+      "code_before": ".content { width: 900px; padding: 20px; border: 1px solid #CCC; } /* 撑爆成 942px! */",
+      "code_after": ".content {\n  box-sizing: border-box;\n  width: 900px; /* 或原书精确反推 858px */\n  padding: 20px;\n  border: 1px solid #CCC;\n  margin: 0 auto;\n  background: #FFF;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        6
+      ],
+      "verify_badge": "INTR.HTML · 900PX EXACT ✓"
+    },
+    {
+      "id": "cp-04-05-2",
+      "time_sec": 25.57,
+      "title": "标题下划线留白",
+      "prompt": "给 <h2> 加了 border-bottom: 1px dashed #CCC;，想让标题文字和虚线之间拉开 12px 距离，应该加？",
+      "filename": "chapter04/intr.html",
+      "code_before": ".content { width: 900px; padding: 20px; border: 1px solid #CCC; } /* 撑爆成 942px! */",
+      "code_after": ".content {\n  box-sizing: border-box;\n  width: 900px; /* 或原书精确反推 858px */\n  padding: 20px;\n  border: 1px solid #CCC;\n  margin: 0 auto;\n  background: #FFF;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        6
+      ],
+      "verify_badge": "INTR.HTML · 900PX EXACT ✓"
+    },
+    {
+      "id": "cp-04-05-3",
+      "time_sec": 38.24,
+      "title": "响应式版心升级",
+      "prompt": "把固定 width: 900px 升级为哪种写法，才能既在电脑端保持 900px 居中、又在手机端绝不出现横向滚动条？",
+      "filename": "chapter04/intr.html",
+      "code_before": ".content { width: 900px; padding: 20px; border: 1px solid #CCC; } /* 撑爆成 942px! */",
+      "code_after": ".content {\n  box-sizing: border-box;\n  width: 900px; /* 或原书精确反推 858px */\n  padding: 20px;\n  border: 1px solid #CCC;\n  margin: 0 auto;\n  background: #FFF;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        6
+      ],
+      "verify_badge": "INTR.HTML · 900PX EXACT ✓"
+    }
+  ]
+}

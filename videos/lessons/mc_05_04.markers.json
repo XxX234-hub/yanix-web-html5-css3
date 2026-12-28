@@ -1,0 +1,334 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_05_04",
+  "lessonId": "mc_05_04",
+  "code": "微课 5-4",
+  "title": "微课 5-4 · 制作垂直导航条",
+  "task_number": 5,
+  "section": "5.2.3",
+  "page": 92,
+  "theme_id": "t05",
+  "theme_name": "瑞士网格导航台",
+  "hall_name": "观澜六角亭",
+  "verify_badge": "VERTICAL NAV · FULL HITBOX ✓",
+  "video_file": "mc_05_04.mp4",
+  "vtt_file": "mc_05_04.vtt",
+  "poster_file": "/videos/posters/mc_05_04.jpg",
+  "duration_sec": 55.783,
+  "durationSec": 55.783,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 4.907,
+      "endSec": 4.907,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 4.907,
+      "startSec": 4.907,
+      "end": 13.011,
+      "endSec": 13.011,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.011,
+      "startSec": 13.011,
+      "end": 32.751,
+      "endSec": 32.751,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.751,
+      "startSec": 32.751,
+      "end": 55.783,
+      "endSec": 55.783,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 4.907,
+      "endSec": 4.907,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 4.907,
+      "startSec": 4.907,
+      "end": 13.011,
+      "endSec": 13.011,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.011,
+      "startSec": 13.011,
+      "end": 32.751,
+      "endSec": 32.751,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.751,
+      "startSec": 32.751,
+      "end": 55.783,
+      "endSec": 55.783,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-05-04-1",
+      "atSec": 12.51,
+      "triggerSec": 12.51,
+      "ratio": 0.2243,
+      "title": "HTML5 导航语义",
+      "conceptTag": "HTML5 导航语义",
+      "question": "在 HTML5 中，哪个语义标签专门用来替代 <div id=\"nav\"> 定义网站导航条？",
+      "options": [
+        "<nav>",
+        "<menu-bar>",
+        "<section>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "秒答原书真题！<nav> 语义简洁明确，已成现代网页标配。",
+      "praise": "秒答原书真题！<nav> 语义简洁明确，已成现代网页标配。",
+      "wrongHint": "点拨：原书习题 5 单选第 4 题明确考查了 HTML5 导航语义标签 <nav>。",
+      "hint": "点拨：原书习题 5 单选第 4 题明确考查了 HTML5 导航语义标签 <nav>。",
+      "sandboxFile": "chapter05/example03.html"
+    },
+    {
+      "id": "cp-05-04-2",
+      "atSec": 23.87,
+      "triggerSec": 23.87,
+      "ratio": 0.4279,
+      "title": "扩大点击热区",
+      "conceptTag": "扩大点击热区",
+      "question": "制作侧边垂直导航条时，把 <li> 内部的 <a> 设为 display: block; 的主要目的是？",
+      "options": [
+        "让 <a> 撑满整格宽高，鼠标点菜单空白区域也能触发跳转",
+        "把菜单隐藏起来",
+        "让菜单自动变成斜体"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "深谙用户体验！把热区铺满整行按钮，点起来才顺手。",
+      "praise": "深谙用户体验！把热区铺满整行按钮，点起来才顺手。",
+      "wrongHint": "点拨：如果不转成 block，用户必须精准点中那几个字才能跳转，点在色块空白处毫无反应。",
+      "hint": "点拨：如果不转成 block，用户必须精准点中那几个字才能跳转，点在色块空白处毫无反应。",
+      "sandboxFile": "chapter05/example03.html"
+    },
+    {
+      "id": "cp-05-04-3",
+      "atSec": 35.75,
+      "triggerSec": 35.75,
+      "ratio": 0.6409,
+      "title": "后代作用域",
+      "conceptTag": "后代作用域",
+      "question": "写 nav li a:hover { background: #2563EB; } 而不直接写 a:hover，最大的好处是？",
+      "options": [
+        "只美化导航条里的链接，避免误伤正文里的普通超链接",
+        "能加快电脑 CPU 运行速度",
+        "不写 nav 浏览器会报错"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "工程化作用域意识一流！限定父级前缀是避免样式互相污染的秘诀。",
+      "praise": "工程化作用域意识一流！限定父级前缀是避免样式互相污染的秘诀。",
+      "wrongHint": "点拨：后代选择器能精准框定生效范围，防止导航栏的蓝色块样式污染文章里的普通链接。",
+      "hint": "点拨：后代选择器能精准框定生效范围，防止导航栏的蓝色块样式污染文章里的普通链接。",
+      "sandboxFile": "chapter05/example03.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_05_04_hook_01",
+      "start": 0.35,
+      "end": 4.777,
+      "summary": "做后台侧边栏菜单时，鼠标非得死磕在文字那几个像素上才能点中？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_05_04_analogy_02",
+      "start": 5.057,
+      "end": 12.821,
+      "summary": "因为 a 默认只包住文字本身；给它加上 display: block，它就像自动感应门一样撑满整条菜单宽度。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_04_demo_03",
+      "start": 13.161,
+      "end": 22.054,
+      "summary": "设好高度 44 像素、行高 44 像素让文字垂直居中，再加个 hover 反色，鼠标扫到哪一行整行瞬间亮起。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_04_demo_detail",
+      "start": 22.374,
+      "end": 32.581,
+      "summary": "拆解原书实操细节：HTML5 专门推出语义标签 <nav> 替代传统 <div id=\"nav\">，搜索引擎和无障碍读屏器一眼就能识别这是主导航区。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_05_04_pitfall_check",
+      "start": 32.901,
+      "end": 47.603,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“没把 <a> 转成 display: block 铺满整格，导致可点击热区极小”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_05_04_modern_04",
+      "start": 47.943,
+      "end": 54.303,
+      "summary": "永远别把交互点击区做抠门，display: block 一行把垂直导航体验拉到专业级。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-05-04-1",
+      "time_sec": 12.51,
+      "title": "HTML5 导航语义",
+      "prompt": "在 HTML5 中，哪个语义标签专门用来替代 <div id=\"nav\"> 定义网站导航条？",
+      "filename": "chapter05/example03.html",
+      "code_before": ".vnav a { color: #333; } /* 只有文字几个像素能点 */",
+      "code_after": ".vnav a {\n  display: block;\n  width: 180px;\n  height: 44px;\n  line-height: 44px;\n  padding-left: 18px;\n}\n.vnav a:hover { background: #D94E2A; color: #FFF; }",
+      "highlight_lines": [
+        2,
+        4,
+        5,
+        8
+      ],
+      "verify_badge": "VERTICAL NAV · FULL HITBOX ✓"
+    },
+    {
+      "id": "cp-05-04-2",
+      "time_sec": 23.87,
+      "title": "扩大点击热区",
+      "prompt": "制作侧边垂直导航条时，把 <li> 内部的 <a> 设为 display: block; 的主要目的是？",
+      "filename": "chapter05/example03.html",
+      "code_before": ".vnav a { color: #333; } /* 只有文字几个像素能点 */",
+      "code_after": ".vnav a {\n  display: block;\n  width: 180px;\n  height: 44px;\n  line-height: 44px;\n  padding-left: 18px;\n}\n.vnav a:hover { background: #D94E2A; color: #FFF; }",
+      "highlight_lines": [
+        2,
+        4,
+        5,
+        8
+      ],
+      "verify_badge": "VERTICAL NAV · FULL HITBOX ✓"
+    },
+    {
+      "id": "cp-05-04-3",
+      "time_sec": 35.75,
+      "title": "后代作用域",
+      "prompt": "写 nav li a:hover { background: #2563EB; } 而不直接写 a:hover，最大的好处是？",
+      "filename": "chapter05/example03.html",
+      "code_before": ".vnav a { color: #333; } /* 只有文字几个像素能点 */",
+      "code_after": ".vnav a {\n  display: block;\n  width: 180px;\n  height: 44px;\n  line-height: 44px;\n  padding-left: 18px;\n}\n.vnav a:hover { background: #D94E2A; color: #FFF; }",
+      "highlight_lines": [
+        2,
+        4,
+        5,
+        8
+      ],
+      "verify_badge": "VERTICAL NAV · FULL HITBOX ✓"
+    }
+  ]
+}

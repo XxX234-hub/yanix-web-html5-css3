@@ -1,0 +1,313 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_04_03",
+  "lessonId": "mc_04_03",
+  "code": "微课 4-3",
+  "title": "微课 4-3 · 背景属性",
+  "task_number": 4,
+  "section": "4.2.3",
+  "page": 74,
+  "theme_id": "t04",
+  "theme_name": "Figma 像素标尺室",
+  "hall_name": "盒模型四水归堂",
+  "verify_badge": "BACKGROUND SHORTHAND ✓",
+  "video_file": "mc_04_03.mp4",
+  "vtt_file": "mc_04_03.vtt",
+  "poster_file": "/videos/posters/mc_04_03.jpg",
+  "duration_sec": 44.099,
+  "durationSec": 44.099,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.688,
+      "endSec": 5.688,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.688,
+      "startSec": 5.688,
+      "end": 13.02,
+      "endSec": 13.02,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.02,
+      "startSec": 13.02,
+      "end": 34.01,
+      "endSec": 34.01,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.01,
+      "startSec": 34.01,
+      "end": 44.099,
+      "endSec": 44.099,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.688,
+      "endSec": 5.688,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.688,
+      "startSec": 5.688,
+      "end": 13.02,
+      "endSec": 13.02,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.02,
+      "startSec": 13.02,
+      "end": 34.01,
+      "endSec": 34.01,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.01,
+      "startSec": 34.01,
+      "end": 44.099,
+      "endSec": 44.099,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-04-03-1",
+      "atSec": 12.52,
+      "triggerSec": 12.52,
+      "ratio": 0.2839,
+      "title": "背景平铺控制",
+      "conceptTag": "背景平铺控制",
+      "question": "要让背景图像只显示一次、绝不在水平和垂直方向重复平铺，应设置？",
+      "options": [
+        "background-repeat: no-repeat;",
+        "background-repeat: repeat-x;",
+        "background-image: none;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "丝滑命中！no-repeat 不重复，repeat-x 横向平铺，repeat-y 纵向平铺。",
+      "praise": "丝滑命中！no-repeat 不重复，repeat-x 横向平铺，repeat-y 纵向平铺。",
+      "wrongHint": "点拨：这是原书习题 4 高频真题！background-repeat: no-repeat; 可禁止背景图重复平铺。",
+      "hint": "点拨：这是原书习题 4 高频真题！background-repeat: no-repeat; 可禁止背景图重复平铺。",
+      "sandboxFile": "chapter04/example06.html"
+    },
+    {
+      "id": "cp-04-03-2",
+      "atSec": 24.56,
+      "triggerSec": 24.56,
+      "ratio": 0.5569,
+      "title": "背景综合属性",
+      "conceptTag": "背景综合属性",
+      "question": "关于 CSS 综合属性 background，以下判断正确的是？",
+      "options": [
+        "既可以同时定义背景颜色，也可以定义背景图像、平铺与定位",
+        "只能定义背景颜色，定义图像必须拆开写",
+        "必须把四个属性全部写满才能生效"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "判断准确！background 复合属性极其灵活，缺省的子项会自动回退默认值。",
+      "praise": "判断准确！background 复合属性极其灵活，缺省的子项会自动回退默认值。",
+      "wrongHint": "点拨：background: #fff url(bg.jpg) no-repeat center; 就能一行同时管颜色、图像、平铺和位置。",
+      "hint": "点拨：background: #fff url(bg.jpg) no-repeat center; 就能一行同时管颜色、图像、平铺和位置。",
+      "sandboxFile": "chapter04/example06.html"
+    },
+    {
+      "id": "cp-04-03-3",
+      "atSec": 37.01,
+      "triggerSec": 37.01,
+      "ratio": 0.8392,
+      "title": "背景铺满技巧",
+      "conceptTag": "背景铺满技巧",
+      "question": "制作大幅英雄海报图时，希望背景图保持比例完全铺满容器且不留白边，现代 CSS 最常用？",
+      "options": [
+        "background-size: cover;",
+        "background-repeat: repeat-y;",
+        "border-style: dashed;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "现代感拉满！background-size: cover 是横幅大图不变形铺满的黄金搭档。",
+      "praise": "现代感拉满！background-size: cover 是横幅大图不变形铺满的黄金搭档。",
+      "wrongHint": "点拨：cover 会把背景图等比放大到完全盖住整个盒子；contain 则是完整塞进盒子可能留白边。",
+      "hint": "点拨：cover 会把背景图等比放大到完全盖住整个盒子；contain 则是完整塞进盒子可能留白边。",
+      "sandboxFile": "chapter04/example06.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_04_03_hook_01",
+      "start": 0.35,
+      "end": 5.558,
+      "summary": "只想在标题左边放一枚校徽，刷新一看竟然铺满一整排瓷砖墙？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_04_03_analogy_02",
+      "start": 5.838,
+      "end": 12.83,
+      "summary": "CSS 背景图默认像贴壁纸一样水平垂直无限平铺，加一句 no-repeat 再用 position 钉住位置就老实了。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_04_03_demo_03",
+      "start": 13.17,
+      "end": 21.537,
+      "summary": "更爽的是原书例四之六的 background 综合简写：底色、路径、不平铺、位置一行搞定，文字还能直接叠在背景图上。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_04_03_demo_detail",
+      "start": 21.857,
+      "end": 33.84,
+      "summary": "拆解原书实操细节：可以同时设置背景颜色与背景图：底色作为图片透明区或加载前的兜底，小纹理图（如祥云 bodybg.jpg）默认全屏横向纵向平铺。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_04_03_modern_04",
+      "start": 34.16,
+      "end": 42.619,
+      "summary": "顺手帮你纠个原书第 74 页印刷小错：rgb 颜色前面绝不加井号！记住 no-repeat，背景图从此听你指挥。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-04-03-1",
+      "time_sec": 12.52,
+      "title": "背景平铺控制",
+      "prompt": "要让背景图像只显示一次、绝不在水平和垂直方向重复平铺，应设置？",
+      "filename": "chapter04/example06.html",
+      "code_before": "h2 { background-image: url(images/logo.png); } /* 铺满一整排瓷砖! */",
+      "code_after": "h2 {\n  height: 44px; line-height: 44px;\n  text-align: center;\n  background: #E5EFEA url(images/logo.png) no-repeat 14px center;\n}",
+      "highlight_lines": [
+        4
+      ],
+      "verify_badge": "BACKGROUND SHORTHAND ✓"
+    },
+    {
+      "id": "cp-04-03-2",
+      "time_sec": 24.56,
+      "title": "背景综合属性",
+      "prompt": "关于 CSS 综合属性 background，以下判断正确的是？",
+      "filename": "chapter04/example06.html",
+      "code_before": "h2 { background-image: url(images/logo.png); } /* 铺满一整排瓷砖! */",
+      "code_after": "h2 {\n  height: 44px; line-height: 44px;\n  text-align: center;\n  background: #E5EFEA url(images/logo.png) no-repeat 14px center;\n}",
+      "highlight_lines": [
+        4
+      ],
+      "verify_badge": "BACKGROUND SHORTHAND ✓"
+    },
+    {
+      "id": "cp-04-03-3",
+      "time_sec": 37.01,
+      "title": "背景铺满技巧",
+      "prompt": "制作大幅英雄海报图时，希望背景图保持比例完全铺满容器且不留白边，现代 CSS 最常用？",
+      "filename": "chapter04/example06.html",
+      "code_before": "h2 { background-image: url(images/logo.png); } /* 铺满一整排瓷砖! */",
+      "code_after": "h2 {\n  height: 44px; line-height: 44px;\n  text-align: center;\n  background: #E5EFEA url(images/logo.png) no-repeat 14px center;\n}",
+      "highlight_lines": [
+        4
+      ],
+      "verify_badge": "BACKGROUND SHORTHAND ✓"
+    }
+  ]
+}

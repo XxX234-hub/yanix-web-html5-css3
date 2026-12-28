@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_02_01",
+  "lessonId": "mc_02_01",
+  "code": "微课 2-1",
+  "title": "微课 2-1 · HTML5文档的基本结构",
+  "task_number": 2,
+  "section": "2.2.1",
+  "page": 14,
+  "theme_id": "t02",
+  "theme_name": "新中式松墨卷轴",
+  "hall_name": "临水听书斋",
+  "verify_badge": "DOM TREE · VALID NESTING ✓",
+  "video_file": "mc_02_01.mp4",
+  "vtt_file": "mc_02_01.vtt",
+  "poster_file": "/videos/posters/mc_02_01.jpg",
+  "duration_sec": 40.246,
+  "durationSec": 40.246,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.222,
+      "endSec": 7.222,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 7.222,
+      "startSec": 7.222,
+      "end": 14.052,
+      "endSec": 14.052,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.052,
+      "startSec": 14.052,
+      "end": 32.168,
+      "endSec": 32.168,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.168,
+      "startSec": 32.168,
+      "end": 40.246,
+      "endSec": 40.246,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.222,
+      "endSec": 7.222,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 7.222,
+      "startSec": 7.222,
+      "end": 14.052,
+      "endSec": 14.052,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.052,
+      "startSec": 14.052,
+      "end": 32.168,
+      "endSec": 32.168,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.168,
+      "startSec": 32.168,
+      "end": 40.246,
+      "endSec": 40.246,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-02-01-1",
+      "atSec": 13.55,
+      "triggerSec": 13.55,
+      "ratio": 0.3367,
+      "title": "文档结构",
+      "conceptTag": "文档结构",
+      "question": "用户打开浏览器后，在白纸画布区域直接看到的图文内容全部写在哪个标记内？",
+      "options": [
+        "<head>",
+        "<body>",
+        "<title>"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "完全正确！<body> 就是网页的主体展示舞台。",
+      "praise": "完全正确！<body> 就是网页的主体展示舞台。",
+      "wrongHint": "点拨：<head> 和 <title> 是页面元信息，真正呈现在画布里的内容都写在 <body> 内。",
+      "hint": "点拨：<head> 和 <title> 是页面元信息，真正呈现在画布里的内容都写在 <body> 内。",
+      "sandboxFile": "chapter02/example01.html"
+    },
+    {
+      "id": "cp-02-01-2",
+      "atSec": 24.02,
+      "triggerSec": 24.02,
+      "ratio": 0.5968,
+      "title": "单双标记辨析",
+      "conceptTag": "单双标记辨析",
+      "question": "下列 HTML 标记中，属于单标记（没有成对结束标记）的是？",
+      "options": [
+        "<p>",
+        "<title>",
+        "<hr>"
+      ],
+      "correctIndex": 2,
+      "correctFeedback": "一眼认出！<hr>、<img>、<br>、<meta> 都是常见的单标记。",
+      "praise": "一眼认出！<hr>、<img>、<br>、<meta> 都是常见的单标记。",
+      "wrongHint": "点拨：<p>...</p> 和 <title>...</title> 必须成对闭合，只有 <hr>（水平线）是单标记。",
+      "hint": "点拨：<p>...</p> 和 <title>...</title> 必须成对闭合，只有 <hr>（水平线）是单标记。",
+      "sandboxFile": "chapter02/example01.html"
+    },
+    {
+      "id": "cp-02-01-3",
+      "atSec": 35.0,
+      "triggerSec": 35.0,
+      "ratio": 0.8697,
+      "title": "HTML 注释与嵌套",
+      "conceptTag": "HTML 注释与嵌套",
+      "question": "以下哪一段 HTML 注释写法符合规范、不会显示在网页中？",
+      "options": [
+        "<!-- 页面顶部区域 -->",
+        "// 页面顶部区域",
+        "/* 页面顶部区域 */"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "稳！HTML 用 <!-- -->，CSS 用 /* */，JS 单行才用 //，三者绝不混淆。",
+      "praise": "稳！HTML 用 <!-- -->，CSS 用 /* */，JS 单行才用 //，三者绝不混淆。",
+      "wrongHint": "点拨：HTML 注释必须用英文半角的 <!-- 开头、--> 结尾，注意不能用中文破折号。",
+      "hint": "点拨：HTML 注释必须用英文半角的 <!-- 开头、--> 结尾，注意不能用中文破折号。",
+      "sandboxFile": "chapter02/example01.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_02_01_hook_01",
+      "start": 0.35,
+      "end": 7.092,
+      "summary": "删了一个标签，整页排版瞬间崩盘？因为 HTML 的骨架是一棵严格先开后关的树。"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_02_01_analogy_02",
+      "start": 7.372,
+      "end": 13.862,
+      "summary": "就像俄罗斯套娃，大盒套小盒绝对不能卡着盖子交叉扣，这就是浏览器里的 DOM 树。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_02_01_demo_03",
+      "start": 14.202,
+      "end": 21.97,
+      "summary": "看左侧结构：最外层 html 包住 head 和 body，每个双标签都有对应斜杠闭合，单标签如 meta 独立完结。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_02_01_demo_detail",
+      "start": 22.29,
+      "end": 31.998,
+      "summary": "拆解原书实操细节：每个 HTML5 文档都由 <!doctype html> 声明开篇，再由根元素 <html> 包裹 <head> 和 <body> 两大分支。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_02_01_modern_04",
+      "start": 32.318,
+      "end": 38.766,
+      "summary": "养成缩进两格的习惯，结构一眼通透，后面写 CSS 选择器找元素才不会迷路。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-02-01-1",
+      "time_sec": 13.55,
+      "title": "文档结构",
+      "prompt": "用户打开浏览器后，在白纸画布区域直接看到的图文内容全部写在哪个标记内？",
+      "filename": "chapter02/example01.html",
+      "code_before": "<p><b>错误交叉嵌套</p></b>",
+      "code_after": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>未来信息学院</title>\n</head>\n<body>\n  <section>\n    <h2>学院概况</h2>\n    <p><strong>正确成对嵌套</strong></p>\n  </section>\n</body>\n</html>",
+      "highlight_lines": [
+        8,
+        9,
+        10
+      ],
+      "verify_badge": "DOM TREE · VALID NESTING ✓"
+    },
+    {
+      "id": "cp-02-01-2",
+      "time_sec": 24.02,
+      "title": "单双标记辨析",
+      "prompt": "下列 HTML 标记中，属于单标记（没有成对结束标记）的是？",
+      "filename": "chapter02/example01.html",
+      "code_before": "<p><b>错误交叉嵌套</p></b>",
+      "code_after": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>未来信息学院</title>\n</head>\n<body>\n  <section>\n    <h2>学院概况</h2>\n    <p><strong>正确成对嵌套</strong></p>\n  </section>\n</body>\n</html>",
+      "highlight_lines": [
+        8,
+        9,
+        10
+      ],
+      "verify_badge": "DOM TREE · VALID NESTING ✓"
+    },
+    {
+      "id": "cp-02-01-3",
+      "time_sec": 35.0,
+      "title": "HTML 注释与嵌套",
+      "prompt": "以下哪一段 HTML 注释写法符合规范、不会显示在网页中？",
+      "filename": "chapter02/example01.html",
+      "code_before": "<p><b>错误交叉嵌套</p></b>",
+      "code_after": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>未来信息学院</title>\n</head>\n<body>\n  <section>\n    <h2>学院概况</h2>\n    <p><strong>正确成对嵌套</strong></p>\n  </section>\n</body>\n</html>",
+      "highlight_lines": [
+        8,
+        9,
+        10
+      ],
+      "verify_badge": "DOM TREE · VALID NESTING ✓"
+    }
+  ]
+}

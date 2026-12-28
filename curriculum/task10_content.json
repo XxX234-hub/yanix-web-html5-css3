@@ -1,0 +1,835 @@
+{
+  "task_number": 10,
+  "task_id": "task10",
+  "title": "任务10 布局学院网站主页",
+  "short_title": "布局学院网站主页（多列与通栏）",
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 157,
+    "end": 170
+  },
+  "source_pages": [
+    {
+      "page": 157,
+      "file": "dc352d364643deff0babfd75e1672fb0.jpg",
+      "summary": "任务10扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 158,
+      "file": "94c954971f369f9cf563e85ca902f43d.jpg",
+      "summary": "10.1 任务描述（图10-1/10-2）、10.2 知识准备、10.2.1 单列布局（含微课10-1、例10-1、图10-3）"
+    },
+    {
+      "page": 159,
+      "file": "200f6e2cd04f51d8d8f0a3c335e6dfee.jpg",
+      "summary": "例10-1（example01.html + style1.css）完整结构与样式（HTML5 <header>/<nav>/<footer> 语义标签）"
+    },
+    {
+      "page": 160,
+      "file": "7900631625ecfc10225b69e220f6d7e7.jpg",
+      "summary": "例10-1 结尾、10.2.2 二列布局（含微课10-2、图10-4）、例10-2（example02.html）HTML 结构"
+    },
+    {
+      "page": 161,
+      "file": "0d98c7d1cf816d435e75c6a73d6f0af5.jpg",
+      "summary": "例10-2（style2.css）完整样式（overflow:hidden 清除浮动、float:left/right）"
+    },
+    {
+      "page": 162,
+      "file": "728bf9301d5ae64e8aaa8411cda69e9f.jpg",
+      "summary": "10.2.3 三列布局（含微课10-3、图10-5）、例10-3（example03.html）HTML 结构"
+    },
+    {
+      "page": 163,
+      "file": "5ae17bc2dae469dd174706406867f696.jpg",
+      "summary": "例10-3（style3.css）完整样式（200+590+10+200=1000px）、浮动元素务必指定 width 注意事项"
+    },
+    {
+      "page": 164,
+      "file": "7f658a7869f7567ff5644b11382d140b.jpg",
+      "summary": "10.2.4 通栏布局、10.3 任务实现（含微课10-4）、10.3.1 index.html 结构开头"
+    },
+    {
+      "page": 165,
+      "file": "3cf3212fe5a74bbff30976db7f5be179.jpg",
+      "summary": "10.3.1 index.html 结构结尾与图10-6、10.3.2 引入外部 style.css"
+    },
+    {
+      "page": 166,
+      "file": "f86c8b23e38572f51694c2573cd9b54e.jpg",
+      "summary": "10.3.2 style.css（header、通栏 nav + 1200px .navCon、.main、#onerow）"
+    },
+    {
+      "page": 167,
+      "file": "842b6d88cc50226d554185602ddaf00f.jpg",
+      "summary": "10.3.2 style.css（.imnews1、.ppt2、#tworow、#threerow、#fourrow 开头）"
+    },
+    {
+      "page": 168,
+      "file": "c936de250c64f5290fe2a4f330671656.jpg",
+      "summary": "10.3.2 style.css 结尾（三列 .product1/.product2、#fiverow、.link、通栏 footer）、任务小结与图10-7"
+    },
+    {
+      "page": 169,
+      "file": "667030728c61f4fbd274518777b9373c.jpg",
+      "summary": "习题10（单选3题+判断2题）、实训10（含二维码10-5、图10-8华为介绍、图10-9美丽山东）"
+    },
+    {
+      "page": 170,
+      "file": "476fc13c6f6edfeb356885e7a3725ac7.jpg",
+      "summary": "实训10 第3题创意设计、实训总结、扩展阅读：响应式布局"
+    }
+  ],
+  "scenario_intro": "李华学习了前面的任务后，他知道了如何在网页上分别制作导航条、新闻块、表格或表单等元素，但是对于整个网页是如何安排众多版块的，他感到很疑惑。张老师告诉他，在制作网页时，需要对网页进行“排版”，网页的“排版”是通过布局实现的。本任务对学院网站的主页进行布局，将主页划分为多个块，使用 HTML5 标记定义这些块，并对每个块定义 CSS 样式。通过本任务，同学们可以掌握常用的网页布局方式，实现各种网页布局。",
+  "learning_objectives": [
+    "掌握常用的 HTML5+CSS3 布局方式；",
+    "灵活使用布局方式对网页内容进行排版；",
+    "培养统筹全局、整体规划的能力。"
+  ],
+  "fresh_analogy": {
+    "title": "画房子平面户型图（先隔房间，再搬家具）",
+    "analogy": "做大型网站主页绝不是一上来就塞图片和文字，而是先像建筑设计师画毛坯户型图一样“切块占位”！单列布局像从上往下叠积木，二列/三列布局像在同一层楼隔出客厅、书房和卧室（传统用 float 拼排且别忘算总宽不能爆行），而通栏布局则是“刷满整面墙的色带（100% 宽）+ 中间对齐摆家具（1200px 居中版心）”——把这份骨架图纸打牢，下一章任务 11 往里填真实图文就能秒成大站！",
+    "plain_summary": "先划分大行（单列竖排），再在每行里按需拆左右二列或左中右三列，通栏色带用“外层 width:100% + 内层 width:1200px; margin:0 auto;”两层套盒实现。",
+    "key_mapping": [
+      {
+        "concept": "<header> / <nav> / <footer>",
+        "life_object": "门头招牌 / 指示牌走廊 / 大楼底座",
+        "explanation": "HTML5 语义化结构标签，功能跟 <div> 一样都是块盒子，但名字一看就懂，搜索引擎也最喜欢！"
+      },
+      {
+        "concept": "单列 / 二列 / 三列布局",
+        "life_object": "一居室竖排 / 两室并排 / 三室并排",
+        "explanation": "单列靠块元素自然竖排；二列、三列需要让子块并排（原书用 float，现代推荐 Flex/Grid）。"
+      },
+      {
+        "concept": "通栏布局（外 100% + 内版心）",
+        "life_object": "全屏横幅彩带 + 中央对齐展区",
+        "explanation": "nav 和 footer 外层设 width: 100% 拉满屏幕底色，里面 .navCon/.footerCon 设 width: 1200px; margin: 0 auto; 保证内容始终跟主体齐平。"
+      },
+      {
+        "concept": "像素宽度总账（1200px）",
+        "life_object": "房间总宽不能超承重墙",
+        "explanation": "原书第 1–3 行：462 + 18 + 720 = 1200px；第 4 行三列：388×3 + 18×2 = 1200px，多 1 像素最后一个块就会掉到下一行！"
+      },
+      {
+        "concept": "overflow: hidden",
+        "life_object": "防塌陷承重梁",
+        "explanation": "加在装有浮动子块的父盒子上，防止父盒子因为孩子全“浮起来”而高度塌成 0。"
+      }
+    ]
+  },
+  "key_takeaways": [
+    "网页布局四大基本型：单列布局（自然竖排）、二列布局（左右分栏）、三列布局（左中右分栏）、通栏布局（全屏底色 + 固定版心居中）。",
+    "HTML5 语义化布局骨架优先用 <header>（头部）、<nav>（导航）、<footer>（底部）替代满屏毫无语义的 <div>。",
+    "浮动分栏算账铁律：同一行所有子块的 width + 左右 margin + padding + border 总和必须 ≤ 父容器宽度（如 1200px），且一定要给浮动元素明确写上 width！",
+    "装有浮动子元素的父容器别忘加 overflow: hidden; 清除浮动影响，防止下面的版块蹿上来重叠。",
+    "现代前端布局升级：用 Flexbox（一维排一行）和 CSS Grid（二维网格）彻底摆脱 float 高度塌陷和 1px 掉行噩梦。"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 10-1",
+      "title": "单列布局",
+      "type": "video",
+      "page": 158,
+      "file": "94c954971f369f9cf563e85ca902f43d.jpg",
+      "section": "10.2.1 单列布局"
+    },
+    {
+      "code": "微课 10-2",
+      "title": "二列布局",
+      "type": "video",
+      "page": 160,
+      "file": "7900631625ecfc10225b69e220f6d7e7.jpg",
+      "section": "10.2.2 二列布局"
+    },
+    {
+      "code": "微课 10-3",
+      "title": "三列布局",
+      "type": "video",
+      "page": 162,
+      "file": "728bf9301d5ae64e8aaa8411cda69e9f.jpg",
+      "section": "10.2.3 三列布局"
+    },
+    {
+      "code": "微课 10-4",
+      "title": "任务实现",
+      "type": "video",
+      "page": 164,
+      "file": "7f658a7869f7567ff5644b11382d140b.jpg",
+      "section": "10.3 任务实现"
+    },
+    {
+      "code": "10-5",
+      "title": "实训 10 参考步骤",
+      "type": "practice_guide_qr",
+      "page": 169,
+      "file": "667030728c61f4fbd274518777b9373c.jpg",
+      "section": "实训 10"
+    }
+  ],
+  "required_assets": [],
+  "book_errata": [
+    {
+      "page": 169,
+      "location": "习题10 → 一、单项选择题 第 1 题与第 2 题 C 选项",
+      "original_text": "C. <aritcle>",
+      "corrected_text": "C. <article>",
+      "note": "原书第 169 页第 1 题与第 2 题两处均将 HTML5 语义标签 `<article>` 误印成了 `<aritcle>`（字母 i 和 t 颠倒）；虽然这两题的正确答案分别为 A 与 B，但学习时请务必记住正确拼写 `<article>`。"
+    },
+    {
+      "page": 167,
+      "location": "10.3.2 style.css → #threerow 样式规则",
+      "original_text": "#threerow { width: 1200px; height: 80px; margin-bottom: 12px; }",
+      "corrected_text": "#threerow { width: 1200px; height: 80px; margin-bottom: 12px; overflow: hidden; }",
+      "note": "同级其它包含浮动子块的行（#onerow、#tworow、#fourrow）均写了 `overflow: hidden;` 清除浮动，#threerow 因固定了 80px 高度暂未塌陷，但建议补上 `overflow: hidden;` 保持严谨一致。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "10.1",
+      "title": "10.1 任务描述",
+      "page": 158,
+      "book_text": "根据学院网站主页效果图，对主页的版块进行划分，如图 10-1 所示。对学院网站的主页进行布局，布局浏览效果如图 10-2 所示。",
+      "figures": [
+        {
+          "id": "图10-1",
+          "caption": "学院网站主页版块划分",
+          "detail": "将未来信息学院主页拆解为页面头部、深蓝通栏导航、滚动文字、主体 5 行（第一行左图右两块、第二行左右二列、第三行左右二列、第四行三列、第五行单列视频宣传）、友情链接、深蓝通栏底部。"
+        },
+        {
+          "id": "图10-2",
+          "caption": "布局浏览效果",
+          "detail": "用灰色色块与深蓝通栏（rgb(28,75,169)）精确搭建出 1200px 版心灰模线框骨架。"
+        }
+      ]
+    },
+    {
+      "id": "10.2",
+      "title": "10.2 知识准备",
+      "page": 158,
+      "subsections": [
+        {
+          "id": "10.2.1",
+          "title": "10.2.1 单列布局",
+          "pages": [
+            158,
+            159,
+            160
+          ],
+          "summary": "目前网页主体内容宽度一般采用 1000px~1920px。单列布局是将页面上的块从上到下依次竖直排列，每个块独占一行，宽度一致且用 margin: 0 auto 居中。本节正式引入 HTML5 语义结构标记 <header>、<nav>、<footer>。",
+          "key_points": [
+            {
+              "term": "<header>",
+              "desc": "HTML5 网页头部标记，替代 <div class=\"header\">，语义更清晰。"
+            },
+            {
+              "term": "<nav>",
+              "desc": "HTML5 导航链接标记，用于定义主导航区域。"
+            },
+            {
+              "term": "<footer>",
+              "desc": "HTML5 页脚底部标记，用于放置版权与联系信息。"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图10-3",
+              "caption": "单列布局页面"
+            }
+          ]
+        },
+        {
+          "id": "10.2.2",
+          "title": "10.2.2 二列布局",
+          "pages": [
+            160,
+            161
+          ],
+          "summary": "单列布局虽然整齐但略显呆板，实际网页常把中间主体内容分成左右两列（例 10-2：外框 1000px，左列 290px 左浮动，右列 700px 右浮动，中间天然空出 10px 缝隙），父容器 .content 加 overflow: hidden 清除浮动。",
+          "key_notes": [
+            "右侧块既可以用 float: right 靠右贴边，也可以改用 float: left + margin-left: 10px 实现完全相同的左右间距效果。"
+          ],
+          "figures": [
+            {
+              "id": "图10-4",
+              "caption": "二列布局页面"
+            }
+          ]
+        },
+        {
+          "id": "10.2.3",
+          "title": "10.2.3 三列布局",
+          "pages": [
+            162,
+            163
+          ],
+          "summary": "内容丰富的门户网站常将主体拆为左、中、右三列（例 10-3：左 200px 左浮 + 中 590px 左浮且左右外边距各 5px + 右 200px 右浮，总宽 200 + 5 + 590 + 5 + 200 = 1000px 严丝合缝！）。",
+          "key_notes": [
+            "原书 p163 特别注意：为避免浏览器兼容 Bug，一定要为设置了 float 的浮动元素明确指定 width 属性。"
+          ],
+          "figures": [
+            {
+              "id": "图10-5",
+              "caption": "三列布局页面"
+            }
+          ]
+        },
+        {
+          "id": "10.2.4",
+          "title": "10.2.4 通栏布局",
+          "page": 164,
+          "summary": "许多现代网站让页面头部、导航或页脚始终拉满浏览器 100% 宽度（无论窗口放大缩小都无缝贴边），而文字内容依然对齐中间 1200px 版心。关键做法：外层通栏容器设 width: 100% 铺背景色，内层子盒子设 width: 1200px; margin: 0 auto; 居中装内容！"
+        }
+      ]
+    },
+    {
+      "id": "10.3",
+      "title": "10.3 任务实现",
+      "pages": [
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "subsections": [
+        {
+          "id": "10.3.1",
+          "title": "10.3.1 搭建布局块结构",
+          "pages": [
+            164,
+            165
+          ],
+          "summary": "在 chapter10 新建 index.html，用 <header>、<nav>（内嵌 .navCon）、.blank 滚动文字、.main 主体（内含 #onerow ~ #fiverow 五大行）、.link 友情链接、<footer>（内嵌 .footerCon）完整搭出学院主页灰模结构，并写清成对起止注释方便维护。",
+          "figures": [
+            {
+              "id": "图10-6",
+              "caption": "没有添加样式的页面"
+            }
+          ]
+        },
+        {
+          "id": "10.3.2",
+          "title": "10.3.2 定义布局块 CSS 样式",
+          "pages": [
+            165,
+            166,
+            167,
+            168
+          ],
+          "summary": "创建外部样式表 style.css 并用 <link> 引入，精确计算每一行的 1200px 版心宽度账本：第 1~3 行左 462px + 间距 18px + 右 720px = 1200px，第 4 行三列 388px×3 + 18px×2 = 1200px，nav 与 footer 采用 width: 100% 深蓝通栏 + 1200px 居中版心，为任务 11 完整整站打好坚实骨架！"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "example01",
+      "book_label": "例10-1 单列布局（example01.html + style1.css）",
+      "project_folder": "chapter10",
+      "filename": "example01.html",
+      "external_css_filename": "style1.css",
+      "pages": [
+        158,
+        159,
+        160
+      ],
+      "description": "使用 HTML5 语义标签 <header>、<nav>、<footer> 搭配外部样式表 style1.css 构建 1000px 居中的五段单列页面骨架。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>单列布局</title>\n\t<link href=\"style1.css\" rel=\"stylesheet\" type=\"text/css\" />\n</head>\n<body>\n\t<header>页面头部</header>\n\t<nav>导航</nav>\n\t<div class=\"banner\">焦点图</div>\n\t<div class=\"content\">主体内容</div>\n\t<footer>页面底部</footer>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 6,
+          "code": "\t<link href=\"style1.css\" rel=\"stylesheet\" type=\"text/css\" />",
+          "comment": "通过 <link> 链接原书独立外部样式表 style1.css。"
+        },
+        {
+          "line": 9,
+          "code": "\t<header>页面头部</header>",
+          "comment": "HTML5 头部语义标签，天生就是块级元素，独占一行。"
+        },
+        {
+          "line": 10,
+          "code": "\t<nav>导航</nav>",
+          "comment": "HTML5 导航语义标签，配合 style1.css 的 margin: 5px auto 上下拉开缝隙并居中。"
+        },
+        {
+          "line": 13,
+          "code": "\t<footer>页面底部</footer>",
+          "comment": "HTML5 页脚语义标签，5 个块自然垂直堆叠成整齐单列。"
+        }
+      ],
+      "code_number": "例 10-1",
+      "section_code": "10.2.1",
+      "title": "单列布局",
+      "file_name": "example01.html",
+      "has_external_css": true,
+      "css_file_name": "style1.css",
+      "css_source_code": "/* CSS 文件 */\nbody {\n\tmargin: 0;\n\tpadding: 0;\n\tfont-size: 24px;\n\ttext-align: center;\n}\nheader {                         /* 页面头部 */\n\twidth: 1000px;\n\theight: 120px;\n\tbackground-color: #aaffff;\n\tmargin: 0 auto;              /* 居中显示 */\n}\nnav {                            /* 导航 */\n\twidth: 1000px;\n\theight: 30px;\n\tbackground-color: #aaffff;\n\tmargin: 5px auto;            /* 居中显示，且上、下外边距为 5px */\n}\n.banner {                        /* 焦点图 */\n\twidth: 1000px;\n\theight: 80px;\n\tbackground-color: #aaffff;\n\tmargin: 0 auto;\n}\n.content {                       /* 主体内容 */\n\twidth: 1000px;\n\theight: 300px;\n\tbackground-color: #aaffff;\n\tmargin: 5px auto;\n}\nfooter {                         /* 页面底部 */\n\twidth: 1000px;\n\theight: 80px;\n\tbackground-color: #aaffff;\n\tmargin: 0 auto;\n}"
+    },
+    {
+      "example_id": "example02",
+      "book_label": "例10-2 二列布局（example02.html + style2.css）",
+      "project_folder": "chapter10",
+      "filename": "example02.html",
+      "external_css_filename": "style2.css",
+      "pages": [
+        160,
+        161
+      ],
+      "description": "使用外链 style2.css，在 1000px 的 .content 主体容器内拆分 .left（290px 左浮）与 .right（700px 右浮），中间自动留出 10px 沟槽，并用 overflow: hidden 清除浮动。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>二列布局</title>\n\t<link href=\"style2.css\" rel=\"stylesheet\" type=\"text/css\" />\n</head>\n<body>\n\t<header>页面头部</header>\n\t<nav>导航</nav>\n\t<div class=\"banner\">焦点图</div>\n\t<div class=\"content\">\n\t\t<div class=\"left\">左侧内容</div>\n\t\t<div class=\"right\">右侧内容</div>\n\t</div>\n\t<footer>页面底部</footer>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 6,
+          "code": "\t<link href=\"style2.css\" rel=\"stylesheet\" type=\"text/css\" />",
+          "comment": "链接外部样式表 style2.css 控制二列浮动与防塌陷。"
+        },
+        {
+          "line": 12,
+          "code": "\t<div class=\"content\">",
+          "comment": "二列父容器：style2.css 中设置 overflow: hidden 防止高度塌陷。"
+        },
+        {
+          "line": 13,
+          "code": "\t\t<div class=\"left\">左侧内容</div>",
+          "comment": "左侧栏：width: 290px; float: left; 紧贴左侧。"
+        },
+        {
+          "line": 14,
+          "code": "\t\t<div class=\"right\">右侧内容</div>",
+          "comment": "右侧栏：width: 700px; float: right; 与左栏之间天然空出 10px 缝隙。"
+        }
+      ],
+      "code_number": "例 10-2",
+      "section_code": "10.2.2",
+      "title": "二列布局",
+      "file_name": "example02.html",
+      "has_external_css": true,
+      "css_file_name": "style2.css",
+      "css_source_code": "/* CSS 文件 */\nbody {\n\tmargin: 0;\n\tpadding: 0;\n\tfont-size: 24px;\n\ttext-align: center;\n}\nheader {                         /* 页面头部 */\n\twidth: 1000px;\n\theight: 120px;\n\tbackground-color: #aaffff;\n\tmargin: 0 auto;\n}\nnav {                            /* 导航 */\n\twidth: 1000px;\n\theight: 30px;\n\tbackground-color: #aaffff;\n\tmargin: 5px auto;\n}\n.banner {                        /* 焦点图 */\n\twidth: 1000px;\n\theight: 80px;\n\tbackground-color: #aaffff;\n\tmargin: 0 auto;\n}\n.content {                       /* 主体内容 */\n\twidth: 1000px;\n\theight: 300px;\n\tmargin: 5px auto;\n\toverflow: hidden;            /* 清除子元素浮动对父元素的影响 */\n}\n.left {                          /* 左侧内容 */\n\twidth: 290px;\n\theight: 300px;\n\tbackground-color: #aaffff;\n\tfloat: left;                 /* 左浮动 */\n}\n.right {                         /* 右侧内容 */\n\twidth: 700px;\n\theight: 300px;\n\tbackground-color: #aaffff;\n\tfloat: right;                /* 右浮动 */\n}\nfooter {                         /* 页面底部 */\n\twidth: 1000px;\n\theight: 80px;\n\tbackground-color: #aaffff;\n\tmargin: 0 auto;\n}"
+    },
+    {
+      "example_id": "example03",
+      "book_label": "例10-3 三列布局（example03.html + style3.css）",
+      "project_folder": "chapter10",
+      "filename": "example03.html",
+      "external_css_filename": "style3.css",
+      "pages": [
+        162,
+        163
+      ],
+      "description": "使用外链 style3.css 将 1000px 主体区精确拆为左（200px）、中（590px + 左右 5px 外边距）、右（200px）三列，总宽 200+5+590+5+200=1000px。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>三列布局</title>\n\t<link href=\"style3.css\" rel=\"stylesheet\" type=\"text/css\" />\n</head>\n<body>\n\t<header>页面头部</header>\n\t<nav>导航</nav>\n\t<div class=\"banner\">焦点图</div>\n\t<div class=\"content\">\n\t\t<div class=\"left\">左侧内容</div>\n\t\t<div class=\"middle\">中间内容</div>\n\t\t<div class=\"right\">右侧内容</div>\n\t</div>\n\t<footer>页面底部</footer>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 6,
+          "code": "\t<link href=\"style3.css\" rel=\"stylesheet\" type=\"text/css\" />",
+          "comment": "链接外部样式表 style3.css 控制左中右三列精确尺寸。"
+        },
+        {
+          "line": 13,
+          "code": "\t\t<div class=\"left\">左侧内容</div>",
+          "comment": "左列 200px 左浮动。"
+        },
+        {
+          "line": 14,
+          "code": "\t\t<div class=\"middle\">中间内容</div>",
+          "comment": "中列 590px 左浮动并设 margin: 0 5px，总计 200+600+200=1000px 严丝合缝！"
+        },
+        {
+          "line": 15,
+          "code": "\t\t<div class=\"right\">右侧内容</div>",
+          "comment": "右列 200px 右浮动（多出 1px 就会掉到下一行！）。"
+        }
+      ],
+      "code_number": "例 10-3",
+      "section_code": "10.2.3",
+      "title": "三列布局",
+      "file_name": "example03.html",
+      "has_external_css": true,
+      "css_file_name": "style3.css",
+      "css_source_code": "/* CSS 文件 */\nbody {\n\tmargin: 0;\n\tpadding: 0;\n\tfont-size: 24px;\n\ttext-align: center;\n}\nheader {                         /* 页面头部 */\n\twidth: 1000px;\n\theight: 120px;\n\tbackground-color: #aaffff;\n\tmargin: 0 auto;\n}\nnav {                            /* 导航 */\n\twidth: 1000px;\n\theight: 30px;\n\tbackground-color: #aaffff;\n\tmargin: 5px auto;\n}\n.banner {                        /* 焦点图 */\n\twidth: 1000px;\n\theight: 80px;\n\tbackground-color: #aaffff;\n\tmargin: 0 auto;\n}\n.content {                       /* 主体内容 */\n\twidth: 1000px;\n\theight: 300px;\n\tmargin: 5px auto;\n\toverflow: hidden;            /* 清除子元素浮动对父元素的影响 */\n}\n.left {                          /* 左侧内容 */\n\twidth: 200px;\n\theight: 300px;\n\tbackground-color: #aaffff;\n\tfloat: left;                 /* 左浮动 */\n}\n.middle {                        /* 中间内容 */\n\twidth: 590px;\n\theight: 300px;\n\tbackground-color: #aaffff;\n\tfloat: left;                 /* 左浮动 */\n\tmargin: 0 5px;\n}\n.right {                         /* 右侧内容 */\n\twidth: 200px;\n\theight: 300px;\n\tbackground-color: #aaffff;\n\tfloat: right;                /* 右浮动 */\n}\nfooter {                         /* 页面底部 */\n\twidth: 1000px;\n\theight: 80px;\n\tbackground-color: #aaffff;\n\tmargin: 0 auto;\n}"
+    },
+    {
+      "example_id": "index",
+      "book_label": "10.3 任务实现：学院网站主页通栏+混合多列布局（核心主案例）",
+      "project_folder": "chapter10",
+      "filename": "index.html",
+      "external_css_filename": "style.css",
+      "pages": [
+        164,
+        165,
+        166,
+        167,
+        168
+      ],
+      "description": "任务 10 最终成品（index.html + 外部 style.css）：综合通栏（nav/footer 100% 宽 + 1200px 居中版心）、二列嵌套（#onerow~#threerow）、三列（#fourrow 388×3+18×2=1200px）与单列（#fiverow/.link），搭建学院官网主页蓝图。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学院网站主页布局</title>\n\t<link href=\"style.css\" rel=\"stylesheet\" type=\"text/css\" />\n</head>\n<body>\n\t<!-- 页面头部开始 -->\n\t<header>页面头部</header>\n\t<!-- 页面头部结束 -->\n\t<!-- 导航开始 -->\n\t<nav>\n\t\t<div class=\"navCon\">导航</div>\n\t</nav>\n\t<!-- 导航结束 -->\n\t<!-- 滚动文字开始 -->\n\t<div class=\"blank\">滚动文字</div>\n\t<!-- 滚动文字结束 -->\n\t<!-- 主体部分开始 -->\n\t<div class=\"main\">\n\t\t<!-- onerow 开始 -->\n\t\t<div id=\"onerow\">\n\t\t\t<div class=\"ppt1\">新闻图片</div><!-- 图片信息 -->\n\t\t\t<div class=\"onerowR\">\n\t\t\t\t<div class=\"imnews1\">学校要闻</div>\n\t\t\t\t<div class=\"ppt2\">宣传图片</div>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- onerow 结束 -->\n\t\t<!-- tworow 开始 -->\n\t\t<div id=\"tworow\">\n\t\t\t<div class=\"notice\">通知公告</div>\n\t\t\t<div class=\"imnews2\">系部动态</div>\n\t\t</div>\n\t\t<!-- tworow 结束 -->\n\t\t<!-- threerow 开始 -->\n\t\t<div id=\"threerow\">\n\t\t\t<div class=\"mail\">图片</div>\n\t\t\t<div class=\"threerowR\">招生信息网图片</div>\n\t\t</div>\n\t\t<!-- threerow 结束 -->\n\t\t<!-- fourrow 开始 -->\n\t\t<div id=\"fourrow\">\n\t\t\t<div class=\"product1\">教学系部</div>\n\t\t\t<div class=\"product2\">专题站点</div>\n\t\t\t<div class=\"product2\">热点导航</div>\n\t\t</div>\n\t\t<!-- fourrow 结束 -->\n\t\t<!-- fiverow 开始 -->\n\t\t<div id=\"fiverow\">视频宣传</div>\n\t\t<!-- fiverow 结束 -->\n\t</div>\n\t<!-- 主体部分结束 -->\n\t<!-- 友情链接开始 -->\n\t<div class=\"link\">友情链接</div>\n\t<!-- 友情链接结束 -->\n\t<!-- 页面底部开始 -->\n\t<footer>\n\t\t<div class=\"footerCon\">页面底部</div>\n\t</footer>\n\t<!-- 页面底部结束 -->\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 6,
+          "code": "\t<link href=\"style.css\" rel=\"stylesheet\" type=\"text/css\" />",
+          "comment": "原书 10.3.2 通过 <link> 外链 style.css 统一定义全页布局块样式。"
+        },
+        {
+          "line": 14,
+          "code": "\t\t<div class=\"navCon\">导航</div>",
+          "comment": "通栏黄金结构：外层 <nav> width:100% 铺满蓝底，内层 .navCon 1200px 居中对齐版心。"
+        },
+        {
+          "line": 23,
+          "code": "\t\t<div id=\"onerow\">",
+          "comment": "第一行：左 .ppt1 (462px) + 右 .onerowR (738px) = 1200px；右侧内嵌 280+12+100=392px 等高对齐！"
+        },
+        {
+          "line": 44,
+          "code": "\t\t<div id=\"fourrow\">",
+          "comment": "第四行三列巧算：388px × 3 + 两个 18px 缝隙 = 1200px！"
+        },
+        {
+          "line": 60,
+          "code": "\t\t<div class=\"footerCon\">页面底部</div>",
+          "comment": "底部深蓝通栏 <footer> + 1200px 居中 .footerCon。"
+        }
+      ],
+      "auto_check_rules": [
+        {
+          "id": "has_semantic_tags",
+          "label": "使用 HTML5 语义标签 <header>、<nav>、<footer>",
+          "check": "header && nav && footer"
+        },
+        {
+          "id": "has_fullbleed_nav",
+          "label": "导航与页脚采用 width: 100% 通栏 + 内部 1200px 居中版心",
+          "check": "nav width 100% && .navCon width 1200px"
+        },
+        {
+          "id": "has_five_rows",
+          "label": "主体 .main 内完整划分 #onerow ~ #fiverow 五大功能行",
+          "check": "#onerow && #fourrow && #fiverow"
+        }
+      ],
+      "code_number": "任务 10.3 实现",
+      "section_code": "10.3",
+      "title": "学院网站主页通栏布局",
+      "file_name": "index.html",
+      "has_external_css": true,
+      "css_file_name": "style.css",
+      "css_source_code": "/* CSS 文件 */\n* {\n\tmargin: 0;\n\tpadding: 0;\n\tborder: 0;\n}\nbody {\n\ttext-align: center;\n\tfont-size: 20px;\n}\nheader {                         /* 页面头部 */\n\twidth: 1200px;\n\theight: 100px;\n\tmargin: 0 auto;\n\tbackground: #CCC;\n}\nnav {                            /* 导航 */\n\twidth: 100%;                 /* 和浏览器一样宽 */\n\theight: 42px;\n\tbackground: rgb(28, 75, 169);\n}\n.navCon {                        /* 导航中的内容 */\n\twidth: 1200px;\n\theight: 42px;\n\tmargin: 0 auto;\n\tcolor: #FFF;\n}\n.blank {                         /* 滚动文字 */\n\twidth: 1200px;\n\theight: 30px;\n\tmargin: 0 auto;\n\tbackground: #FFF;\n}\n.main {                          /* 主体部分 */\n\twidth: 1200px;\n\toverflow: hidden;\n\tmargin: 0px auto;\n}\n#onerow {                        /* 主体部分的第一行 */\n\twidth: 1200px;\n\theight: 392px;\n\tmargin-bottom: 12px;\n\toverflow: hidden;\n}\n.ppt1 {\n\tbackground: #CCC;\n\twidth: 462px;\n\theight: 392px;\n\tfloat: left;\n}\n.onerowR {\n\tbackground: #FFF;\n\twidth: 738px;\n\theight: 392px;\n\tfloat: left;\n}\n.imnews1 {\n\tbackground: #CCC;\n\twidth: 720px;\n\theight: 280px;\n\tmargin-bottom: 12px;\n\tmargin-left: 18px;\n}\n.ppt2 {\n\tbackground: #CCC;\n\twidth: 720px;\n\theight: 100px;\n\tmargin-left: 18px;\n}\n#tworow {                        /* 主体部分的第二行 */\n\twidth: 1200px;\n\theight: 280px;\n\tmargin-bottom: 12px;\n\toverflow: hidden;\n}\n.notice {\n\tbackground: #CCC;\n\twidth: 462px;\n\theight: 280px;\n\tfloat: left;\n}\n.imnews2 {\n\tbackground: #CCC;\n\twidth: 720px;\n\theight: 280px;\n\tmargin-bottom: 12px;\n\tmargin-left: 18px;\n\tfloat: left;\n}\n#threerow {                      /* 主体部分的第三行 */\n\twidth: 1200px;\n\theight: 80px;\n\tmargin-bottom: 12px;\n\toverflow: hidden;\n}\n.mail {\n\twidth: 462px;\n\theight: 80px;\n\tfloat: left;\n\tbackground: #CCC;\n}\n.threerowR {\n\tbackground: #CCC;\n\twidth: 720px;\n\theight: 80px;\n\tmargin-left: 18px;\n\tfloat: left;\n}\n#fourrow {                       /* 主体部分的第四行 */\n\twidth: 1200px;\n\theight: 120px;\n\tmargin-bottom: 12px;\n\toverflow: hidden;\n}\n.product1, .product2 {\n\tbackground: #ccc;\n\twidth: 388px;\n\theight: 120px;\n\tfloat: left;\n}\n.product2 {\n\tmargin-left: 18px;\n}\n#fiverow {                       /* 主体部分的第五行 */\n\twidth: 1200px;\n\theight: 122px;\n\tmargin-bottom: 12px;\n\tbackground: #CCC;\n}\n.link {                          /* 友情链接 */\n\tbackground: #CCC;\n\twidth: 1200px;\n\theight: 30px;\n\tmargin: 0px auto;\n\tmargin-bottom: 12px;\n}\nfooter {                         /* 页面底部 */\n\twidth: 100%;                 /* 和浏览器一样宽 */\n\theight: 150px;\n\tbackground: rgb(28, 75, 169);\n}\n.footerCon {                     /* 页面底部的内容 */\n\twidth: 1200px;\n\theight: 115px;\n\tmargin: 0 auto;\n\tcolor: #FFF;\n}"
+    }
+  ],
+  "lab_config": {
+    "lab_type": "layout-float-vs-grid-lab",
+    "title": "多列/通栏布局 vs CSS Grid 实时对比实验室",
+    "subtitle": "自由拖动左右列宽看 1px 爆行掉列现象，并一键对比传统 float 与现代 Grid/Flexbox 写法",
+    "default_preset_id": "task10-book-ex03",
+    "presets": [
+      {
+        "id": "task10-book-ex03",
+        "example_id": "example03",
+        "name": "原书例 10-3 · 三列布局（200 + 590 + 10 + 200 = 1000px）",
+        "file_name": "example03.html",
+        "css_file_name": "style3.css",
+        "description": "试试把中间栏 .middle 从 590px 拉大到 600px，亲眼见证“多出 10px 导致右栏瞬间掉到下一行”的经典 float 翻车！",
+        "default_xray_on": true,
+        "has_box_sizing_toggle": false,
+        "assets_included": [],
+        "sliders": [
+          {
+            "id": "left-width",
+            "label": "左侧栏宽度 (.left width)",
+            "cssProperty": "width",
+            "cssSelector": ".left",
+            "unit": "px",
+            "min": 140,
+            "max": 280,
+            "step": 10,
+            "defaultValue": 200,
+            "plainTip": "原书 200px；调大超过 200px 会把右栏挤掉行！",
+            "highlightKeyword": "width:"
+          },
+          {
+            "id": "mid-width",
+            "label": "中间栏宽度 (.middle width)",
+            "cssProperty": "width",
+            "cssSelector": ".middle",
+            "unit": "px",
+            "min": 480,
+            "max": 640,
+            "step": 10,
+            "defaultValue": 590,
+            "plainTip": "总宽 1000px，左 200 + 右 200 + 缝 10，所以中间最多 590px",
+            "highlightKeyword": "width:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t10-semantic",
+            "label": "保留 <header>、<nav>、<footer> 三大 HTML5 语义标签",
+            "hint": "确保三对标签都在 HTML 中",
+            "type": "tag-exists",
+            "selector": "footer"
+          },
+          {
+            "id": "t10-clear",
+            "label": "在 .content 中保留 overflow: hidden 清除浮动",
+            "hint": "overflow: hidden;",
+            "type": "css-exact",
+            "selector": ".content",
+            "property": "overflow",
+            "expected": "hidden"
+          },
+          {
+            "id": "t10-three-cols",
+            "label": "左中右三列总宽 ≤ 1000px 不掉行",
+            "hint": "左+中+右+边距不超过 1000px",
+            "type": "tag-exists",
+            "selector": ".middle"
+          }
+        ],
+        "has_external_css": true
+      },
+      {
+        "id": "task10-book-index",
+        "example_id": "index",
+        "name": "原书 P164–168 · 学院主页 1200px 通栏灰模蓝图",
+        "file_name": "index.html",
+        "css_file_name": "style.css",
+        "description": "完整预览任务 10 学院网站主页的 5 行混合通栏布局，直接为下一章任务 11 填装真实页面做预演。",
+        "default_xray_on": true,
+        "has_box_sizing_toggle": false,
+        "assets_included": [],
+        "sliders": [
+          {
+            "id": "nav-height",
+            "label": "通栏导航高度 (nav height)",
+            "cssProperty": "height",
+            "cssSelector": "nav",
+            "unit": "px",
+            "min": 32,
+            "max": 72,
+            "step": 2,
+            "defaultValue": 42,
+            "plainTip": "调整顶部深蓝通栏导航条的高度",
+            "highlightKeyword": "height:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t10-idx-nav",
+            "label": "包含通栏 <nav> 与内嵌版心 .navCon",
+            "hint": "保留 .navCon",
+            "type": "tag-exists",
+            "selector": ".navCon"
+          }
+        ],
+        "has_external_css": true
+      }
+    ]
+  },
+  "task_summary": {
+    "pages": [
+      168
+    ],
+    "text": "本任务围绕学院网站主页布局，介绍了网页常用的布局方式，包括单列布局、二列布局、三列布局和通栏布局等。学院网站主页采用了通栏布局，理解其布局方法是完成任务 11 的关键。",
+    "mindmap": {
+      "root": "任务10 布局学院网站主页",
+      "branches": [
+        {
+          "name": "单列布局",
+          "items": [
+            "页面上的块从上到下依次排列"
+          ]
+        },
+        {
+          "name": "二列布局",
+          "items": [
+            "将主体内容分成左、右两部分"
+          ]
+        },
+        {
+          "name": "三列布局",
+          "items": [
+            "将主体内容分成左、中、右三部分"
+          ]
+        },
+        {
+          "name": "通栏布局",
+          "items": [
+            "网页中的某些块采用通栏显示（width: 100%）"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "pages": [
+      169
+    ],
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "HTML5 中的哪个标记可以包含所有通常放在页面头部的内容？（ ）",
+        "options": {
+          "A": "<header>",
+          "B": "<nav>",
+          "C": "<article>",
+          "D": "<section>"
+        },
+        "answer": "A",
+        "explanation": "<header> 专门用来盛放页面或版块的头部内容（如 Logo、标题）。注：原书 p169 印刷误将 C 项印作 <aritcle>，正确拼写为 <article>。"
+      },
+      {
+        "number": 2,
+        "question": "HTML5 中的哪个标记用于定义页面的导航链接？（ ）",
+        "options": {
+          "A": "<header>",
+          "B": "<nav>",
+          "C": "<article>",
+          "D": "<section>"
+        },
+        "answer": "B",
+        "explanation": "<nav> 是 navigation（导航）的缩写，专门用来包裹网站主导航栏链接。"
+      },
+      {
+        "number": 3,
+        "question": "HTML5 中的哪个标记可以包含所有通常放在页面底部的内容？（ ）",
+        "options": {
+          "A": "<header>",
+          "B": "<nav>",
+          "C": "<footer>",
+          "D": "<section>"
+        },
+        "answer": "C",
+        "explanation": "<footer> 就是“页脚”的意思，常用来放置学院地址、版权声明、联系方式和二维码。"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "单列布局页面时，不需要对块设置浮动，它们会自然竖直排列。",
+        "answer": true,
+        "explanation": "正确！块级元素（header/nav/div/footer）天生自带“独占一行、自动换行”的流式特性，无需浮动就会乖乖从上到下排成单列。"
+      },
+      {
+        "number": 2,
+        "statement": "二列布局页面时，通常需要为左右两个块设置浮动，使左右两个块水平排列。",
+        "answer": true,
+        "explanation": "正确！按原书传统 DIV+CSS 布局方法，需要给左右两个块加 float 才能水平并排（现代开发则更推荐用 Flexbox 或 CSS Grid 实现）。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训10",
+    "pages": [
+      169,
+      170
+    ],
+    "qr_code_label": "10-5: 实训10参考步骤",
+    "objectives": [
+      "掌握常用的 HTML5+CSS3 网页布局方式。",
+      "会制作各种布局的页面。"
+    ],
+    "tasks": [
+      "采用单列布局创建华为公司介绍页面，页面宽度是 1000px（图 10-8，chapter10/exercise01.html）：包含顶部大图横幅、深色导航栏、居中正文区与深色页脚。",
+      "采用二列布局创建美丽山东页面，页面宽度是 1000px（图 10-9，chapter10/exercise02.html）：包含顶部横幅、左侧垂直景区目录栏、右侧山东简介正文与页脚。",
+      "创意设计：创建班级网站，自己搜集素材和文字，页面宽度设计为 1000px，灵活设计页面布局。"
+    ],
+    "summary_questions": [
+      {
+        "q": "如何为美丽山东页面元素清除浮动？",
+        "a": "主要有两种常用方法：① 给包裹左列与右列的父盒子（如 .content）添加 `overflow: hidden;` 触发 BFC 撑开高度；② 在浮动元素之后的 footer 上添加 `clear: both;`（或使用经典 `.clearfix::after { content: \"\"; display: block; clear: both; }` 伪元素清除浮动）。"
+      }
+    ],
+    "starter_filename": "exercise02.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>美丽山东（二列布局）</title>\n\t<style type=\"text/css\">\n\t\t* { margin: 0; padding: 0; box-sizing: border-box; }\n\t\tbody { font-family: \"微软雅黑\", sans-serif; font-size: 14px; color: #333; background: #f2f4f7; }\n\t\t.page { width: 1000px; margin: 16px auto; background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }\n\t\theader { height: 140px; background: linear-gradient(135deg, #2b5876, #4e4376); color: #fff; text-align: center; line-height: 140px; font-size: 32px; letter-spacing: 6px; }\n\t\t.content { overflow: hidden; /* 清除浮动 */ }\n\t\t.left { width: 220px; float: left; background: #eef3f7; padding: 16px; min-height: 360px; }\n\t\t.left li { list-style: none; line-height: 36px; border-bottom: 1px dashed #c8d6e5; }\n\t\t.right { width: 780px; float: right; padding: 24px 28px; line-height: 28px; }\n\t\t.right h2 { margin-bottom: 12px; color: #2b5876; }\n\t\t.right p { text-indent: 2em; margin-bottom: 12px; }\n\t\tfooter { clear: both; height: 56px; line-height: 56px; text-align: center; background: #2b5876; color: #fff; font-size: 13px; }\n\t</style>\n</head>\n<body>\n\t<div class=\"page\">\n\t\t<header>美丽山东</header>\n\t\t<div class=\"content\">\n\t\t\t<aside class=\"left\">\n\t\t\t\t<ul>\n\t\t\t\t\t<li>山东介绍</li>\n\t\t\t\t\t<li>历史沿革</li>\n\t\t\t\t\t<li>自然地理</li>\n\t\t\t\t\t<li>风景名胜</li>\n\t\t\t\t\t<li>齐鲁文化</li>\n\t\t\t\t</ul>\n\t\t\t</aside>\n\t\t\t<main class=\"right\">\n\t\t\t\t<h2>山东介绍</h2>\n\t\t\t\t<p>山东，因居太行山以东而得名，简称“鲁”，省会济南，是中国华东地区的重要沿海大省，也是儒家文化发源地。</p>\n\t\t\t\t<p>东临渤海、黄海，境内有“五岳独尊”泰山、泉城济南、帆船之都青岛、三孔圣地曲阜等著名景观，山海风光与人文底蕴交相辉映。</p>\n\t\t\t</main>\n\t\t</div>\n\t\t<footer>美丽山东 · HTML5+CSS3 二列布局实训</footer>\n\t</div>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "页面总版心宽 1000px 且水平居中",
+      "二列布局左侧目录栏与右侧正文区并排不掉行",
+      "父容器正确清除浮动，页脚 <footer> 稳居最底部不发生错位重叠"
+    ]
+  },
+  "extended_reading": {
+    "title": "响应式布局",
+    "pages": [
+      170
+    ],
+    "summary": "2010 年 5 月伊桑·马科特（Ethan Marcotte）提出“响应式布局（Responsive Web Design）”概念，让同一套网页代码能根据电脑、平板、手机等不同屏幕尺寸自动调整排版与字号，实现“一站多用”。",
+    "rules": [
+      "优点 1（多终端适应性强）：自动兼容电脑、平板、手机屏幕，阅读体验好。",
+      "优点 2（节约成本）：只需维护一套网站代码，无需分别开发 PC 版和手机版两套站点。",
+      "缺点 1（加载时间偏长）：传统粗暴隐藏 PC 模块的方式会让手机也多下载隐藏资源（现代可用按需加载优化）。",
+      "缺点 2（超复杂系统灵活性受限）：信息极度密集的大型功能门户做单套响应式难度较高，需要精心规划移动端折叠架构。"
+    ]
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_10_float_drop_line",
+      "title": "三列布局算错 1 像素，最右边那一列直接掉到第二行去了！",
+      "bad_code": ".content { width: 1000px; }\n.left { width: 200px; float: left; }\n.middle { width: 600px; margin: 0 5px; float: left; } /* 200+610+200=1010px > 1000px！ */\n.right { width: 200px; float: right; }",
+      "good_code": ".middle { width: 590px; margin: 0 5px; float: left; } /* 200+600+200=1000px 严丝合缝！ */",
+      "symptom": "明明三列加起来看着差不多，结果右栏直接摔到左下角去了。",
+      "fix_tip": "float 排多列必须死守算术账本：所有列的 width + padding + border + margin 总和必须严格 ≤ 父容器宽度！推荐直接升级到 Flexbox 或 CSS Grid，浏览器自动帮你算宽度永不掉行！"
+    },
+    {
+      "id": "pitfall_10_parent_collapse",
+      "title": "忘了清除浮动，页脚 <footer> 直接飞到上面盖住正文了！",
+      "bad_code": ".content { width: 1000px; margin: 5px auto; } /* 没写固定高也没写 overflow: hidden！ */",
+      "good_code": ".content { width: 1000px; margin: 5px auto; overflow: hidden; }",
+      "symptom": "父容器高度塌成 0px，底部的页脚冲上来和左右两列撞车重叠。",
+      "fix_tip": "子元素全 float 飘走后，父容器就像抽干空气的塑料袋会瞬间瘪成 0 高度；给父容器加 `overflow: hidden;` 就能撑起高度！"
+    },
+    {
+      "id": "pitfall_10_fullbleed_content_edge",
+      "title": "做通栏导航设了 width: 100%，结果里面的菜单文字全贴在屏幕最左边！",
+      "bad_code": "<nav style=\"width:100%; background:#1c4ba9;\">首页 学院概况 ...</nav>",
+      "good_code": "<nav style=\"width:100%; background:#1c4ba9;\">\n  <div class=\"navCon\" style=\"width:1200px; margin:0 auto;\">首页 学院概况 ...</div>\n</nav>",
+      "symptom": "在 27 寸大显示器上，导航文字歪在最左上角，跟中间 1200px 居中的内容完全对不上齐。",
+      "fix_tip": "通栏布局永远是“两层套盒”：外层 100% 负责把颜色涂满整条屏幕，内层 1200px + margin: 0 auto 负责让内容和下面版心对齐！"
+    },
+    {
+      "id": "pitfall_10_float_no_width",
+      "title": "浮动块忘了写 width，文字一多就把整行撑满导致无法并排",
+      "bad_code": ".left { float: left; } .right { float: right; }",
+      "good_code": ".left { width: 290px; float: left; } .right { width: 700px; float: right; }",
+      "symptom": "设了浮动却依然上下两行排着，根本没有变成二列。",
+      "fix_tip": "如原书 p163 提醒：给元素设置 float 时，务必同时明确设置它的 width（或改用 Flexbox `flex: 1` 自动分配）。"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "grid_replaces_float_three_col",
+      "category": "现代布局升维（CSS Grid）",
+      "title": "3 行 CSS Grid 降维打击原书 30 行 float 三列布局！",
+      "summary": "原书第 4 行 `#fourrow` 为了排 3 列，必须手工心算 `(1200 - 18×2) / 3 = 388px`，还要区分 `.product1` 和 `.product2` 避免左边多出边距！用现代 CSS Grid 只需 3 行代码，自动均分三等份、绝无高度塌陷、永不 1px 掉行！",
+      "code": "#fourrow {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr); /* 自动均分三列，不用算 388px！ */\n  gap: 18px;                             /* 列缝自动只在中间出现，首列不偏！ */\n}"
+    },
+    {
+      "id": "responsive_media_collapse",
+      "category": "手机端响应式适配",
+      "title": "加一段 `@media (max-width: 768px)`，三列主页手机上自动变舒适单列！",
+      "summary": "呼应原书 p170 扩展阅读《响应式布局》：把固定 `width: 1200px` 改为 `max-width: 1200px; width: 94%;`，再在屏幕窄于 768px 时用媒体查询把 `grid-template-columns` 切换为 `1fr`，电脑大气三列、手机丝滑单列一气呵成！",
+      "code": ".main { max-width: 1200px; width: 94%; margin: 0 auto; }\n#fourrow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }\n@media (max-width: 768px) {\n  #fourrow { grid-template-columns: 1fr; }\n}"
+    },
+    {
+      "id": "flexbox_two_col_asymmetric",
+      "category": "现代布局升维（Flexbox）",
+      "title": "非等宽二列（如 462px + 720px）：用 `display: flex; gap: 18px;` 一步到位",
+      "summary": "像 `#tworow` 这种左窄右宽二列，只需给父容器写 `display: flex; gap: 18px;`，左栏定宽 `width: 462px`，右栏写 `flex: 1` 自动吃掉剩余所有空间，彻底告别 `float` 和 `overflow: hidden`！"
+    },
+    {
+      "id": "ai_mindset_task10",
+      "category": "AI 时代前端心法",
+      "title": "画好线框草图再找 AI：按“通栏 + 版心 + 行列”描述需求",
+      "summary": "把页面拆成类似任务 10 的结构语言告诉 AI：“顶部和页脚全屏通栏、版心 1200px 居中；主体第 1 行左右比例 4:6，第 2 行等宽三列卡片，768px 以下自动折叠单列”，AI 写出来的代码结构清晰得像资深架构师！"
+    }
+  ]
+}

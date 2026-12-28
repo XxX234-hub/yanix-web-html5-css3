@@ -1,0 +1,1553 @@
+{
+  "task_number": 2,
+  "task_id": "task02",
+  "title": "任务2 搭建简单学院网站",
+  "short_title": "搭建简单学院网站",
+  "fresh_analogy": "用 HTML5 搭建多页网站，就像给一本书排版并装订成册：<h1>~<h6> 是书里的一级到六级目录标题，<p> 是自然段，<ul>/<ol>/<dl> 是条目清单，<img> 是插图，而 <a> 超链接就是装在纸页之间的“任意门”——既能跳去别的网页（跨页），也能一键滑到本页指定章节（锚点）。",
+  "key_takeaways": [
+    "HTML5 四大基础骨架：<!DOCTYPE html> 声明 + <html> 根标签 + <head> 幕后配置（含 UTF-8 与 <title>）+ <body> 可见主体内容。",
+    "标签通用铁律：双标签成对闭合（<p>...</p>），单标签无闭合（<hr>、<br>、<img>）；属性只写在开始标签内并用英文双引号包裹；HTML 注释写 <!-- 注释 -->。",
+    "文本排版常用标签：<h1>~<h6>（h1 最大、独占一行加粗）、<p>（分段）、<br>（换行不分段）、<hr>（水平线）、<strong>/<em>/<del>/<ins>、特殊字符 &nbsp; / &copy; / &lt; / &gt;（分号不能省！）。",
+    "三大列表各司其职：<ul> 无序列表（圆点，最常用于新闻与导航，ul 里只能直接放 li）、<ol> 有序列表（1/2/3 编号）、<dl><dt><dd> 自定义列表（术语+解释）。",
+    "超链接与图像黄金属性：<a href=\"目标\" target=\"_blank\"> 新窗口打开，锚点两步走（id=\"名\" + href=\"#名\"），<img src=\"相对路径\" alt=\"加载失败替代文本\" title=\"悬停提示\">。"
+  ],
+  "lab_config": {
+    "mode": "html5_tag_workbench",
+    "default_example_id": "school_index",
+    "controls": [
+      {
+        "prop": "headingLevel",
+        "label": "标题级别 h1~h6",
+        "options": [
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "h5",
+          "h6"
+        ],
+        "default": "h2"
+      },
+      {
+        "prop": "listType",
+        "label": "列表类型",
+        "options": [
+          "ul",
+          "ol",
+          "dl"
+        ],
+        "default": "ul"
+      },
+      {
+        "prop": "linkTarget",
+        "label": "超链接打开方式 target",
+        "options": [
+          "_self",
+          "_blank"
+        ],
+        "default": "_blank"
+      },
+      {
+        "prop": "imgWidth",
+        "label": "图片宽度 width",
+        "min": 160,
+        "max": 480,
+        "step": 20,
+        "default": 400,
+        "unit": "px"
+      }
+    ]
+  },
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 12,
+    "end": 39
+  },
+  "source_pages": [
+    {
+      "page": 12,
+      "file": "3ab4d3996514062bc32f21983f9f1eda.jpg",
+      "summary": "任务2扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 13,
+      "file": "a951ff2af2fb1a95710a85e1c51051d2.jpg",
+      "summary": "2.1 任务描述（图2-1~2-4）、2.2 知识准备"
+    },
+    {
+      "page": 14,
+      "file": "186ee2c0c6150a18d5cbb44069e541bb.jpg",
+      "summary": "2.2.1 HTML5文档的基本结构（含微课2-1、例2-1 example01.html）"
+    },
+    {
+      "page": 15,
+      "file": "c7d334947cd5bce3aeb337c6e874cd3b.jpg",
+      "summary": "<body>标记、2.2.2 HTML标记及其属性（图2-5 标记规则）"
+    },
+    {
+      "page": 16,
+      "file": "7941bbc72987ff5a7198577b6f23532f.jpg",
+      "summary": "图2-6 属性规则、注释标记、2.2.3 HTML文本标记（含微课2-2）、1. 标题标记、例2-2开头"
+    },
+    {
+      "page": 17,
+      "file": "2a7822bfb08fb711622e10d435bcc3b9.jpg",
+      "summary": "例2-2（example02.html 图2-7）、2. 段落标记、例2-3（example03.html）"
+    },
+    {
+      "page": 18,
+      "file": "2e74ff7f4027b5ee196d39f68bfd8e00.jpg",
+      "summary": "图2-8 段落标记、3. 水平线标记、例2-4（example04.html 图2-9）"
+    },
+    {
+      "page": 19,
+      "file": "37f3ae16917ba6010ec371ddf0398fb6.jpg",
+      "summary": "4. 换行标记、例2-5（example05.html 图2-10）、5. 字体样式标记（开头）"
+    },
+    {
+      "page": 20,
+      "file": "000c23bff877fefca249ffde7944bdf4.jpg",
+      "summary": "图2-11 字体样式标记、例2-6（example06.html 图2-12）、6. 特殊字符（开头）"
+    },
+    {
+      "page": 21,
+      "file": "3091e64def354cd130204a4ad40c653a.jpg",
+      "summary": "表2-1 常用特殊字符符号代码、例2-7（example07.html 图2-13）"
+    },
+    {
+      "page": 22,
+      "file": "a8ec9ec855c2732437baced3e8810802.jpg",
+      "summary": "2.2.4 HTML列表标记（含微课2-3）、1. 无序列表、例2-8（example08.html 图2-14）"
+    },
+    {
+      "page": 23,
+      "file": "d4849a54989ef722fbea41917f6ccc89.jpg",
+      "summary": "2. 有序列表、例2-9（example09.html 图2-15）"
+    },
+    {
+      "page": 24,
+      "file": "b8c7db5e29150260ac6631764a9bb40a.jpg",
+      "summary": "3. 列表嵌套、例2-10（example10.html 图2-16）、4. 自定义列表（开头）"
+    },
+    {
+      "page": 25,
+      "file": "6505698b9a99601c8599431e1d7a3e3e.jpg",
+      "summary": "自定义列表说明、例2-11（example11.html 图2-17）"
+    },
+    {
+      "page": 26,
+      "file": "8570a25ed41f9b7befc8a1ab9e985933.jpg",
+      "summary": "2.2.5 HTML超链接标记（含微课2-4、图2-18、href/target/title）、1. 页面间的超链接"
+    },
+    {
+      "page": 27,
+      "file": "1f34a9f811cfb1eb2981e52846ff637a.jpg",
+      "summary": "例2-12（example12_1.html & example12_2.html 图2-19/2-20）、2. 锚点链接（开头）"
+    },
+    {
+      "page": 28,
+      "file": "0c1151873e3b0f64f011cfaeea0df5f4.jpg",
+      "summary": "锚点链接两步法、例2-13（example13.html 图2-21/2-22）"
+    },
+    {
+      "page": 29,
+      "file": "846fdfc8c338029203e00a9ab0367a00.jpg",
+      "summary": "3. 空链接、2.2.6 HTML图像标记（含微课2-5、图2-23 JPG/GIF/PNG）、例2-14开头"
+    },
+    {
+      "page": 30,
+      "file": "fe58ad66ddfc96aeecf16b49aa3061a3.jpg",
+      "summary": "例2-14（example14.html images/li.png 图2-24）及图像注意事项"
+    },
+    {
+      "page": 31,
+      "file": "d1428652f3583b4d671152047c51a044.jpg",
+      "summary": "3. 使用图像创建超链接、例2-15（example15.html images/logo.png & fj.jpg 图2-25~2-27）"
+    },
+    {
+      "page": 32,
+      "file": "8cef6dbf5708c6bf743de5384184b74c.jpg",
+      "summary": "2.3 任务实现（含微课2-6）、2.3.1 创建网站目录 school/images、2.3.2 创建网站首页 index.html"
+    },
+    {
+      "page": 33,
+      "file": "99368220ef6b3adc38613551b5bdbb30.jpg",
+      "summary": "2.3.3 创建学院简介页面 intr.html、2.3.4 创建学院新闻页面（开头）"
+    },
+    {
+      "page": 34,
+      "file": "db0b9b91ebdfd2a4ef43f9b733ff1a9a.jpg",
+      "summary": "2.3.4 创建学院新闻页面 news.html、2.3.5 创建新闻详情页面（开头）"
+    },
+    {
+      "page": 35,
+      "file": "fe4567aaf25b8bd9e038f707084066c5.jpg",
+      "summary": "2.3.5 创建新闻详情页面 news1.html 与首页/新闻页联调链接、任务小结（开头）"
+    },
+    {
+      "page": 36,
+      "file": "a4129e72ee0a77be21cdc85122bfb87c.jpg",
+      "summary": "图2-28 任务2主要知识点导图、习题2 单项选择题1–6"
+    },
+    {
+      "page": 37,
+      "file": "1094b5a842b3e79306bffc5b9098a202.jpg",
+      "summary": "习题2 单选7–12与判断1–10、实训2（含二维码2-7实训2参考步骤）"
+    },
+    {
+      "page": 38,
+      "file": "676e53a338b4c5722e719148b29eb71e.jpg",
+      "summary": "实训2 图2-29/2-30（网页设计中色彩的运用、宋词赏析锚点、个人网站）与总结、扩展阅读：HTML5标准的制定（开头）"
+    },
+    {
+      "page": 39,
+      "file": "9692d53b94e0d6d50917ed7934d3fd26.jpg",
+      "summary": "扩展阅读：HTML5标准的制定（W3C 与中国互联网企业成员）"
+    }
+  ],
+  "scenario_intro": "李华学习了任务 1 后，他迫切地想学习更多的 HTML5 知识，想知道如何在网页上添加更多的内容，比如怎样在网页上添加标题、段落、列表、图像和超链接等。接下来，我们就和李华一起来学习 HTML5 网页的基本结构和常用的 HTML5 标记，最后利用这些知识搭建简单学院网站。",
+  "learning_objectives": [
+    "掌握 HTML5 网页的基本结构；",
+    "掌握常用的 HTML5 标记；",
+    "熟练使用 HTML5 常用标记搭建简单网站；",
+    "在编写代码时养成认真、细致、精益求精的工匠精神。"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 2-1",
+      "title": "HTML5文档的基本结构",
+      "type": "video",
+      "page": 14,
+      "file": "186ee2c0c6150a18d5cbb44069e541bb.jpg",
+      "section": "2.2.1 HTML5 文档的基本结构"
+    },
+    {
+      "code": "微课 2-2",
+      "title": "HTML文本标记",
+      "type": "video",
+      "page": 16,
+      "file": "7941bbc72987ff5a7198577b6f23532f.jpg",
+      "section": "2.2.3 HTML 文本标记"
+    },
+    {
+      "code": "微课 2-3",
+      "title": "HTML列表标记",
+      "type": "video",
+      "page": 22,
+      "file": "a8ec9ec855c2732437baced3e8810802.jpg",
+      "section": "2.2.4 HTML 列表标记"
+    },
+    {
+      "code": "微课 2-4",
+      "title": "HTML超链接标记",
+      "type": "video",
+      "page": 26,
+      "file": "8570a25ed41f9b7befc8a1ab9e985933.jpg",
+      "section": "2.2.5 HTML 超链接标记"
+    },
+    {
+      "code": "微课 2-5",
+      "title": "HTML图像标记",
+      "type": "video",
+      "page": 29,
+      "file": "846fdfc8c338029203e00a9ab0367a00.jpg",
+      "section": "2.2.6 HTML 图像标记"
+    },
+    {
+      "code": "微课 2-6",
+      "title": "任务实现",
+      "type": "video",
+      "page": 32,
+      "file": "8cef6dbf5708c6bf743de5384184b74c.jpg",
+      "section": "2.3 任务实现"
+    },
+    {
+      "code": "2-7",
+      "title": "实训 2 参考步骤",
+      "type": "practice_guide_qr",
+      "page": 37,
+      "file": "1094b5a842b3e79306bffc5b9098a202.jpg",
+      "section": "实训 2"
+    }
+  ],
+  "required_assets": [
+    {
+      "path": "images/school1.jpg",
+      "used_in": [
+        "school/index.html (2.3.2 创建网站首页)"
+      ],
+      "description": "学院鸟瞰图（宽 400px，复用任务 4 素材包）",
+      "recommended_size": "800x600px"
+    },
+    {
+      "path": "images/lianmeng.jpg",
+      "used_in": [
+        "school/news1.html (2.3.5 创建新闻详情页面)"
+      ],
+      "description": "软件行业产教联盟成立现场图",
+      "recommended_size": "800x500px"
+    },
+    {
+      "path": "images/li.png",
+      "used_in": [
+        "example14.html (例2-14 图像标记)"
+      ],
+      "description": "W3C 标志配图（宽 300px）",
+      "recommended_size": "300x160px 透明底 PNG"
+    },
+    {
+      "path": "images/logo.png",
+      "used_in": [
+        "example15.html (例2-15 图像超链接)"
+      ],
+      "description": "网站 Logo 图标（复用任务 4 素材包）",
+      "recommended_size": "120x40px"
+    },
+    {
+      "path": "images/fj.jpg",
+      "used_in": [
+        "example15.html (例2-15 图像超链接点击查看大图)"
+      ],
+      "description": "校园自然风景照片（缩略图宽 300px，点击跳原图）",
+      "recommended_size": "1200x800px"
+    }
+  ],
+  "book_errata": [
+    {
+      "page": 32,
+      "location": "2.3.2 创建首页 index.html → 友情链接",
+      "original_text": "<a href=\" https://www.sdcit.edu.cn\" target=\"_blank\">学院官网</a>",
+      "corrected_text": "<a href=\"https://www.sdcit.edu.cn\" target=\"_blank\">学院官网</a>",
+      "note": "原书印刷在 href 开头引号后多印了一个空格，编码时应去掉前导空格以免某些环境路径解析异常。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "2.1",
+      "title": "2.1 任务描述",
+      "page": 13,
+      "book_text": "综合利用 HTML5 标记，搭建一个简单学院网站，页面浏览效果如图 2-1～图 2-4 所示，具体要求如下：\n（1）从主页可以链接到其他页面，从其他页面可以返回到主页。\n（2）在主页中创建友情链接，链接到百度网站和学院官网。\n（3）在学院新闻页面中，新闻条目采用无序列表展示，且每个条目都建立超链接。\n（4）单击学院新闻页面中的第一条新闻，链接到新闻详情页面。"
+    },
+    {
+      "id": "2.2",
+      "title": "2.2 知识准备",
+      "page": 13,
+      "subsections": [
+        {
+          "id": "2.2.1",
+          "title": "2.2.1 HTML5 文档的基本结构",
+          "pages": [
+            14,
+            15
+          ],
+          "summary": "HTML5 文档由 4 大核心结构组成：`<!DOCTYPE html>`（文档类型声明）、`<html>...</html>`（根标记）、`<head>...</head>`（头部配置区，全文档只能有一对）、`<body>...</body>`（主体可见区，全文档只能有一对且与 `<head>` 并列）。"
+        },
+        {
+          "id": "2.2.2",
+          "title": "2.2.2 HTML 标记及其属性",
+          "pages": [
+            15,
+            16
+          ],
+          "key_points": [
+            {
+              "term": "标记 4 条规则（图2-5）",
+              "desc": "① 以 `<` 开始、`>` 结束；② 分双标记和单标记（单标记无结束标记如 `<hr>`）；③ 不区分大小写但推荐小写；④ 可嵌套、可同时使用。"
+            },
+            {
+              "term": "属性 6 条规则（图2-6）",
+              "desc": "① 必须写在开始标记里；② 不同属性间用空格隔开；③ 属性值用双引号引起来；④ 未设置时采用默认值；⑤ 属性先后顺序任意；⑥ 有的标记无属性。"
+            },
+            {
+              "term": "注释标记",
+              "desc": "`<!-- 注释文字 -->`，便于阅读维护，不会显示在浏览器画面里。"
+            }
+          ]
+        },
+        {
+          "id": "2.2.3",
+          "title": "2.2.3 HTML 文本标记",
+          "pages": [
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "key_points": [
+            {
+              "term": "标题标记 <h1>~<h6>",
+              "desc": "h1 最大、h6 最小，默认加粗且单独占一行。"
+            },
+            {
+              "term": "段落标记 <p>...</p>",
+              "desc": "paragraph 缩写，定义独立自然段，自带段间距。"
+            },
+            {
+              "term": "水平线 <hr> 与换行 <br>",
+              "desc": "均为单标记；`<hr>` 画分割线；`<br>` 强制换行但不分段。"
+            },
+            {
+              "term": "字体样式标记（图2-11）",
+              "desc": "`<strong>` 粗体、`<em>` 斜体、`<del>` 删除线、`<ins>` 下画线。"
+            },
+            {
+              "term": "常用特殊字符（表2-1）",
+              "desc": "`&nbsp;`（英文空格）、`&gt;`（>）、`&lt;`（<）、`&copy;`（©）、`&reg;`（®）、`&yen;`（¥）——注意区分大小写且结尾分号不能省！"
+            }
+          ]
+        },
+        {
+          "id": "2.2.4",
+          "title": "2.2.4 HTML 列表标记",
+          "pages": [
+            22,
+            23,
+            24,
+            25
+          ],
+          "key_points": [
+            {
+              "term": "无序列表 <ul><li>",
+              "desc": "unordered list，圆点符号排列；注意 `<ul></ul>` 内部只能直接嵌套 `<li>`，不允许裸写文字，但 `<li>` 内部是容器可装任何元素。"
+            },
+            {
+              "term": "有序列表 <ol><li>",
+              "desc": "ordered list，以数字 1, 2, 3 自动编号排列。"
+            },
+            {
+              "term": "列表嵌套",
+              "desc": "`<li>` 内可再嵌套 `<ul>` 或 `<ol>` 实现多级大纲/课程表（例 2-10）。"
+            },
+            {
+              "term": "自定义列表 <dl><dt><dd>",
+              "desc": "无项目符号，`<dt>` 表示条目名称，`<dd>` 表示描述数据且自动缩进（例 2-11）。"
+            }
+          ]
+        },
+        {
+          "id": "2.2.5",
+          "title": "2.2.5 HTML 超链接标记",
+          "pages": [
+            26,
+            27,
+            28,
+            29
+          ],
+          "key_points": [
+            {
+              "term": "基本语法",
+              "desc": "`<a href=\"目标地址\" target=\"目标窗口\" title=\"提示文本\">热点文字</a>`。"
+            },
+            {
+              "term": "绝对 URL vs 相对 URL",
+              "desc": "外站用绝对路径（如 `https://www.baidu.com`）；本站用相对路径（如 `webs/page1.html` 或上级目录 `../page1.html`）。"
+            },
+            {
+              "term": "target 窗口属性",
+              "desc": "`_self`（默认，当前窗口打开）、`_blank`（新建浏览器标签页打开）。"
+            },
+            {
+              "term": "三种链接形式（图2-18）",
+              "desc": "① 页面间超链接；② 锚点链接（第一步 `id=\"锚点名\"`，第二步 `<a href=\"#锚点名\">` 实现页内瞬移）；③ 空链接（`<a href=\"#\">` 占位假链接）。"
+            }
+          ]
+        },
+        {
+          "id": "2.2.6",
+          "title": "2.2.6 HTML 图像标记",
+          "pages": [
+            29,
+            30,
+            31
+          ],
+          "key_points": [
+            {
+              "term": "常用 Web 图像格式（图2-23）",
+              "desc": "JPG（有损压缩、超 256 色，适合照片）；GIF（无损、仅 256 色，支持动画与透明）；PNG（体积小于 GIF、色彩平滑支持透明，不支持动画）。"
+            },
+            {
+              "term": "<img> 语法与 5 大属性",
+              "desc": "`<img src=\"路径\" alt=\"替换文本\" title=\"提示文本\" width=\"宽\" height=\"高\">`。仅设 width 或 height 其中一个时，另一边会按原比例自动缩放不拉伸变形！"
+            },
+            {
+              "term": "图像超链接",
+              "desc": "用 `<a href=\"...\">` 包裹 `<img>` 即可点击图片跳转网站或查看大图（例 2-15）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "title": "2.3 任务实现",
+      "pages": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "subsections": [
+        {
+          "id": "2.3.1",
+          "title": "2.3.1 创建网站目录",
+          "page": 32,
+          "summary": "在 chapter02 下创建 `school` 文件夹及子文件夹 `school/images` 存放全部图片。"
+        },
+        {
+          "id": "2.3.2",
+          "title": "2.3.2 创建网站首页",
+          "pages": [
+            32,
+            33
+          ],
+          "summary": "创建 `school/index.html`，含欢迎标题、栏目导航链接、400px 学院鸟瞰图、百度/学院官网新窗口友情链接与版权声明。"
+        },
+        {
+          "id": "2.3.3",
+          "title": "2.3.3 创建学院简介页面",
+          "page": 33,
+          "summary": "创建 `school/intr.html`，使用 `<h2>`、`<hr>`、`<p>` 与返回首页链接。"
+        },
+        {
+          "id": "2.3.4",
+          "title": "2.3.4 创建学院新闻页面",
+          "page": 34,
+          "summary": "创建 `school/news.html`，用 `<ul><li><a>` 展示 7 条校园新闻与返回链接。"
+        },
+        {
+          "id": "2.3.5",
+          "title": "2.3.5 创建新闻详情页面",
+          "pages": [
+            34,
+            35
+          ],
+          "summary": "创建 `school/news1.html` 展示产教联盟新闻与 `images/lianmeng.jpg`，并回填 `index.html` 与 `news.html` 的真实页面跳转链接完成 4 页互通！"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "example01",
+      "code_number": "例 2-1",
+      "section_code": "2.2.1",
+      "title": "HTML5 文档的基本结构",
+      "book_label": "例 2-1 HTML5 文档的基本结构",
+      "project_folder": "chapter02",
+      "file_name": "example01.html",
+      "filename": "example01.html",
+      "pages": [
+        14
+      ],
+      "description": "新建 HTML 文件时自动生成的标准 HTML5 基础文档骨架（DOCTYPE / html / head / meta / title / body）。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title></title>\n\t</head>\n\t<body>\n\t</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 1,
+          "code": "<!DOCTYPE html>",
+          "comment": "HTML5 文档类型声明，必须放在文档最前面。"
+        },
+        {
+          "line": 2,
+          "code": "<html>",
+          "comment": "HTML 文档根标记，包裹头部和主体全部内容。"
+        },
+        {
+          "line": 3,
+          "code": "\t<head>",
+          "comment": "头部标记：放置字符编码、标题、样式等元信息（全文档仅一对）。"
+        },
+        {
+          "line": 4,
+          "code": "\t\t<meta charset=\"utf-8\">",
+          "comment": "UTF-8 编码声明，防止中文乱码。"
+        },
+        {
+          "line": 7,
+          "code": "\t<body>",
+          "comment": "主体标记：所有网页可见内容均写在此对标记内（全文档仅一对，与 head 并列）。"
+        }
+      ]
+    },
+    {
+      "example_id": "example02",
+      "code_number": "例 2-2",
+      "section_code": "2.2.3",
+      "title": "标题标记（h1~h6 与 p 对比）",
+      "book_label": "例 2-2 标题标记（h1~h6 与 p 对比）",
+      "project_folder": "chapter02",
+      "file_name": "example02.html",
+      "filename": "example02.html",
+      "pages": [
+        16,
+        17
+      ],
+      "description": "同屏展示 <h1> 到 <h6> 六级标题与普通段落 <p> 的字号和加粗层级差异。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>标题标记</title>\n</head>\n<body>\n\t<h1>凡是过往，皆为序章。</h1>\n\t<h2>凡是过往，皆为序章。</h2>\n\t<h3>凡是过往，皆为序章。</h3>\n\t<h4>凡是过往，皆为序章。</h4>\n\t<h5>凡是过往，皆为序章。</h5>\n\t<h6>凡是过往，皆为序章。</h6>\n\t<p>凡是过往，皆为序章</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t<h1>凡是过往，皆为序章。</h1>",
+          "comment": "h1 级别最高字号最大，一张网页通常只放 1 个核心主标题。"
+        },
+        {
+          "line": 13,
+          "code": "\t<h6>凡是过往，皆为序章。</h6>",
+          "comment": "h6 字号最小，甚至比普通段落 <p> 还要小，但依然保持加粗与独占一行。"
+        }
+      ]
+    },
+    {
+      "example_id": "example03",
+      "code_number": "例 2-3",
+      "section_code": "2.2.3",
+      "title": "段落标记（p）",
+      "book_label": "例 2-3 段落标记（p）",
+      "project_folder": "chapter02",
+      "file_name": "example03.html",
+      "filename": "example03.html",
+      "pages": [
+        17,
+        18
+      ],
+      "description": "使用 <h2> 和两对 <p> 段落标记展示未来信息学院简介的两个独立自然段。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>段落标记</title>\n</head>\n<body>\n\t<h2>未来信息学院简介</h2>\n\t<p>未来信息学院是省人民政府批准设立、教育部备案的公办省属普通高等学校，学校秉持“以服务发展为宗旨，以促进就业为导向”的办学方针，遵循“以人为本、德技双馨、产教融合、服务社会”的办学理念，以“建设有特色高水平高职院校”为目标，建立了开放创新强校模式，累积了优质的教育资源，形成了良好的育人环境。学校的管理水平、教学质量、办学特色得到社会各界的广泛肯定。</p>\n\t<p>学校是教育部批准的“国家示范性软件职业技术学院”首批建设单位，部队士官人才培养定点院校，“3+2”对口贯通分段培养本科招生试点院校，省示范性高职单独招生试点院校；是国家首批“电子信息产业高技能人才培养基地”“省级服务外包人才培训基地”“省级劳务外派培训基地”“省信息安全培训中心”；荣获“全国信息产业系统先进集体”“省职业教育先进集体”“德育工作优秀高校”等称号。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t<h2>未来信息学院简介</h2>",
+          "comment": "二级标题，默认加粗独占一行。"
+        },
+        {
+          "line": 9,
+          "code": "\t<p>未来信息学院是省人民政府批准设立...</p>",
+          "comment": "第一自然段，浏览器会自动在上下留出段落间距。"
+        },
+        {
+          "line": 10,
+          "code": "\t<p>学校是教育部批准的...</p>",
+          "comment": "第二自然段，多个段落需使用多对 <p>...</p> 标记。"
+        }
+      ]
+    },
+    {
+      "example_id": "example04",
+      "code_number": "例 2-4",
+      "section_code": "2.2.3",
+      "title": "水平线标记（hr）",
+      "book_label": "例 2-4 水平线标记（hr）",
+      "project_folder": "chapter02",
+      "file_name": "example04.html",
+      "filename": "example04.html",
+      "pages": [
+        18
+      ],
+      "description": "在标题与段落之间插入单标记 <hr> 绘制一条水平分割线。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>水平线标记</title>\n</head>\n<body>\n\t<h2>未来信息学院简介</h2>\n\t<hr>\n\t<p>未来信息学院是省人民政府批准设立、教育部备案的公办省属普通高等学校，学校秉持“以服务发展为宗旨，以促进就业为导向”的办学方针，遵循“以人为本、德技双馨、产教融合、服务社会”的办学理念，以“建设有特色高水平高职院校”为目标，建立了开放创新强校模式，累积了优质的教育资源，形成了良好的育人环境。学校的管理水平、教学质量、办学特色得到社会各界的广泛肯定。</p>\n\t<p>学校是教育部批准的“国家示范性软件职业技术学院”首批建设单位，部队士官人才培养定点院校，“3+2”对口贯通分段培养本科招生试点院校，省示范性高职单独招生试点院校；是国家首批“电子信息产业高技能人才培养基地”“省级服务外包人才培训基地”“省级劳务外派培训基地”“省信息安全培训中心”；荣获“全国信息产业系统先进集体”“省职业教育先进集体”“德育工作优秀高校”等称号。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 9,
+          "code": "\t<hr>",
+          "comment": "hr 是 horizontal rule（水平线）缩写，单标记，无需结束标记。"
+        }
+      ]
+    },
+    {
+      "example_id": "example05",
+      "code_number": "例 2-5",
+      "section_code": "2.2.3",
+      "title": "换行标记（br）",
+      "book_label": "例 2-5 换行标记（br）",
+      "project_folder": "chapter02",
+      "file_name": "example05.html",
+      "filename": "example05.html",
+      "pages": [
+        19
+      ],
+      "description": "以陆游《冬夜读书示子聿》演示单标记 <br> 实现段落内强制换行但不分段。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>换行标记</title>\n</head>\n<body>\n\t<h1>冬夜读书示子聿</h1>\n\t<hr>\n\t<h3>[宋] 陆游</h3>\n\t<p>\n\t\t古人学问无遗力，<br>\n\t\t少壮工夫老始成。<br>\n\t\t纸上得来终觉浅，<br>\n\t\t绝知此事要躬行。\n\t</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 12,
+          "code": "\t\t古人学问无遗力，<br>",
+          "comment": "br 是 break 缩写，强制换行但四句诗仍属于同一个 <p> 段落，行距紧凑不分段。"
+        }
+      ]
+    },
+    {
+      "example_id": "example06",
+      "code_number": "例 2-6",
+      "section_code": "2.2.3",
+      "title": "字体样式标记（strong / em / del / ins）",
+      "book_label": "例 2-6 字体样式标记（strong / em / del / ins）",
+      "project_folder": "chapter02",
+      "file_name": "example06.html",
+      "filename": "example06.html",
+      "pages": [
+        20
+      ],
+      "description": "以陆游《冬夜读书示子聿》综合演练 <hr>、<br> 以及粗体、斜体、删除线、下画线四大文本标记。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>字体样式标记</title>\n</head>\n<body>\n\t<h1>冬夜读书示子聿</h1>\n\t<hr>\n\t<h3>[宋] 陆游</h3>\n\t<p>\n\t\t<strong>古人学问无遗力，</strong><br>\n\t\t<em>少壮工夫老始成。</em><br>\n\t\t<del>纸上得来终觉浅，</del><br>\n\t\t<ins>绝知此事要躬行。</ins>\n\t</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 12,
+          "code": "\t\t<strong>古人学问无遗力，</strong><br>",
+          "comment": "<strong> 语义强调并加粗；<br> 强制换行但不开启新段落。"
+        },
+        {
+          "line": 13,
+          "code": "\t\t<em>少壮工夫老始成。</em><br>",
+          "comment": "<em> 以斜体强调。"
+        },
+        {
+          "line": 14,
+          "code": "\t\t<del>纸上得来终觉浅，</del><br>",
+          "comment": "<del> 添加删除线（常用于电商原价划线）。"
+        },
+        {
+          "line": 15,
+          "code": "\t\t<ins>绝知此事要躬行。</ins>",
+          "comment": "<ins> 添加下画线表示插入重点。"
+        }
+      ]
+    },
+    {
+      "example_id": "example07",
+      "code_number": "例 2-7",
+      "section_code": "2.2.3",
+      "title": "特殊字符符号代码（&nbsp; 与 &copy;）",
+      "book_label": "例 2-7 特殊字符符号代码（&nbsp; 与 &copy;）",
+      "project_folder": "chapter02",
+      "file_name": "example07.html",
+      "filename": "example07.html",
+      "pages": [
+        21
+      ],
+      "description": "使用 &nbsp; 在 HTML 中保留连续空格，用 &copy; 输出标准版权符号 ©。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>特殊字符</title>\n</head>\n<body>\n\t<h2>未来信息学院简介</h2>\n\t<hr>\n\t<p>&nbsp;&nbsp;未来信息学院是省人民政府批准设立、教育部备案的公办省属普通高等学校，学校秉持“以服务发展为宗旨，以促进就业为导向”的办学方针，遵循“以人为本、德技双馨、产教融合、服务社会”的办学理念，以“建设有特色高水平高职院校”为目标，建立了开放创新强校模式，累积了优质的教育资源，形成了良好的育人环境。学校的管理水平、教学质量、办学特色得到社会各界的广泛肯定。</p>\n\t<p>&nbsp;&nbsp;学校是教育部批准的“国家示范性软件职业技术学院”首批建设单位，部队士官人才培养定点院校，“3+2”对口贯通分段培养本科招生试点院校，省示范性高职单独招生试点院校；是国家首批“电子信息产业高技能人才培养基地”“省级服务外包人才培训基地”“省级劳务外派培训基地”“省信息安全培训中心”；荣获“全国信息产业系统先进集体”“省职业教育先进集体”“德育工作优秀高校”等称号。</p>\n\t<hr>\n\t<p>版权所有&copy;未来信息学院</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 10,
+          "code": "\t<p>&nbsp;&nbsp;未来信息学院...",
+          "comment": "浏览器会把代码里手敲的连续空格合并成 1 个，用 &nbsp; 才能强行留空格（学完 CSS 后改用 text-indent: 2em 更优雅）。"
+        },
+        {
+          "line": 13,
+          "code": "\t<p>版权所有&copy;未来信息学院</p>",
+          "comment": "&copy; 会被浏览器渲染为标准版权符号 ©，千万别漏结尾分号！"
+        }
+      ]
+    },
+    {
+      "example_id": "example08",
+      "code_number": "例 2-8",
+      "section_code": "2.2.4",
+      "title": "无序列表（ul / li）",
+      "book_label": "例 2-8 无序列表（ul / li）",
+      "project_folder": "chapter02",
+      "file_name": "example08.html",
+      "filename": "example08.html",
+      "pages": [
+        22
+      ],
+      "description": "使用 <ul> 与 <li> 创建带默认实心圆点项目符号的课程无序列表。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>无序列表</title>\n</head>\n<body>\n\t<h2>本学期所学课程</h2>\n\t<hr>\n\t<ul>\n\t\t<li>信息技术基础</li>\n\t\t<li>Web 前端基础</li>\n\t\t<li>Python 语言程序设计</li>\n\t\t<li>大学英语</li>\n\t</ul>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 10,
+          "code": "\t<ul>",
+          "comment": "ul 是 unordered list（无序列表）缩写，内部只能直接嵌套 <li>。"
+        },
+        {
+          "line": 11,
+          "code": "\t\t<li>信息技术基础</li>",
+          "comment": "每个 <li> 表示一项列表条目，默认在左侧显示小圆点。"
+        }
+      ]
+    },
+    {
+      "example_id": "example09",
+      "code_number": "例 2-9",
+      "section_code": "2.2.4",
+      "title": "有序列表（ol / li）",
+      "book_label": "例 2-9 有序列表（ol / li）",
+      "project_folder": "chapter02",
+      "file_name": "example09.html",
+      "filename": "example09.html",
+      "pages": [
+        23
+      ],
+      "description": "使用 <ol> 与 <li> 创建按 1、2、3、4 自动编号排列的课程有序列表。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>有序列表</title>\n</head>\n<body>\n\t<h2>本学期所学课程</h2>\n\t<hr>\n\t<ol>\n\t\t<li>信息技术基础</li>\n\t\t<li>Web 前端基础</li>\n\t\t<li>Python 语言程序设计</li>\n\t\t<li>大学英语</li>\n\t</ol>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 10,
+          "code": "\t<ol>",
+          "comment": "ol 是 ordered list（有序列表）缩写，浏览器自动按数字 1. 2. 3. 4. 顺序编号。"
+        }
+      ]
+    },
+    {
+      "example_id": "example10",
+      "code_number": "例 2-10",
+      "section_code": "2.2.4",
+      "title": "列表嵌套（ul 与 ol 混合课程表）",
+      "book_label": "例 2-10 列表嵌套（ul 与 ol 混合课程表）",
+      "project_folder": "chapter02",
+      "file_name": "example10.html",
+      "filename": "example10.html",
+      "pages": [
+        24
+      ],
+      "description": "在无序列表 <li> 内嵌套无序子列表与有序子列表，构建清晰层级课程表。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>列表嵌套</title>\n</head>\n<body>\n\t<h2>今天的课程表</h2>\n\t<hr>\n\t<ul>\n\t\t<li>上午课程\n\t\t\t<ul>\n\t\t\t\t<li>信息技术基础</li>\n\t\t\t\t<li>Web 前端基础</li>\n\t\t\t</ul>\n\t\t</li>\n\t\t<li>下午课程\n\t\t\t<ol>\n\t\t\t\t<li>Python 语言程序设计</li>\n\t\t\t\t<li>大学英语</li>\n\t\t\t</ol>\n\t\t</li>\n\t</ul>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 11,
+          "code": "\t\t<li>上午课程",
+          "comment": "嵌套子列表必须完整写在父级 <li> 和 </li> 内部，不能直接挂在 <ul> 下面！"
+        }
+      ]
+    },
+    {
+      "example_id": "example11",
+      "code_number": "例 2-11",
+      "section_code": "2.2.4",
+      "title": "自定义列表（dl / dt / dd 专业介绍）",
+      "book_label": "例 2-11 自定义列表（dl / dt / dd 专业介绍）",
+      "project_folder": "chapter02",
+      "file_name": "example11.html",
+      "filename": "example11.html",
+      "pages": [
+        25
+      ],
+      "description": "使用 <dl><dt><dd> 呈现“术语标题 + 自动缩进说明”的专业介绍列表。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>自定义列表</title>\n</head>\n<body>\n\t<h2>专业介绍</h2>\n\t<hr>\n\t<dl>\n\t\t<dt>计算机应用技术专业</dt>\n\t\t<dd>本专业服务于计算机应用领域相关行业，培养具备 Web 应用开发、软件设计与开发、计算机系统维护、网络管理与维护等能力，能够从事办公自动化处理、网站开发软件编程及测试、网络运维管理等工作，具有创新能力和创业精神的技术型和高层次技能型人才。</dd>\n\t\t<dt>软件技术专业</dt>\n\t\t<dd>本专业面向 IT 企业，培养 Web 前端开发工程师、Java 开发工程师、软件测试工程师、PHP 开发工程师、产品设计师、系统运维工程师、软件售前售后工程师、软件实施工程师等，毕业生可从事软件开发、测试、系统维护、技术服务、应用管理等工作，也可在企事业单位中从事信息系统的设计、开发、管理、维护等工作。</dd>\n\t</dl>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 11,
+          "code": "\t\t<dt>计算机应用技术专业</dt>",
+          "comment": "<dt> 放术语名称，下面的 <dd> 放详细解释且浏览器默认自动缩进。"
+        }
+      ]
+    },
+    {
+      "example_id": "example12_1",
+      "code_number": "例 2-12 (页面 1)",
+      "section_code": "2.2.5",
+      "title": "页面间的超链接（入口页）",
+      "book_label": "例 2-12 (页面 1) 页面间的超链接（入口页）",
+      "project_folder": "chapter02",
+      "file_name": "example12_1.html",
+      "filename": "example12_1.html",
+      "pages": [
+        26,
+        27
+      ],
+      "description": "创建第一个网页文件 example12_1.html，通过相对路径超链接跳转到 example12_2.html。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>页面间的超链接</title>\n</head>\n<body>\n\t<p><a href=\"example12_2.html\">学院简介</a></p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t<p><a href=\"example12_2.html\">学院简介</a></p>",
+          "comment": "相对路径链接到同目录下的 example12_2.html，点击即可跨页跳转。"
+        }
+      ]
+    },
+    {
+      "example_id": "example12_2",
+      "code_number": "例 2-12 (页面 2)",
+      "section_code": "2.2.5",
+      "title": "页面间的超链接（目标页与返回）",
+      "book_label": "例 2-12 (页面 2) 页面间的超链接（目标页与返回）",
+      "project_folder": "chapter02",
+      "file_name": "example12_2.html",
+      "filename": "example12_2.html",
+      "pages": [
+        27
+      ],
+      "description": "创建第二个网页文件 example12_2.html，展示学院简介并提供“返回”超链接回到 example12_1.html。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>页面间的超链接</title>\n</head>\n<body>\n\t<h2>学院简介</h2>\n\t<hr>\n\t<p>未来信息学院是省人民政府批准设立、教育部备案的公办省属普通高等学校，学校秉持“以服务发展为宗旨，以促进就业为导向”的办学方针，遵循“以人为本、德技双馨、产教融合、服务社会”的办学理念，以“建设有特色高水平高职院校”为目标，建立了开放创新强校模式，累积了优质的教育资源，形成了良好的育人环境。学校的管理水平、教学质量、办学特色得到社会各界的广泛肯定。</p>\n\t<p><a href=\"example12_1.html\">返回</a></p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 11,
+          "code": "\t<p><a href=\"example12_1.html\">返回</a></p>",
+          "comment": "点击“返回”跳回第一个页面 example12_1.html，完成双向互通。"
+        }
+      ]
+    },
+    {
+      "example_id": "example13",
+      "code_number": "例 2-13",
+      "section_code": "2.2.5",
+      "title": "锚点链接（同页一键跳转定位）",
+      "book_label": "例 2-13 锚点链接（同页一键跳转定位）",
+      "project_folder": "chapter02",
+      "file_name": "example13.html",
+      "filename": "example13.html",
+      "pages": [
+        28
+      ],
+      "description": "演示锚点两步法：给目标标题加 id，顶部链接写 href=\"#id\" 实现页内秒跳转。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>锚点链接</title>\n</head>\n<body>\n\t<p><a href=\"#yingyong\">计算机应用技术专业</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href=\"#ruanjian\">软件技术专业</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href=\"#yunjisuan\">云计算技术应用专业</a></p>\n\t<h3 id=\"yingyong\">计算机应用技术专业</h3><!-- 定义锚点位置 -->\n\t<p>计算机应用技术专业是重点建设专业，也是我校最大的专业之一，现有在校生 1500 余人。本专业从 2002 年开始招生，紧跟新一代信息技术发展趋势，致力于为区域经济发展服务，面向办公信息化、网站开发、软件编程及测试、网络运维管理等领域，为社会输送高素质技术技能人才。</p>\n\t<h3 id=\"ruanjian\">软件技术专业</h3>\n\t<p>软件技术专业为省级特色专业、中央财政支持重点建设专业，是计算机与软件技术省级品牌专业群核心专业；拥有软件技术省级优秀教学团队 1 个、省级教学名师 1 人、省级名师工作室 1 个；为我院首个“3+2”对口贯通分段培养试点专业；与联想集团、师创教育等行业内的知名企业紧密合作，2018 年被省职工教育协会、省校企合作指导委员会表彰为省校企合作（产教融合）示范性品牌专业；拥有 Java 程序设计、JSP 动态网站设计、C 语言程序设计、Linux 网络操作系统等 5 门省级精品课程，Java 程序设计、Web 前端开发 2 门省级精品资源共享课程。</p>\n\t<h3 id=\"yunjisuan\">云计算技术应用专业</h3>\n\t<p>为满足云计算技术人才培养需求，助力区域经济发展，我校依托计算机与软件技术省级品牌专业群申报云计算技术应用专业，作为省内较早开设该专业的职业院校，学校非常重视专业的建设和发展，将云计算技术应用专业列为校级重点建设专业。2017 年开始，我校与企业合作共建云计算技术应用专业，深化产教融合，完善育人机制，优化人才培养模式，专业核心课程及实训项目依托企业平台实施，提升学生专业技能水平。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t<p><a href=\"#yingyong\">...",
+          "comment": "第二步：href 用 # 开头紧跟锚点名，点击立刻滚到对应 id 处！"
+        },
+        {
+          "line": 9,
+          "code": "\t<h3 id=\"yingyong\">计算机应用技术专业</h3>",
+          "comment": "第一步：在目标元素上插旗 id=\"yingyong\"（注意 id 里不能写 #）。"
+        }
+      ]
+    },
+    {
+      "example_id": "example14",
+      "code_number": "例 2-14",
+      "section_code": "2.2.6",
+      "title": "图像标记（img 及 alt / title / width）",
+      "book_label": "例 2-14 图像标记（img 及 alt / title / width）",
+      "project_folder": "chapter02",
+      "file_name": "example14.html",
+      "filename": "example14.html",
+      "pages": [
+        29,
+        30
+      ],
+      "description": "插入 W3C 图片并仅指定 width=\"300\" 实现等比缩放，同时设置 alt 与 title 属性。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [
+        "images/li.png"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>图像标记</title>\n</head>\n<body>\n\t<h1>蒂姆·伯纳斯·李——互联网之父</h1>\n\t<hr>\n\t<img src=\"images/li.png\" width=\"300\" alt=\"蒂姆·伯纳斯·李\" title=\"蒂姆·伯纳斯·李\">\n\t<p>蒂姆·伯纳斯·李（Tim Berners-Lee）爵士（1955年出生于英国）是万维网的发明者，互联网之父，英国功绩勋章（OM）获得者，大英帝国官佐勋章（OBE）获得者，英国皇家学会会员，美国国家工程院外籍院士。1989年3月他正式提出万维网的设想，1990年12月25日，他在日内瓦开发出了世界上第一个网页浏览器。他是关注万维网发展的W3C的创始人，并获得世界多国授予的多个荣誉。他最杰出的成就，是把免费万维网的构想推广到全世界，让万维网科技获得迅速的发展，深深改变了人类的生活面貌。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 10,
+          "code": "\t<img src=\"images/li.png\" width=\"300\" alt=\"蒂姆·伯纳斯·李\" title=\"蒂姆·伯纳斯·李\">",
+          "comment": "只写 width 不写 height 会自动保持原图比例不拉扁；alt 是裂图替身，title 是鼠标悬停小气泡。"
+        }
+      ]
+    },
+    {
+      "example_id": "example15",
+      "code_number": "例 2-15",
+      "section_code": "2.2.6",
+      "title": "使用图像创建超链接",
+      "book_label": "例 2-15 使用图像创建超链接",
+      "project_folder": "chapter02",
+      "file_name": "example15.html",
+      "filename": "example15.html",
+      "pages": [
+        31
+      ],
+      "description": "将 <img> 嵌套在 <a> 内部，实现点击 Logo 跳百度、点击风景缩略图查看原图。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [
+        "images/logo.png",
+        "images/fj.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>给图像创建超链接</title>\n</head>\n<body>\n\t<p><a href=\"https://www.baidu.com\"><img src=\"images/logo.png\" alt=\"LOGO\"></a></p>\n\t<p><a href=\"images/fj.jpg\"><img src=\"images/fj.jpg\" width=\"300\" alt=\"风景\"></a></p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t<p><a href=\"https://www.baidu.com\"><img src=\"images/logo.png\" alt=\"LOGO\"></a></p>",
+          "comment": "把原先 <a> 和 </a> 中间的文字换成 <img>，整张图片就变成了可点击的超链接！"
+        }
+      ]
+    },
+    {
+      "example_id": "school_index",
+      "code_number": "任务 2.3.2 实现",
+      "section_code": "2.3.2",
+      "title": "简单学院网站 · 首页（最终连通版）",
+      "book_label": "任务 2.3.2 实现 简单学院网站 · 首页（最终连通版）",
+      "project_folder": "chapter02/school",
+      "file_name": "index.html",
+      "filename": "index.html",
+      "pages": [
+        32,
+        33,
+        35
+      ],
+      "description": "综合运用标题、水平线、段落、换行、超链接、图像与版权符号搭建学院网站首页，并与 intr.html、news.html、news1.html 互联互通。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [
+        "images/school1.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>未来信息学院</title>\n</head>\n<body>\n\t<h2>欢迎来到未来信息学院</h2>\n\t<hr>\n\t<p><a href=\"intr.html\">学院简介</a><br>\n\t   <a href=\"news.html\">学院新闻</a><br>\n\t   <a href=\"#\">专业介绍</a><br>\n\t   <a href=\"#\">招生就业</a></p>\n\t<p><img src=\"images/school1.jpg\" width=\"400\" alt=\"学院鸟瞰图\" title=\"学院鸟瞰图\"></p>\n\t<p>友情链接：<a href=\"https://www.baidu.com\" target=\"_blank\">百度</a>&nbsp;&nbsp;<a href=\"https://www.sdcit.edu.cn\" target=\"_blank\">学院官网</a></p>\n\t<hr>\n\t<p>版权所有&copy;未来信息学院</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 10,
+          "code": "\t<p><a href=\"intr.html\">学院简介</a><br>",
+          "comment": "相对路径跳转到同目录的学院简介页面 intr.html。"
+        },
+        {
+          "line": 14,
+          "code": "\t<p><img src=\"images/school1.jpg\" width=\"400\" alt=\"学院鸟瞰图\" title=\"学院鸟瞰图\"></p>",
+          "comment": "相对路径加载子目录 images 下的学院鸟瞰图。"
+        },
+        {
+          "line": 15,
+          "code": "\t<p>友情链接：<a href=\"https://www.baidu.com\" target=\"_blank\">百度</a>...",
+          "comment": "外部网站必须写带 https:// 的绝对 URL，并用 target=\"_blank\" 在新标签页打开不覆盖本站。"
+        }
+      ],
+      "auto_check_rules": [
+        {
+          "id": "has_h2_title",
+          "label": "包含 <h2> 学院欢迎标题与 <hr> 分割线",
+          "check": "hasH2AndHr"
+        },
+        {
+          "id": "has_internal_links",
+          "label": "包含指向 intr.html 和 news.html 的相对路径链接",
+          "check": "hasInternalLinks"
+        },
+        {
+          "id": "has_external_blank",
+          "label": "包含带 target=\"_blank\" 的友情外链",
+          "check": "hasBlankLink"
+        },
+        {
+          "id": "has_img_alt",
+          "label": "插入图像并规范填写 alt 替换文本",
+          "check": "hasImgWithAlt"
+        }
+      ]
+    },
+    {
+      "example_id": "school_intr",
+      "code_number": "任务 2.3.3 实现",
+      "section_code": "2.3.3",
+      "title": "简单学院网站 · 学院简介页面",
+      "book_label": "任务 2.3.3 实现 简单学院网站 · 学院简介页面",
+      "project_folder": "chapter02/school",
+      "file_name": "intr.html",
+      "filename": "intr.html",
+      "pages": [
+        33
+      ],
+      "description": "在 school 目录下创建学院简介页面 intr.html，含两段学院简介、版权声明与返回首页超链接。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学院简介</title>\n</head>\n<body>\n\t<h2>学院简介</h2>\n\t<hr>\n\t<p>未来信息学院是省人民政府批准设立、教育部备案的公办省属普通高等学校，学校秉持“以服务发展为宗旨，以促进就业为导向”的办学方针，遵循“以人为本、德技双馨、产教融合、服务社会”的办学理念，以“建设有特色高水平高职院校”为目标，建立了开放创新强校模式，累积了优质的教育资源，形成了良好的育人环境。学校的管理水平、教学质量、办学特色得到社会各界的广泛肯定。</p>\n\t<p>学校是教育部批准的“国家示范性软件职业技术学院”首批建设单位，部队士官人才培养定点院校，“3+2”对口贯通分段培养本科招生试点院校，省示范性高职单独招生试点院校；是国家首批“电子信息产业高技能人才培养基地”“省级服务外包人才培训基地”“省级劳务外派培训基地”“省信息安全培训中心”；荣获“全国信息产业系统先进集体”“省职业教育先进集体”“德育工作优秀高校”等称号。</p>\n\t<hr>\n\t<p>版权所有&copy;未来信息学院</p>\n\t<p><a href=\"index.html\">返回</a></p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 12,
+          "code": "\t<p>版权所有&copy;未来信息学院</p>",
+          "comment": "使用 &copy; 显示版权符号 ©。"
+        },
+        {
+          "line": 13,
+          "code": "\t<p><a href=\"index.html\">返回</a></p>",
+          "comment": "相对路径返回网站首页 index.html。"
+        }
+      ]
+    },
+    {
+      "example_id": "school_news",
+      "code_number": "任务 2.3.4 实现",
+      "section_code": "2.3.4",
+      "title": "简单学院网站 · 学院新闻页面",
+      "book_label": "任务 2.3.4 实现 简单学院网站 · 学院新闻页面",
+      "project_folder": "chapter02/school",
+      "file_name": "news.html",
+      "filename": "news.html",
+      "pages": [
+        34,
+        35
+      ],
+      "description": "使用无序列表 <ul><li><a> 展示 7 条新闻条目，第一条链接至新闻详情页 news1.html，底部附返回首页链接。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学院新闻</title>\n</head>\n<body>\n\t<h2>学院新闻</h2>\n\t<hr>\n\t<ul>\n\t\t<li><a href=\"news1.html\" target=\"_blank\">学校联合发起成立软件行业产教联盟(2021-04-09)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">学校“四个推进”掀起党史学习教育热潮(2021-04-08)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">学校召开2021年度体育工作会议(2021-04-02)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">我校举行“铭记历史 缅怀先烈”清明节祭扫先烈活动(2021-04-01)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">中国工业互联网研究院来我校交流访问(2021-03-30)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">学校召开党务干部业务培训会议(2021-03-30)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">我校举行示范课建设专题讲座(2021-03-30)</a></li>\n\t</ul>\n\t<hr>\n\t<p>版权所有&copy;未来信息学院</p>\n\t<p><a href=\"index.html\">返回</a></p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 11,
+          "code": "\t\t<li><a href=\"news1.html\" target=\"_blank\">学校联合发起成立软件行业产教联盟(2021-04-09)</a></li>",
+          "comment": "点击首条新闻在新标签页打开新闻详情页 news1.html。"
+        }
+      ]
+    },
+    {
+      "example_id": "school_news1",
+      "code_number": "任务 2.3.5 实现",
+      "section_code": "2.3.5",
+      "title": "简单学院网站 · 新闻详情页面",
+      "book_label": "任务 2.3.5 实现 简单学院网站 · 新闻详情页面",
+      "project_folder": "chapter02/school",
+      "file_name": "news1.html",
+      "filename": "news1.html",
+      "pages": [
+        34,
+        35
+      ],
+      "description": "在 school 目录下创建新闻详情页 news1.html，展示新闻标题、撰稿信息、正文、现场配图 images/lianmeng.jpg 及返回 news.html 链接。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [
+        "images/lianmeng.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学校联合发起成立软件行业产教联盟</title>\n</head>\n<body>\n\t<h2>学校联合发起成立软件行业产教联盟</h2>\n\t<h4>撰稿人：软件与大数据系 时间：2021-04-09 20:33:17 浏览次数：181次</h4>\n\t<hr>\n\t<p>4月9日，软件行业产教联盟成立大会在省城举行，会上举行了省优秀软件企业和优秀软件产品颁奖仪式，主题演讲活动于同日举办。</p>\n\t<p>软件行业产教联盟是在省工业和信息化厅指导下，由我校和浪潮集团、省软件行业协会联合发起成立的，联盟有企业会员196家、高校会员55所。我校任联盟副理事长单位。</p>\n\t<img src=\"images/lianmeng.jpg\" alt=\"成立现场\">\n\t<hr>\n\t<p>版权所有&copy;未来信息学院</p>\n\t<p><a href=\"news.html\">返回</a></p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t<h2>学校联合发起成立软件行业产教联盟</h2>",
+          "comment": "新闻主标题。"
+        },
+        {
+          "line": 9,
+          "code": "\t<h4>撰稿人：软件与大数据系 时间：2021-04-09 20:33:17 浏览次数：181次</h4>",
+          "comment": "使用四级标题呈现新闻元信息副标题。"
+        },
+        {
+          "line": 13,
+          "code": "\t<img src=\"images/lianmeng.jpg\" alt=\"成立现场\">",
+          "comment": "插入产教联盟成立现场配图。"
+        },
+        {
+          "line": 16,
+          "code": "\t<p><a href=\"news.html\">返回</a></p>",
+          "comment": "点击返回学院新闻列表页 news.html。"
+        }
+      ]
+    }
+  ],
+  "task_summary": {
+    "pages": [
+      35,
+      36
+    ],
+    "text": "本任务围绕简单学院网站的搭建，介绍了 HTML5 文档的基本结构，以及文本标记、列表标记、超链接标记和图像标记等的使用方法，并综合利用这些标记完成了简单学院网站的搭建。",
+    "mindmap": {
+      "root": "任务2 搭建简单学院网站",
+      "branches": [
+        {
+          "name": "HTML5文档的基本结构",
+          "items": [
+            "<!DOCTYPE html>",
+            "<html>...</html>",
+            "<head>...</head>",
+            "<title>...</title>",
+            "<body>...</body>"
+          ]
+        },
+        {
+          "name": "HTML标记及其属性",
+          "items": [
+            "标记及标记使用规则",
+            "属性及属性使用规则",
+            "注释标记"
+          ]
+        },
+        {
+          "name": "HTML文本标记",
+          "items": [
+            "标题标记<h1>~<h6>",
+            "段落标记<p>",
+            "水平线标记<hr>",
+            "换行标记<br>",
+            "字体样式标记<strong><em><del><ins>",
+            "特殊字符&nbsp;&copy;等"
+          ]
+        },
+        {
+          "name": "HTML列表标记",
+          "items": [
+            "无序列表<ul>",
+            "有序列表<ol>",
+            "自定义列表<dl>"
+          ]
+        },
+        {
+          "name": "HTML超链接标记",
+          "items": [
+            "超链接标记<a>"
+          ]
+        },
+        {
+          "name": "HTML图像标记",
+          "items": [
+            "图像标记<img>"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "pages": [
+      36,
+      37
+    ],
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "网页的主体内容写在哪个标记内部？（ ）",
+        "options": {
+          "A": "<body>",
+          "B": "<head>",
+          "C": "<p>",
+          "D": "<html>"
+        },
+        "answer": "A",
+        "explanation": "浏览器主视窗中要展示的全部文字、图片、列表、链接都写在 <body>...</body> 主体标记内部。"
+      },
+      {
+        "number": 2,
+        "question": "以下标记中，用于设置页面标题的是（ ）。",
+        "options": {
+          "A": "<title>",
+          "B": "<caption>",
+          "C": "<head>",
+          "D": "<html>"
+        },
+        "answer": "A",
+        "explanation": "<title>...</title> 设置显示在浏览器标签页顶部的网页标题；<caption> 是表格标题。"
+      },
+      {
+        "number": 3,
+        "question": "可以不用发布就能在本地计算机上浏览的页面，使用的编写语言是（ ）。",
+        "options": {
+          "A": "ASP",
+          "B": "HTML",
+          "C": "PHP",
+          "D": "JSP"
+        },
+        "answer": "B",
+        "explanation": "HTML 是纯前端标记语言，直接用浏览器双击本地 .html 文件就能解析显示；ASP/PHP/JSP 都是后端语言，必须装服务器软件才能运行。"
+      },
+      {
+        "number": 4,
+        "question": "以下标记中，没有对应的结束标记的是（ ）。",
+        "options": {
+          "A": "<body>",
+          "B": "<br>",
+          "C": "<html>",
+          "D": "<title>"
+        },
+        "answer": "B",
+        "explanation": "<br>（换行）、<hr>（水平线）、<img>（图像）都是单标记，没有 </br> 这样的结束标记。"
+      },
+      {
+        "number": 5,
+        "question": "<title>和</title>标记必须包含在下述哪对标记中？（ ）",
+        "options": {
+          "A": "<body>和</body>",
+          "B": "<table>和</table>",
+          "C": "<head>和</head>",
+          "D": "<p>和</p>"
+        },
+        "answer": "C",
+        "explanation": "<title> 属于文档的头部元数据，必须放在 <head> 和 </head> 之间。"
+      },
+      {
+        "number": 6,
+        "question": "请选择能产生粗体字的 HTML 标记。（ ）",
+        "options": {
+          "A": "<bold>",
+          "B": "<bb>",
+          "C": "<strong>",
+          "D": "<bld>"
+        },
+        "answer": "C",
+        "explanation": "HTML 中语义化加粗文本使用 <strong>...</strong>（没有 <bold>/<bb>/<bld> 标签）。"
+      },
+      {
+        "number": 7,
+        "question": "在下列的 HTML 标记中，哪个可以实现换行？（ ）",
+        "options": {
+          "A": "<br>",
+          "B": "<enter>",
+          "C": "<break>",
+          "D": "<b>"
+        },
+        "answer": "A",
+        "explanation": "<br> 是 break 的缩写，表示强制换行但不分段。"
+      },
+      {
+        "number": 8,
+        "question": "在下列的 HTML 标记中，哪个表示层级最大的标题？（ ）",
+        "options": {
+          "A": "<h6>",
+          "B": "<h5>",
+          "C": "<h2>",
+          "D": "<h1>"
+        },
+        "answer": "D",
+        "explanation": "数字越小级别越高、字号越大，所以 <h1> 最大，<h6> 最小！"
+      },
+      {
+        "number": 9,
+        "question": "用于标识一个段落的 HTML 标记是（ ）。",
+        "options": {
+          "A": "<b>和</b>",
+          "B": "<br>和</br>",
+          "C": "<p>和</p>",
+          "D": "<li>和</li>"
+        },
+        "answer": "C",
+        "explanation": "p 是 paragraph（段落）的缩写，<p>...</p> 定义一个自然段。"
+      },
+      {
+        "number": 10,
+        "question": "在下列的 HTML 代码中，哪个可以插入图像？（ ）",
+        "options": {
+          "A": "<img href=\"image.gif\" alt=\"\">",
+          "B": "<image src=\"image.gif\" alt=\"\">",
+          "C": "<img src=\"image.gif\" alt=\"\">",
+          "D": "<img>image.gif</img>"
+        },
+        "answer": "C",
+        "explanation": "插入图像必须用单标记 <img> 搭配必选属性 src=\"图片路径\"！（A 错把 src 写成 href，B 错写成 image，D 错写成双标签。）"
+      },
+      {
+        "number": 11,
+        "question": "建立超链接时，要在新窗口显示网页，需要加入的标记属性是（ ）。",
+        "options": {
+          "A": "target=\"_blank\"",
+          "B": "border=\"1\"",
+          "C": "name=\"target\"",
+          "D": "#"
+        },
+        "answer": "A",
+        "explanation": "target=\"_blank\" 告诉浏览器开一个空白新标签页打开目标网址，保留原网页不被覆盖。"
+      },
+      {
+        "number": 12,
+        "question": "包含图像的网页文件，其扩展名应该是（ ）。",
+        "options": {
+          "A": ".jpg",
+          "B": ".gif",
+          "C": ".pic",
+          "D": ".html"
+        },
+        "answer": "D",
+        "explanation": "只要是网页文件，不管里面插了多少张图片，它本身的扩展名永远是 .html（或 .htm），图片只是通过 <img> 引用进来的外部文件。"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "网页文件是用一种标记语言书写的，这种语言被称为 HTML，制作一个网站就等于制作一个网页。",
+        "answer": false,
+        "explanation": "错误！前半句对，后半句错：网站是由多个相互链接的网页组成的集合，制作一个网站不等于只做 1 个网页。"
+      },
+      {
+        "number": 2,
+        "statement": "网站的首页文件通常是 index.html，它必须存放在网站的根目录中。",
+        "answer": true,
+        "explanation": "正确！Web 服务器访问域名时默认自动寻找根目录下的 index.html。"
+      },
+      {
+        "number": 3,
+        "statement": "HTML5 标记是不区分大小写的，但通常用小写字母。",
+        "answer": true,
+        "explanation": "正确！原书 p15 与扩展阅读均强调小写规范更清爽易维护。"
+      },
+      {
+        "number": 4,
+        "statement": "如果文本需要换行，则可以使用换行标记<br>。",
+        "answer": true,
+        "explanation": "正确！<br> 用于段内强制换行。"
+      },
+      {
+        "number": 5,
+        "statement": "<hr>标记可以在网页中生成一条水平线，它没有结束标记。",
+        "answer": true,
+        "explanation": "正确！<hr> 是标准单标记。"
+      },
+      {
+        "number": 6,
+        "statement": "标题标记<h1>～<h6>都有换行的功能。",
+        "answer": true,
+        "explanation": "正确！标题都是块元素，前后会自动换行、单独占一整行。"
+      },
+      {
+        "number": 7,
+        "statement": "关于网页中图片的大小，可以在 HTML5 代码中直接指定其宽、高，但最好在图像处理软件中事先处理好图像的大小。",
+        "answer": true,
+        "explanation": "正确！仅用 width 缩小一张 10MB 大图并不会减小文件体积，提前压缩裁剪尺寸才能加快网页加载速度。"
+      },
+      {
+        "number": 8,
+        "statement": "JPG 格式能提供良好的、损失极少的压缩，这种格式可以用于制作透明和多帧的动画。",
+        "answer": false,
+        "explanation": "错误！JPG 是有损压缩，不支持透明背景也不支持动画；支持透明与多帧动画的是 GIF（PNG 支持透明但无动画）。"
+      },
+      {
+        "number": 9,
+        "statement": "书写图片路径时，尽量使用绝对路径，因为这样更稳定、简洁。",
+        "answer": false,
+        "explanation": "错误！本站图片一定要用相对路径（如 images/school1.jpg），如果写死了 C:\\Users\\... 本地绝对路径，换台电脑打开全部裂图！"
+      },
+      {
+        "number": 10,
+        "statement": "在 HTML5 页面中，通过单击锚点链接，用户能够快速定位到目标内容。",
+        "answer": true,
+        "explanation": "正确！长文章目录、回到顶部按钮都是利用锚点链接实现的。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训2",
+    "pages": [
+      37,
+      38
+    ],
+    "qr_code_label": "2-7: 实训2参考步骤",
+    "objectives": [
+      "练习常用 HTML5 标记的使用。",
+      "学会使用 HTML5 标记创建简单网站。"
+    ],
+    "tasks": [
+      "1. 创建图文混排网页「网页设计中色彩的运用」（图 2-29），包含标题、图片与两段色彩理论正文。",
+      "2. 创建「宋词赏析」锚点链接页面（图 2-30，chapter02/exercise02.html），顶部设置“水调歌头”“蝶恋花”“念奴娇”3 个锚点链接，单击可定位到对应词作。",
+      "3. 创意设计：创建个人网站项目（1 个主页 + 3 个子页面互通，主页含 2 个友情链接，至少 1 个无序列表、1 个锚点链接，合理使用文字与图像）。"
+    ],
+    "summary_questions": [
+      {
+        "q": "写出常用的 HTML5 标记及其作用。",
+        "a": "文本：<h1>~<h6> 标题、<p> 段落、<br> 换行、<hr> 水平线、<strong>/<em>/<del>/<ins> 字体样式；列表：<ul> 无序、<ol> 有序、<dl><dt><dd> 自定义；交互与媒体：<a> 超链接、<img> 图像；注释：<!-- -->。"
+      }
+    ],
+    "starter_filename": "exercise02.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>宋词赏析</title>\n</head>\n<body>\n\t<h2>宋词赏析</h2>\n\t<hr>\n\t<p><a href=\"#shuidiao\">水调歌头</a>&nbsp;&nbsp;<a href=\"#dielianhua\">蝶恋花</a>&nbsp;&nbsp;<a href=\"#niannujiao\">念奴娇</a></p>\n\t<h3 id=\"shuidiao\">水调歌头</h3>\n\t<p>明月几时有？把酒问青天。不知天上宫阙，今夕是何年。我欲乘风归去，又恐琼楼玉宇，高处不胜寒。起舞弄清影，何似在人间？<br>转朱阁，低绮户，照无眠。不应有恨，何事长向别时圆？人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。</p>\n\t<h3 id=\"dielianhua\">蝶恋花</h3>\n\t<p>花褪残红青杏小。燕子飞时，绿水人家绕。枝上柳绵吹又少，天涯何处无芳草！<br>墙里秋千墙外道。墙外行人，墙里佳人笑。笑渐不闻声渐悄，多情却被无情恼。</p>\n\t<h3 id=\"niannujiao\">念奴娇</h3>\n\t<p>大江东去，浪淘尽，千古风流人物。故垒西边，人道是，三国周郎赤壁。乱石穿空，惊涛拍岸，卷起千堆雪。江山如画，一时多少豪杰。<br>遥想公瑾当年，小乔初嫁了，雄姿英发。羽扇纶巾，谈笑间，樯橹灰飞烟灭。故国神游，多情应笑我，早生华发。人生如梦，一尊还酹江月。</p>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "顶部 3 个锚点链接分别对应 3 个带唯一 id 的词作标题",
+      "使用 <br> 实现词作上下片清晰换行",
+      "无未闭合的双标签或拼错的特殊字符实体"
+    ]
+  },
+  "extended_reading": {
+    "title": "HTML5 标准的制定",
+    "pages": [
+      38,
+      39
+    ],
+    "summary": "2014 年 10 月 W3C 正式完成历时 8 年的 HTML5 标准制定并联合全球 60 多家公司解决了 4000 多个 bug。W3C 由蒂姆·伯纳斯·李于 1994 年创办；我国的阿里巴巴、腾讯、百度、数字天堂、360、中国移动、中国联通、华为等科技企业均深度参与 W3C 标准制定，中国正从国际标准的接受者成长为重要参与者和贡献者。"
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_02_broken_img_path",
+      "title": "图片路径写错或用了本地绝对路径，网页显示尴尬的小裂图",
+      "bad_code": "<img src=\"C:\\Users\\Desktop\\school1.jpg\"> <!-- 错！换电脑必裂图，Live Server 也拦截！ -->",
+      "good_code": "<img src=\"images/school1.jpg\" width=\"400\" alt=\"学院鸟瞰图\">",
+      "symptom": "浏览器里只看到一个小裂开图标和 alt 替代文字，图片死活加载不出来。",
+      "fix_tip": "把图片放进项目内的 images/ 文件夹，用相对路径 `images/文件名.jpg`（且核对大小写与后缀 .jpg/.png 完全一致）！"
+    },
+    {
+      "id": "pitfall_02_img_href_typo",
+      "title": "把图片地址属性错写成 href，或者把链接属性错写成 src",
+      "bad_code": "<img href=\"images/school1.jpg\">\n<a src=\"intr.html\">学院简介</a>",
+      "good_code": "<img src=\"images/school1.jpg\" alt=\"学院鸟瞰图\">\n<a href=\"intr.html\">学院简介</a>",
+      "symptom": "图片完全空白，链接点了像普通文字毫无反应。",
+      "fix_tip": "记牢黄金配对：图片搬资源进来看用 `src`（source 源）；超链接跳走用 `href`（hypertext reference 目标地址）。"
+    },
+    {
+      "id": "pitfall_02_entity_semicolon",
+      "title": "写特殊字符 `&copy` 忘了加分号，或者直接敲一堆空格没生效",
+      "bad_code": "<p>版权所有 &copy 未来信息学院</p>",
+      "good_code": "<p>版权所有&copy;未来信息学院</p>",
+      "symptom": "页面直接原样打印 `&copy` 或在特殊环境下无法解析为 ©。",
+      "fix_tip": "所有 HTML 字符实体都以 `&` 开头、以英文分号 `;` 结尾，且严格区分小写！"
+    },
+    {
+      "id": "pitfall_02_ul_raw_text",
+      "title": "在 <ul> 里面直接裸写文字，没用 <li> 包起来",
+      "bad_code": "<ul>\n  学院新闻\n  <li>第一条</li>\n</ul>",
+      "good_code": "<h2>学院新闻</h2>\n<ul>\n  <li>第一条</li>\n</ul>",
+      "symptom": "结构不规范，后续加 CSS 导航条或列表样式时排版错乱。",
+      "fix_tip": "`<ul>` 和 `<ol>` 里面只允许直接住着 `<li>` 孩子，标题请写在列表外面！"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "emmet_list_speed",
+      "category": "效率神器",
+      "title": "Emmet 速写魔法：`ul>li*5>a` 1 秒生成整套列表链接",
+      "summary": "在中文版 VS Code 里不用复制粘贴 7 遍 `<li><a href=\"#\"></a></li>`！直接敲 `ul>li*7>a` 按 Tab 键，瞬间展开 7 行工整嵌套结构，效率翻 10 倍！",
+      "code": "/* 在 VS Code HTML 文件中键入以下缩写后按 Tab： */\nul>li*4>a[href=\"#\"]{栏目$}"
+    },
+    {
+      "id": "modern_webp_svg",
+      "category": "现代前端进化",
+      "title": "除了 JPG/GIF/PNG，现代网页还广泛使用 WebP 与 SVG",
+      "summary": "WebP 同等画质下体积比 JPG/PNG 小 30%–50%，让网页秒开；SVG 是矢量图，放大 100 倍依然锐利不模糊，最适合校徽 Logo 与图标。"
+    }
+  ]
+}

@@ -1,0 +1,698 @@
+{
+  "task_number": 1,
+  "task_id": "task01",
+  "title": "任务1 创建第一个HTML5网页",
+  "short_title": "创建第一个 HTML5 网页",
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 1,
+    "end": 11
+  },
+  "source_pages": [
+    {
+      "page": 1,
+      "file": "a174f6511777db1b87e40239a695d70e.jpg",
+      "summary": "任务1扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 2,
+      "file": "17bb6a7e439404147b20e3385ee4403d.jpg",
+      "summary": "1.1 任务描述（含微课1-1）、1.2 知识准备、1.2.1 认识Web前端开发、1.2.2 Web相关概念（开头）"
+    },
+    {
+      "page": 3,
+      "file": "4fbbd18b9aeec78ba87794711f40ba3e.jpg",
+      "summary": "1.2.2 Web相关概念续（IP地址/域名/URL、网页/网站/主页、HTML）"
+    },
+    {
+      "page": 4,
+      "file": "b287e6b85785c24f09f9601277f2e3ec.jpg",
+      "summary": "1.2.2 续（HTML示例京东商城、Web标准构成）"
+    },
+    {
+      "page": 5,
+      "file": "ea8f02083a8a9b2e79a55cfa66e44d96.jpg",
+      "summary": "1.2.3 HTML5概述、1.2.4 常用的浏览器（Edge、火狐）"
+    },
+    {
+      "page": 6,
+      "file": "795989a837a3a6a015bd560f168a90c4.jpg",
+      "summary": "1.2.4 续（Chrome、Safari、Opera）、1.2.5 网页编辑软件、1.3 任务实现（含微课1-2）"
+    },
+    {
+      "page": 7,
+      "file": "762195eedd933c65a1c1a4b5764f4e64.jpg",
+      "summary": "1.3 任务实现续（启动HBuilderX、新建项目chapter01、创建网页文件example01.html）"
+    },
+    {
+      "page": 8,
+      "file": "deadf6b655683e72571dad37f23818b1.jpg",
+      "summary": "1.3 任务实现续（输入网页代码example01.html、保存、浏览网页）、任务小结（开头）"
+    },
+    {
+      "page": 9,
+      "file": "a9a8a851028738915d4d05405a560f74.jpg",
+      "summary": "任务小结知识导图（图1-17）、习题1（单选3题+判断4题）"
+    },
+    {
+      "page": 10,
+      "file": "6b823950a7f5cd81e4bbea6afe60b62e.jpg",
+      "summary": "实训1（含二维码1-3实训1参考步骤）、扩展阅读：Web前端开发的前世和今生（开头）"
+    },
+    {
+      "page": 11,
+      "file": "5fd93ad00d47ba8330a3264f3281acce.jpg",
+      "summary": "扩展阅读续（移动应用与前端三大技术）"
+    }
+  ],
+  "scenario_intro": "计算机专业学生李华听了入学后的专业介绍之后，打算将来成为一名 Web 前端开发工程师。他上网搜索了相关岗位要求，并咨询了学业导师张老师，张老师告诉他应先从 HTML 学起。就像盖房子需要先搭建房子结构，再对房子进行装修，HTML 用于搭建网页结构，后续学习的 CSS 则用于定义网页样式，类似于对房子进行装修美化。接下来我们就和李华一起来学习 HTML5，创建第一个 HTML5 网页吧。",
+  "learning_objectives": [
+    "了解 Web 前端开发技术；",
+    "了解 Web 相关概念；",
+    "熟悉常用的浏览器；",
+    "了解常用的网页编辑软件；",
+    "会创建简单的 HTML5 页面；",
+    "了解行业发展，树立职业理想。"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 1-1",
+      "title": "Web 前端开发的前世今生",
+      "type": "video",
+      "page": 2,
+      "file": "17bb6a7e439404147b20e3385ee4403d.jpg",
+      "section": "1.1 任务描述 / 1.2 知识准备"
+    },
+    {
+      "code": "微课 1-2",
+      "title": "任务实现",
+      "type": "video",
+      "page": 6,
+      "file": "795989a837a3a6a015bd560f168a90c4.jpg",
+      "section": "1.3 任务实现"
+    },
+    {
+      "code": "1-3",
+      "title": "实训 1 参考步骤",
+      "type": "practice_guide_qr",
+      "page": 10,
+      "file": "6b823950a7f5cd81e4bbea6afe60b62e.jpg",
+      "section": "实训 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1.1",
+      "title": "1.1 任务描述",
+      "page": 2,
+      "book_text": "启动 HBuilderX，创建一个空项目，项目名称为 chapter01，在该项目中新建一个 HTML 文件，文件名为 example01.html，网页标题为“第一个网页”，在网页上显示：“只争朝夕，不负韶华。”网页浏览效果如图 1-1 所示。",
+      "modern_tooling_note": "数字互动教材统一将原书 HBuilderX（内置 127.0.0.1:8848）升级为行业标准的中文版 Visual Studio Code + Live Server 插件（本地预览地址 127.0.0.1:5500），项目文件夹名 chapter01、文件名 example01.html 与运行效果 100% 保持原书一致。",
+      "figures": [
+        {
+          "id": "图1-1",
+          "caption": "第一个网页浏览效果",
+          "detail": "浏览器标签页显示“第一个网页”，地址栏为 127.0.0.1:8848/chapter01/example01.html，页面主体显示“只争朝夕，不负韶华。”"
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "title": "1.2 知识准备",
+      "page": 2,
+      "subsections": [
+        {
+          "id": "1.2.1",
+          "title": "1.2.1 认识 Web 前端开发",
+          "page": 2,
+          "summary": "Web 前端开发是指创建 Web 页面或 App 界面等前端界面并将其呈现给用户的过程，也称为“客户端开发”。通过 HTML（超文本标记语言）、CSS（串联样式表）、JavaScript 及衍生框架实现用户界面。与之对应的是 Web 后端开发（“服务器端开发”），主要负责业务逻辑代码模块的实现。",
+          "key_points": [
+            {
+              "term": "Web 前端开发（客户端开发）",
+              "desc": "主要技术：HTML5、CSS3、JavaScript、jQuery 等，负责用户看得见、点得着的所有界面与交互。"
+            },
+            {
+              "term": "Web 后端开发（服务器端开发）",
+              "desc": "主要技术：PHP、Java、Python、.NET、SQL 等，负责后台业务逻辑、数据存取与权限处理。"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图1-2",
+              "caption": "Web前端开发与Web后端开发使用的主要技术"
+            }
+          ]
+        },
+        {
+          "id": "1.2.2",
+          "title": "1.2.2 Web 相关概念",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "key_points": [
+            {
+              "term": "IP 地址（Internet Protocol Address，互联网协议地址）",
+              "desc": "用于标记互联网上的每台主机，是每台主机唯一的标识。格式为 xxx.xxx.xxx.xxx（每段 0~255 的整数），例如 192.41.16.10。注意：本机的回环 IP 地址是 127.0.0.1，本地预览网页时地址栏中的 127.0.0.1 即代表本机。"
+            },
+            {
+              "term": "域名（Domain Name）",
+              "desc": "与 IP 地址相对应，用便于记忆的英文字母表示，例如 www.ryjiaoyu.com。"
+            },
+            {
+              "term": "URL（Uniform Resource Locator，统一资源定位符）",
+              "desc": "俗称“网址”，用来表示浏览器从互联网上获取资源的具体地址，例如 https://www.ryjiaoyu.com/book/details/6948。"
+            },
+            {
+              "term": "网页、网站与主页",
+              "desc": "网页：浏览网站时看到的每个页面，就像书中的一页（包含文字、图像、声音、视频与超链接）。网站：一组相互链接的页面的集合。主页：网站被访问的第一个页面，包含指向其他页面的超链接，通常用 index.html 表示。"
+            },
+            {
+              "term": "HTML（HyperText Markup Language，超文本标记语言）",
+              "desc": "表示网页的一种规范（标准），通过段落、标题、超链接、图像等标记来描述要显示的网页内容。"
+            },
+            {
+              "term": "Web 标准（W3C 万维网联盟制定）",
+              "desc": "一系列标准的集合，确保网页在不同浏览器中呈现相同效果，由三大核心标准构成：① 结构标准（HTML，负责网页文档内容）；② 表现标准（CSS，负责网页元素外观样式）；③ 行为标准（JavaScript，负责网页交互行为效果）。"
+            }
+          ],
+          "analogy": "盖房子类比：HTML 是毛坯钢筋水泥骨架（结构），CSS 是刷漆贴砖软装（表现），JavaScript 是智能灯光开关与电梯（行为）。",
+          "figures": [
+            {
+              "id": "图1-3",
+              "caption": "IP地址、域名与URL的描述"
+            },
+            {
+              "id": "图1-4",
+              "caption": "网页、网站与主页的描述"
+            },
+            {
+              "id": "图1-5",
+              "caption": "京东商城的主页"
+            },
+            {
+              "id": "图1-6",
+              "caption": "京东商城主页的HTML源代码"
+            },
+            {
+              "id": "图1-7",
+              "caption": "Web标准构成"
+            }
+          ]
+        },
+        {
+          "id": "1.2.3",
+          "title": "1.2.3 HTML5 概述",
+          "page": 5,
+          "summary": "HTML5 是 HTML 的第 5 代，取代了 1999 年制定的 HTML 4.01 和 XHTML 1.0 标准。首份正式草案于 2008 年 1 月公布，2014 年 10 月 29 日 W3C 宣布 HTML5 标准规范制定完成并公开发布。",
+          "key_points": [
+            {
+              "term": "优势 1",
+              "desc": "解决了跨浏览器问题，有良好的移植性（跨平台）"
+            },
+            {
+              "term": "优势 2",
+              "desc": "新增结构标记，使网页具有更直观的结构"
+            },
+            {
+              "term": "优势 3",
+              "desc": "更好地实现内容和样式的分离"
+            },
+            {
+              "term": "优势 4",
+              "desc": "创建更强交互性、更加友好的表单"
+            },
+            {
+              "term": "优势 5",
+              "desc": "更方便地嵌入音频和视频"
+            },
+            {
+              "term": "优势 6",
+              "desc": "新增 canvas 元素，实现了矢量图绘制"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图1-8",
+              "caption": "HTML5的主要优势"
+            }
+          ]
+        },
+        {
+          "id": "1.2.4",
+          "title": "1.2.4 常用的浏览器",
+          "pages": [
+            5,
+            6
+          ],
+          "summary": "浏览器是网页运行的平台，常用浏览器包括 Edge、火狐（Firefox）、Chrome、Safari 和 Opera。原书所有页面在浏览时一律采用 Chrome 浏览器。",
+          "key_points": [
+            {
+              "term": "Edge 浏览器",
+              "desc": "微软推出的新一代浏览器，IE 的替代产品，界面简洁、支持扩展、良好支持 HTML5。"
+            },
+            {
+              "term": "火狐浏览器（Firefox）",
+              "desc": "2002 年发布的开源浏览器，由 Mozilla 基金会开发，支持丰富插件，对 Web 标准执行严格。"
+            },
+            {
+              "term": "Chrome 浏览器",
+              "desc": "谷歌开发的开源内核浏览器，稳定、高速、安全、界面简洁，完全支持 HTML5（本教材推荐默认测试浏览器）。"
+            },
+            {
+              "term": "Safari 和 Opera 浏览器",
+              "desc": "Safari 为苹果公司开发，Opera 为 Opera 软件公司开发，均良好支持 HTML5。"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图1-9",
+              "caption": "常用的浏览器"
+            }
+          ]
+        },
+        {
+          "id": "1.2.5",
+          "title": "1.2.5 网页编辑软件",
+          "page": 6,
+          "summary": "常用网页编辑软件有 HBuilderX、Visual Studio Code（VS Code）、Dreamweaver、Sublime Text 等。",
+          "key_points": [
+            {
+              "term": "Visual Studio Code（VS Code，本互动教材首选）",
+              "desc": "微软推出的免费跨平台源代码编辑器，速度快、轻量级、生态与插件最强大（官方中文包 + Live Server + Emmet 零门槛开箱即用）。"
+            },
+            {
+              "term": "HBuilderX（原书演示工具）",
+              "desc": "数字天堂（DCloud）推出的免费国产编辑器，支持内置 8848 端口预览。"
+            },
+            {
+              "term": "Dreamweaver",
+              "desc": "Adobe 推出的可视化界面编辑器，适合初学者拖拽但运行偏慢且现代工程中较少使用。"
+            },
+            {
+              "term": "Sublime Text",
+              "desc": "Jon Skinner 开发的跨平台轻量级代码编辑器，界面漂亮、启动极快。"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图1-10",
+              "caption": "常用的网页编辑软件"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.3",
+      "title": "1.3 任务实现",
+      "pages": [
+        6,
+        7,
+        8
+      ],
+      "book_steps": [
+        "1. 启动 HBuilderX（对应升级：启动中文版 VS Code）",
+        "2. 新建项目：在原书中新建空项目 chapter01（对应升级：在电脑新建 chapter01 文件夹并用 VS Code「文件 → 打开文件夹」）",
+        "3. 在项目中创建网页文件：新建 example01.html",
+        "4. 输入网页代码：在 <title> 标签内输入“第一个网页”，在 <body> 标签内输入 <p>只争朝夕，不负韶华。</p>",
+        "5. 保存文件：按 Ctrl+S 保存",
+        "6. 浏览网页：原书点击运行/Ctrl+R 在 Chrome 中打开 127.0.0.1:8848/chapter01/example01.html（对应升级：点击右下角 Live Server「Go Live」在 Chrome 中实时热更新预览；也可在文件管理器中直接双击 example01.html 用浏览器打开）"
+      ],
+      "figures": [
+        {
+          "id": "图1-11",
+          "caption": "HBuilderX界面"
+        },
+        {
+          "id": "图1-12",
+          "caption": "新建项目"
+        },
+        {
+          "id": "图1-13",
+          "caption": "项目创建完成"
+        },
+        {
+          "id": "图1-14",
+          "caption": "创建网页文件"
+        },
+        {
+          "id": "图1-15",
+          "caption": "输入网页代码"
+        },
+        {
+          "id": "图1-16",
+          "caption": "浏览网页效果"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "example01",
+      "book_label": "任务1 实现代码（图1-15）",
+      "project_folder": "chapter01",
+      "filename": "example01.html",
+      "page": 8,
+      "description": "创建第一个 HTML5 网页，浏览器标签页标题显示“第一个网页”，正文段落显示“只争朝夕，不负韶华。”。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<title>第一个网页</title>\n\t</head>\n\t<body>\n\t\t<p>只争朝夕，不负韶华。</p>\n\t</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 1,
+          "code": "<!DOCTYPE html>",
+          "comment": "HTML5 文档类型声明：告诉浏览器“请按最新 HTML5 规范来解析这份网页”，必须放在第 1 行。"
+        },
+        {
+          "line": 2,
+          "code": "<html>",
+          "comment": "网页的根标签开始：整张网页的所有内容都要装在 <html> 和 </html> 之间。"
+        },
+        {
+          "line": 3,
+          "code": "\t<head>",
+          "comment": "网页头部区开始：放给浏览器看的“幕后配置信息”（字符编码、标题、样式等），不会直接显示在网页白板上。"
+        },
+        {
+          "line": 4,
+          "code": "\t\t<meta charset=\"utf-8\">",
+          "comment": "字符集设置为 UTF-8：万能中文防乱码护身符！少了它中文可能会变成“火星文”。"
+        },
+        {
+          "line": 5,
+          "code": "\t\t<title>第一个网页</title>",
+          "comment": "网页标题：会显示在浏览器最顶部的标签页上。"
+        },
+        {
+          "line": 6,
+          "code": "\t</head>",
+          "comment": "网页头部区结束。"
+        },
+        {
+          "line": 7,
+          "code": "\t<body>",
+          "comment": "网页主体区开始：凡是要让用户在浏览器画面里看到的文字、图片、按钮，都必须写在这里面。"
+        },
+        {
+          "line": 8,
+          "code": "\t\t<p>只争朝夕，不负韶华。</p>",
+          "comment": "段落标记 <p>...</p>：展示一段正文文字“只争朝夕，不负韶华。”（任务 2 会详细展开）。"
+        },
+        {
+          "line": 9,
+          "code": "\t</body>",
+          "comment": "网页主体区结束。"
+        },
+        {
+          "line": 10,
+          "code": "</html>",
+          "comment": "网页根标签结束。"
+        }
+      ],
+      "auto_check_rules": [
+        {
+          "id": "has_doctype",
+          "label": "包含 HTML5 声明 <!DOCTYPE html>",
+          "check": "doctype"
+        },
+        {
+          "id": "has_utf8",
+          "label": "设置 UTF-8 防乱码编码",
+          "check": "meta[charset='utf-8' i]"
+        },
+        {
+          "id": "has_title",
+          "label": "网页标题设置为“第一个网页”",
+          "check": "title === '第一个网页'"
+        },
+        {
+          "id": "has_p_text",
+          "label": "主体包含 <p> 标签且文字为“只争朝夕，不负韶华。”",
+          "check": "p text includes '只争朝夕，不负韶华'"
+        }
+      ],
+      "code_number": "任务 1.3 实现",
+      "section_code": "1.3",
+      "title": "创建第一个 HTML5 网页",
+      "file_name": "example01.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    }
+  ],
+  "task_summary": {
+    "page": [
+      8,
+      9
+    ],
+    "text": "本任务主要介绍了 Web 前端开发的基础知识，包括 Web 相关概念、HTML5 概述、常用的浏览器、网页编辑软件，以及使用开发工具创建简单的 HTML5 项目网页文件的步骤等。",
+    "mindmap": {
+      "root": "任务1 创建第一个HTML5网页",
+      "branches": [
+        {
+          "name": "Web相关概念",
+          "items": [
+            "IP地址、域名与URL",
+            "网页、网站与主页",
+            "HTML — Hypertext Markup Language（超文本标记语言）",
+            "Web标准 — 结构标准、表现标准和行为标准"
+          ]
+        },
+        {
+          "name": "HTML5概述",
+          "items": [
+            "主要优势 — 跨平台、结构直观、内容和样式分离、新的表单元素、方便嵌入音频和视频、矢量图绘制等"
+          ]
+        },
+        {
+          "name": "常用的浏览器",
+          "items": [
+            "Edge浏览器",
+            "火狐浏览器",
+            "Chrome浏览器"
+          ]
+        },
+        {
+          "name": "网页编辑软件",
+          "items": [
+            "HBuilderX",
+            "Visual Studio Code",
+            "Dreamweaver",
+            "Sublime Text"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "page": 9,
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "HTML 的中文意思是（ ）。",
+        "options": {
+          "A": "文件传输协议",
+          "B": "超文本传输协议",
+          "C": "超文本标记语言",
+          "D": "统一资源定位符"
+        },
+        "answer": "C",
+        "explanation": "HTML 是 HyperText Markup Language 的缩写，直译就是“超文本标记语言”。（顺带记一下：A 是 FTP，B 是 HTTP，D 是 URL，都是常考概念！）"
+      },
+      {
+        "number": 2,
+        "question": "URL 的中文意思是（ ）。",
+        "options": {
+          "A": "文件传输协议",
+          "B": "超文本传输协议",
+          "C": "超文本标记语言",
+          "D": "统一资源定位符"
+        },
+        "answer": "D",
+        "explanation": "URL 是 Uniform Resource Locator 的缩写，中文叫“统一资源定位符”，大白话就是我们天天在浏览器地址栏里输入的“网址”。"
+      },
+      {
+        "number": 3,
+        "question": "下面的应用软件中，不可以用于网页制作的是（ ）。",
+        "options": {
+          "A": "Sublime Text",
+          "B": "HBuilderX",
+          "C": "Dreamweaver",
+          "D": "3ds Max"
+        },
+        "answer": "D",
+        "explanation": "Sublime Text、HBuilderX、Dreamweaver（以及我们使用的 VS Code）都是网页编辑软件；而 3ds Max 是三维建模与动画渲染软件，不能用于直接编写制作网页。"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "使用 Chrome 浏览器浏览网页时，在网页的任意空白处右击，选择“查看网页源代码”选项可以查看网页的 HTML 代码。",
+        "answer": true,
+        "explanation": "正确！快捷键是 Ctrl+U（macOS 为 Option+Command+U），任何公开网页都能用这个方法偷看它的 HTML 骨架。"
+      },
+      {
+        "number": 2,
+        "statement": "HTML5 可以跨平台使用，具有良好的移植性。",
+        "answer": true,
+        "explanation": "正确！无论 Windows、macOS、iOS 还是 Android，只要有现代浏览器，同一套 HTML5 页面都能直接打开运行。"
+      },
+      {
+        "number": 3,
+        "statement": "Web 标准并不是某一个标准，而是一系列标准的集合，主要包括结构标准、表现标准和行为标准。",
+        "answer": true,
+        "explanation": "正确！对应 HTML（结构）、CSS（表现）、JavaScript（行为）这前端“三驾马车”。"
+      },
+      {
+        "number": 4,
+        "statement": "一个项目只能有一个网页文件。",
+        "answer": false,
+        "explanation": "错误！一个网站项目文件夹（如 chapter01）里可以放几十上百个 .html 网页文件，以及图片、CSS、JS 等各类资源文件。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训1",
+    "page": 10,
+    "qr_code_label": "1-3: 实训1参考步骤",
+    "objectives": [
+      "熟悉网页编辑软件界面（原书 HBuilderX / 现代升级中文版 VS Code），会创建简单的网页。",
+      "了解 HTML5 文件的基本结构。"
+    ],
+    "tasks": [
+      "在本任务创建的 chapter01 项目中新建一个网页文件，文件名称为 myself.html，网页主体内容为自己的学号、姓名、性别、特长等信息，保存后浏览网页。",
+      "练习项目和网页文件的基本操作：对项目或网页文件进行重命名、移除项目、删除网页文件等操作（右击项目或网页文件名称，选择相应选项）。"
+    ],
+    "summary_questions": [
+      {
+        "q": "如何在编辑器中创建项目（原书：如何在 HBuilderX 中创建项目）？",
+        "a": "在中文版 VS Code 中：先在电脑上新建文件夹（如 chapter01），再点击左上角「文件 → 打开文件夹」选中它即可。（在原书 HBuilderX 中为：文件 → 新建 → 项目 → 选择空项目 → 输入名称并创建。）"
+      },
+      {
+        "q": "如何在项目中创建网页文件？",
+        "a": "在左侧资源管理器空白处或文件夹名上右键 → 选择「新建文件」（或点击新建文件图标），输入文件名（必须以 .html 结尾，例如 myself.html）按回车即可。"
+      },
+      {
+        "q": "在编辑器中移除项目但未删除磁盘文件，如何再次打开？",
+        "a": "文件本身仍然安全保存在硬盘里！只需点击「文件 → 打开文件夹」（HBuilderX 为「文件 → 打开目录」），重新选中原文件夹路径即可恢复。"
+      }
+    ],
+    "starter_filename": "myself.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>我的个人简介</title>\n</head>\n<body>\n\t<p>学号：2026010101</p>\n\t<p>姓名：李华</p>\n\t<p>性别：男</p>\n\t<p>特长：Web前端开发、摄影、篮球</p>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "文件名为 myself.html 且位于 chapter01 文件夹下",
+      "包含 <!DOCTYPE html> 与 <meta charset=\"utf-8\">",
+      "<title> 设置了有意义的中文标题",
+      "<body> 中清晰展示学号、姓名、性别、特长四项信息",
+      "在浏览器中正常显示且无中文乱码"
+    ]
+  },
+  "extended_reading": {
+    "title": "Web 前端开发的前世和今生",
+    "pages": [
+      10,
+      11
+    ],
+    "summary": "从 1991 年 8 月蒂姆·伯纳斯·李发布第一个网站、1994 年 W3C 成立与中国正式接入互联网讲起，梳理 Web 1.0（1995–2004，新浪/网易/搜狐等静态单向阅读）→ Web 2.0（2005 年后，博客/论坛/微博等用户共创参与）→ Web 3.0 与移动互联时代（2012 年后智能手机普及、2014 年 HTML5 正式发布，延伸到美团/抖音/微信等 App 与小程序）。前端开发核心三大技术为 HTML、CSS、JavaScript，外加 Bootstrap 等现代框架。",
+    "timeline": [
+      {
+        "year": "1991.08",
+        "event": "蒂姆·伯纳斯·李发布世界第一个网站（纯文本 + 十几个超链接）。"
+      },
+      {
+        "year": "1994",
+        "event": "W3C 成立确定 HTML 标准；中国正式全功能接入互联网。"
+      },
+      {
+        "year": "1995–2004",
+        "event": "Web 1.0 时代：以静态页面、单向阅读为主（新浪、网易、搜狐等）。"
+      },
+      {
+        "year": "2005 起",
+        "event": "Web 2.0 时代：用户变为内容编织者与传播者（百科、论坛、博客、微博等）。"
+      },
+      {
+        "year": "2012–2014+",
+        "event": "移动互联网与 HTML5 时代：2014 年 HTML5 规范正式发布，覆盖 PC 网页、移动端 App 与小程序。"
+      }
+    ]
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_01_chinese_punctuation",
+      "title": "用中文输入法敲出了全角尖括号或引号",
+      "bad_code": "＜p＞只争朝夕，不负韶华。＜/p＞",
+      "good_code": "<p>只争朝夕，不负韶华。</p>",
+      "symptom": "浏览器把代码原封不动当普通文字打印在页面上，根本没有识别成 HTML 标签！",
+      "fix_tip": "写代码符号（< > / \" =）时一定要切到英文输入法，正文中文内容才用中文输入法。"
+    },
+    {
+      "id": "pitfall_02_forgot_save",
+      "title": "改完代码忘了按 Ctrl+S 保存，刷新浏览器纹丝不动",
+      "bad_code": "标签页文件名右侧还有实心白点 ●（未保存状态）",
+      "good_code": "按 Ctrl+S 保存（或在 VS Code 开启「文件 → 自动保存」），白点消失后网页瞬间刷新",
+      "symptom": "明明改了文字，浏览器里死活还是旧内容，以为电脑卡死了。",
+      "fix_tip": "养成肌肉记忆：在中文 VS Code 里直接勾选「文件 → 自动保存」，从此彻底告别忘保存！"
+    },
+    {
+      "id": "pitfall_03_missing_charset",
+      "title": "漏写 <meta charset=\"utf-8\"> 导致中文变成乱码",
+      "bad_code": "<head>\n\t<title>第一个网页</title>\n</head>",
+      "good_code": "<head>\n\t<meta charset=\"utf-8\">\n\t<title>第一个网页</title>\n</head>",
+      "symptom": "双击直接打开 HTML 文件时，“只争朝夕”变成“鍙簤鏈濆”之类的乱码。",
+      "fix_tip": "永远把 <meta charset=\"utf-8\"> 放在 <head> 的最前面（用 Emmet 打 ! 回车会自动生成）。"
+    },
+    {
+      "id": "pitfall_04_wrong_extension",
+      "title": "文件名存成了 example01.html.txt",
+      "bad_code": "example01.html.txt",
+      "good_code": "example01.html",
+      "symptom": "双击文件后用记事本打开了一堆代码，而不是用浏览器打开网页。",
+      "fix_tip": "直接在 VS Code 侧边栏新建文件，它绝不会偷偷给你加 .txt 隐藏后缀。"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "emmet_magic",
+      "category": "效率神器",
+      "title": "Emmet 魔法：1 个感叹号秒出完整 HTML5 骨架",
+      "summary": "在中文版 VS Code 的空白 .html 文件中，只需输入英文感叹号 `!` 然后按 Tab 或回车键，0.1 秒自动生成完整的 `<!DOCTYPE html>`、`lang`、`viewport` 手机适配标签和 `<meta charset=\"UTF-8\">`，不用逐字死记硬背！",
+      "code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>第一个网页</title>\n</head>\n<body>\n  <p>只争朝夕，不负韶华。</p>\n</body>\n</html>"
+    },
+    {
+      "id": "vscode_liveserver",
+      "category": "现代工作流",
+      "title": "中文版 VS Code + Live Server 热更新工作流",
+      "summary": "替代原书 HBuilderX（8848 端口）：安装官方中文包 + Live Server + Auto Rename Tag + Color Highlight 四件套后，点右下角「Go Live」启动 127.0.0.1:5500，左屏敲代码、右屏保存即刻自动刷新。"
+    },
+    {
+      "id": "ai_mindset_task01",
+      "category": "AI 时代前端心法",
+      "title": "看懂骨架，才能指挥 AI 帮你写页面",
+      "summary": "AI 一秒能生成上百行网页代码，但只要你懂 <head> 管配置、<body> 管内容、UTF-8 防乱码这三个底层锚点，就能精准发现 AI 代码哪里缺配置、该改哪一行，而不是盲目复制粘贴。"
+    },
+    {
+      "id": "cross_major_card",
+      "category": "跨专业微案例",
+      "title": "3 分钟把实训 1 升级为「高颜值个人数字名片页」",
+      "summary": "任何专业同学都可以把 myself.html 扩展成社团招新/求职自我介绍页，在完成课程实训的同时收获第一份可展示的线上作品。"
+    }
+  ],
+  "fresh_analogy": "写第一个 HTML5 网页就像盖一间极简展示屋：<head> 是屋后的配电箱与门牌（防乱码 UTF-8 和标签页标题），<body> 是客厅里摆出来给访客看的文字段落，保存刷新就能立刻推门验收。",
+  "key_takeaways": [
+    "HTML5 声明 <!DOCTYPE html> 必须放第 1 行，告诉浏览器按最新 HTML5 规范解析。",
+    "<meta charset=\"utf-8\"> 是中文网页防乱码护身符，永远写在 <head> 最前面。",
+    "<title> 决定浏览器顶部标签页名称，<body> 里才是网页白板上真正可见的内容。",
+    "写代码符号（< > / \" =）务必用英文输入法，改完按 Ctrl+S（或开 VS Code 自动保存）页面才刷新。",
+    "在中文版 VS Code 中键入英文感叹号 ! 按 Tab，0.1 秒自动生成标准 HTML5 骨架。"
+  ],
+  "lab_config": {
+    "mode": "html5_first_page",
+    "default_example_id": "example01",
+    "controls": []
+  }
+}

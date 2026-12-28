@@ -1,0 +1,946 @@
+{
+  "task_number": 7,
+  "task_id": "task07",
+  "title": "任务7 制作学生信息表",
+  "short_title": "制作学生信息表（表格）",
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 115,
+    "end": 126
+  },
+  "source_pages": [
+    {
+      "page": 115,
+      "file": "610f3531b7da31e64ef630d70c2233be.jpg",
+      "summary": "任务7扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 116,
+      "file": "eaa636171c9c0773a4f3751a1b7c50c7.jpg",
+      "summary": "7.1 任务描述（图7-1学生信息表）、7.2 知识准备、7.2.1 表格标记（含微课7-1）、例7-1开头与图7-2"
+    },
+    {
+      "page": 117,
+      "file": "7d829913697a09f8e0d85009b6d144da.jpg",
+      "summary": "例7-1（example01.html）结尾、图7-3 表格的4个基本标记、3条注意事项"
+    },
+    {
+      "page": 118,
+      "file": "20c7c0c134fae59a0544a2385b6cb3ca.jpg",
+      "summary": "7.2.2 合并单元格（含微课7-2、图7-4）、例7-2（example02.html）开头与图7-5"
+    },
+    {
+      "page": 119,
+      "file": "682cadf47477d5dec3b751a9b2a9698c.jpg",
+      "summary": "例7-2结尾与解析、7.2.3 使用CSS定义表格样式（含微课7-3、表7-1表格常用CSS属性）"
+    },
+    {
+      "page": 120,
+      "file": "8118fd2dd7c0a7990442e168f32c55fa.jpg",
+      "summary": "例7-3（example03.html）CSS与HTML开头、图7-6 定义表格样式"
+    },
+    {
+      "page": 121,
+      "file": "a6158dcd9727c55fc9244529e933c590.jpg",
+      "summary": "例7-3结尾与解析（border-collapse与tr:first-child）、7.3 任务实现（含微课7-4）、7.3.1 开头"
+    },
+    {
+      "page": 122,
+      "file": "9d6bca3f00ef0a6556cbd79ba150bd6c.jpg",
+      "summary": "7.3.1 students.html 表格结构代码（含 rowspan=\"2\" 与 colspan=\"3\"）"
+    },
+    {
+      "page": 123,
+      "file": "7e0fb696f2c29432d51729d4f29a5e19.jpg",
+      "summary": "students.html 结尾、图7-7 无样式浏览效果、7.3.2 定义学生信息表 CSS 样式开头"
+    },
+    {
+      "page": 124,
+      "file": "1aed95def10ea0209d0fff1544f60479.jpg",
+      "summary": "7.3.2 students.html 完整样式（含 tr:hover 高亮）、任务小结、图7-8 任务7主要知识点导图"
+    },
+    {
+      "page": 125,
+      "file": "44bd4c22b7aedf79588b01437dfae775.jpg",
+      "summary": "习题7（单选4题+判断5题）、实训7（含二维码7-5实训7参考步骤）"
+    },
+    {
+      "page": 126,
+      "file": "c7c1bb5f7ced82363b95173d06de54d5.jpg",
+      "summary": "图7-9 课程表、图7-10 隔行变色学生信息表、实训总结、扩展阅读：表格布局"
+    }
+  ],
+  "scenario_intro": "李华想在网页上用表格显示全班同学的信息，他苦于不知道如何在网页上创建表格。本任务我们和李华一起来学习表格的创建，制作一个学生信息表，要求显示学生的姓名、性别、年龄、班级等信息，并使用 CSS 定义表格的样式。通过本任务，同学们可以掌握表格的创建和样式设置方法，能轻松制作网页中类似的表格。",
+  "learning_objectives": [
+    "掌握创建表格的 HTML 标记；",
+    "掌握合并单元格的方法；",
+    "掌握表格的 CSS 样式定义方法；",
+    "小组探究学习、培养团队合作能力。"
+  ],
+  "fresh_analogy": {
+    "title": "写字楼格子间 + 敲墙打通大包间",
+    "analogy": "HTML 表格就像一栋按楼层排列的办公格子间：<table> 是整栋大楼，<tr> 是一层层楼板，<th> 是加粗居中的“门牌标题间”，<td> 是装数据的普通隔间；合并单元格（colspan / rowspan）就是把左右或上下相邻隔间的墙敲掉打通成大套间——墙敲通了，原来被吞掉的几个小格子门牌（多余的 <th> 或 <td>）就必须拆走，不然整层楼就会多出几间悬空违建把表格挤歪！",
+    "plain_summary": "先建楼（table），再铺层（tr），层里分格（th/td）；打通跨列用 colspan，打通跨行用 rowspan，打通几格删几减一格；最后一句 border-collapse: collapse 把双层毛坯缝合成利落细单线。",
+    "key_mapping": [
+      {
+        "concept": "<table>",
+        "life_object": "整张表格外框（大楼）",
+        "explanation": "所有行和单元格都必须住在 <table> 和 </table> 里面。"
+      },
+      {
+        "concept": "<tr>",
+        "life_object": "一行（一层楼）",
+        "explanation": "Table Row 的缩写，表格有几行就写几对 <tr>。"
+      },
+      {
+        "concept": "<th> / <td>",
+        "life_object": "表头标题格 / 普通数据格",
+        "explanation": "<th> 自带加粗居中，<td> 默认左对齐；二者只能住在 <tr> 里面。"
+      },
+      {
+        "concept": "colspan / rowspan",
+        "life_object": "左右打通 / 上下打通",
+        "explanation": "col 是列（横着合并），row 是行（竖着合并）；谁最靠左或最靠上就给谁加属性，被吞掉的格必须删除。"
+      },
+      {
+        "concept": "border-collapse: collapse",
+        "life_object": "双墙合单墙",
+        "explanation": "消除浏览器默认的“格子各画各框”产生的难看双线，变成干脆利落的 1px 细实线。"
+      }
+    ]
+  },
+  "key_takeaways": [
+    "记清层级铁律：<table> 只包 <tr>，<tr> 只包 <th> 或 <td>，内容只能写在 <th>/<td> 里。",
+    "跨列合并 colspan（横吞右边格子），跨行合并 rowspan（竖吞下边格子），口诀：保留左上角，删掉被吞格。",
+    "默认表格没有边框；用 CSS 画框时要同时给 table 与 th, td 加 border，并配 border-collapse: collapse; 消除双线。",
+    "让数据行鼠标滑过变色：写 tr:hover { background: #FF0; }，给表头 th 单独设背景色即可避免表头跟着变黄。",
+    "表格只用来装课表、成绩单、通讯录等二维数据，绝不要拿表格来切整个网页的大布局。"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 7-1",
+      "title": "表格标记",
+      "type": "video",
+      "page": 116,
+      "file": "eaa636171c9c0773a4f3751a1b7c50c7.jpg",
+      "section": "7.2.1 表格标记"
+    },
+    {
+      "code": "微课 7-2",
+      "title": "合并单元格",
+      "type": "video",
+      "page": 118,
+      "file": "20c7c0c134fae59a0544a2385b6cb3ca.jpg",
+      "section": "7.2.2 合并单元格"
+    },
+    {
+      "code": "微课 7-3",
+      "title": "使用CSS定义表格样式",
+      "type": "video",
+      "page": 119,
+      "file": "682cadf47477d5dec3b751a9b2a9698c.jpg",
+      "section": "7.2.3 使用 CSS 定义表格样式"
+    },
+    {
+      "code": "微课 7-4",
+      "title": "任务实现",
+      "type": "video",
+      "page": 121,
+      "file": "a6158dcd9727c55fc9244529e933c590.jpg",
+      "section": "7.3 任务实现"
+    },
+    {
+      "code": "7-5",
+      "title": "实训 7 参考步骤",
+      "type": "practice_guide_qr",
+      "page": 125,
+      "file": "44bd4c22b7aedf79588b01437dfae775.jpg",
+      "section": "实训 7"
+    }
+  ],
+  "required_assets": [],
+  "book_errata": [
+    {
+      "page": 123,
+      "location": "7.3.2 定义学生信息表 CSS 样式（底部代码）",
+      "original_text": "body,h2,table,th,td {\n  margin: 0;\n  padding: 0\n}",
+      "corrected_text": "body,h2,table,th,td {\n  margin: 0;\n  padding: 0;\n}",
+      "note": "原书第 123 页最后一行 padding: 0 漏印了结尾分号 `;`；虽然作为规则最后一条浏览器仍能解析，但为了养成良好规范及避免后续加属性报错，建议补全分号。"
+    },
+    {
+      "page": 125,
+      "location": "习题7 → 一、单项选择题 第 4 题 B 选项",
+      "original_text": "B. <th rowspan= “#” >",
+      "corrected_text": "B. <th rowspan=\"#\">",
+      "note": "原书排版误将 B 选项中的属性引号印成了中文全角弯引号 `“”`；实际写 HTML 代码时属性值两侧必须使用英文半角引号 `\"\"`。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "7.1",
+      "title": "7.1 任务描述",
+      "page": 116,
+      "book_text": "制作学生信息表，浏览效果如图 7-1 所示，具体要求如下：\n（1）创建一个 8 行 7 列的表格。\n（2）设置表格标题——学生信息表。\n（3）在表格标记中添加相应的文本内容，并用 <th> 标记为表格设置表头。\n（4）通过 CSS 控制表格的样式。\n（5）鼠标指针移动到表格行时高亮（黄色）显示该数据行。",
+      "figures": [
+        {
+          "id": "图7-1",
+          "caption": "学生信息表",
+          "detail": "地址栏 127.0.0.1:8848/chapter07/students.html，居中 8 行 7 列单细线表格：表头占两行（“学号”跨 2 行，“个人信息”跨 3 列含姓名/性别/年龄，“入学信息”跨 3 列含班级/入学年月/宿舍号），表头浅灰底，下方 6 条学生记录，鼠标悬停数据行整行变黄。"
+        }
+      ]
+    },
+    {
+      "id": "7.2",
+      "title": "7.2 知识准备",
+      "page": 116,
+      "subsections": [
+        {
+          "id": "7.2.1",
+          "title": "7.2.1 表格标记",
+          "pages": [
+            116,
+            117,
+            118
+          ],
+          "summary": "网页上的通讯录、学生信息表、课程表等二维数据通常用表格呈现。创建表格的 4 个基本标记为 <table>、<tr>、<th>、<td>。",
+          "key_points": [
+            {
+              "term": "<table></table>",
+              "desc": "表格标记，用于定义一个表格容器。"
+            },
+            {
+              "term": "<tr></tr>",
+              "desc": "行标记，用于定义表格的一行，必须写在 <table> 内部。"
+            },
+            {
+              "term": "<th></th>",
+              "desc": "表头单元格标记，必须写在 <tr> 内部，里面的文字会自动加粗并居中显示。"
+            },
+            {
+              "term": "<td></td>",
+              "desc": "数据单元格标记，必须写在 <tr> 内部，里面的文字默认左对齐显示。"
+            }
+          ],
+          "key_notes": [
+            "<tr></tr> 必须包含在 <table> 和 </table> 之间，表格有几行就要有几对 <tr></tr>。",
+            "<th></th> 必须包含在 <tr> 和 </tr> 之间，表头有几个单元格就有几对 <th></th>，文字自动加粗居中。",
+            "<td></td> 必须包含在 <tr> 和 </tr> 之间，一行有几个数据单元格就有几对 <td></td>，文字默认左对齐。",
+            "<table> 默认没有边框；例 7-1 临时用了 HTML 的 border=\"1\" 显示边框，实际项目推荐去掉 border 属性，全部交由 CSS 控制外观。"
+          ],
+          "figures": [
+            {
+              "id": "图7-2",
+              "caption": "简单表格"
+            },
+            {
+              "id": "图7-3",
+              "caption": "表格的基本标记"
+            }
+          ]
+        },
+        {
+          "id": "7.2.2",
+          "title": "7.2.2 合并单元格",
+          "pages": [
+            118,
+            119
+          ],
+          "summary": "给 <td> 或 <th> 添加 colspan（跨列合并）或 rowspan（跨行合并）属性，可以把相邻多个单元格打通成一个大格。",
+          "key_points": [
+            {
+              "term": "表格的列合并（colspan）",
+              "desc": "将同一行中不同列的相邻单元格横向合并。步骤：找到要合并的几个格子里最左侧的那个，给它加上 colspan=\"合并个数\"，把右边被吞掉的单元格标记全部删掉！"
+            },
+            {
+              "term": "表格的行合并（rowspan）",
+              "desc": "将同一列中不同行的相邻单元格纵向合并。步骤：找到要合并的几个格子里最上面的那个，给它加上 rowspan=\"合并个数\"，把下面几行对应位置被吞掉的单元格标记全部删掉！"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图7-4",
+              "caption": "合并单元格的方法"
+            },
+            {
+              "id": "图7-5",
+              "caption": "单元格合并后的表格"
+            }
+          ]
+        },
+        {
+          "id": "7.2.3",
+          "title": "7.2.3 使用 CSS 定义表格样式",
+          "pages": [
+            119,
+            120,
+            121
+          ],
+          "summary": "使用 CSS 取代老旧 HTML 属性美化表格边框、对齐、留白、表头底色、特定单元格高亮和单细线合并。",
+          "table_7_1": [
+            {
+              "property": "width",
+              "desc": "设置表格的宽度，值可以是像素值（如 700px）或百分比（如 100%）。"
+            },
+            {
+              "property": "height",
+              "desc": "设置表格的高度，值可以是像素值或百分比。"
+            },
+            {
+              "property": "text-align",
+              "desc": "设置单元格中内容的水平对齐方式（默认左对齐，可选 left、center、right）。"
+            },
+            {
+              "property": "vertical-align",
+              "desc": "设置单元格中内容的垂直对齐方式（默认垂直居中，可选 top、middle、bottom）。"
+            },
+            {
+              "property": "padding",
+              "desc": "设置单元格内容到单元格边框之间的内部留白距离。"
+            },
+            {
+              "property": "border",
+              "desc": "设置表格和单元格的边框（粗细 线型 颜色，如 1px solid #000）。"
+            },
+            {
+              "property": "border-collapse",
+              "desc": "设置表格与单元格相邻边框是否合并成一条单线：默认 separate（边框独立成双线），设为 collapse 则合并成利落单细线！"
+            }
+          ],
+          "key_notes": [
+            "要做出干净的 1px 单细线表格，必须同时给 table 和 th, td 设置 border，再在 table 上写 border-collapse: collapse;。",
+            "tr:first-child 是 CSS3 结构伪类选择器，专门选中表格的第 1 行；如果只需要突出某些特定单元格（如不及格分数），给该 <td> 单独加 class（如 class=\"redTd\"）即可。"
+          ],
+          "figures": [
+            {
+              "id": "图7-6",
+              "caption": "定义表格样式"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7.3",
+      "title": "7.3 任务实现",
+      "pages": [
+        121,
+        122,
+        123,
+        124
+      ],
+      "subsections": [
+        {
+          "id": "7.3.1",
+          "title": "7.3.1 搭建学生信息表结构",
+          "pages": [
+            121,
+            122,
+            123
+          ],
+          "summary": "在 chapter07 中新建 students.html，使用 <h2> 写标题“学生信息表”，用 <table class=\"gridtable\"> 搭建 8 行 7 列结构：第 1 行表头里“学号”写 rowspan=\"2\"，“个人信息”与“入学信息”各写 colspan=\"3\"；第 2 行表头只需写剩下的 6 个子表头（因为第 1 列已被上面的“学号”跨行占住！）；随后是 6 行学生数据。",
+          "figures": [
+            {
+              "id": "图7-7",
+              "caption": "学生信息表结构"
+            }
+          ]
+        },
+        {
+          "id": "7.3.2",
+          "title": "7.3.2 定义学生信息表 CSS 样式",
+          "pages": [
+            123,
+            124
+          ],
+          "summary": "清零默认边距，让 <h2> 居中；给 .gridtable 设置 700×200px、margin: 0 auto 居中、border: 1px solid #666 与 border-collapse: collapse；给表头 th 铺 #ddd 浅灰背景；最关键一步是添加 .gridtable tr:hover { background: #FF0; }，让鼠标经过数据行时高亮黄色（表头因为自身有 #ddd 盖住底色，不会跟着变黄）。"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "example01",
+      "book_label": "例7-1 创建简单表格",
+      "project_folder": "chapter07",
+      "filename": "example01.html",
+      "pages": [
+        116,
+        117
+      ],
+      "description": "使用 table、tr、th、td 四个基础标记创建 4 行 5 列的学生情况表，并用 border=\"1\" 临时显示默认双线边框。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>表格标记</title>\n</head>\n<body>\n\t<h2>学生情况表</h2>\n\t<table border=\"1\">  <!-- 给表格添加边框 -->\n\t\t<tr>\n\t\t\t<th>学号</th>\n\t\t\t<th>姓名</th>\n\t\t\t<th>性别</th>\n\t\t\t<th>专业</th>\n\t\t\t<th>家庭住址</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020101</td>\n\t\t\t<td>王大强</td>\n\t\t\t<td>男</td>\n\t\t\t<td>计算机应用技术</td>\n\t\t\t<td>山东省济南市</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020102</td>\n\t\t\t<td>于晓雪</td>\n\t\t\t<td>女</td>\n\t\t\t<td>计算机应用技术</td>\n\t\t\t<td>山东省青岛市</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020103</td>\n\t\t\t<td>刘丽丽</td>\n\t\t\t<td>女</td>\n\t\t\t<td>计算机应用技术</td>\n\t\t\t<td>浙江省杭州市</td>\n\t\t</tr>\n\t</table>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t<h2>学生情况表</h2>",
+          "comment": "用二级标题作为表格上方的大标题。"
+        },
+        {
+          "line": 9,
+          "code": "\t<table border=\"1\">  <!-- 给表格添加边框 -->",
+          "comment": "<table> 定义整个表格，border=\"1\" 临时开启边框（不写则完全看不到框线）。"
+        },
+        {
+          "line": 10,
+          "code": "\t\t<tr>",
+          "comment": "第 1 行开始：用来放表头。"
+        },
+        {
+          "line": 11,
+          "code": "\t\t\t<th>学号</th>",
+          "comment": "<th> 是表头单元格，浏览器会自动把它加粗并居中。"
+        },
+        {
+          "line": 17,
+          "code": "\t\t<tr>",
+          "comment": "第 2 行开始：第 1 位学生的数据行。"
+        },
+        {
+          "line": 18,
+          "code": "\t\t\t<td>2023020101</td>",
+          "comment": "<td> 是普通数据单元格，默认不加粗且左对齐。"
+        }
+      ],
+      "code_number": "例 7-1",
+      "section_code": "7.2.1",
+      "title": "创建简单表格",
+      "file_name": "example01.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example02",
+      "book_label": "例7-2 合并单元格（跨列合并 colspan）",
+      "project_folder": "chapter07",
+      "filename": "example02.html",
+      "pages": [
+        118,
+        119
+      ],
+      "description": "创建 5 行 7 列的学生成绩表，在第 1 行用 colspan=\"4\" 合并“基本信息”，用 colspan=\"3\" 合并“成绩信息”。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>合并单元格</title>\n</head>\n<body>\n\t<h2>学生成绩表</h2>\n\t<table border=\"1\">\n\t\t<tr>\n\t\t\t<th colspan=\"4\">基本信息</th>  <!-- 列合并 4 个单元格 -->\n\t\t\t<th colspan=\"3\">成绩信息</th>  <!-- 列合并 3 个单元格 -->\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th>学号</th>\n\t\t\t<th>姓名</th>\n\t\t\t<th>性别</th>\n\t\t\t<th>班级</th>\n\t\t\t<th>Web前端开发</th>\n\t\t\t<th>信息技术基础</th>\n\t\t\t<th>英语</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020101</td>\n\t\t\t<td>王大强</td>\n\t\t\t<td>男</td>\n\t\t\t<td>2023级计应1班</td>\n\t\t\t<td>90</td>\n\t\t\t<td>47</td>\n\t\t\t<td>88</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020102</td>\n\t\t\t<td>于晓雪</td>\n\t\t\t<td>女</td>\n\t\t\t<td>2023级计应1班</td>\n\t\t\t<td>89</td>\n\t\t\t<td>76</td>\n\t\t\t<td>90</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020103</td>\n\t\t\t<td>刘丽丽</td>\n\t\t\t<td>女</td>\n\t\t\t<td>2023级计应1班</td>\n\t\t\t<td>79</td>\n\t\t\t<td>93</td>\n\t\t\t<td>53</td>\n\t\t</tr>\n\t</table>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 11,
+          "code": "\t\t\t<th colspan=\"4\">基本信息</th>  <!-- 列合并 4 个单元格 -->",
+          "comment": "横向打通 1~4 列（学号、姓名、性别、班级），原来多出的 3 个 <th> 必须删掉。"
+        },
+        {
+          "line": 12,
+          "code": "\t\t\t<th colspan=\"3\">成绩信息</th>  <!-- 列合并 3 个单元格 -->",
+          "comment": "横向打通 5~7 列（3门课程）；4 + 3 = 7 列，刚好和下面每行的 7 个格严丝合缝！"
+        }
+      ],
+      "code_number": "例 7-2",
+      "section_code": "7.2.2",
+      "title": "合并单元格（跨列合并 colspan）",
+      "file_name": "example02.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example03",
+      "book_label": "例7-3 使用 CSS 定义表格样式（细单线与不及格标红）",
+      "project_folder": "chapter07",
+      "filename": "example03.html",
+      "pages": [
+        120,
+        121
+      ],
+      "description": "在例 7-2 基础上通过 CSS 实现水平居中、border-collapse: collapse 细单线、首行浅灰底色（tr:first-child）以及不及格分数标红（.redTd）。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>定义表格样式</title>\n\t<style type=\"text/css\">\n\t\th2 {\n\t\t\ttext-align: center;\n\t\t}\n\t\ttable {\n\t\t\tborder: 1px solid #000;          /* 设置表格的边框 */\n\t\t\tborder-collapse: collapse;       /* 表格的边框合并 */\n\t\t\tmargin: 0 auto;\n\t\t\ttext-align: center;\n\t\t}\n\t\tth, td {\n\t\t\tborder: 1px solid #000;          /* 设置单元格的边框 */\n\t\t}\n\t\ttr:first-child {\n\t\t\tbackground: #dedede;             /* 设置表格第一行的样式 */\n\t\t\theight: 40px;\n\t\t}\n\t\t.redTd {\n\t\t\tbackground: #F4696B;             /* 设置成绩不及格的单元格的样式 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h2>学生成绩表</h2>\n\t<table border=\"1\">\n\t\t<tr>\n\t\t\t<th colspan=\"4\">基本信息</th>  <!-- 列合并 4 个单元格 -->\n\t\t\t<th colspan=\"3\">成绩信息</th>  <!-- 列合并 3 个单元格 -->\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th>学号</th>\n\t\t\t<th>姓名</th>\n\t\t\t<th>性别</th>\n\t\t\t<th>班级</th>\n\t\t\t<th>Web前端开发</th>\n\t\t\t<th>信息技术基础</th>\n\t\t\t<th>英语</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020101</td>\n\t\t\t<td>王大强</td>\n\t\t\t<td>男</td>\n\t\t\t<td>2023级计应1班</td>\n\t\t\t<td>90</td>\n\t\t\t<td class=\"redTd\">47</td>        <!-- 对单元格单独设置样式 -->\n\t\t\t<td>88</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020102</td>\n\t\t\t<td>于晓雪</td>\n\t\t\t<td>女</td>\n\t\t\t<td>2023级计应1班</td>\n\t\t\t<td>89</td>\n\t\t\t<td>76</td>\n\t\t\t<td>90</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020103</td>\n\t\t\t<td>刘丽丽</td>\n\t\t\t<td>女</td>\n\t\t\t<td>2023级计应1班</td>\n\t\t\t<td>79</td>\n\t\t\t<td>93</td>\n\t\t\t<td class=\"redTd\">53</td>        <!-- 对单元格单独设置样式 -->\n\t\t</tr>\n\t</table>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 12,
+          "code": "\t\t\tborder-collapse: collapse;",
+          "comment": "把外框和单元格重叠的双线合并成一条利落的 1px 细实线！"
+        },
+        {
+          "line": 13,
+          "code": "\t\t\tmargin: 0 auto;",
+          "comment": "让整张表格在浏览器里水平居中。"
+        },
+        {
+          "line": 16,
+          "code": "\t\tth, td { border: 1px solid #000; }",
+          "comment": "别忘了给里面的 th 和 td 也画边框，不然只有最外圈有框！"
+        },
+        {
+          "line": 19,
+          "code": "\t\ttr:first-child {",
+          "comment": ":first-child 选中第一行表头，单独涂上浅灰底色并拉高到 40px。"
+        },
+        {
+          "line": 23,
+          "code": "\t\t.redTd { background: #F4696B; }",
+          "comment": "定义“不及格警示红”类样式，精准涂在 47 分和 53 分的单元格上。"
+        }
+      ],
+      "code_number": "例 7-3",
+      "section_code": "7.2.3",
+      "title": "使用 CSS 定义表格样式",
+      "file_name": "example03.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "students",
+      "book_label": "7.3 任务实现：制作学生信息表（核心主案例）",
+      "project_folder": "chapter07",
+      "filename": "students.html",
+      "pages": [
+        122,
+        123,
+        124
+      ],
+      "description": "任务 7 最终成品：8 行 7 列复合表头表格（综合使用 rowspan=\"2\" 与 colspan=\"3\"），配 1px 合并单线、浅灰表头以及鼠标悬停数据行高亮黄色效果。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学生信息表</title>\n\t<style type=\"text/css\">\n\t\tbody,h2,table,th,td {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t}\n\t\th2 {\n\t\t\ttext-align: center;\n\t\t}\n\t\t.gridtable {                          /* 定义类选择器的样式，应用到表格上 */\n\t\t\twidth: 700px;\n\t\t\theight: 200px;\n\t\t\tmargin: 0 auto;                   /* 让表格在浏览器中水平居中显示 */\n\t\t\tborder: 1px solid #666;           /* 给表格添加边框 */\n\t\t\tborder-collapse: collapse;        /* 合并表格的行和单元格边框，双线变单线 */\n\t\t\tfont-family: \"微软雅黑\";\n\t\t\tfont-size: 14px;\n\t\t}\n\t\t.gridtable th,.gridtable td {         /* 设置表格单元格的样式 */\n\t\t\tborder: 1px solid #666;           /* 给单元格加边框 */\n\t\t\tpadding: 2px;                     /* 设置单元格中的内容与边框的距离 */\n\t\t}\n\t\t.gridtable th {\n\t\t\tbackground: #ddd;                 /* 设置表头单元格的背景颜色 */\n\t\t}\n\t\t.gridtable tr:hover {\n\t\t\tbackground: #FF0;                 /* 当鼠标指针移动到表格行上时高亮显示 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h2>学生信息表</h2>\n\t<table class=\"gridtable\">\n\t\t<tr>\n\t\t\t<th rowspan=\"2\">学号</th>\n\t\t\t<th colspan=\"3\">个人信息</th>\n\t\t\t<th colspan=\"3\">入学信息</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<th>姓名</th>\n\t\t\t<th>性别</th>\n\t\t\t<th>年龄</th>\n\t\t\t<th>班级</th>\n\t\t\t<th>入学年月</th>\n\t\t\t<th>宿舍号</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020101</td>\n\t\t\t<td>王大强</td>\n\t\t\t<td>男</td>\n\t\t\t<td>16</td>\n\t\t\t<td>2023计应1班</td>\n\t\t\t<td>2023年9月</td>\n\t\t\t<td>202</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020102</td>\n\t\t\t<td>于晓雪</td>\n\t\t\t<td>女</td>\n\t\t\t<td>16</td>\n\t\t\t<td>2023计应1班</td>\n\t\t\t<td>2023年9月</td>\n\t\t\t<td>502</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020103</td>\n\t\t\t<td>刘丽丽</td>\n\t\t\t<td>女</td>\n\t\t\t<td>15</td>\n\t\t\t<td>2023计应1班</td>\n\t\t\t<td>2023年9月</td>\n\t\t\t<td>502</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020104</td>\n\t\t\t<td>刘雪飞</td>\n\t\t\t<td>女</td>\n\t\t\t<td>17</td>\n\t\t\t<td>2023计应1班</td>\n\t\t\t<td>2023年9月</td>\n\t\t\t<td>502</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020105</td>\n\t\t\t<td>李子海</td>\n\t\t\t<td>男</td>\n\t\t\t<td>16</td>\n\t\t\t<td>2023计应1班</td>\n\t\t\t<td>2023年9月</td>\n\t\t\t<td>202</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>2023020106</td>\n\t\t\t<td>张君</td>\n\t\t\t<td>男</td>\n\t\t\t<td>16</td>\n\t\t\t<td>2023计应1班</td>\n\t\t\t<td>2023年9月</td>\n\t\t\t<td>202</td>\n\t\t</tr>\n\t</table>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 17,
+          "code": "\t\t\tmargin: 0 auto;",
+          "comment": "让 700px 宽的表格稳稳居中在网页正中央。"
+        },
+        {
+          "line": 19,
+          "code": "\t\t\tborder-collapse: collapse;",
+          "comment": "核心神器：把双层边框合成 1px 细单线。"
+        },
+        {
+          "line": 25,
+          "code": "\t\t\tpadding: 2px;",
+          "comment": "给单元格文字四周留出一点留白，不至于死贴着边框。"
+        },
+        {
+          "line": 28,
+          "code": "\t\t\tbackground: #ddd;",
+          "comment": "表头铺浅灰背景；因为它盖住了 tr 的背景，鼠标移到表头上不会变黄。"
+        },
+        {
+          "line": 31,
+          "code": "\t\t\tbackground: #FF0;",
+          "comment": "悬停数据行高亮黄色！看长表格数据时绝不串行。"
+        },
+        {
+          "line": 39,
+          "code": "\t\t\t<th rowspan=\"2\">学号</th>",
+          "comment": "“学号”向下打通占 2 行，所以下一行第 2 个 <tr> 里只需写 6 个 <th>！"
+        },
+        {
+          "line": 40,
+          "code": "\t\t\t<th colspan=\"3\">个人信息</th>",
+          "comment": "横向跨 3 列，正好统领下方的姓名、性别、年龄。"
+        },
+        {
+          "line": 41,
+          "code": "\t\t\t<th colspan=\"3\">入学信息</th>",
+          "comment": "横向跨 3 列，统领班级、入学年月、宿舍号（1 + 3 + 3 = 7 列完美对齐）。"
+        }
+      ],
+      "auto_check_rules": [
+        {
+          "id": "has_table_collapse",
+          "label": "使用 border-collapse: collapse 合并表格边框为单细线",
+          "check": "table.borderCollapse === 'collapse'"
+        },
+        {
+          "id": "has_rowspan_2",
+          "label": "表头“学号”正确设置 rowspan=\"2\" 跨两行",
+          "check": "th[rowspan='2'] exists"
+        },
+        {
+          "id": "has_colspan_3",
+          "label": "表头包含两个 colspan=\"3\" 跨三列分组",
+          "check": "th[colspan='3'].length >= 2"
+        },
+        {
+          "id": "has_tr_hover",
+          "label": "定义 tr:hover 悬停高亮行样式",
+          "check": "css includes tr:hover"
+        }
+      ],
+      "code_number": "任务 7.3 实现",
+      "section_code": "7.3",
+      "title": "制作学生信息表",
+      "file_name": "students.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    }
+  ],
+  "lab_config": {
+    "lab_type": "table-span-puzzler",
+    "title": "表格 colspan / rowspan 拼图与样式实验室",
+    "subtitle": "直观拆解跨行跨列合并、单双线切换与鼠标悬停高亮",
+    "default_preset_id": "task07-book-students",
+    "presets": [
+      {
+        "id": "task07-book-students",
+        "example_id": "students",
+        "name": "原书 P122–124 · students.html（8行7列复合表头）",
+        "file_name": "students.html",
+        "css_file_name": "",
+        "description": "完整还原原书任务 7 最终成品：试着调大单元格内边距让表格更有呼吸感，或者开关 border-collapse 直观对比单细线 vs 双线！",
+        "default_xray_on": false,
+        "has_box_sizing_toggle": false,
+        "assets_included": [],
+        "sliders": [
+          {
+            "id": "table-width",
+            "label": "表格宽度 (width)",
+            "cssProperty": "width",
+            "cssSelector": ".gridtable",
+            "unit": "px",
+            "min": 480,
+            "max": 900,
+            "step": 20,
+            "defaultValue": 700,
+            "plainTip": "调整整张表格的总宽度",
+            "highlightKeyword": "width:"
+          },
+          {
+            "id": "cell-padding",
+            "label": "单元格内边距 (padding)",
+            "cssProperty": "padding",
+            "cssSelector": ".gridtable th,.gridtable td",
+            "unit": "px",
+            "min": 0,
+            "max": 18,
+            "step": 2,
+            "defaultValue": 2,
+            "plainTip": "原书是 2px，拉到 8–12px 表格瞬间变身现代数据大表质感",
+            "highlightKeyword": "padding:"
+          },
+          {
+            "id": "table-font-size",
+            "label": "表格字号 (font-size)",
+            "cssProperty": "font-size",
+            "cssSelector": ".gridtable",
+            "unit": "px",
+            "min": 12,
+            "max": 20,
+            "step": 1,
+            "defaultValue": 14,
+            "plainTip": "数据表格常用 13–14px，大屏投屏可调到 16px+",
+            "highlightKeyword": "font-size:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t7-collapse",
+            "label": "启用 border-collapse: collapse 消除双线",
+            "hint": "在 .gridtable 中保持 border-collapse: collapse;",
+            "type": "css-exact",
+            "selector": ".gridtable",
+            "property": "borderCollapse",
+            "expected": "collapse"
+          },
+          {
+            "id": "t7-rowspan",
+            "label": "包含 rowspan=\"2\" 跨行表头",
+            "hint": "<th rowspan=\"2\">学号</th>",
+            "type": "source-contains",
+            "expected": "rowspan=\"2\""
+          },
+          {
+            "id": "t7-colspan",
+            "label": "包含 colspan=\"3\" 跨列表头",
+            "hint": "<th colspan=\"3\">个人信息</th>",
+            "type": "source-contains",
+            "expected": "colspan=\"3\""
+          },
+          {
+            "id": "t7-padding",
+            "label": "挑战：把单元格内边距 padding 调到 ≥ 8px 提升可读性",
+            "hint": "拖动「单元格内边距」滑块到 8px 以上",
+            "type": "css-range",
+            "selector": ".gridtable td",
+            "property": "paddingTop",
+            "min": 8
+          }
+        ],
+        "has_external_css": false
+      },
+      {
+        "id": "task07-book-ex03",
+        "example_id": "example03",
+        "name": "原书例 7-3 · example03.html（不及格成绩标红）",
+        "file_name": "example03.html",
+        "css_file_name": "",
+        "description": "体验用 .redTd 精准高亮不及格单元格以及 tr:first-child 选中表头第一行。",
+        "default_xray_on": false,
+        "has_box_sizing_toggle": false,
+        "assets_included": [],
+        "sliders": [
+          {
+            "id": "ex03-first-height",
+            "label": "首行高度 (tr:first-child height)",
+            "cssProperty": "height",
+            "cssSelector": "tr:first-child",
+            "unit": "px",
+            "min": 28,
+            "max": 64,
+            "step": 4,
+            "defaultValue": 40,
+            "plainTip": "让分组表头更有气势",
+            "highlightKeyword": "height:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t7-ex03-red",
+            "label": "包含 .redTd 警示单元格",
+            "hint": "保留 class=\"redTd\"",
+            "type": "tag-exists",
+            "selector": ".redTd"
+          }
+        ],
+        "has_external_css": false
+      }
+    ]
+  },
+  "task_summary": {
+    "pages": [
+      124
+    ],
+    "text": "本任务围绕学生信息表的制作，介绍了表格标记、合并单元格的方法以及定义表格 CSS 样式等，最后完成了学生信息表的制作。",
+    "mindmap": {
+      "root": "任务7 制作学生信息表",
+      "branches": [
+        {
+          "name": "表格标记",
+          "items": [
+            "<table></table> — 定义表格",
+            "<tr></tr> — 定义表格行",
+            "<th></th> — 定义表头单元格",
+            "<td></td> — 定义数据单元格"
+          ]
+        },
+        {
+          "name": "合并单元格",
+          "items": [
+            "colspan — 跨列合并单元格",
+            "rowspan — 跨行合并单元格"
+          ]
+        },
+        {
+          "name": "使用CSS定义表格样式",
+          "items": [
+            "width — 宽度",
+            "height — 高度",
+            "border — 边框",
+            "border-collapse — 边框合并",
+            "其他属性"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "pages": [
+      125
+    ],
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "以下说法正确的是（ ）。",
+        "options": {
+          "A": "<table>是表单标记",
+          "B": "<td>是表格行标记",
+          "C": "<tr>是表格列标记",
+          "D": "<table>是表格标记"
+        },
+        "answer": "D",
+        "explanation": "<table> 就是表格标记！排雷：表单标记是 <form>（任务8学），表格行标记是 <tr>，数据单元格标记才是 <td>。"
+      },
+      {
+        "number": 2,
+        "question": "在 HTML 中，设置围绕表格边框的宽度的 HTML 代码是（ ）。",
+        "options": {
+          "A": "<table size=#>",
+          "B": "<table border=#>",
+          "C": "<table bordesize=#>",
+          "D": "tableborder=#>"
+        },
+        "answer": "B",
+        "explanation": "HTML 中给表格加边框宽度的属性是 border，写作 <table border=\"1\">（现代开发中更推荐直接用 CSS 的 border 属性来设置）。"
+      },
+      {
+        "number": 3,
+        "question": "定义表头单元格的 HTML 标记是（ ）。",
+        "options": {
+          "A": "<table>",
+          "B": "<td>",
+          "C": "<tr>",
+          "D": "<th>"
+        },
+        "answer": "D",
+        "explanation": "<th> 是 Table Header（表头单元格）的缩写，里面的字会自动加粗并居中；<td> 是普通数据单元格。"
+      },
+      {
+        "number": 4,
+        "question": "合并多行单元格的 HTML 标记是（ ）。",
+        "options": {
+          "A": "<th colspan=#>",
+          "B": "<th rowspan=\"#\">",
+          "C": "<td colspan=#>",
+          "D": "<tr rowspan=#>"
+        },
+        "answer": "B",
+        "explanation": "row 是“行”，所以跨行合并用 rowspan，并且必须写在单元格标记 <th> 或 <td> 上（不能写在行标记 <tr> 上！）。注：原书 p125 印刷时把 B 项引号错印成了中文弯引号，实际写代码务必用英文半角引号。"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "表格的列数，取决于一行中数据单元格的数量。",
+        "answer": true,
+        "explanation": "正确！HTML 里没有“列标签”，一行 <tr> 里写了几对 <td>/<th>，表格就有几列（若有 colspan 则按展开后的总列数算）。"
+      },
+      {
+        "number": 2,
+        "statement": "colspan 属性用来合并单元格的行。",
+        "answer": false,
+        "explanation": "错误！col 是 column（列）的缩写，colspan 是跨列（左右）合并；跨行（上下）合并要用 rowspan！"
+      },
+      {
+        "number": 3,
+        "statement": "只需要设置 border-collapse 属性就可以显示表格边框。",
+        "answer": false,
+        "explanation": "错误！border-collapse: collapse 只是把已有的双边框合二为一；如果压根没写 border 属性，表格依然光秃秃没有边框！"
+      },
+      {
+        "number": 4,
+        "statement": "表格的结构标记是必须设置的。",
+        "answer": false,
+        "explanation": "错误！表格的语义结构分组标记（如 <thead>、<tbody>、<tfoot>）在 HTML5 中是可选的，不写也能正常创建表格（如本章所有例题），但在大型数据表中加上它们有利于打印分页和无障碍访问。"
+      },
+      {
+        "number": 5,
+        "statement": "创建的表格在默认情况下是没有边框的。",
+        "answer": true,
+        "explanation": "正确！纯 <table> 默认完全不显示边框线条，必须用 CSS 的 border（或旧式 HTML 的 border 属性）才会显示出来。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训7",
+    "pages": [
+      125,
+      126
+    ],
+    "qr_code_label": "7-5: 实训7参考步骤",
+    "objectives": [
+      "练习创建表格的各种标记的使用方法。",
+      "掌握定义表格 CSS 样式的方法。"
+    ],
+    "tasks": [
+      "创建网页（图 7-9，chapter07/exercise01.html），使用表格标记创建课程表：第 1 列“上午”与“下午”各用 rowspan=\"2\" 跨 2 行，包含时间、节次、星期一至星期五共 7 列。",
+      "创建网页（图 7-10，chapter07/exercise02.html），使用表格标记创建学生信息表，使用 CSS 设置表格样式，使表格的数据行隔行显示不同的背景颜色（斑马纹效果）。"
+    ],
+    "summary_questions": [
+      {
+        "q": "列出常用的表格标记及其常用的 CSS 属性。",
+        "a": "常用 HTML 表格标记：<table>（表格）、<tr>（行）、<th>（表头单元格）、<td>（数据单元格），以及合并属性 colspan/rowspan。常用 CSS 属性：width、height、border、border-collapse、padding、text-align、vertical-align、background 等。"
+      },
+      {
+        "q": "请思考在单元格中能否显示图像。",
+        "a": "完全可以！<td> 和 <th> 都是通用容器，里面既能放文字，也能放 <img> 图片、<a> 超链接、列表甚至再嵌套一张小表格（例如员工花名册里的头像列）。"
+      }
+    ],
+    "starter_filename": "exercise01.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>课程表</title>\n\t<style type=\"text/css\">\n\t\ttable {\n\t\t\tborder-collapse: collapse;\n\t\t\tmargin: 20px auto;\n\t\t\tfont-family: \"微软雅黑\", sans-serif;\n\t\t\tfont-size: 14px;\n\t\t}\n\t\tth, td {\n\t\t\tborder: 1px solid #666;\n\t\t\tpadding: 6px 12px;\n\t\t\ttext-align: center;\n\t\t}\n\t\tth {\n\t\t\tbackground: #e8eef5;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h2 style=\"text-align:center;\">课程表</h2>\n\t<table>\n\t\t<tr>\n\t\t\t<th>时间</th>\n\t\t\t<th>节次</th>\n\t\t\t<th>星期一</th>\n\t\t\t<th>星期二</th>\n\t\t\t<th>星期三</th>\n\t\t\t<th>星期四</th>\n\t\t\t<th>星期五</th>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td rowspan=\"2\">上午</td>\n\t\t\t<td>1-2节</td>\n\t\t\t<td>网页设计</td>\n\t\t\t<td>数据库应用</td>\n\t\t\t<td>C语言程序设计</td>\n\t\t\t<td>语文</td>\n\t\t\t<td>英语</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>3-4节</td>\n\t\t\t<td>数据库应用</td>\n\t\t\t<td>语文</td>\n\t\t\t<td>C语言程序设计</td>\n\t\t\t<td>网页设计</td>\n\t\t\t<td>英语</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td rowspan=\"2\">下午</td>\n\t\t\t<td>5-6节</td>\n\t\t\t<td>自习</td>\n\t\t\t<td>C语言程序设计</td>\n\t\t\t<td>自习</td>\n\t\t\t<td>英语</td>\n\t\t\t<td>网页设计</td>\n\t\t</tr>\n\t\t<tr>\n\t\t\t<td>7-8节</td>\n\t\t\t<td>课外活动</td>\n\t\t\t<td>课外活动</td>\n\t\t\t<td>课外活动</td>\n\t\t\t<td>课外活动</td>\n\t\t\t<td>课外活动</td>\n\t\t</tr>\n\t</table>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "课程表正确使用 rowspan=\"2\" 合并“上午”和“下午”，且第 2 行与第 4 行不再重复写时间列",
+      "使用 border-collapse: collapse 合并为单细线",
+      "学生信息表第二题实现隔行变色（可用 tr:nth-child(even) 或交替 class）"
+    ]
+  },
+  "extended_reading": {
+    "title": "表格布局",
+    "pages": [
+      126
+    ],
+    "summary": "早期网页版面曾流行用表格嵌套来切整个网页，优点是容易上手、结构简单，但有两个致命缺陷：① 大量 <table>/<tr>/<td> 层层嵌套导致代码极度臃肿难维护；② 不利于搜索引擎抓取核心信息，拖累网站排名。因此现代网页一律用 HTML5+CSS3（盒模型、Flexbox、Grid）做页面布局，表格退回它最擅长的本职工作——展示课程表、成绩单、通讯录等二维数据。",
+    "rules": [
+      "优点：早期容易上手、结构简单，可精确定位各格子内容。",
+      "缺点 1：表格标记繁多、多层嵌套极易失控，代码复杂度暴增。",
+      "缺点 2：不利于搜索引擎爬虫抓取正文语义，影响网站排名。",
+      "现代原则：布局交给 CSS（DIV/语义标签 + Flex/Grid），二维数据才用 <table>！"
+    ]
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_07_double_border",
+      "title": "画完边框变成“双线田字格”，丑得像 90 年代网页",
+      "bad_code": "table, th, td {\n  border: 1px solid #666;\n} /* 忘了写 border-collapse！ */",
+      "good_code": "table {\n  border-collapse: collapse;\n  border: 1px solid #666;\n}\nth, td {\n  border: 1px solid #666;\n}",
+      "symptom": "每个单元格和外框之间都有一条缝，看起来全是粗粗的双实线。",
+      "fix_tip": "只要用 CSS 给表格画线，第一时间给 table 加上 `border-collapse: collapse;` 把相邻双墙合成单细线！"
+    },
+    {
+      "id": "pitfall_07_forget_delete_merged_cell",
+      "title": "加了 colspan 或 rowspan 后，表格右边多出一截“悬空违建”！",
+      "bad_code": "<tr>\n  <th rowspan=\"2\">学号</th>\n  <th colspan=\"3\">个人信息</th>\n  <th>姓名</th> <!-- 多写了一格！ -->\n</tr>",
+      "good_code": "<tr>\n  <th rowspan=\"2\">学号</th>\n  <th colspan=\"3\">个人信息</th>\n  <th colspan=\"3\">入学信息</th>\n</tr>\n<tr>\n  <!-- 第1列已被“学号”跨行占住，这里直接从“姓名”开始写6格！ -->\n  <th>姓名</th> ... <th>宿舍号</th>\n</tr>",
+      "symptom": "某一行向右凸出好几个孤零零的格子，整张表格歪斜错位。",
+      "fix_tip": "合并口诀：合并了几格，就必须把被吞掉的那（N-1）个 <td>/<th> 删掉！算账检验：每一行展开后的总列数必须相等。"
+    },
+    {
+      "id": "pitfall_07_colspan_rowspan_mixup",
+      "title": "把跨列（colspan）和跨行（rowspan）写反了",
+      "bad_code": "<th colspan=\"2\">学号</th> <!-- 想让学号竖着占两行，结果横着占了两列！ -->",
+      "good_code": "<th rowspan=\"2\">学号</th> <!-- row=行，竖跨两行用 rowspan -->",
+      "symptom": "原本想上下合并成一列大标题，结果左右撑开把整行挤乱了。",
+      "fix_tip": "记英文词根：row 是“排/行”（上下跨行用 rowspan），col 是 column“柱/列”（左右跨列用 colspan）。"
+    },
+    {
+      "id": "pitfall_07_only_table_border",
+      "title": "只给 <table> 加了 border，里面单元格全没线",
+      "bad_code": "table { border: 1px solid #666; } /* 只画了最外面一个大方框 */",
+      "good_code": "table, th, td { border: 1px solid #666; }",
+      "symptom": "页面上只有一个空荡荡的外框，里面文字之间没有任何横竖分割线。",
+      "fix_tip": "CSS 的 border 不会自动继承给子元素！必须用并集选择器把 `table, th, td` 一起画上边框。"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "zebra_striping_css",
+      "category": "现代 CSS 提效",
+      "title": "1 行 CSS 实现实训 7 斑马纹：`tr:nth-child(even)`",
+      "summary": "实训 7 第 2 题要求“数据行隔行显示不同背景色”，不用傻傻地手动给第 2、4、6 行加 class！现代 CSS3 只要写一句 `tbody tr:nth-child(even)` 就能自动给所有偶数行涂色，新增 100 行数据也自动对齐斑马纹。",
+      "code": ".gridtable tbody tr:nth-child(even) {\n  background: #f6f8fa;\n}\n.gridtable tbody tr:hover {\n  background: #fff3b0;\n}"
+    },
+    {
+      "id": "responsive_table_scroll",
+      "category": "手机端响应式适配",
+      "title": "给宽表格套一件“横向滑动保护套”：`overflow-x: auto`",
+      "summary": "原书 700px 宽的学生信息表在 375px 手机屏幕上会把整个页面撑爆出现全局横滚条。现代标准做法是在 `<table>` 外面包一层 `<div class=\"table-wrap\">` 并设 `overflow-x: auto`，手机上只需手指在表格区域左右滑动查看即可，绝不破坏整页排版！",
+      "code": ".table-wrap {\n  width: 100%;\n  overflow-x: auto;\n  -webkit-overflow-scrolling: touch;\n}\n.gridtable {\n  min-width: 680px;\n  width: 100%;\n}"
+    },
+    {
+      "id": "semantic_table_tags",
+      "category": "HTML5 语义化进阶",
+      "title": "用 `<caption>`、`<thead>`、`<tbody>` 给大表格贴上清晰标签",
+      "summary": "用 `<caption>` 替代散在外面的 `<h2>` 作为表格原生标题，用 `<thead>` 圈出表头、`<tbody>` 圈出数据行后，既能让 `tbody tr:hover` 精准只高亮数据行，还能在长表格滚动时轻松配合 `position: sticky; top: 0;` 冻结表头！",
+      "code": "<table class=\"gridtable\">\n  <caption>学生信息表</caption>\n  <thead><tr>...</tr></thead>\n  <tbody><tr>...</tr></tbody>\n</table>"
+    },
+    {
+      "id": "ai_mindset_task07",
+      "category": "AI 时代前端心法",
+      "title": "把 Excel / 截图甩给 AI 生成 HTML 表格后，3 秒验收法",
+      "summary": "让 AI 帮你把课程表或成绩单转成 HTML 表格时，最容易出错的地方恰恰是合并单元格少删了 <td>。验收只需盯 3 处：① 每行展开列数是否一致；② CSS 有没有写 border-collapse: collapse；③ 外层有没有包 overflow-x: auto 防手机溢出。"
+    }
+  ]
+}

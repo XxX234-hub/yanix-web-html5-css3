@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_10_02",
+  "lessonId": "mc_10_02",
+  "code": "微课 10-2",
+  "title": "微课 10-2 · 二列布局",
+  "task_number": 10,
+  "section": "10.2.2",
+  "page": 160,
+  "theme_id": "t10",
+  "theme_name": "建筑总图蓝晒室",
+  "hall_name": "东崖听松阁",
+  "verify_badge": "2-COL LAYOUT · 260PX + 1FR ✓",
+  "video_file": "mc_10_02.mp4",
+  "vtt_file": "mc_10_02.vtt",
+  "poster_file": "/videos/posters/mc_10_02.jpg",
+  "duration_sec": 41.776,
+  "durationSec": 41.776,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.718,
+      "endSec": 6.718,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.718,
+      "startSec": 6.718,
+      "end": 15.582,
+      "endSec": 15.582,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.582,
+      "startSec": 15.582,
+      "end": 34.698,
+      "endSec": 34.698,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.698,
+      "startSec": 34.698,
+      "end": 41.776,
+      "endSec": 41.776,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.718,
+      "endSec": 6.718,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.718,
+      "startSec": 6.718,
+      "end": 15.582,
+      "endSec": 15.582,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.582,
+      "startSec": 15.582,
+      "end": 34.698,
+      "endSec": 34.698,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.698,
+      "startSec": 34.698,
+      "end": 41.776,
+      "endSec": 41.776,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-10-02-1",
+      "atSec": 15.08,
+      "triggerSec": 15.08,
+      "ratio": 0.361,
+      "title": "二列浮动原理",
+      "conceptTag": "二列浮动原理",
+      "question": "采用传统浮动技术制作左右二列布局时，通常如何让左、右两个块水平并排？",
+      "options": [
+        "给左右两个块设置浮动（如都 float: left 或一左一右浮动）并控制总宽",
+        "给两个块都设 text-align: right;",
+        "把两个块写进 <head> 里面"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "原书习题 10 判断第 2 题核心考点稳稳拿下！别忘再给父容器清除浮动。",
+      "praise": "原书习题 10 判断第 2 题核心考点稳稳拿下！别忘再给父容器清除浮动。",
+      "wrongHint": "点拨：原书 10.2.2 通过给左右两栏设置浮动实现水平并排，并确保总宽度不超过父容器。",
+      "hint": "点拨：原书 10.2.2 通过给左右两栏设置浮动实现水平并排，并确保总宽度不超过父容器。",
+      "sandboxFile": "chapter10/example02.html"
+    },
+    {
+      "id": "cp-10-02-2",
+      "atSec": 26.1,
+      "triggerSec": 26.1,
+      "ratio": 0.6248,
+      "title": "语义侧边栏",
+      "conceptTag": "语义侧边栏",
+      "question": "在二列网页结构中，用来包裹左侧目录或右侧推荐公告等“侧边栏辅助区”的 HTML5 语义标签是？",
+      "options": [
+        "<aside>",
+        "<footer>",
+        "<header>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "语义精准！<aside> 专职侧边栏，<main> 专职页面主体内容。",
+      "praise": "语义精准！<aside> 专职侧边栏，<main> 专职页面主体内容。",
+      "wrongHint": "点拨：aside 英文意为“在旁边”，在 HTML5 中专用于侧边栏、相关推荐等辅助区域。",
+      "hint": "点拨：aside 英文意为“在旁边”，在 HTML5 中专用于侧边栏、相关推荐等辅助区域。",
+      "sandboxFile": "chapter10/example02.html"
+    },
+    {
+      "id": "cp-10-02-3",
+      "atSec": 37.18,
+      "triggerSec": 37.18,
+      "ratio": 0.89,
+      "title": "Grid 左定右弹",
+      "conceptTag": "Grid 左定右弹",
+      "question": "用现代 CSS Grid 实现“左侧固定 240px、右侧自动占满全部剩余宽度”的二列布局，应写？",
+      "options": [
+        "grid-template-columns: 240px 1fr;",
+        "grid-template-columns: 240px 240px;",
+        "float: 240px 1fr;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "高效优雅！240px 锁死侧栏宽度，1fr 自动吃满剩余视口宽度。",
+      "praise": "高效优雅！240px 锁死侧栏宽度，1fr 自动吃满剩余视口宽度。",
+      "wrongHint": "点拨：fr（fraction 份数）是 Grid 的王牌单位，240px 1fr 即“左定宽 240、右弹满余量”。",
+      "hint": "点拨：fr（fraction 份数）是 Grid 的王牌单位，240px 1fr 即“左定宽 240、右弹满余量”。",
+      "sandboxFile": "chapter10/example02.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_10_02_hook_01",
+      "start": 0.35,
+      "end": 6.588,
+      "summary": "左导航右正文的二列网页，电脑上看好好的，窗口稍微拉窄一点，右半边怎么直接掉下去了？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_10_02_analogy_02",
+      "start": 6.868,
+      "end": 15.392,
+      "summary": "因为固定像素像两块死板砖，挤不下就掉；现代 CSS Grid 里的 1fr 像弹簧沙发，左边占 260，右边自动吃满剩下全部宽度。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_10_02_demo_03",
+      "start": 15.732,
+      "end": 23.532,
+      "summary": "对比原书两套浮动加清除代码，Grid 只需三行：display: grid、260px 1fr 和 gap: 24px，干净到令人舒适。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_10_02_demo_detail",
+      "start": 23.852,
+      "end": 34.528,
+      "summary": "拆解原书实操细节：教程网站、新闻列表页最常用二列布局：左侧放窄目录（如 240px），右侧放宽内容（如 750px），中间留 10px 缝隙。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_10_02_modern_04",
+      "start": 34.848,
+      "end": 40.296,
+      "summary": "记住 1fr 这个神器单位，双栏排版从此再也不会掉行错位。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-10-02-1",
+      "time_sec": 15.08,
+      "title": "二列浮动原理",
+      "prompt": "采用传统浮动技术制作左右二列布局时，通常如何让左、右两个块水平并排？",
+      "filename": "chapter10/example02.html",
+      "code_before": ".left { float: left; width: 260px; }\n.right { float: left; width: 800px; } /* 窄一点直接掉行! */",
+      "code_after": ".layout-2col {\n  display: grid;\n  grid-template-columns: 260px 1fr;\n  gap: 24px;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "2-COL LAYOUT · 260PX + 1FR ✓"
+    },
+    {
+      "id": "cp-10-02-2",
+      "time_sec": 26.1,
+      "title": "语义侧边栏",
+      "prompt": "在二列网页结构中，用来包裹左侧目录或右侧推荐公告等“侧边栏辅助区”的 HTML5 语义标签是？",
+      "filename": "chapter10/example02.html",
+      "code_before": ".left { float: left; width: 260px; }\n.right { float: left; width: 800px; } /* 窄一点直接掉行! */",
+      "code_after": ".layout-2col {\n  display: grid;\n  grid-template-columns: 260px 1fr;\n  gap: 24px;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "2-COL LAYOUT · 260PX + 1FR ✓"
+    },
+    {
+      "id": "cp-10-02-3",
+      "time_sec": 37.18,
+      "title": "Grid 左定右弹",
+      "prompt": "用现代 CSS Grid 实现“左侧固定 240px、右侧自动占满全部剩余宽度”的二列布局，应写？",
+      "filename": "chapter10/example02.html",
+      "code_before": ".left { float: left; width: 260px; }\n.right { float: left; width: 800px; } /* 窄一点直接掉行! */",
+      "code_after": ".layout-2col {\n  display: grid;\n  grid-template-columns: 260px 1fr;\n  gap: 24px;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "2-COL LAYOUT · 260PX + 1FR ✓"
+    }
+  ]
+}

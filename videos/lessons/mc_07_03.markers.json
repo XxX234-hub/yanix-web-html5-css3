@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_07_03",
+  "lessonId": "mc_07_03",
+  "code": "微课 7-3",
+  "title": "微课 7-3 · 使用CSS定义表格样式",
+  "task_number": 7,
+  "section": "7.2.3",
+  "page": 119,
+  "theme_id": "t07",
+  "theme_name": "精密坐标制表台",
+  "hall_name": "拾级小阁",
+  "verify_badge": "BORDER-COLLAPSE · ZEBRA ✓",
+  "video_file": "mc_07_03.mp4",
+  "vtt_file": "mc_07_03.vtt",
+  "poster_file": "/videos/posters/mc_07_03.jpg",
+  "duration_sec": 40.637,
+  "durationSec": 40.637,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.583,
+      "endSec": 5.583,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.583,
+      "startSec": 5.583,
+      "end": 13.33,
+      "endSec": 13.33,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.33,
+      "startSec": 13.33,
+      "end": 32.585,
+      "endSec": 32.585,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.585,
+      "startSec": 32.585,
+      "end": 40.637,
+      "endSec": 40.637,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.583,
+      "endSec": 5.583,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.583,
+      "startSec": 5.583,
+      "end": 13.33,
+      "endSec": 13.33,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.33,
+      "startSec": 13.33,
+      "end": 32.585,
+      "endSec": 32.585,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.585,
+      "startSec": 32.585,
+      "end": 40.637,
+      "endSec": 40.637,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-07-03-1",
+      "atSec": 12.83,
+      "triggerSec": 12.83,
+      "ratio": 0.3157,
+      "title": "细单线表格",
+      "conceptTag": "细单线表格",
+      "question": "将表格单元格之间默认分离的“双线边框”合并成干净清爽的“细单线”，应给 <table> 设置？",
+      "options": [
+        "border-collapse: collapse;",
+        "border-style: single;",
+        "border-spacing: none;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "神技到手！border-collapse: collapse 是美化表格的第一行必写 CSS。",
+      "praise": "神技到手！border-collapse: collapse 是美化表格的第一行必写 CSS。",
+      "wrongHint": "点拨：collapse 意为坍塌/合并，border-collapse: collapse; 能把相邻双边框融合成一条单线。",
+      "hint": "点拨：collapse 意为坍塌/合并，border-collapse: collapse; 能把相邻双边框融合成一条单线。",
+      "sandboxFile": "chapter07/example03.html"
+    },
+    {
+      "id": "cp-07-03-2",
+      "atSec": 23.92,
+      "triggerSec": 23.92,
+      "ratio": 0.5886,
+      "title": "斑马纹伪类",
+      "conceptTag": "斑马纹伪类",
+      "question": "想用纯 CSS 自动给表格所有偶数行加上浅灰斑马纹底色，最简洁的选择器是？",
+      "options": [
+        "tbody tr:nth-child(even)",
+        "table:even",
+        "td:hover"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "优雅又省心！用 :nth-child(even) 自动隔行换色，插删多少行都不会乱。",
+      "praise": "优雅又省心！用 :nth-child(even) 自动隔行换色，插删多少行都不会乱。",
+      "wrongHint": "点拨：结构伪类 :nth-child(even) 选中偶数子元素，:nth-child(odd) 选中奇数子元素。",
+      "hint": "点拨：结构伪类 :nth-child(even) 选中偶数子元素，:nth-child(odd) 选中奇数子元素。",
+      "sandboxFile": "chapter07/example03.html"
+    },
+    {
+      "id": "cp-07-03-3",
+      "atSec": 35.4,
+      "triggerSec": 35.4,
+      "ratio": 0.8711,
+      "title": "表格透气感",
+      "conceptTag": "表格透气感",
+      "question": "表格里的文字紧紧贴在边框线上显得十分局促，想让每个格子的文字和格线之间留出舒适留白，应给 th, td 添加？",
+      "options": [
+        "padding: 10px 14px;",
+        "margin: 10px;",
+        "line-height: 0;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "排版质感秒升！单元格内部留白靠 padding（td/th 本身不响应 margin）。",
+      "praise": "排版质感秒升！单元格内部留白靠 padding（td/th 本身不响应 margin）。",
+      "wrongHint": "点拨：表格单元格内部不支持 margin，必须通过给 th, td 设置 padding 来撑出呼吸留白。",
+      "hint": "点拨：表格单元格内部不支持 margin，必须通过给 th, td 设置 padding 来撑出呼吸留白。",
+      "sandboxFile": "chapter07/example03.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_07_03_hook_01",
+      "start": 0.35,
+      "end": 5.453,
+      "summary": "给表格加了 1 像素边框，浏览器里怎么显示出丑丑的双层重影空心线？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_07_03_analogy_02",
+      "start": 5.733,
+      "end": 13.14,
+      "summary": "因为每个单元格都在自己外圈画线，贴一起就变双线了；给 table 加一句 border-collapse: collapse，双线秒合细单线。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_07_03_demo_03",
+      "start": 13.48,
+      "end": 20.67,
+      "summary": "再配两招颜值杀器：偶数行 nth-child(even) 铺淡雅斑马纹，tr:hover 悬停微亮，密密麻麻的数据再也不看串行。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_07_03_demo_detail",
+      "start": 20.99,
+      "end": 32.415,
+      "summary": "拆解原书实操细节：只给 table、th、td 加 border 时，相邻格子各画各的线会挤出双层粗框；给 table 加上 border-collapse: collapse; 瞬间合成清爽 1px 细单线！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_07_03_modern_04",
+      "start": 32.735,
+      "end": 39.157,
+      "summary": "手机端外套一个 overflow-x: auto 滑动盒，宽表格在手机上也能指尖丝滑横拉。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-07-03-1",
+      "time_sec": 12.83,
+      "title": "细单线表格",
+      "prompt": "将表格单元格之间默认分离的“双线边框”合并成干净清爽的“细单线”，应给 <table> 设置？",
+      "filename": "chapter07/example03.html",
+      "code_before": "td { border: 1px solid #999; } /* 双层重影边框! */",
+      "code_after": "table { width: 100%; border-collapse: collapse; }\nth, td { border: 1px solid #D4CEBF; padding: 10px 14px; }\ntbody tr:nth-child(even) { background: #F1EDE2; }\ntbody tr:hover { background: #E3EFE9; }",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "BORDER-COLLAPSE · ZEBRA ✓"
+    },
+    {
+      "id": "cp-07-03-2",
+      "time_sec": 23.92,
+      "title": "斑马纹伪类",
+      "prompt": "想用纯 CSS 自动给表格所有偶数行加上浅灰斑马纹底色，最简洁的选择器是？",
+      "filename": "chapter07/example03.html",
+      "code_before": "td { border: 1px solid #999; } /* 双层重影边框! */",
+      "code_after": "table { width: 100%; border-collapse: collapse; }\nth, td { border: 1px solid #D4CEBF; padding: 10px 14px; }\ntbody tr:nth-child(even) { background: #F1EDE2; }\ntbody tr:hover { background: #E3EFE9; }",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "BORDER-COLLAPSE · ZEBRA ✓"
+    },
+    {
+      "id": "cp-07-03-3",
+      "time_sec": 35.4,
+      "title": "表格透气感",
+      "prompt": "表格里的文字紧紧贴在边框线上显得十分局促，想让每个格子的文字和格线之间留出舒适留白，应给 th, td 添加？",
+      "filename": "chapter07/example03.html",
+      "code_before": "td { border: 1px solid #999; } /* 双层重影边框! */",
+      "code_after": "table { width: 100%; border-collapse: collapse; }\nth, td { border: 1px solid #D4CEBF; padding: 10px 14px; }\ntbody tr:nth-child(even) { background: #F1EDE2; }\ntbody tr:hover { background: #E3EFE9; }",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "BORDER-COLLAPSE · ZEBRA ✓"
+    }
+  ]
+}

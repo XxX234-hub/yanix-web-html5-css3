@@ -1,0 +1,1284 @@
+{
+  "task_number": 3,
+  "task_id": "task03",
+  "title": "任务3 美化简单学院网站",
+  "short_title": "美化简单学院网站（CSS3 入门）",
+  "fresh_analogy": "HTML 是毛坯房的砖墙，CSS 就是装修方案书：选择器负责指明“给哪一面墙刷漆”（全屋统刷用标记选择器、几间卧室同色用 .class 类选择器、唯一一间主卧定制用 #id），大括号里的属性就是“油漆色号与涂装工艺”；如果几条规则打架了，听权重最高或离元素最近的那一条（ID > 类 > 标记，行内 > 内部 > 外部）。",
+  "key_takeaways": [
+    "CSS 三种引入方式：行内样式（style 属性，临时救急）、内部样式表（<head> 内 <style>，单页适用）、外部样式表（独立 .css + <link>，多页网站首选，彻底分离结构与表现）。",
+    "7 大常用选择器速记：标记（p）、类（.text）、ID（#p1）、交集（p.special 无空格）、并集（h1, h2, p 逗号隔开）、后代（p strong 空格隔开）、通配符（* 慎用）。",
+    "CSS 三大高级特性：层叠性（样式叠加，冲突按优先级覆盖）、继承性（字体/字号/颜色可继承，但边框/内外边距/宽高/背景不继承，标题 h1~h6 不继承 body 字号）、优先级（ID > 类 > 标记；行内 > 内部 > 外部就近原则）。",
+    "常用文本排版 10 属性：font-family / font-size / font-weight / font-style / text-decoration / color / text-align / text-indent(2em) / line-height / text-shadow。",
+    "让图片在网页中水平居中的经典技巧：把 <img> 放进 <p class=\"text2\">，再给该段落设 text-align: center;。"
+  ],
+  "lab_config": {
+    "mode": "selector_laser_target_and_specificity",
+    "default_example_id": "example11",
+    "controls": [
+      {
+        "prop": "selector",
+        "label": "发射选择器激光",
+        "options": [
+          "p",
+          ".special",
+          "#one",
+          "p.special",
+          "p strong",
+          "h1, h2, p"
+        ],
+        "default": "p.special"
+      },
+      {
+        "prop": "color",
+        "label": "文字颜色 color",
+        "options": [
+          "#F00",
+          "#1c4ba9",
+          "#FF7200",
+          "#333"
+        ],
+        "default": "#F00"
+      },
+      {
+        "prop": "fontSize",
+        "label": "字号 font-size",
+        "min": 12,
+        "max": 40,
+        "step": 2,
+        "default": 24,
+        "unit": "px"
+      },
+      {
+        "prop": "textIndent",
+        "label": "首行缩进 text-indent",
+        "min": 0,
+        "max": 4,
+        "step": 1,
+        "default": 2,
+        "unit": "em"
+      },
+      {
+        "prop": "lineHeight",
+        "label": "行高 line-height",
+        "min": 18,
+        "max": 42,
+        "step": 1,
+        "default": 25,
+        "unit": "px"
+      }
+    ]
+  },
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 40,
+    "end": 65
+  },
+  "source_pages": [
+    {
+      "page": 40,
+      "file": "cd824295d27dc8893c03184632bead7b.jpg",
+      "summary": "任务3扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 41,
+      "file": "9fb0c0ff117b5c980583c186847741a0.jpg",
+      "summary": "3.1 任务描述（图3-1~3-4）、3.2 知识准备、3.2.1 什么是CSS（含微课3-1）"
+    },
+    {
+      "page": 42,
+      "file": "d4bbedaeefd8a6e8e006619dece2155e.jpg",
+      "summary": "CSS特点、3.2.2 引入CSS样式（含微课3-2）、1. 行内样式、例3-1（example01.html）"
+    },
+    {
+      "page": 43,
+      "file": "ed18f640e7e090d7de0acb0351e67023.jpg",
+      "summary": "图3-5 行内样式、2. 内部样式表、例3-2（example02.html）开头"
+    },
+    {
+      "page": 44,
+      "file": "3dccd369dba2e49f248bcf6a46c733b3.jpg",
+      "summary": "例3-2结尾与图3-6、3. 外部样式表（<link>语法）、例3-3开头"
+    },
+    {
+      "page": 45,
+      "file": "1f53ffb2431cf45872e9790352971dac.jpg",
+      "summary": "例3-3（example03.html + css/style.css）完整步骤与图3-7~3-9"
+    },
+    {
+      "page": 46,
+      "file": "38f33c1042277894533b026f1f96934b.jpg",
+      "summary": "外部样式表注意、3.2.3 CSS常用选择器（含微课3-3）、1. 标记选择器、2. 类选择器"
+    },
+    {
+      "page": 47,
+      "file": "82b39e45d51d497e2bd841ed3958ec7c.jpg",
+      "summary": "例3-4（example04.html 类选择器图3-10）、3. ID选择器"
+    },
+    {
+      "page": 48,
+      "file": "48ef5d69b8a8172ffe3ff3d23ed3d974.jpg",
+      "summary": "例3-5（example05.html ID选择器图3-11）、4. 交集选择器、例3-6开头"
+    },
+    {
+      "page": 49,
+      "file": "b7330eb0444d5bd929470f4ce88bf840.jpg",
+      "summary": "例3-6（example06.html 交集选择器图3-12）、5. 并集选择器、例3-7开头"
+    },
+    {
+      "page": 50,
+      "file": "3350fb9291ec913542b5af4ec25c8cf5.jpg",
+      "summary": "例3-7（example07.html 并集选择器图3-13）、6. 后代选择器"
+    },
+    {
+      "page": 51,
+      "file": "33c652518e5bc175835d4f816da4f271.jpg",
+      "summary": "例3-8（example08.html 后代选择器图3-14）、7. 通配符选择器"
+    },
+    {
+      "page": 52,
+      "file": "299adf18a969ff077fb02f4629cb0e4d.jpg",
+      "summary": "3.2.4 CSS常用文本属性（含微课3-4、表3-1）、1. font-family、2. font-size"
+    },
+    {
+      "page": 53,
+      "file": "7ec502ed2afb029158fa54d884bf5f59.jpg",
+      "summary": "3. font-weight、4. font-style、5. text-decoration、6. color（开头）"
+    },
+    {
+      "page": 54,
+      "file": "e02a217755f9f6131e9a369e277ea4e4.jpg",
+      "summary": "color 4种表示法、7. text-align、8. text-indent、9. line-height、10. text-shadow、例3-9开头"
+    },
+    {
+      "page": 55,
+      "file": "0bd8de4ae2b531131fdc53e4762dd37e.jpg",
+      "summary": "例3-9（example9.html 文字阴影图3-15）、3.2.5 CSS的高级特性（含微课3-5）、1. 层叠性、例3-10开头"
+    },
+    {
+      "page": 56,
+      "file": "21597c881fe04718623e7202be5f3caf.jpg",
+      "summary": "例3-10（example10.html 层叠性图3-16）、2. 继承性"
+    },
+    {
+      "page": 57,
+      "file": "4f88a6907584d11d60c0fd113db2915a.jpg",
+      "summary": "继承性注意、3. 优先级、例3-11（example11.html 优先级图3-17）"
+    },
+    {
+      "page": 58,
+      "file": "c0f0333a4546f56f214e21dd3fc08be2.jpg",
+      "summary": "引入方式就近原则、3.3 任务实现（含微课3-6）、3.3.1 美化网站首页 index.html"
+    },
+    {
+      "page": 59,
+      "file": "ef6a1607ec9f86ae019e8334c92840a8.jpg",
+      "summary": "3.3.1 index.html 结尾、3.3.2 美化学院简介页面 intr.html"
+    },
+    {
+      "page": 60,
+      "file": "7d591120613556ae867e01ed703af9e6.jpg",
+      "summary": "3.3.2 intr.html 结尾、3.3.3 美化学院新闻页面 news.html"
+    },
+    {
+      "page": 61,
+      "file": "e4e59f81683f3550c253639eac639ee4.jpg",
+      "summary": "3.3.3 news.html 结尾、3.3.4 美化新闻详情页面 news1.html"
+    },
+    {
+      "page": 62,
+      "file": "f63df7993eb55e49f7ee1233de4b56ca.jpg",
+      "summary": "3.3.4 news1.html 结尾与注意、任务小结（开头）"
+    },
+    {
+      "page": 63,
+      "file": "4e199660a9de0191d27dd3b20bb8706c.jpg",
+      "summary": "图3-18 任务3主要知识点导图、习题3 单项选择题1–5"
+    },
+    {
+      "page": 64,
+      "file": "5cddbad263cb77056d9d0ada85a2bf61.jpg",
+      "summary": "习题3 单选6–10与判断1–9、实训3 目的（含二维码3-7实训3参考步骤）"
+    },
+    {
+      "page": 65,
+      "file": "95e019589de43b7acb93b8242c68b15f.jpg",
+      "summary": "实训3 内容（图3-19 《长津湖》电影简介）与总结、扩展阅读：CSS发展历史"
+    }
+  ],
+  "scenario_intro": "李华在学习了任务 2 后，他又提出了新的问题，他感觉任务 2 创建的网站不太好看，比如，网页中的标题和图像在浏览器中没有居中、文字颜色全是黑色，总之，他想让网站更美观，也就是想对网页中的元素进行美化。接下来，我们就和李华一起来学习对简单学院网站进行美化，这就要用到 CSS 这个“美颜利器”了。",
+  "learning_objectives": [
+    "理解 CSS 的基本语法；",
+    "掌握 CSS 引入网页的方式；",
+    "掌握常用 CSS 文本属性的用法；",
+    "熟练使用 CSS 文本属性设置样式；",
+    "在美化网页的过程中培养正确的审美观。"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 3-1",
+      "title": "美颜利器——CSS",
+      "type": "video",
+      "page": 41,
+      "file": "9fb0c0ff117b5c980583c186847741a0.jpg",
+      "section": "3.2.1 什么是 CSS"
+    },
+    {
+      "code": "微课 3-2",
+      "title": "引入CSS样式",
+      "type": "video",
+      "page": 42,
+      "file": "d4bbedaeefd8a6e8e006619dece2155e.jpg",
+      "section": "3.2.2 引入 CSS 样式"
+    },
+    {
+      "code": "微课 3-3",
+      "title": "CSS常用选择器",
+      "type": "video",
+      "page": 46,
+      "file": "38f33c1042277894533b026f1f96934b.jpg",
+      "section": "3.2.3 CSS 常用选择器"
+    },
+    {
+      "code": "微课 3-4",
+      "title": "CSS常用文本属性",
+      "type": "video",
+      "page": 52,
+      "file": "299adf18a969ff077fb02f4629cb0e4d.jpg",
+      "section": "3.2.4 CSS 常用文本属性"
+    },
+    {
+      "code": "微课 3-5",
+      "title": "CSS的高级特性",
+      "type": "video",
+      "page": 55,
+      "file": "0bd8de4ae2b531131fdc53e4762dd37e.jpg",
+      "section": "3.2.5 CSS 的高级特性"
+    },
+    {
+      "code": "微课 3-6",
+      "title": "任务实现",
+      "type": "video",
+      "page": 58,
+      "file": "c0f0333a4546f56f214e21dd3fc08be2.jpg",
+      "section": "3.3 任务实现"
+    },
+    {
+      "code": "3-7",
+      "title": "实训 3 参考步骤",
+      "type": "practice_guide_qr",
+      "page": 64,
+      "file": "5cddbad263cb77056d9d0ada85a2bf61.jpg",
+      "section": "实训 3"
+    }
+  ],
+  "required_assets": [
+    {
+      "path": "images/school1.jpg",
+      "used_in": [
+        "school/index.html (3.3.1 美化网站首页)"
+      ],
+      "description": "学院鸟瞰图（宽 400px 居中显示，复用任务 4 素材包）",
+      "recommended_size": "800x600px"
+    },
+    {
+      "path": "images/lianmeng.jpg",
+      "used_in": [
+        "school/news1.html (3.3.4 美化新闻详情页面)"
+      ],
+      "description": "软件行业产教联盟成立现场配图（宽 400px 居中显示）",
+      "recommended_size": "800x500px"
+    }
+  ],
+  "book_errata": [
+    {
+      "page": 55,
+      "location": "例3-9 文件名命名一致性提示",
+      "original_text": "文件名为 example9.html",
+      "corrected_text": "原书此处印刷为 example9.html（缺少前导零，其余例题为 example01~example11.html），实际操作保持链接一致即可。",
+      "note": "并非语法错误，仅做命名习惯提醒。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "3.1",
+      "title": "3.1 任务描述",
+      "page": 41,
+      "book_text": "对任务 2 中搭建的简单学院网站进行美化，页面浏览效果如图 3-1～图 3-4 所示，具体要求如下：\n（1）每个页面的标题在浏览器中居中显示，标题文字为红色或橙色。\n（2）图片在浏览器中居中显示。\n（3）正文文本首行缩进 2 个字符，行高为 25px。\n（4）版权信息在浏览器中居中显示，“返回”超链接在浏览器中居右显示。",
+      "figures": [
+        {
+          "id": "图3-1",
+          "caption": "网站首页"
+        },
+        {
+          "id": "图3-2",
+          "caption": "学院简介页面"
+        },
+        {
+          "id": "图3-3",
+          "caption": "学院新闻页面"
+        },
+        {
+          "id": "图3-4",
+          "caption": "新闻详情页面"
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "title": "3.2 知识准备",
+      "page": 41,
+      "subsections": [
+        {
+          "id": "3.2.1",
+          "title": "3.2.1 什么是 CSS",
+          "pages": [
+            41,
+            42
+          ],
+          "summary": "CSS 即串联样式表（Cascading Style Sheets），由 W3C 维护，无需编译、可直接由浏览器执行，将外观样式与 HTML 结构分离。大型网站几百个页面只需共享一个 .css 文件即可一键统一换肤。"
+        },
+        {
+          "id": "3.2.2",
+          "title": "3.2.2 引入 CSS 样式",
+          "pages": [
+            42,
+            43,
+            44,
+            45,
+            46
+          ],
+          "key_points": [
+            {
+              "term": "1. 行内样式（内联样式）",
+              "desc": "写在开始标记的 `style=\"属性:属性值; ...\"` 里，仅适合临时修改单个元素，不符合结构与表现分离原则。"
+            },
+            {
+              "term": "2. 内部样式表（内嵌式）",
+              "desc": "写在 `<head>` 中的 `<style type=\"text/css\">...</style>` 内，仅对当前 HTML 页面有效；CSS 注释写法为 `/* 注释内容 */`。"
+            },
+            {
+              "term": "3. 外部样式表（链入式，最推荐）",
+              "desc": "将 CSS 单独保存为 `.css` 文件，在 `<head>` 用 `<link href=\"css/style.css\" rel=\"stylesheet\" type=\"text/css\">` 链接，多个网页可共用同一套样式；不推荐使用 `@import` 导入式。"
+            }
+          ]
+        },
+        {
+          "id": "3.2.3",
+          "title": "3.2.3 CSS 常用选择器",
+          "pages": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ],
+          "key_points": [
+            {
+              "term": "1. 标记选择器",
+              "desc": "直接用 HTML 标签名（如 `p{...}`），全页同类标签统一样式。"
+            },
+            {
+              "term": "2. 类选择器",
+              "desc": "以点 `.` 开头（如 `.text{...}`），通过元素 `class=\"text\"` 引用，可被多个不同标记复用，类名首字符不能是数字且区分大小写。"
+            },
+            {
+              "term": "3. ID 选择器",
+              "desc": "以井号 `#` 开头（如 `#p1{...}`），对应页面中唯一的 `id=\"p1\"` 元素。"
+            },
+            {
+              "term": "4. 交集选择器",
+              "desc": "标记与类紧贴无空格（如 `p.special{...}`），同时满足“是 p 标签”且“有 special 类”才命中。"
+            },
+            {
+              "term": "5. 并集选择器",
+              "desc": "用英文逗号连接多个选择器（如 `h1, h2, p{...}`），共用同一组样式精简代码。"
+            },
+            {
+              "term": "6. 后代选择器",
+              "desc": "用空格分隔父子/祖先与后代（如 `p strong{...}`），仅控制 `<p>` 里面的 `<strong>`，不影响外面独立的 `<strong>`。"
+            },
+            {
+              "term": "7. 通配符选择器",
+              "desc": "用 `*` 匹配页面全部元素（如 `*{margin:0; padding:0;}`），因匹配范围过广影响性能，原书提醒实际开发中慎用。"
+            }
+          ]
+        },
+        {
+          "id": "3.2.4",
+          "title": "3.2.4 CSS 常用文本属性",
+          "pages": [
+            52,
+            53,
+            54,
+            55
+          ],
+          "table_3_1": [
+            {
+              "property": "font-family",
+              "desc": "设置字体，支持多字体逗号降级（中文字体与带空格英文字体需加英文引号，英文字体放中文字体前）"
+            },
+            {
+              "property": "font-size",
+              "desc": "设置字号，常用单位 px（正文一般 12px~16px）"
+            },
+            {
+              "property": "font-weight",
+              "desc": "设置字体粗细：normal（正常，常用于取消 h2 默认加粗）| bold（粗体）"
+            },
+            {
+              "property": "font-style",
+              "desc": "设置字体风格：normal | italic（斜体字）| oblique（强制倾斜）"
+            },
+            {
+              "property": "text-decoration",
+              "desc": "设置文本修饰线：none（无，常用于去链接下画线）| underline（下画线）| overline（上画线）| line-through（删除线）"
+            },
+            {
+              "property": "color",
+              "desc": "设置文字颜色，4 种表示法：预定义英文色名（red）、十六进制（#FF0000 可简写 #F00）、rgb(255,0,0)、rgba(255,0,0,0.5)"
+            },
+            {
+              "property": "text-align",
+              "desc": "设置水平对齐：left（默认）| right | center | justify（两端对齐）"
+            },
+            {
+              "property": "text-indent",
+              "desc": "设置首行缩进，中文排版强烈推荐 `2em`（1em = 1 个当前汉字宽）"
+            },
+            {
+              "property": "line-height",
+              "desc": "设置行高（两行文字垂直距离），如 `25px`"
+            },
+            {
+              "property": "text-shadow",
+              "desc": "CSS3 文字阴影：`text-shadow: 水平距离 垂直距离 模糊半径 阴影颜色;`（正值右下、负值左上）"
+            }
+          ]
+        },
+        {
+          "id": "3.2.5",
+          "title": "3.2.5 CSS 的高级特性",
+          "pages": [
+            55,
+            56,
+            57,
+            58
+          ],
+          "key_points": [
+            {
+              "term": "1. 层叠性",
+              "desc": "多个选择器命中的样式会叠加组合生效；冲突属性按优先级覆盖（例 3-10）。"
+            },
+            {
+              "term": "2. 继承性",
+              "desc": "子元素会继承父元素（如 body）的字体、颜色、字号等文本属性；但边框、内外边距、背景、定位、布局、宽高等不能继承，且 `<h1>~<h6>` 有默认字号不继承 body 字号。"
+            },
+            {
+              "term": "3. 优先级",
+              "desc": "选择器权重：**ID 选择器 > 类选择器 > 标记选择器**（例 3-11）；引入方式遵循就近原则：**行内样式 > 内部样式表 > 外部样式表**。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "title": "3.3 任务实现",
+      "pages": [
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "subsections": [
+        {
+          "id": "3.3.1",
+          "title": "3.3.1 美化网站首页",
+          "pages": [
+            58,
+            59
+          ],
+          "summary": "复制任务 2 的 school 目录，为 index.html 添加内部样式表：body 统一微软雅黑 14px `#333`，h2 红色居中，p 居中（连带让鸟瞰图和友情链接居中）。"
+        },
+        {
+          "id": "3.3.2",
+          "title": "3.3.2 美化学院简介页面",
+          "pages": [
+            59,
+            60
+          ],
+          "summary": "为 intr.html 定义 `.text1`（首行缩进 2em、行高 25px）、`.text2`（版权居中）、`.text3`（返回右对齐）。"
+        },
+        {
+          "id": "3.3.3",
+          "title": "3.3.3 美化学院新闻页面",
+          "pages": [
+            60,
+            61
+          ],
+          "summary": "为 news.html 定义 `li { line-height: 25px; }`、版权居中与返回右对齐。"
+        },
+        {
+          "id": "3.3.4",
+          "title": "3.3.4 美化新闻详情页面",
+          "pages": [
+            61,
+            62
+          ],
+          "summary": "为 news1.html 设置橙色居中标题 `#FF7200`、12px 灰色非加粗居中副标题 `h4`、正文缩进与居中现场配图 `images/lianmeng.jpg`。"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "example01",
+      "code_number": "例 3-1",
+      "section_code": "3.2.2",
+      "title": "行内样式",
+      "book_label": "例 3-1 行内样式",
+      "project_folder": "chapter03",
+      "file_name": "example01.html",
+      "filename": "example01.html",
+      "pages": [
+        42,
+        43
+      ],
+      "description": "在 <h1> 开始标签中直接用 style 属性设置居中红色标题。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>行内样式</title>\n</head>\n<body>\n\t<h1 style=\"text-align:center; color:#F00;\">未来信息学院</h1>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t<h1 style=\"text-align:center; color:#F00;\">未来信息学院</h1>",
+          "comment": "行内样式直接写在标签 style 属性内，属性间用英文分号分隔。"
+        }
+      ]
+    },
+    {
+      "example_id": "example02",
+      "code_number": "例 3-2",
+      "section_code": "3.2.2",
+      "title": "内部样式表（内嵌式）",
+      "book_label": "例 3-2 内部样式表（内嵌式）",
+      "project_folder": "chapter03",
+      "file_name": "example02.html",
+      "filename": "example02.html",
+      "pages": [
+        43,
+        44
+      ],
+      "description": "在 <head> 中使用 <style type=\"text/css\"> 内部样式表统一设置 <h1> 和 <p> 的样式。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>内部样式表</title>\n\t<style type=\"text/css\">\n\t\th1 {\n\t\t\ttext-align: center;         /* 标题文字居中对齐 */\n\t\t\tcolor: #F00;                /* 标题文字颜色为红色 */\n\t\t}\n\t\tp {\n\t\t\tfont-size: 16px;            /* 段落文字大小为 16px */\n\t\t\tcolor: #333;                /* 段落文字颜色为深灰色 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h1>学院简介</h1>\n\t<p>学院是省人民政府批准设立、教育部备案的省属公办全日制普通高校。学院秉持“以服务发展为宗旨，以促进就业为导向”的办学方针，遵循“以人为本、德技双馨、产教融合、服务社会”的办学理念，以“建设有特色高水平的高职院校”为目标，建立了开放创新强校模式，累积了优质的教育资源，形成了良好的育人环境。学院的管理水平、教学质量、办学特色得到社会各界的广泛肯定。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 6,
+          "code": "\t<style type=\"text/css\">",
+          "comment": "内部样式表写在 <head> 内的 <style> 标记中，仅对当前 HTML 页面生效。"
+        },
+        {
+          "line": 8,
+          "code": "\t\t\ttext-align: center;",
+          "comment": "标题居中对齐，/* ... */ 为 CSS 注释语法。"
+        },
+        {
+          "line": 12,
+          "code": "\t\t\tfont-size: 16px;",
+          "comment": "统一设置本页所有段落文字大小为 16px、深灰色 #333。"
+        }
+      ]
+    },
+    {
+      "example_id": "example03",
+      "code_number": "例 3-3",
+      "section_code": "3.2.2",
+      "title": "外部样式表（link 链入 css/style.css）",
+      "book_label": "例 3-3 外部样式表（link 链入 css/style.css）",
+      "project_folder": "chapter03",
+      "file_name": "example03.html",
+      "filename": "example03.html",
+      "pages": [
+        44,
+        45
+      ],
+      "description": "使用 <link href=\"css/style.css\" rel=\"stylesheet\" type=\"text/css\"> 链接独立外部样式表，实现结构与表现彻底分离（真实双文件例题）。",
+      "has_external_css": true,
+      "css_file_name": "css/style.css",
+      "css_source_code": "@charset \"utf-8\";\n/* CSS Document */\nh1 {\n\ttext-align: center;        /* 标题文字居中对齐 */\n\tcolor: #F00;               /* 标题文字颜色为红色 */\n}\np {\n\tfont-size: 16px;           /* 段落文字大小为 16px */\n\tcolor: #333;               /* 段落文字颜色为深灰色 */\n}",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>链接外部样式表</title>\n\t<link href=\"css/style.css\" rel=\"stylesheet\" type=\"text/css\">\n</head>\n<body>\n\t<h1>学院简介</h1>\n\t<p>学院是省人民政府批准设立、教育部备案的省属公办全日制普通高校。学院秉持“以服务发展为宗旨，以促进就业为导向”的办学方针，遵循“以人为本、德技双馨、产教融合、服务社会”的办学理念，以“建设有特色高水平的高职院校”为目标，建立了开放创新强校模式，累积了优质的教育资源，形成了良好的育人环境。学院的管理水平、教学质量、办学特色得到社会各界的广泛肯定。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 6,
+          "code": "\t<link href=\"css/style.css\" rel=\"stylesheet\" type=\"text/css\">",
+          "comment": "通过 <link> 引入独立外部 CSS 文件，多页面共享只需维护这一份 style.css！"
+        }
+      ]
+    },
+    {
+      "example_id": "example04",
+      "code_number": "例 3-4",
+      "section_code": "3.2.3",
+      "title": "类选择器（.text 跨标签复用）",
+      "book_label": "例 3-4 类选择器（.text 跨标签复用）",
+      "project_folder": "chapter03",
+      "file_name": "example04.html",
+      "filename": "example04.html",
+      "pages": [
+        47
+      ],
+      "description": "定义 .text 类选择器并同时应用到 <h2> 和 <p> 上，实现不同标签共享同一视觉样式。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>类选择器</title>\n\t<style type=\"text/css\">\n\t\t.text {\n\t\t\tfont-size: 16px;\n\t\t\tcolor: #00F;\n\t\t\tfont-family: \"微软雅黑\";        /* 设置字体 */\n\t\t\tfont-weight: normal;            /* 设置文本不加粗 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h1>真正的富有，是你脸上的笑容。</h1>\n\t<h2 class=\"text\">真正的富有，是你脸上的笑容。</h2>\n\t<p class=\"text\">真正的富有，是你脸上的笑容。</p>\n\t<p>真正的富有，是你脸上的笑容。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 7,
+          "code": "\t\t.text {",
+          "comment": "类选择器必须以英文句点 . 开头，但 HTML 里的 class=\"text\" 不写点！"
+        },
+        {
+          "line": 17,
+          "code": "\t<h2 class=\"text\">真正的富有，是你脸上的笑容。</h2>",
+          "comment": "原本又大又粗的 h2 套上 .text 后变成 16px 蓝色细体，与下面的 p.text 一模一样。"
+        }
+      ]
+    },
+    {
+      "example_id": "example05",
+      "code_number": "例 3-5",
+      "section_code": "3.2.3",
+      "title": "ID 选择器（#p1 与 #p2）",
+      "book_label": "例 3-5 ID 选择器（#p1 与 #p2）",
+      "project_folder": "chapter03",
+      "file_name": "example05.html",
+      "filename": "example05.html",
+      "pages": [
+        48
+      ],
+      "description": "使用 #p1 和 #p2 为两个带唯一 id 的段落单独设置红 18px 与绿 24px 样式。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>ID选择器</title>\n\t<style type=\"text/css\">\n\t\t#p1 {\n\t\t\tcolor: red;                     /* 文字颜色 */\n\t\t\tfont-size: 18px;                /* 文字大小 */\n\t\t}\n\t\t#p2 {\n\t\t\tcolor: green;\n\t\t\tfont-size: 24px;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<p id=\"p1\">有梦想谁都了不起</p>\n\t<p id=\"p2\">有勇气就会有奇迹</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 7,
+          "code": "\t\t#p1 {",
+          "comment": "ID 选择器以 # 开头，就像身份证号，一张网页里同一个 id 只应出现一次。"
+        }
+      ]
+    },
+    {
+      "example_id": "example06",
+      "code_number": "例 3-6",
+      "section_code": "3.2.3",
+      "title": "交集选择器（p.special 精准打击）",
+      "book_label": "例 3-6 交集选择器（p.special 精准打击）",
+      "project_folder": "chapter03",
+      "file_name": "example06.html",
+      "filename": "example06.html",
+      "pages": [
+        48,
+        49
+      ],
+      "description": "p.special 仅命中“既是 <p> 又带 class='special'”的那一行，将其放大到 40px 绿色，不影响 <h2 class='special'>。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>交集选择器</title>\n\t<style type=\"text/css\">\n\t\tp {\n\t\t\tcolor: red;\n\t\t}\n\t\t.special {\n\t\t\tcolor: green;\n\t\t}\n\t\tp.special {                         /* 交集选择器 */\n\t\t\tfont-size: 40px;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<p>没有伞的孩子必须努力奔跑</p>\n\t<h2>没有伞的孩子必须努力奔跑</h2>\n\t<p class=\"special\">没有伞的孩子必须努力奔跑</p>\n\t<h2 class=\"special\">没有伞的孩子必须努力奔跑</h2>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 13,
+          "code": "\t\tp.special {",
+          "comment": "注意 p 和 .special 中间绝不能有空格！加了空格就变成后代选择器了。"
+        }
+      ]
+    },
+    {
+      "example_id": "example07",
+      "code_number": "例 3-7",
+      "section_code": "3.2.3",
+      "title": "并集选择器（h1, h2, p 批量设置）",
+      "book_label": "例 3-7 并集选择器（h1, h2, p 批量设置）",
+      "project_folder": "chapter03",
+      "file_name": "example07.html",
+      "filename": "example07.html",
+      "pages": [
+        49,
+        50
+      ],
+      "description": "用英文逗号把 h1、h2、p 合并成一条规则，一次统一字号 24px 与绿色。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>并集选择器</title>\n\t<style type=\"text/css\">\n\t\th1,h2,p {                           /* 并集选择器 */\n\t\t\tfont-size: 24px;\n\t\t\tcolor: green;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h1>劝学</h1>\n\t<h2>唐 颜真卿</h2>\n\t<p>三更灯火五更鸡，</p>\n\t<p>正是男儿读书时。</p>\n\t<p>黑发不知勤学早，</p>\n\t<p>白首方悔读书迟。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 7,
+          "code": "\t\th1,h2,p {",
+          "comment": "逗号翻译成大白话就是“和”：h1 和 h2 和 p 统统刷成 24px 绿色！"
+        }
+      ]
+    },
+    {
+      "example_id": "example08",
+      "code_number": "例 3-8",
+      "section_code": "3.2.3",
+      "title": "后代选择器（p strong 精准作用域）",
+      "book_label": "例 3-8 后代选择器（p strong 精准作用域）",
+      "project_folder": "chapter03",
+      "file_name": "example08.html",
+      "filename": "example08.html",
+      "pages": [
+        51
+      ],
+      "description": "仅将嵌套在 <p> 内部的 <strong> 设为 24px 红色，而段落外的 <strong> 显示蓝色。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>后代选择器</title>\n\t<style type=\"text/css\">\n\t\tp strong {                          /* 后代选择器 */\n\t\t\tfont-size: 24px;\n\t\t\tcolor: red;\n\t\t}\n\t\tstrong {\n\t\t\tcolor: blue;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<p>从绝望中寻找希望，<strong>人生终将辉煌</strong>。</p><!-- strong 中的文字显示红色 -->\n\t<strong>俞敏洪</strong><!-- 显示蓝色文字 -->\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 7,
+          "code": "\t\tp strong {",
+          "comment": "中间的空格翻译成“里面的”：只找 <p> 里面的 <strong>，权重高于单纯的 strong。"
+        }
+      ]
+    },
+    {
+      "example_id": "example9",
+      "code_number": "例 3-9",
+      "section_code": "3.2.4",
+      "title": "CSS3 文字阴影（text-shadow 正负偏移）",
+      "book_label": "例 3-9 CSS3 文字阴影（text-shadow 正负偏移）",
+      "project_folder": "chapter03",
+      "file_name": "example9.html",
+      "filename": "example9.html",
+      "pages": [
+        54,
+        55
+      ],
+      "description": "演示 text-shadow 正值偏移（右下方阴影）与负值偏移（左上方阴影）。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>text-shadow属性</title>\n\t<style type=\"text/css\">\n\t\tp {\n\t\t\tfont-family: \"微软雅黑\";\n\t\t\tfont-size: 24px;\n\t\t}\n\t\t.yy1 {\n\t\t\ttext-shadow: 3px 3px 3px #666;      /* 给文字添加阴影，阴影在文字的右下方 */\n\t\t}\n\t\t.yy2 {\n\t\t\ttext-shadow: -3px -3px 3px #666;    /* 给文字添加阴影，阴影在文字的左上方 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<p class=\"yy1\">昨夜星辰昨夜风，画楼西畔桂堂东。</p>\n\t<p class=\"yy2\">身无彩凤双飞翼，心有灵犀一点通。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 12,
+          "code": "\t\t\ttext-shadow: 3px 3px 3px #666;",
+          "comment": "依次是：水平右移3px、垂直下移3px、模糊半径3px、灰色阴影。"
+        }
+      ]
+    },
+    {
+      "example_id": "example10",
+      "code_number": "例 3-10",
+      "section_code": "3.2.5",
+      "title": "CSS 层叠性（标记 + 类 + ID 样式叠加）",
+      "book_label": "例 3-10 CSS 层叠性（标记 + 类 + ID 样式叠加）",
+      "project_folder": "chapter03",
+      "file_name": "example10.html",
+      "filename": "example10.html",
+      "pages": [
+        55,
+        56
+      ],
+      "description": "第一行同时命中 p、.special 和 #one，最终叠加为“微软雅黑 + 24px（类覆盖标记 12px）+ 红色”。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>CSS层叠性</title>\n\t<style type=\"text/css\">\n\t\tp {\n\t\t\tfont-size: 12px;\n\t\t\tfont-family: \"微软雅黑\";\n\t\t}\n\t\t.special {\n\t\t\tfont-size: 24px;\n\t\t}\n\t\t#one {\n\t\t\tcolor: red;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<p class=\"special\" id=\"one\">知识改变命运</p>\n\t<p>知识改变命运</p>\n\t<p>知识改变命运</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 20,
+          "code": "\t<p class=\"special\" id=\"one\">知识改变命运</p>",
+          "comment": "不冲突的属性（font-family、color）全叠加保留；冲突的 font-size 由更高优先级的 .special（24px）胜出！"
+        }
+      ]
+    },
+    {
+      "example_id": "example11",
+      "code_number": "例 3-11",
+      "section_code": "3.2.5",
+      "title": "CSS 优先级（ID > 类 > 标记）",
+      "book_label": "例 3-11 CSS 优先级（ID > 类 > 标记）",
+      "project_folder": "chapter03",
+      "file_name": "example11.html",
+      "filename": "example11.html",
+      "pages": [
+        57
+      ],
+      "description": "三个选择器同时争抢同一个 <p> 的 color 属性，最终 #p1（ID 选择器）胜出显示红色。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>CSS优先级</title>\n\t<style type=\"text/css\">\n\t\tp {\n\t\t\tcolor: green;\n\t\t}\n\t\t.blue {\n\t\t\tcolor: blue;\n\t\t}\n\t\t#p1 {\n\t\t\tcolor: red;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<p id=\"p1\" class=\"blue\">我显示什么颜色呢？</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 19,
+          "code": "\t<p id=\"p1\" class=\"blue\">我显示什么颜色呢？</p>",
+          "comment": "权重打架大比拼：#p1 (100) > .blue (10) > p (1)，所以无论先后顺序，文字稳稳显示红色！"
+        }
+      ]
+    },
+    {
+      "example_id": "school_index",
+      "code_number": "任务 3.3.1 实现",
+      "section_code": "3.3.1",
+      "title": "美化网站首页",
+      "book_label": "任务 3.3.1 实现 美化网站首页",
+      "project_folder": "chapter03/school",
+      "file_name": "index.html",
+      "filename": "index.html",
+      "pages": [
+        58,
+        59
+      ],
+      "description": "为任务 2 的简单学院网站首页加入内部样式表：红色居中标题、居中鸟瞰图与友情链接、14px 深灰微软雅黑正文。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [
+        "images/school1.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>未来信息学院</title>\n\t<style type=\"text/css\">\n\t\tbody {\n\t\t\tfont-family: \"微软雅黑\";        /* 设置字体 */\n\t\t\tfont-size: 14px;                /* 设置网页中除标题外的文字大小 */\n\t\t\tcolor: #333;                    /* 设置网页中文字的颜色 */\n\t\t}\n\t\th2 {                                /* 设置标题的文字颜色和对齐方式 */\n\t\t\tcolor: #F00;\n\t\t\ttext-align: center;\n\t\t}\n\t\tp {                                 /* 设置段落的样式 */\n\t\t\ttext-align: center;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h2>欢迎来到未来信息学院</h2>\n\t<hr>\n\t<p><a href=\"intr.html\">学院简介</a><br>\n\t   <a href=\"news.html\">学院新闻</a><br>\n\t   <a href=\"spe.html\">专业介绍</a><br>\n\t   <a href=\"rec.html\">招生就业</a>\n\t</p>\n\t<p><img src=\"images/school1.jpg\" width=\"400\" alt=\"学院鸟瞰图\" title=\"学院鸟瞰图\"></p>\n\t<p>友情链接：<a href=\"https://www.baidu.com\" target=\"_blank\">百度</a>&nbsp;&nbsp;<a href=\"https://www.sdcit.edu.cn\" target=\"_blank\">学院官网</a></p>\n\t<hr>\n\t<p>版权所有&copy;未来信息学院</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 17,
+          "code": "\t\t\ttext-align: center;",
+          "comment": "图片本身没有居中属性，把它包在 <p> 里再给 p 写 text-align: center; 就能优雅居中！"
+        }
+      ]
+    },
+    {
+      "example_id": "school_intr",
+      "code_number": "任务 3.3.2 实现",
+      "section_code": "3.3.2",
+      "title": "美化学院简介页面",
+      "book_label": "任务 3.3.2 实现 美化学院简介页面",
+      "project_folder": "chapter03/school",
+      "file_name": "intr.html",
+      "filename": "intr.html",
+      "pages": [
+        59,
+        60
+      ],
+      "description": "在 intr.html 中添加内部样式表，统一设置 body 字体字号颜色，并使用 .text1（首行缩进2em、行高25px）、.text2（版权居中）、.text3（返回居右）精细美化。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学院简介</title>\n\t<style type=\"text/css\">\n\t\tbody {\n\t\t\tfont-family: \"微软雅黑\";        /* 设置字体 */\n\t\t\tfont-size: 14px;                /* 设置网页中除标题外的文字大小 */\n\t\t\tcolor: #333;                    /* 设置网页中文字的颜色 */\n\t\t}\n\t\th2 {                               /* 设置标题样式 */\n\t\t\tcolor: #F00;\n\t\t\ttext-align: center;\n\t\t}\n\t\t.text1 {                           /* 设置正文样式 */\n\t\t\ttext-indent: 2em;\n\t\t\tline-height: 25px;\n\t\t}\n\t\t.text2 {                           /* 设置版权信息样式 */\n\t\t\ttext-align: center;\n\t\t}\n\t\t.text3 {                           /* 设置超链接样式 */\n\t\t\ttext-align: right;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h2>学院简介</h2>\n\t<hr>\n\t<p class=\"text1\">未来信息学院是省人民政府批准设立、教育部备案的公办省属普通高等学校，学校秉持“以服务发展为宗旨，以促进就业为导向”的办学方针，遵循“以人为本、德技双馨、产教融合、服务社会”的办学理念，以“建设有特色高水平高职院校”为目标，建立了开放创新强校模式，累积了优质的教育资源，形成了良好的育人环境。学校的管理水平、教学质量、办学特色得到社会各界的广泛肯定。</p>\n\t<p class=\"text1\">学校是教育部批准的“国家示范性软件职业技术学院”首批建设单位，部队士官人才培养定点院校，“3+2”对口贯通分段培养本科招生试点院校，省示范性高职单独招生试点院校；是国家首批“电子信息产业高技能人才培养基地”“省级服务外包人才培训基地”“省级劳务外派培训基地”“省信息安全培训中心”；荣获“全国信息产业系统先进集体”“省职业教育先进集体”“德育工作优秀高校”等称号。</p>\n\t<hr>\n\t<p class=\"text2\">版权所有&copy;未来信息学院</p>\n\t<p class=\"text3\"><a href=\"index.html\">返回</a></p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 17,
+          "code": "\t\t\ttext-indent: 2em;",
+          "comment": "正文首行自动缩进 2 个中文字符，取代手工敲 &nbsp;。"
+        },
+        {
+          "line": 21,
+          "code": "\t\t\ttext-align: center;",
+          "comment": "底部版权信息居中显示。"
+        },
+        {
+          "line": 24,
+          "code": "\t\t\ttext-align: right;",
+          "comment": "“返回”超链接居右显示。"
+        }
+      ]
+    },
+    {
+      "example_id": "school_news",
+      "code_number": "任务 3.3.3 实现",
+      "section_code": "3.3.3",
+      "title": "美化学院新闻页面",
+      "book_label": "任务 3.3.3 实现 美化学院新闻页面",
+      "project_folder": "chapter03/school",
+      "file_name": "news.html",
+      "filename": "news.html",
+      "pages": [
+        60,
+        61
+      ],
+      "description": "在 news.html 中添加内部样式表，为无序列表项 <li> 设置 25px 行高，同时实现红色居中标题、居中版权与居右返回。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学院新闻</title>\n\t<style type=\"text/css\">\n\t\tbody {\n\t\t\tfont-family: \"微软雅黑\";\n\t\t\tfont-size: 14px;\n\t\t\tcolor: #333;\n\t\t}\n\t\th2 {                                /* 设置标题样式 */\n\t\t\tcolor: #F00;\n\t\t\ttext-align: center;\n\t\t}\n\t\tli {                                /* 设置列表项的样式 */\n\t\t\tline-height: 25px;              /* 行高 */\n\t\t}\n\t\t.text1 {                            /* 设置版权信息样式 */\n\t\t\ttext-align: center;\n\t\t}\n\t\t.text2 {                            /* 设置超链接样式 */\n\t\t\ttext-align: right;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h2>学院新闻</h2>\n\t<hr>\n\t<ul>\n\t\t<li><a href=\"news1.html\" target=\"_blank\">学校联合发起成立软件行业产教联盟(2021-04-09)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">学校“四个推进”掀起党史学习教育热潮(2021-04-08)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">学校召开2021年度体育工作会议(2021-04-02)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">我校举行“铭记历史 缅怀先烈”清明节祭扫先烈活动(2021-04-01)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">中国工业互联网研究院来我校交流访问(2021-03-30)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">学校召开党务干部业务培训会议(2021-03-30)</a></li>\n\t\t<li><a href=\"#\" target=\"_blank\">我校举行示范课建设专题讲座(2021-03-30)</a></li>\n\t</ul>\n\t<hr>\n\t<p class=\"text1\">版权所有&copy;未来信息学院</p>\n\t<p class=\"text2\"><a href=\"index.html\">返回</a></p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 17,
+          "code": "\t\t\tline-height: 25px;",
+          "comment": "拉开每条新闻列表的垂直行距，浏览不再密密麻麻挤成一团。"
+        }
+      ]
+    },
+    {
+      "example_id": "school_news1",
+      "code_number": "任务 3.3.4 实现",
+      "section_code": "3.3.4",
+      "title": "美化新闻详情页面",
+      "book_label": "任务 3.3.4 实现 美化新闻详情页面",
+      "project_folder": "chapter03/school",
+      "file_name": "news1.html",
+      "filename": "news1.html",
+      "pages": [
+        61,
+        62
+      ],
+      "description": "综合运用标记选择器与类选择器（.text1/.text2/.text3），实现橙色主标题、灰色副标题、首行缩进正文、居中新闻配图与居右返回链接。",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": "",
+      "required_assets": [
+        "images/lianmeng.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学校联合发起成立软件行业产教联盟</title>\n\t<style type=\"text/css\">\n\t\tbody {\n\t\t\tfont-family: \"微软雅黑\";\n\t\t\tfont-size: 14px;\n\t\t\tcolor: #000;\n\t\t}\n\t\th2 {                                /* 设置标题样式 */\n\t\t\tcolor: #FF7200;\n\t\t\ttext-align: center;\n\t\t}\n\t\th4 {                                /* 设置副标题样式 */\n\t\t\tfont-size: 12px;\n\t\t\tcolor: #666;\n\t\t\tfont-weight: normal;            /* 设置文字为非粗体 */\n\t\t\ttext-align: center;\n\t\t}\n\t\t.text1 {                            /* 设置正文样式 */\n\t\t\tcolor: #666;\n\t\t\ttext-indent: 2em;               /* 设置首行缩进 2 个字符 */\n\t\t\tline-height: 25px;              /* 设置行高 */\n\t\t}\n\t\t.text2 {                            /* 设置图片和版权信息段落的样式 */\n\t\t\ttext-align: center;\n\t\t}\n\t\t.text3 {                            /* 设置超链接样式 */\n\t\t\ttext-align: right;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h2>学校联合发起成立软件行业产教联盟</h2>\n\t<h4>撰稿人：软件与大数据系 时间：2021-04-09 20:33:17 浏览次数：181次</h4>\n\t<hr>\n\t<p class=\"text1\">4月9日，软件行业产教联盟成立大会在省城举行，会上举行了省优秀软件企业和优秀软件产品颁奖仪式，主题演讲活动于同日举办。</p>\n\t<p class=\"text1\">软件行业产教联盟是在省工业和信息化厅指导下，由我校和浪潮集团、省软件行业协会联合发起成立的，联盟有企业会员196家、高校会员55所。我校任联盟副理事长单位。</p>\n\t<p class=\"text2\"><img src=\"images/lianmeng.jpg\" width=\"400\" alt=\"成立现场\"></p>\n\t<hr>\n\t<p class=\"text2\">版权所有&copy;未来信息学院</p>\n\t<p class=\"text3\"><a href=\"index.html\">返回</a></p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 19,
+          "code": "\t\t\tfont-weight: normal;",
+          "comment": "去掉 <h4> 自带的加粗效果，让撰稿人/时间副标题清秀不抢戏。"
+        },
+        {
+          "line": 24,
+          "code": "\t\t\ttext-indent: 2em;",
+          "comment": "给正文段落空出标准两汉字缩进，比手敲 4 个 &nbsp; 专业百倍！"
+        }
+      ]
+    }
+  ],
+  "task_summary": {
+    "pages": [
+      62,
+      63
+    ],
+    "text": "本任务围绕简单学院网站页面的美化，介绍了 CSS 在网页中的使用方式，包括 CSS 引入方式、常用选择器、常用文本属性以及层叠性、继承性、优先级等高级特性。",
+    "mindmap": {
+      "root": "任务3 美化简单学院网站",
+      "branches": [
+        {
+          "name": "引入CSS样式",
+          "items": [
+            "行内样式 — 通过标记的style属性直接定义元素样式",
+            "内部样式表 — 在<style>标记中定义CSS样式",
+            "外部样式表 — 定义CSS文件，通过<link>链接CSS文件"
+          ]
+        },
+        {
+          "name": "CSS常用选择器",
+          "items": [
+            "标记选择器",
+            "类选择器（.）",
+            "ID选择器（#）",
+            "交集选择器",
+            "并集选择器（,）",
+            "后代选择器（空格）",
+            "通配符选择器（*）"
+          ]
+        },
+        {
+          "name": "CSS常用文本属性",
+          "items": [
+            "font-family / font-size / font-weight / font-style",
+            "text-decoration / color / text-align / text-indent / line-height / text-shadow"
+          ]
+        },
+        {
+          "name": "CSS的高级特性",
+          "items": [
+            "层叠性",
+            "继承性",
+            "优先级"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "pages": [
+      63,
+      64
+    ],
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "如何为所有的<h1>元素添加背景颜色？（ ）",
+        "options": {
+          "A": "h1.all {background-color:#FFFFFF}",
+          "B": "h1 {background-color:#FFFFFF}",
+          "C": "all.h1 {background-color:#FFFFFF}",
+          "D": "h1.{background-color:#FFFFFF}"
+        },
+        "answer": "B",
+        "explanation": "直接写标记选择器 h1 { ... } 就会自动选中网页中全部 <h1> 元素，无需多余的 all 或句点。"
+      },
+      {
+        "number": 2,
+        "question": "外部样式表的最大优势在于（ ）。",
+        "options": {
+          "A": "CSS 代码与 HTML 代码完全分离",
+          "B": "CSS 代码写在<head>与</head>之间",
+          "C": "直接对 HTML 的标记使用 style 属性",
+          "D": "采用 import 方式导入样式表"
+        },
+        "answer": "A",
+        "explanation": "外部样式表把样式独立存为 .css 文件，彻底实现 HTML 结构与 CSS 表现分离，多页面共用极易维护。"
+      },
+      {
+        "number": 3,
+        "question": "下面不属于 CSS 样式的引入方式的是（ ）。",
+        "options": {
+          "A": "索引式",
+          "B": "行内样式",
+          "C": "内部样式表",
+          "D": "外部样式表"
+        },
+        "answer": "A",
+        "explanation": "CSS 三种主要引入方式是行内样式、内部样式表和外部样式表（另有一种不推荐的导入式 @import），并不存在“索引式”。"
+      },
+      {
+        "number": 4,
+        "question": "在 HTML 文档中，引用外部样式表的正确位置是（ ）。",
+        "options": {
+          "A": "文档的末尾",
+          "B": "文档的顶部",
+          "C": "<body> 部分",
+          "D": "<head> 部分"
+        },
+        "answer": "D",
+        "explanation": "<link rel=\"stylesheet\" href=\"...\"> 必须放在 <head> 和 </head> 之间（通常在 <title> 之后），让浏览器先加载样式再渲染画面。"
+      },
+      {
+        "number": 5,
+        "question": "下列哪个选项的 CSS 语法是正确的？（ ）",
+        "options": {
+          "A": "body:color=black",
+          "B": "{body:color=black(body}",
+          "C": "body {color: black}",
+          "D": "{body;color:black}"
+        },
+        "answer": "C",
+        "explanation": "标准 CSS 规则格式是 `选择器 { 属性名: 属性值; }`，使用英文花括号与英文冒号（绝不是等号 =）。"
+      },
+      {
+        "number": 6,
+        "question": "下列哪个 CSS 属性可设置字号？（ ）",
+        "options": {
+          "A": "font-size",
+          "B": "text-style",
+          "C": "font-style",
+          "D": "text-size"
+        },
+        "answer": "A",
+        "explanation": "font 是字体，size 是大小，合起来 font-size 控制字号（如 14px）。font-style 控制斜体，另外两个不存在。"
+      },
+      {
+        "number": 7,
+        "question": "在以下的 CSS 代码中，可使所有 p 元素变为粗体的正确语法是（ ）。",
+        "options": {
+          "A": "<p style=\"font-size:bold\">",
+          "B": "<p style=\"text-size:bold\">",
+          "C": "p {font-weight:bold}",
+          "D": "p {text-size:bold}"
+        },
+        "answer": "C",
+        "explanation": "控制字体粗细（重量）的属性是 font-weight，加粗写 bold；且用标记选择器 p 才能作用于所有 p 元素。"
+      },
+      {
+        "number": 8,
+        "question": "以下哪个选项可以改变元素的字体？（ ）",
+        "options": {
+          "A": "font=",
+          "B": "f:",
+          "C": "font-family:",
+          "D": "font"
+        },
+        "answer": "C",
+        "explanation": "font-family（字体族）专门用来指定字体名称，如 `font-family: \"微软雅黑\";`。"
+      },
+      {
+        "number": 9,
+        "question": "以下哪个选项可以使文本变为粗体？（ ）",
+        "options": {
+          "A": "font:b",
+          "B": "font-weight:bold",
+          "C": "style:bold",
+          "D": "b"
+        },
+        "answer": "B",
+        "explanation": "CSS 中设置粗体的标准声明是 `font-weight: bold;`（也可用数值 `700`）。"
+      },
+      {
+        "number": 10,
+        "question": "下面说法错误的是（ ）。",
+        "options": {
+          "A": "CSS 样式可以将格式和结构分离",
+          "B": "CSS 样式可以控制页面的布局",
+          "C": "CSS 样式可以使许多网页同时更新",
+          "D": "CSS 样式不能制作文件更小、下载更快的网页"
+        },
+        "answer": "D",
+        "explanation": "说法错误的是 D！把重复的样式抽离到外部 CSS 文件后，HTML 文件体积大幅缩小，且浏览器可缓存 CSS 文件，反而让网页下载加载更快！"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "在编写 CSS 代码时，为了提高代码的可读性，通常需要加 CSS 注释语句。",
+        "answer": true,
+        "explanation": "正确！用 /* 注释内容 */ 写清注释是极好的工程习惯。"
+      },
+      {
+        "number": 2,
+        "statement": "内部样式表是指将 CSS 代码集中写在 HTML 文档的<head>标记中，并且用<style>标记定义。",
+        "answer": true,
+        "explanation": "正确！这是内部样式表（内嵌式）的标准定义。"
+      },
+      {
+        "number": 3,
+        "statement": "内部样式表的样式对网站中的所有 HTML 页面都有效。",
+        "answer": false,
+        "explanation": "错误！（常见考试陷阱！）内部样式表只对其所在的那 1 个 HTML 页面有效；要让全站多页面共享生效必须用外部样式表（.css + <link>）。"
+      },
+      {
+        "number": 4,
+        "statement": "外部样式表是使用频率最高，也是最实用的样式表之一，它将 HTML 代码与 CSS 代码分离为两个或多个文件，实现了结构和表现的完全分离。",
+        "answer": true,
+        "explanation": "正确！真实商业网站几乎全部采用外部样式表。"
+      },
+      {
+        "number": 5,
+        "statement": "通配符选择器用“*”标识，能匹配页面中的所有元素。",
+        "answer": true,
+        "explanation": "正确！星号 * 是范围最广的选择器。"
+      },
+      {
+        "number": 6,
+        "statement": "在<head>中使用<link>标记可引用外部样式表文件，一个页面只允许使用一个<link>标记引入外部样式表文件。",
+        "answer": false,
+        "explanation": "错误！一个页面可以写多个 <link> 标记同时引入多份外部 CSS（例如 reset.css + common.css + page.css）。"
+      },
+      {
+        "number": 7,
+        "statement": "RGBA 是 CSS3 新增的颜色模式，它是 RGB 颜色模式的延伸，该模式在红、绿、蓝三原色的基础上添加了不透明度参数。",
+        "answer": true,
+        "explanation": "正确！如 rgba(255, 0, 0, 0.5) 表示 50% 半透明红色。"
+      },
+      {
+        "number": 8,
+        "statement": "ID 选择器使用“#”进行标识，后面紧跟 ID 名称。",
+        "answer": true,
+        "explanation": "正确！如 #header { ... }。"
+      },
+      {
+        "number": 9,
+        "statement": "通配符选择器设置的样式对所有的 HTML 标记都生效，不管标记是否需要该样式，这样反而降低了代码的执行速度。",
+        "answer": true,
+        "explanation": "正确！对应原书 p51 的注意说明（所以原书建议用精确的并集选择器如 body, h2, p { margin: 0; padding: 0; } 代替 *）。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训3",
+    "pages": [
+      64,
+      65
+    ],
+    "qr_code_label": "3-7: 实训3参考步骤",
+    "objectives": [
+      "练习 CSS 样式的定义和使用方法。",
+      "掌握 CSS 常用属性的使用。"
+    ],
+    "tasks": [
+      "创建《长津湖》电影简介页面（图 3-19，原书地址 chapter03/exercise01.html），使用标题、段落、图像等标记搭建页面结构，使用 CSS 定义页面元素样式（标题居中加阴影、正文首行缩进 2em、剧照居中）。",
+      "给实训 2 第 3 题中创建的个人网站定义 CSS 样式，对网站各个页面进行修饰美化。"
+    ],
+    "summary_questions": [
+      {
+        "q": "写出在网页中引入 CSS 样式的 3 种方式。",
+        "a": "① 行内样式（写在标签 style 属性中）；② 内部样式表（写在 <head> 内的 <style> 标签中）；③ 外部样式表（独立 .css 文件，在 <head> 中通过 <link rel=\"stylesheet\" href=\"...\"> 引入）。"
+      }
+    ],
+    "starter_filename": "exercise01.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>电影简介</title>\n\t<style type=\"text/css\">\n\t\tbody { font-family: \"微软雅黑\", sans-serif; font-size: 14px; color: #333; }\n\t\th2 { text-align: center; color: #b71c1c; text-shadow: 2px 2px 3px #ccc; }\n\t\t.subtitle { text-align: center; font-size: 12px; color: #888; }\n\t\t.desc { text-indent: 2em; line-height: 26px; width: 760px; margin: 12px auto; }\n\t\t.pic { text-align: center; }\n\t\t.caption { text-align: center; font-size: 12px; color: #666; }\n\t</style>\n</head>\n<body>\n\t<h2>《长津湖》电影简介</h2>\n\t<p class=\"subtitle\">战争 / 历史</p>\n\t<p class=\"desc\">电影以抗美援朝战争第二次战役中的长津湖战役为背景，讲述了一段波澜壮阔的历史：70多年前，中国人民志愿军赴朝作战，在极寒严酷环境下，东线作战部队凭着钢铁意志和英勇无畏的战斗精神一路追击，奋勇杀敌，扭转了战场态势，打出了军威国威。</p>\n\t<p class=\"pic\"><img src=\"images/school1.jpg\" width=\"420\" alt=\"电影《长津湖》剧照\"></p>\n\t<p class=\"caption\">电影《长津湖》剧照</p>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "页面包含居中大标题与文字阴影（text-shadow）",
+      "电影简介段落应用首行缩进 2em 与舒适行高",
+      "剧照与图注均水平居中显示"
+    ]
+  },
+  "extended_reading": {
+    "title": "CSS 发展历史",
+    "pages": [
+      65
+    ],
+    "summary": "梳理 CSS 三代演进：① CSS1（1996 年 12 月发布，包含字体、颜色、背景、文字基础属性）；② CSS2（1998 年 5 月发布，确立样式表主流标准）；③ CSS3（2001 年起模块化研发，引入圆角边框、多背景、自定义字体、3D 动画、渐变、阴影、透明度等现代视觉能力，大幅降低对图片与 JS 的依赖）。"
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_03_class_dot_in_html",
+      "title": "在 HTML 的 class 属性里多写了点（class=\".text\"）导致样式全失效",
+      "bad_code": "<p class=\".text\">文字</p>  <!-- 错！HTML 里不能加点！ -->",
+      "good_code": "/* CSS 里写点 */ .text { color: #00F; }\n<!-- HTML 里不写点 --> <p class=\"text\">文字</p>",
+      "symptom": "CSS 写得完全正确，但页面文字压根没变蓝。",
+      "fix_tip": "点 `.` 和井号 `#` 只出现在 CSS 选择器里用来表明身份，HTML 的 class=\"...\" 和 id=\"...\" 里只写纯名字！"
+    },
+    {
+      "id": "pitfall_03_space_vs_nospace",
+      "title": "交集选择器 `p.special` 和后代选择器 `p .special` 差一个空格天差地别",
+      "bad_code": "p .special { color: green; } /* 有空格：找 <p> 里面的 .special，找不到 <p class='special'> 自己！ */",
+      "good_code": "p.special { color: green; }  /* 无空格：精准选中既是 p 又有 special 类的自己！ */",
+      "symptom": "明明给 `<p class=\"special\">` 写了样式，网页上纹丝不动。",
+      "fix_tip": "无空格 = “并且”（交集）；有空格 = “里面的”（后代）；有逗号 = “以及”（并集）。"
+    },
+    {
+      "id": "pitfall_03_missing_semicolon",
+      "title": "CSS 两条属性之间漏了英文分号 `;`，导致两行一起罢工",
+      "bad_code": "h2 {\n  color: #F00\n  text-align: center;\n}",
+      "good_code": "h2 {\n  color: #F00;\n  text-align: center;\n}",
+      "symptom": "标题既没变红也没居中。",
+      "fix_tip": "养成每条 CSS 声明结尾必敲英文分号 `;` 的习惯，VS Code 发现漏分号会立刻标红波浪线提醒你！"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "css_custom_properties",
+      "category": "现代主题换肤",
+      "title": "CSS 变量（`--brand-color`）：改一行色值，全站秒变主题",
+      "summary": "原书多处反复手写 `#1c4ba9` 或 `#FF7200`，一旦客户要求换主题色得满篇查找替换。现代 CSS 在 `:root` 定义变量，全站引用 `var(--brand)`，改一行立即全站换肤！",
+      "code": ":root {\n  --brand: #1c4ba9;\n  --accent: #FF7200;\n}\nh2 { color: var(--brand); }\na:hover { color: var(--accent); }"
+    },
+    {
+      "id": "modern_color_highlight",
+      "category": "VS Code 效率神器",
+      "title": "Color Highlight 插件 + 系统无衬线字体栈",
+      "summary": "在中文 VS Code 里装好 Color Highlight 插件后，`#FF7200` / `rgba(255,0,0,0.5)` 会直接透出真实色块预览；同时现代中文字体栈推荐写 `\"PingFang SC\", \"Microsoft YaHei\", sans-serif`，Mac 和 Windows 都清爽锐利。"
+    }
+  ]
+}

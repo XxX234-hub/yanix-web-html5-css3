@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_02",
+  "lessonId": "mc_11_02",
+  "code": "微课 11-2",
+  "title": "微课 11-2 · 效果图设计步骤",
+  "task_number": 11,
+  "section": "11.3.2",
+  "page": 173,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 效果图设计步骤 ✓",
+  "video_file": "mc_11_02.mp4",
+  "vtt_file": "mc_11_02.vtt",
+  "poster_file": "/videos/posters/mc_11_02.jpg",
+  "duration_sec": 49.855,
+  "durationSec": 49.855,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 3.779,
+      "endSec": 3.779,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 3.779,
+      "startSec": 3.779,
+      "end": 18.45,
+      "endSec": 18.45,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 18.45,
+      "startSec": 18.45,
+      "end": 41.34,
+      "endSec": 41.34,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 41.34,
+      "startSec": 41.34,
+      "end": 49.855,
+      "endSec": 49.855,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 3.779,
+      "endSec": 3.779,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 3.779,
+      "startSec": 3.779,
+      "end": 18.45,
+      "endSec": 18.45,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 18.45,
+      "startSec": 18.45,
+      "end": 41.34,
+      "endSec": 41.34,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 41.34,
+      "startSec": 41.34,
+      "end": 49.855,
+      "endSec": 49.855,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-02-1",
+      "atSec": 17.95,
+      "triggerSec": 17.95,
+      "ratio": 0.36,
+      "title": "设计稿原则",
+      "conceptTag": "设计稿原则",
+      "question": "在任务 11.3.1 中，设计网页效果图时应遵循的正确顺序原则是？",
+      "options": [
+        "先整体后局部，先确定大版面结构与主色调再雕琢局部细节",
+        "先花 3 小时画好页脚小图标再想主页长什么样",
+        "每换一个版块就换一种完全不同的主题颜色"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "设计师视角满分！先整体大结构定调，再由粗到细雕琢局部。",
+      "praise": "设计师视角满分！先整体大结构定调，再由粗到细雕琢局部。",
+      "wrongHint": "点拨：原书任务 11 单选第 1 题知识点：网页效果图必须坚持“先整体、后局部”的设计顺序。",
+      "hint": "点拨：原书任务 11 单选第 1 题知识点：网页效果图必须坚持“先整体、后局部”的设计顺序。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-02-2",
+      "atSec": 31.04,
+      "triggerSec": 31.04,
+      "ratio": 0.6226,
+      "title": "切片优化判断",
+      "conceptTag": "切片优化判断",
+      "question": "判断题：切图时，页面里的所有纯色背景块、圆角按钮和单色横幅都必须切成整张大图保存，否则网页会失真。这种说法？",
+      "options": [
+        "错误，纯色块和圆角按钮应直接用 CSS 实现，更轻更快永不失真",
+        "正确，CSS 画不出纯色和圆角",
+        "正确，图片越大网页加载越快"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "性能意识满分！纯 CSS 渲染矢量锐利且零流量消耗，只切真实照片和复杂图形。",
+      "praise": "性能意识满分！纯 CSS 渲染矢量锐利且零流量消耗，只切真实照片和复杂图形。",
+      "wrongHint": "点拨：原书任务 11 判断第 2 题原题！纯色块、边框、渐变和平铺小底纹绝不该切成巨型大图。",
+      "hint": "点拨：原书任务 11 判断第 2 题原题！纯色块、边框、渐变和平铺小底纹绝不该切成巨型大图。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-02-3",
+      "atSec": 44.32,
+      "triggerSec": 44.32,
+      "ratio": 0.889,
+      "title": "图片格式选择",
+      "conceptTag": "图片格式选择",
+      "question": "导出需要保留透明背景叠加在深蓝页眉上的学院校徽 Logo，最合适的图片格式是？",
+      "options": [
+        "PNG（或 SVG）",
+        "BMP",
+        "纯文本 TXT"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "格式选得准！透明底 Logo 选 PNG/SVG，色彩丰富的风景照片选 JPG/WebP。",
+      "praise": "格式选得准！透明底 Logo 选 PNG/SVG，色彩丰富的风景照片选 JPG/WebP。",
+      "wrongHint": "点拨：JPG 不支持透明通道会带出白底黑块，透明背景校徽必须用 PNG 或矢量 SVG。",
+      "hint": "点拨：JPG 不支持透明通道会带出白底黑块，透明背景校徽必须用 PNG 或矢量 SVG。",
+      "sandboxFile": "chapter11/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_02_hook_01",
+      "start": 0.35,
+      "end": 3.649,
+      "summary": "为什么照着脑子瞎写出来的网页总显得廉价杂乱？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_02_analogy_02",
+      "start": 3.929,
+      "end": 18.26,
+      "summary": "商业级视觉三原则：60-30-10 配色管底色 60% · 主色 30% · 点缀 10%，12 列栅格对齐管所有模块严守竖线，矢量 SVG 导出负责校徽图标无限清晰。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_02_demo_03",
+      "start": 18.6,
+      "end": 29.81,
+      "summary": "看懂设计稿只需抓三个数：总宽 1200、60-30-10 主辅点缀配色、以及统一间距节奏，先把它们写成 CSS 变量，整站视觉立刻有大厂范。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_02_demo_detail",
+      "start": 30.15,
+      "end": 41.17,
+      "summary": "拆解原书实操细节：设计学院官网视觉稿时，先定版心宽度（1200px）与品牌主色（学院深蓝），再划定大区块网格，最后再精雕小图标与按钮细节。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_02_modern_04",
+      "start": 41.49,
+      "end": 48.355,
+      "summary": "把设计稿色值与间距提前抽成 CSS 变量，开发速度翻倍且全站零色差。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-02-1",
+      "time_sec": 17.95,
+      "title": "设计稿原则",
+      "prompt": "在任务 11.3.1 中，设计网页效果图时应遵循的正确顺序原则是？",
+      "filename": "chapter11/index.html",
+      "code_before": "/* 想到什么颜色随便写，满屏红绿蓝 */",
+      "code_after": ":root {\n  --bg: #13110F;      /* 60% 深暖炭底 */\n  --surface: #1E1B18; /* 30% 卡片层级 */\n  --gold: #DFA867;    /* 10% 鎏金点缀 */\n  --container: 1200px;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "TASK 11 · 效果图设计步骤 ✓"
+    },
+    {
+      "id": "cp-11-02-2",
+      "time_sec": 31.04,
+      "title": "切片优化判断",
+      "prompt": "判断题：切图时，页面里的所有纯色背景块、圆角按钮和单色横幅都必须切成整张大图保存，否则网页会失真。这种说法？",
+      "filename": "chapter11/index.html",
+      "code_before": "/* 想到什么颜色随便写，满屏红绿蓝 */",
+      "code_after": ":root {\n  --bg: #13110F;      /* 60% 深暖炭底 */\n  --surface: #1E1B18; /* 30% 卡片层级 */\n  --gold: #DFA867;    /* 10% 鎏金点缀 */\n  --container: 1200px;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "TASK 11 · 效果图设计步骤 ✓"
+    },
+    {
+      "id": "cp-11-02-3",
+      "time_sec": 44.32,
+      "title": "图片格式选择",
+      "prompt": "导出需要保留透明背景叠加在深蓝页眉上的学院校徽 Logo，最合适的图片格式是？",
+      "filename": "chapter11/index.html",
+      "code_before": "/* 想到什么颜色随便写，满屏红绿蓝 */",
+      "code_after": ":root {\n  --bg: #13110F;      /* 60% 深暖炭底 */\n  --surface: #1E1B18; /* 30% 卡片层级 */\n  --gold: #DFA867;    /* 10% 鎏金点缀 */\n  --container: 1200px;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "TASK 11 · 效果图设计步骤 ✓"
+    }
+  ]
+}

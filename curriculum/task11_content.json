@@ -1,0 +1,1301 @@
+{
+  "task_number": 11,
+  "task_id": "task11",
+  "title": "任务11 完整项目：制作学院网站",
+  "short_title": "完整项目：制作学院网站",
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 171,
+    "end": 203
+  },
+  "source_pages": [
+    {
+      "page": 171,
+      "file": "2060756f929f0501f3045e4e7ae7a951.jpg",
+      "summary": "任务11扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 172,
+      "file": "6511bb112615dc3d68cb9d3bd63bdead.jpg",
+      "summary": "11.1 任务描述、11.2 网站规划（含微课11-1、图11-1主要功能、风格定位、草图）"
+    },
+    {
+      "page": 173,
+      "file": "226c4e32e2ee7e0a5c70b129b62fab7b.jpg",
+      "summary": "11.2 续（图11-2一般网站开发流程）、11.3 效果图设计（11.3.1原则、11.3.2步骤含微课11-2）"
+    },
+    {
+      "page": 174,
+      "file": "0c1e32f97ac118c6d317010cd001de0b.jpg",
+      "summary": "11.3.2 效果图设计步骤（1~6：新建画布1300×1401、参考线、祥云图案、Logo、导航条）"
+    },
+    {
+      "page": 175,
+      "file": "d53396637d1e9c93767cabd56e68de8b.jpg",
+      "summary": "11.3.2 步骤（6~9：导航文本、滚动文本、图片切换区、学校要闻区）"
+    },
+    {
+      "page": 176,
+      "file": "040e7d650085c6b5b0cd0775a37b2b4e.jpg",
+      "summary": "11.3.2 步骤（9~12：学校要闻、通知公告、系部动态、统一信息门户/招生栏）"
+    },
+    {
+      "page": 177,
+      "file": "ebeb9f8300e8d09804d062b64180ca6a.jpg",
+      "summary": "11.3.2 步骤（13~15：教学系部等三列、视频宣传区、友情链接）"
+    },
+    {
+      "page": 178,
+      "file": "3505544c0a4b633b4eff5386f66b99bb.jpg",
+      "summary": "11.3.2 步骤（16~17：底部与保存）、11.3.3 切片导出素材、11.4 制作网站主页（含微课11-3）"
+    },
+    {
+      "page": 179,
+      "file": "876e9e2d08c7dde4c50014a0c86ec43b.jpg",
+      "summary": "11.4 步骤（1~5：建项目chapter11、通用样式 index.css、外链样式、页面头部 header）"
+    },
+    {
+      "page": 180,
+      "file": "dd0fe106afa95a96260d3534f7cff5ca.jpg",
+      "summary": "11.4 步骤（6：导航条 HTML+CSS、图11-21 网页头部及导航条浏览效果）"
+    },
+    {
+      "page": 181,
+      "file": "180777a9bd8ddbff1fe9fba550b239f8.jpg",
+      "summary": "11.4 步骤（7：学院名片滚动文字区域 HTML+CSS）"
+    },
+    {
+      "page": 182,
+      "file": "4fc681e4c8551c19d472f8834340e95f.jpg",
+      "summary": "图11-22、步骤（8~9：主体部分及第一行 #onerow HTML，含微课11-4）"
+    },
+    {
+      "page": 183,
+      "file": "85f93e6e1a4b387b749b26a6bed9eafa.jpg",
+      "summary": "11.4 步骤（9续：第一行 #onerow、.lbt1、.imnews1 CSS 样式）"
+    },
+    {
+      "page": 184,
+      "file": "c8f72b0efed3a937bbff3e709265819b.jpg",
+      "summary": "11.4 步骤（9续：.newsimg、.content 与单行文字省略号三件套 CSS）"
+    },
+    {
+      "page": 185,
+      "file": "84c0998d05f0898bab00a069dbf6120b.jpg",
+      "summary": "图11-23 第一行效果、步骤（10：第二行 #tworow 通知公告与系部动态 HTML，含微课11-5）"
+    },
+    {
+      "page": 186,
+      "file": "3084d0f30fccc014ae8170745fc47e06.jpg",
+      "summary": "11.4 步骤（10续：系部动态 HTML 结尾、第二行 #tworow 与 .notice CSS 开头）"
+    },
+    {
+      "page": 187,
+      "file": "9705141524b85ddb83c799e8b1372573.jpg",
+      "summary": "11.4 步骤（10续：.nTitle、.nContent、.imnews2 CSS）"
+    },
+    {
+      "page": 188,
+      "file": "12559018d19f40fd0bb22816f2c56ad6.jpg",
+      "summary": "图11-24 第二行效果、步骤（11：第三行 #threerow 门户与信箱 HTML，含微课11-6）"
+    },
+    {
+      "page": 189,
+      "file": "6a4c544f5a3b226fc60f801c87f400d1.jpg",
+      "summary": "11.4 步骤（11续：第三行 CSS 含 opacity:0.7 悬停、图11-25、步骤12 第四行开头含微课11-7）"
+    },
+    {
+      "page": 190,
+      "file": "5caece2b303a063df041f3f5707377d0.jpg",
+      "summary": "11.4 步骤（12续：第四行教学系部/专题站点/热点导航 HTML 与 CSS 开头）"
+    },
+    {
+      "page": 191,
+      "file": "d95bf0d2713b573d9b51429734d02156.jpg",
+      "summary": "图11-26 第四行效果、步骤（13：第五行 #fiverow 视频宣传 HTML 与 CSS 开头）"
+    },
+    {
+      "page": 192,
+      "file": "9ed2c06ad6431147a3f8ad2c01321ed8.jpg",
+      "summary": "11.4 步骤（13续：.sptp 缩放过渡与图11-27）、步骤（14：友情链接 HTML，含微课11-8）"
+    },
+    {
+      "page": 193,
+      "file": "756ca39335e6a953f2d0be9b6a4e09c2.jpg",
+      "summary": "11.4 步骤（14续：友情链接 CSS 与图11-28）、步骤（15：版权信息 footer HTML 与 CSS 开头）"
+    },
+    {
+      "page": 194,
+      "file": "5382333349713fa86314606fe5df36dd.jpg",
+      "summary": "11.4 版权信息 CSS 与图11-29、11.5 制作新闻列表页（含微课11-9、图11-30）"
+    },
+    {
+      "page": 195,
+      "file": "4bce644474e9193794a302b3c566093d.jpg",
+      "summary": "11.5 newsList.html 主体结构（#listL 左侧栏 + #listR 右侧列表与面包屑）"
+    },
+    {
+      "page": 196,
+      "file": "10d345663934d87aa3afc006ca1666c8.jpg",
+      "summary": "11.5 newsList.html 分页条结尾、新建 css/list.css（#listL、.Lnews）"
+    },
+    {
+      "page": 197,
+      "file": "c2b16f722bcc0e1458e6b0f0af099f2e.jpg",
+      "summary": "11.5 list.css 续（.Lnotice 相对/绝对定位与 .Lcon 列表项）"
+    },
+    {
+      "page": 198,
+      "file": "2ddfb9d4273b2a4acc0d8a27cbca0286.jpg",
+      "summary": "11.5 list.css 结尾（#listR 858px 宽度、.Rtop、.Rcon 新闻列表）"
+    },
+    {
+      "page": 199,
+      "file": "21495ee675be53114fc3d06036751253.jpg",
+      "summary": "11.6 制作新闻详情页 newsDetail.html（含微课11-10、图11-31、右侧详情结构代码）"
+    },
+    {
+      "page": 200,
+      "file": "d81617502da3f66e291f76e90b228e60.jpg",
+      "summary": "11.6 newsDetail.html 新增 list.css 样式、11.7 制作视频宣传页开头"
+    },
+    {
+      "page": 201,
+      "file": "bb01bf670d54ac97a772be936e85e0d8.jpg",
+      "summary": "11.7 video.html（含微课11-11、图11-32、<video> 标签及 controls/autoplay/loop 属性）"
+    },
+    {
+      "page": 202,
+      "file": "44e074c70195dbcdcafdfb698b7be7ba.jpg",
+      "summary": "<audio> 标记与支持格式、任务小结（图11-33 学院网站制作流程）、实训11 开头"
+    },
+    {
+      "page": 203,
+      "file": "1b77699e7e6c235480ac097391e72f81.jpg",
+      "summary": "实训11 全部 9 项要求与实训总结、扩展阅读：网页的配色原则"
+    }
+  ],
+  "scenario_intro": "现在李华终于盼到了学习制作完整网站的时刻。本任务完成学院网站的整体设计与实现，从网站规划到效果图设计，再到主页设计和其他页面设计，按照真实网站设计流程，完成学院网站的整体设计与实现。",
+  "learning_objectives": [
+    "掌握使用 Photoshop 设计网页效果图的方法；",
+    "掌握使用 HTML5+CSS3 进行网页布局的方法；",
+    "掌握在网页中插入音频和视频的方法；",
+    "在编辑代码时养成认真细致、精益求精的工匠精神。"
+  ],
+  "fresh_analogy": {
+    "title": "盖一栋拎包入住的精装大楼（规划 → 出设计图 → 备料切片 → 装配 4 套标准间）",
+    "analogy": "前 10 章我们分别学会了砌砖（HTML）、刷漆（CSS）、做门窗（导航/表单）、画户型图（布局），任务 11 就是把全部手艺合体盖出一座真正可访问的多页学院官网！先定功能与蓝红主色调（规划），画出 1300×1401 精装效果图并把图标图片切好存进 images/（备料），然后用一份公共 index.css 打底，先拼好首页 index.html，再像换精装样板房的客厅一样复用相同的页头、导航和页脚，快速衍生出新闻列表页、新闻详情页和带 HTML5 <video> 播放器的视频宣传页！",
+    "plain_summary": "完整建站五步走：定规划与蓝红风格 → 画设计图切图备料 → 写 index.css + index.html 拼全首页 5 大行 → 复用头尾配 list.css 做出列表页、详情页与视频页 → 用超链接把 4 个页面串成一个完整可点的网站。",
+    "key_mapping": [
+      {
+        "concept": "网站规划（需求/风格/草图/流程）",
+        "life_object": "建筑立项任务书",
+        "explanation": "动工前先想清楚给谁看（师生家长）、什么主色调（科技蓝+活力红）、分几大功能模块。"
+      },
+      {
+        "concept": "css/index.css + ../images/",
+        "life_object": "按图纸找建材仓库的路线",
+        "explanation": "CSS 住在 css/ 文件夹里，图片住在隔壁 images/ 里，所以 CSS 找图必须先退回上一级目录（../images/xxx），而 HTML 直接写 images/xxx！"
+      },
+      {
+        "concept": "单行省略号三件套",
+        "life_object": "新闻标题“防撑破剪刀”",
+        "explanation": "white-space: nowrap + overflow: hidden + text-overflow: ellipsis，标题再长也在行尾优雅变成“...”，绝不换行撑乱新闻块！"
+      },
+      {
+        "concept": "多页复用（index.css + list.css）",
+        "life_object": "公共地基 + 房间专属装修",
+        "explanation": "首页和内页共用一份 index.css 管页头/导航/页脚，列表页/详情页/视频页再额外叠加一份 list.css 管各自的主体内容。"
+      },
+      {
+        "concept": "<video> / <audio>",
+        "life_object": "网页原生放映机 / 音乐盒",
+        "explanation": "告别老旧 Flash 插件！一行 <video src=\"...\" controls> 就能直接在网页里播高清宣传片，配 autoplay muted loop 可自动循环播放。"
+      }
+    ]
+  },
+  "key_takeaways": [
+    "真实网站开发标准流程：需求分析/风格定位/内容组织 → 效果图设计与切片 → 主页制作 → 内页制作（复用头尾） → 链接串联与部署上线。",
+    "多目录相对路径避坑铁律：根目录 index.html 引用图片写 `images/xxx.jpg`，但 `css/index.css` 里引用图片必须先用 `../` 退回上一层，写作 `url(../images/xxx.jpg)`！",
+    "门户新闻标题防撑破三件套：`white-space: nowrap; overflow: hidden; text-overflow: ellipsis;`（必须同时配固定 `width` 和块级 `display: block`）。",
+    "HTML5 原生多媒体：`<video>`（支持 MP4/WebM/Ogg）和 `<audio>`（支持 MP3/WAV/Ogg）属性通用（src、controls、autoplay、loop、muted）；现代浏览器自动播放视频必须加 `muted`！",
+    "网页配色黄金原则：确定 1 种主色调，全站主辅色严格控制在 3 种以内，避免花哨杂乱。"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 11-1",
+      "title": "网站规划",
+      "type": "video",
+      "page": 172,
+      "file": "6511bb112615dc3d68cb9d3bd63bdead.jpg",
+      "section": "11.2 网站规划"
+    },
+    {
+      "code": "微课 11-2",
+      "title": "效果图设计步骤",
+      "type": "video",
+      "page": 173,
+      "file": "226c4e32e2ee7e0a5c70b129b62fab7b.jpg",
+      "section": "11.3.2 效果图设计步骤"
+    },
+    {
+      "code": "微课 11-3",
+      "title": "制作主页上部",
+      "type": "video",
+      "page": 178,
+      "file": "3505544c0a4b633b4eff5386f66b99bb.jpg",
+      "section": "11.4 制作网站主页"
+    },
+    {
+      "code": "微课 11-4",
+      "title": "制作主体部分第一行",
+      "type": "video",
+      "page": 182,
+      "file": "4fc681e4c8551c19d472f8834340e95f.jpg",
+      "section": "11.4 制作网站主页"
+    },
+    {
+      "code": "微课 11-5",
+      "title": "制作主体部分第二行",
+      "type": "video",
+      "page": 185,
+      "file": "84c0998d05f0898bab00a069dbf6120b.jpg",
+      "section": "11.4 制作网站主页"
+    },
+    {
+      "code": "微课 11-6",
+      "title": "制作主体部分第三行",
+      "type": "video",
+      "page": 188,
+      "file": "12559018d19f40fd0bb22816f2c56ad6.jpg",
+      "section": "11.4 制作网站主页"
+    },
+    {
+      "code": "微课 11-7",
+      "title": "制作主体部分第四行和第五行",
+      "type": "video",
+      "page": 189,
+      "file": "6a4c544f5a3b226fc60f801c87f400d1.jpg",
+      "section": "11.4 制作网站主页"
+    },
+    {
+      "code": "微课 11-8",
+      "title": "制作友情链接和版权信息部分",
+      "type": "video",
+      "page": 192,
+      "file": "9ed2c06ad6431147a3f8ad2c01321ed8.jpg",
+      "section": "11.4 制作网站主页"
+    },
+    {
+      "code": "微课 11-9",
+      "title": "制作新闻列表页",
+      "type": "video",
+      "page": 194,
+      "file": "5382333349713fa86314606fe5df36dd.jpg",
+      "section": "11.5 制作新闻列表页"
+    },
+    {
+      "code": "微课 11-10",
+      "title": "制作新闻详情页",
+      "type": "video",
+      "page": 199,
+      "file": "21495ee675be53114fc3d06036751253.jpg",
+      "section": "11.6 制作新闻详情页"
+    },
+    {
+      "code": "微课 11-11",
+      "title": "制作视频宣传页",
+      "type": "video",
+      "page": 201,
+      "file": "bb01bf670d54ac97a772be936e85e0d8.jpg",
+      "section": "11.7 制作视频宣传页"
+    }
+  ],
+  "required_assets": [
+    {
+      "path": "images/bodybg.jpg",
+      "used_in": [
+        "css/index.css"
+      ],
+      "description": "全站无缝平铺淡雅祥云底纹背景图",
+      "recommended_size": "240x240px"
+    },
+    {
+      "path": "images/header.png",
+      "used_in": [
+        "index.html",
+        "newsList.html",
+        "newsDetail.html",
+        "video.html"
+      ],
+      "description": "未来信息学院官网 1200×100px 顶部横幅（含校徽、校名与办学定位）",
+      "recommended_size": "1200x100px"
+    },
+    {
+      "path": "images/2.jpg",
+      "used_in": [
+        "index.html (#onerow .lbt1)"
+      ],
+      "description": "主页第一行左侧焦点新闻大图（中秋佳节至，月饼暖人心，440×330px）",
+      "recommended_size": "440x330px"
+    },
+    {
+      "path": "images/head1.png",
+      "used_in": [
+        "css/index.css (.imnews1 h2, .imnews2 h2)"
+      ],
+      "description": "学校要闻/系部动态蓝色小标题底板图（带向右小箭头）",
+      "recommended_size": "110x37px"
+    },
+    {
+      "path": "images/10.jpg",
+      "used_in": [
+        "index.html (.imnews1)"
+      ],
+      "description": "学校要闻配图：中国工业互联网研究院来校交流访问（240×130px）",
+      "recommended_size": "240x130px"
+    },
+    {
+      "path": "images/icon.png",
+      "used_in": [
+        "css/index.css",
+        "css/list.css"
+      ],
+      "description": "新闻列表项左侧 6×6px 蓝色圆角小方块项目符号",
+      "recommended_size": "8x8px"
+    },
+    {
+      "path": "images/6.jpg",
+      "used_in": [
+        "index.html (.lbt2)"
+      ],
+      "description": "第一行右下宣传横幅：空中乘务（定向就业）（720×100px）",
+      "recommended_size": "720x100px"
+    },
+    {
+      "path": "images/11.jpg",
+      "used_in": [
+        "index.html (.imnews2)"
+      ],
+      "description": "系部动态配图：捐献爱心 情暖公益（240×130px）",
+      "recommended_size": "240x130px"
+    },
+    {
+      "path": "images/13.png",
+      "used_in": [
+        "index.html (#threerow .enter)"
+      ],
+      "description": "统一信息门户快捷入口按钮图（260×70px）",
+      "recommended_size": "260x70px"
+    },
+    {
+      "path": "images/mail.png",
+      "used_in": [
+        "index.html (#threerow .mail1)"
+      ],
+      "description": "书记信箱图标按钮（180×35px）",
+      "recommended_size": "180x35px"
+    },
+    {
+      "path": "images/mail2.png",
+      "used_in": [
+        "index.html (#threerow .mail2)"
+      ],
+      "description": "校长信箱图标按钮（180×35px）",
+      "recommended_size": "180x35px"
+    },
+    {
+      "path": "images/12.png",
+      "used_in": [
+        "index.html (#threerow .threerowR)"
+      ],
+      "description": "招生信息网横幅入口图（720×80px）",
+      "recommended_size": "720x80px"
+    },
+    {
+      "path": "images/honor.png",
+      "used_in": [
+        "index.html (#fiverow .honor)"
+      ],
+      "description": "视频宣传左侧深蓝徽标牌（120×120px）",
+      "recommended_size": "120x120px"
+    },
+    {
+      "path": "images/bot1.gif",
+      "used_in": [
+        "index.html (#fiverow .honorsp)"
+      ],
+      "description": "学院宣传片动态封面 1（254×100px，点击跳转 video.html）",
+      "recommended_size": "254x100px"
+    },
+    {
+      "path": "images/bot2.jpg",
+      "used_in": [
+        "index.html (#fiverow .honorsp)"
+      ],
+      "description": "视频宣传封面 2（254×100px）",
+      "recommended_size": "254x100px"
+    },
+    {
+      "path": "images/bot3.jpg",
+      "used_in": [
+        "index.html (#fiverow .honorsp)"
+      ],
+      "description": "视频宣传封面 3（254×100px）",
+      "recommended_size": "254x100px"
+    },
+    {
+      "path": "images/bot4.jpg",
+      "used_in": [
+        "index.html (#fiverow .honorsp)"
+      ],
+      "description": "视频宣传封面 4（254×100px）",
+      "recommended_size": "254x100px"
+    },
+    {
+      "path": "images/footer1.png",
+      "used_in": [
+        "index.html",
+        "newsList.html",
+        "newsDetail.html",
+        "video.html"
+      ],
+      "description": "页脚左侧事业单位标识徽章（100×100px）",
+      "recommended_size": "100x100px"
+    },
+    {
+      "path": "images/ewm.png",
+      "used_in": [
+        "index.html",
+        "newsList.html",
+        "newsDetail.html",
+        "video.html"
+      ],
+      "description": "页脚右侧学院官方微信公众号二维码（112×112px）",
+      "recommended_size": "112x112px"
+    },
+    {
+      "path": "images/head2.png",
+      "used_in": [
+        "css/list.css (.Lnews h2)"
+      ],
+      "description": "内页左侧“新闻中心”深蓝渐变标题底图（280×38px）",
+      "recommended_size": "280x38px"
+    },
+    {
+      "path": "images/arror1.png",
+      "used_in": [
+        "css/list.css (.Lnewscont li)"
+      ],
+      "description": "内页左侧二级栏目小箭头图标（原书文件名拼作 arror1.png）",
+      "recommended_size": "10x10px"
+    },
+    {
+      "path": "images/line.png",
+      "used_in": [
+        "css/list.css (.Lnotice h2)"
+      ],
+      "description": "内页左侧“通知公告”标题下方蓝色短横装饰线",
+      "recommended_size": "260x3px"
+    },
+    {
+      "path": "images/dot1.jpg",
+      "used_in": [
+        "css/list.css (.Lcon li)"
+      ],
+      "description": "内页左侧通知列表蓝色小圆点图标",
+      "recommended_size": "6x6px"
+    },
+    {
+      "path": "images/lianmeng.jpg",
+      "used_in": [
+        "newsDetail.html"
+      ],
+      "description": "新闻详情页正文配图：软件行业产教联盟成立大会现场照片",
+      "recommended_size": "640x400px"
+    },
+    {
+      "path": "images/video.mp4",
+      "used_in": [
+        "video.html"
+      ],
+      "description": "未来信息学院宣传片 MP4 视频文件",
+      "recommended_size": "1280x720 MP4 (H.264)"
+    }
+  ],
+  "book_errata": [
+    {
+      "page": 200,
+      "location": "11.6 新闻详情页 css/list.css → .DetailCon p 规则",
+      "original_text": "font-size:16px;s\nline-height: 26px;",
+      "corrected_text": "font-size: 16px;\nline-height: 26px;",
+      "note": "【高危印刷勘误！】原书 p200 在 `font-size:16px;` 后多印了一个误触字母 `s`，这会让浏览器把下一行解析成非法属性 `s line-height: 26px;` 导致正文行高彻底失效！必须删掉多余的 `s`。"
+    },
+    {
+      "page": 181,
+      "location": "11.4 步骤(7) p181、步骤(9) p182、步骤(10) p186 多个 <a> 链接标签",
+      "original_text": "<atarget=\"_blank\" href=\"#\">  /  <ahref=\"#\" target=\"_blank\">",
+      "corrected_text": "<a target=\"_blank\" href=\"#\">  /  <a href=\"#\" target=\"_blank\">",
+      "note": "原书多处排版误删了 `a` 标签名与 `href`/`target` 属性之间的空格，直接照抄会导致超链接完全失效；书写代码时标签名和属性之间务必留出半角空格。"
+    },
+    {
+      "page": 179,
+      "location": "11.4 p179、p182、p186、p199、p201 多处 HTML 注释",
+      "original_text": "<!-header 头部开始-->  /  <!-tworow 结束-->  /  <!-右侧内容结束-->",
+      "corrected_text": "<!--header 头部开始-->  /  <!--tworow 结束-->  /  <!--右侧内容结束-->",
+      "note": "标准 HTML 注释开始符号必须有两条短横线 `<!--`，只写一条 `<!-` 是非法注释语法。"
+    },
+    {
+      "page": 185,
+      "location": "11.4 步骤(10) 系部动态英文副标题",
+      "original_text": "Depart mentNews",
+      "corrected_text": "Department News",
+      "note": "英文单词空格位置印偏了，标准拼写为 Department News。"
+    },
+    {
+      "page": 201,
+      "location": "11.7 视频宣传页 <video> 自动播放属性",
+      "original_text": "<video src=\"images/video.mp4\" controls autoplay loop></video>",
+      "corrected_text": "<video src=\"images/video.mp4\" controls autoplay muted loop></video>",
+      "note": "【现代浏览器行为更新】Chrome / Edge / Safari 现行防打扰政策禁止“有声视频未经点击直接自动播放”；若要让 `autoplay` 真正自动生效，必须搭配 `muted` 静音属性！"
+    }
+  ],
+  "sections": [
+    {
+      "id": "11.1",
+      "title": "11.1 任务描述",
+      "page": 172,
+      "book_text": "未来信息学院是省人民政府批准设立、教育部备案的公办省属普通高等学校。学院具有 40 多年的办学历史，计算机类、电子信息类专业享誉省内外。按照真实网站设计流程完成未来信息学院整站制作（主页、新闻列表页、新闻详情页与视频宣传页）。"
+    },
+    {
+      "id": "11.2",
+      "title": "11.2 网站规划",
+      "pages": [
+        172,
+        173
+      ],
+      "summary": "动手写代码前先完成四步规划：① 分析网站需求（9 大栏目：学院概况、新闻中心、机构设置、教学科研、团学在线、招生就业、公共服务、信息公开、统一信息门户）；② 定位网站风格（面向师生家长的教育门户，采用代表智慧与科技的蓝色为主色调，点缀活力红）；③ 规划网站草图（即任务 10 的图 10-2 线框布局）；④ 制订开发流程（需求分析/风格定位/内容组织 → 效果图设计 → 网站主页设计 → 其他页面设计 → 转换为动态网站 → 网站发布）。",
+      "figures": [
+        {
+          "id": "图11-1",
+          "caption": "未来信息学院网站的主要功能"
+        },
+        {
+          "id": "图11-2",
+          "caption": "一般网站的开发流程"
+        }
+      ]
+    },
+    {
+      "id": "11.3",
+      "title": "11.3 效果图设计",
+      "pages": [
+        173,
+        174,
+        175,
+        176,
+        177,
+        178
+      ],
+      "subsections": [
+        {
+          "id": "11.3.1",
+          "title": "11.3.1 效果图设计原则",
+          "page": 173,
+          "summary": "遵循“先背景后前景，先上后下，先左后右”三大视觉设计原则（原书演示工具为 Photoshop CC；现代前端团队也常用 Figma / 蓝湖直接标尺寸和切图）。"
+        },
+        {
+          "id": "11.3.2",
+          "title": "11.3.2 效果图设计步骤",
+          "pages": [
+            173,
+            174,
+            175,
+            176,
+            177,
+            178
+          ],
+          "summary": "新建 1300×1401px（72px/inch）白底画布 → 拉好 4 条垂直参考线与 9 条水平参考线 → 填充祥云底纹 → 依次摆放 Logo、深蓝导航（RGB 28,75,169）、红色学院名片、主体 5 大行（焦点图、学校要闻、通知公告、系部动态、统一门户/信箱/招生网、三列系部专题热点、视频宣传区）、友情链接与页脚。"
+        },
+        {
+          "id": "11.3.3",
+          "title": "11.3.3 效果图切片导出素材",
+          "page": 178,
+          "summary": "切片三大技巧：① 先规划好切片再切；② 放大画布精确切图减少误差；③ 给导出的切片按语义重命名。平铺底纹只切最小无缝单元，纯色背景无需切图直接用 CSS `background` 填充即可。"
+        }
+      ]
+    },
+    {
+      "id": "11.4",
+      "title": "11.4 制作网站主页",
+      "pages": [
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "summary": "创建 chapter11 项目目录（含 images/ 与 css/），编写 css/index.css 并外链进 index.html；从上到下分 15 个步骤依次完工页头、10 栏目深蓝通栏导航（每项 120px × 10 = 1200px）、红色学院名片滚动条、主体五大行（综合运用盒模型精确尺寸、单行省略号、mailto 邮件链接、opacity 悬停透明、scale 过渡缩放）、三组下拉友情链接以及深蓝通栏版权页脚。"
+    },
+    {
+      "id": "11.5",
+      "title": "11.5 制作新闻列表页",
+      "pages": [
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "summary": "复制 index.html 改名为 newsList.html，保留完全一致的头部、导航、滚动条、友情链接与页脚，仅替换 .main 内部为左右二列布局：左栏 #listL（282px，含二级新闻栏目 + 通知公告）+ 右栏 #listR（width:858 + 左右 padding 40 + 边框 2 = 900px，282 + 15 + 900 = 1197px ≤ 1200px，含当前位置面包屑、新闻列表与底部分页下拉栏），新增 css/list.css 定义内页专属样式。"
+    },
+    {
+      "id": "11.6",
+      "title": "11.6 制作新闻详情页",
+      "pages": [
+        199,
+        200
+      ],
+      "summary": "复制 newsList.html 改名为 newsDetail.html，只修改右侧 #listR 内容：展示橙色文章大标题（#ff7200）、撰稿人/时间/浏览次数、上下虚线夹住的正文段落与居中现场配图（images/lianmeng.jpg），以及底部“上一篇 / 下一篇”导航，样式直接追加在 css/list.css 末尾。"
+    },
+    {
+      "id": "11.7",
+      "title": "11.7 制作视频宣传页",
+      "pages": [
+        200,
+        201,
+        202
+      ],
+      "summary": "复制 newsDetail.html 改名为 video.html，将正文区替换为 HTML5 原生视频播放器 `<video src=\"images/video.mp4\" controls autoplay muted loop></video>` 并在 list.css 中设置 `.DetailCon video { width: 100%; height: 500px; }`。同步掌握 `<video>`（支持 Ogg、MP4、WebM）与 `<audio>`（支持 Ogg、MP3、WAV）通用多媒体属性。"
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "index",
+      "book_label": "11.4 学院网站主页（chapter11/index.html + css/index.css 完整精校版）",
+      "project_folder": "chapter11",
+      "filename": "index.html",
+      "external_css_filename": "css/index.css",
+      "pages": [
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "description": "任务 11 完整官网主页双文件原码（index.html + 外部 css/index.css），已 100% 补齐原书 p181 全部 6 条学院名片滚动条目，规范所有标准 HTML 注释并修正 p181/182/186 印刷漏空格勘误。",
+      "required_assets": [
+        "images/bodybg.jpg",
+        "images/header.png",
+        "images/2.jpg",
+        "images/head1.png",
+        "images/10.jpg",
+        "images/icon.png",
+        "images/6.jpg",
+        "images/11.jpg",
+        "images/13.png",
+        "images/mail.png",
+        "images/mail2.png",
+        "images/12.png",
+        "images/honor.png",
+        "images/bot1.gif",
+        "images/bot2.jpg",
+        "images/bot3.jpg",
+        "images/bot4.jpg",
+        "images/footer1.png",
+        "images/ewm.png"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>未来信息学院</title>\n\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/index.css\">\n</head>\n<body>\n\t<!-- header 头部开始 -->\n\t<header>\n\t\t<img src=\"images/header.png\" alt=\"未来信息学院\">\n\t</header>\n\t<!-- header 头部结束 -->\n\t<!-- nav 导航条开始 -->\n\t<nav>\n\t\t<ul class=\"navCon\">\n\t\t\t<li><a href=\"index.html\">网站首页</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">学院概况</a></li>\n\t\t\t<li><a href=\"newsList.html\" target=\"_blank\">新闻中心</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">机构设置</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">教学科研</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">团学在线</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">招生就业</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">公共服务</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">信息公开</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">统一信息门户</a></li>\n\t\t</ul>\n\t</nav>\n\t<!-- nav 导航条结束 -->\n\t<!-- blank 滚动文字开始 -->\n\t<div class=\"blank\">\n\t\t<div class=\"left\">学院名片&gt;&gt;</div>\n\t\t<div class=\"right\">\n\t\t\t<ul>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\" title=\"教育部、中央军委政治工作部、中央军委国防动员部定向培养士官试点院校\">&#8226;教育部、中央军委政治工作部、中央军委国防动员部定向培养士官试点院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;电子信息产业国家高技能人才培训基地</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;国家示范性高职单独招生试点院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;“3+2”对口贯通分段培养本科院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;国家级示范性软件职业技术学院</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;全国信息产业系统先进集体</a></li>\n\t\t\t</ul>\n\t\t</div>\n\t</div>\n\t<!-- blank 滚动文字结束 -->\n\t<!-- main 主体部分开始 -->\n\t<div class=\"main\">\n\t\t<!-- onerow 开始 -->\n\t\t<div id=\"onerow\">\n\t\t\t<!-- 图片信息（轮播图） -->\n\t\t\t<div class=\"lbt1\">\n\t\t\t\t<a href=\"#\" target=\"_blank\"><img alt=\"中秋佳节至，月饼暖人心\" src=\"images/2.jpg\" /></a>\n\t\t\t</div>\n\t\t\t<!-- 学校要闻开始 -->\n\t\t\t<div class=\"onerowR\">\n\t\t\t\t<div class=\"imnews1\">\n\t\t\t\t\t<h2>学校要闻<span class=\"eng\">|| &nbsp;College News</span><span><a class=\"more\" href=\"newsList.html\" target=\"_blank\">更多&gt;&gt;</a></span></h2>\n\t\t\t\t\t<div class=\"newsimg\">\n\t\t\t\t\t\t<img src=\"images/10.jpg\" width=\"240\" height=\"130\" alt=\"\">\n\t\t\t\t\t\t<p class=\"txt\"><a href=\"newsDetail.html\" title=\"中国工业互联网研究院来我校交流访问\" target=\"_blank\">中国工业互联网研究院来我校交流访问</a></p>\n\t\t\t\t\t</div>\n\t\t\t\t\t<div class=\"content\">\n\t\t\t\t\t\t<ul>\n\t\t\t\t\t\t\t<li><span>2021-04-09</span><a href=\"newsDetail.html\" target=\"_blank\">学校联合发起成立软件行业产教联盟</a></li>\n\t\t\t\t\t\t\t<li><span>2021-04-08</span><a href=\"#\" target=\"_blank\">学校“四个推进”掀起党史学习教育热潮</a></li>\n\t\t\t\t\t\t\t<li><span>2021-04-02</span><a href=\"#\" target=\"_blank\">学校召开2021年度体育工作会议</a></li>\n\t\t\t\t\t\t\t<li><span>2021-04-01</span><a href=\"#\" target=\"_blank\">我校举行“铭记历史 缅怀先烈”清明节祭扫先烈活动</a></li>\n\t\t\t\t\t\t\t<li><span>2021-03-30</span><a href=\"#\" target=\"_blank\">中国工业互联网研究院来我校交流访问</a></li>\n\t\t\t\t\t\t\t<li><span>2021-03-30</span><a href=\"#\" target=\"_blank\">学校召开党务干部业务培训会议</a></li>\n\t\t\t\t\t\t</ul>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"lbt2\">\n\t\t\t\t\t<a href=\"#\" target=\"_blank\"><img src=\"images/6.jpg\" alt=\"\"></a>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<!-- 学校要闻结束 -->\n\t\t</div>\n\t\t<!-- onerow 结束 -->\n\t\t<!-- tworow 开始 -->\n\t\t<div id=\"tworow\">\n\t\t\t<div class=\"notice\">\n\t\t\t\t<div class=\"nTitle\">\n\t\t\t\t\t<h2>通知公告</h2>\n\t\t\t\t\t<a class=\"more\" href=\"newsList.html\" target=\"_blank\">更多&gt;&gt;</a>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"nContent\">\n\t\t\t\t\t<ul>\n\t\t\t\t\t\t<li><span>2021-04-09</span><a href=\"#\" target=\"_blank\">未来信息学院滨海校区锅炉工招聘启事</a></li>\n\t\t\t\t\t\t<li><span>2021-04-06</span><a href=\"#\" target=\"_blank\">关于学院处置废旧金属物品项目结果公示</a></li>\n\t\t\t\t\t\t<li><span>2021-04-05</span><a href=\"#\" target=\"_blank\">未来信息学院训练服装询价公告</a></li>\n\t\t\t\t\t\t<li><span>2021-03-26</span><a href=\"#\" target=\"_blank\">关于学院教职工乒乓球赛奖品项目询价结果公示</a></li>\n\t\t\t\t\t\t<li><span>2021-03-22</span><a href=\"#\" target=\"_blank\">关于学院采购计算机、打印机项目询价结果公示</a></li>\n\t\t\t\t\t\t<li><span>2021-03-16</span><a href=\"#\" target=\"_blank\">关于学院南区篮球场地安装球场照明工程项目询...</a></li>\n\t\t\t\t\t\t<li><span>2021-03-11</span><a href=\"#\" target=\"_blank\">未来信息学院关于购买维修材料询价公告</a></li>\n\t\t\t\t\t</ul>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"imnews2\">\n\t\t\t\t<h2>系部动态<span class=\"eng\">|| &nbsp;Department News</span><span><a class=\"more\" href=\"newsList.html\" target=\"_blank\">更多&gt;&gt;</a></span></h2>\n\t\t\t\t<div class=\"newsimg\">\n\t\t\t\t\t<img src=\"images/11.jpg\" width=\"240\" height=\"130\" alt=\"\">\n\t\t\t\t\t<p class=\"txt\"><a href=\"#\" target=\"_blank\">捐献爱心 情暖公益</a></p>\n\t\t\t\t</div>\n\t\t\t\t<div class=\"content\">\n\t\t\t\t\t<ul>\n\t\t\t\t\t\t<li><span>2021-04-11</span><a href=\"#\" target=\"_blank\">软件与大数据系开展“知党史 感党恩 跟党走”主题党课</a></li>\n\t\t\t\t\t\t<li><span>2021-04-09</span><a href=\"#\" target=\"_blank\">数字媒体系组织开展“力争上游”拔河比赛</a></li>\n\t\t\t\t\t\t<li><span>2021-04-08</span><a href=\"#\" target=\"_blank\">滨海校区开展疫苗接种工作</a></li>\n\t\t\t\t\t\t<li><span>2021-04-08</span><a href=\"#\" target=\"_blank\">士官学院组织开展“优才精技培养计划”动员会</a></li>\n\t\t\t\t\t\t<li><span>2021-04-08</span><a href=\"#\" target=\"_blank\">启迪智慧 书写精彩——智能制造系开展板书设计比赛</a></li>\n\t\t\t\t\t\t<li><span>2021-04-07</span><a href=\"#\" target=\"_blank\">电子与通信系开展“抓习惯 重养成 促发展”主题教育动员会</a></li>\n\t\t\t\t\t\t<li><span>2021-04-02</span><a href=\"#\" target=\"_blank\">智能制造系举行大学生辩论赛</a></li>\n\t\t\t\t\t</ul>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- tworow 结束 -->\n\t\t<!-- threerow 开始 -->\n\t\t<div id=\"threerow\">\n\t\t\t<div class=\"threerowL\">\n\t\t\t\t<a href=\"#\" target=\"_blank\" class=\"enter\"><img src=\"images/13.png\" alt=\"\"></a>\n\t\t\t\t<a href=\"mailto:sdxysjxx@163.com\" class=\"mail1\"><img src=\"images/mail.png\" alt=\"\"></a>\n\t\t\t\t<a href=\"mailto:sdxyyzxx@163.com\" class=\"mail2\"><img src=\"images/mail2.png\" alt=\"\"></a>\n\t\t\t</div>\n\t\t\t<div class=\"threerowR\">\n\t\t\t\t<a href=\"#\" target=\"_blank\"><img src=\"images/12.png\" alt=\"\"></a>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- threerow 结束 -->\n\t\t<!-- fourrow 开始 -->\n\t\t<div id=\"fourrow\">\n\t\t\t<div class=\"fourrowL\">\n\t\t\t\t<h2>教学系部</h2>\n\t\t\t\t<div class=\"cont\">\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">电子与通信系</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">软件与大数据系</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">数字媒体系</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">智能制造系</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">现代服务系</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">经济与管理系</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">基础教学部</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">士官学院</a>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"fourrowM\">\n\t\t\t\t<h2>专题站点</h2>\n\t\t\t\t<div class=\"cont\">\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">信院文明网</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">语言文字工作专题</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">教学辅助平台</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">人才培养数据采集</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">省级品牌专业群</a>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"fourrowM\">\n\t\t\t\t<h2>热点导航</h2>\n\t\t\t\t<div class=\"cont\">\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">党史学习</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">精品课程</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">教务管理系统</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">特色专业</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">教学团队</a>\n\t\t\t\t\t<a href=\"#\" target=\"_blank\">空中乘务</a>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- fourrow 结束 -->\n\t\t<!-- fiverow 开始 -->\n\t\t<div id=\"fiverow\">\n\t\t\t<div class=\"honor\">\n\t\t\t\t<a class=\"more\" href=\"video.html\" target=\"_blank\"><img src=\"images/honor.png\" alt=\"\"></a>\n\t\t\t</div>\n\t\t\t<div class=\"honorsp\">\n\t\t\t\t<a class=\"sptp\" href=\"video.html\" title=\"学院宣传片\" target=\"_blank\"><img src=\"images/bot1.gif\" alt=\"\"></a>\n\t\t\t\t<a class=\"sptp\" href=\"#\" target=\"_blank\"><img src=\"images/bot2.jpg\" alt=\"\"></a>\n\t\t\t\t<a class=\"sptp\" href=\"#\" target=\"_blank\"><img src=\"images/bot3.jpg\" alt=\"\"></a>\n\t\t\t\t<a class=\"sptp\" href=\"#\" target=\"_blank\"><img src=\"images/bot4.jpg\" alt=\"\"></a>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- fiverow 结束 -->\n\t</div>\n\t<!-- main 主体部分结束 -->\n\t<!-- link 友情链接开始 -->\n\t<div class=\"link\">\n\t\t<select>\n\t\t\t<option selected=\"selected\" value=\"\">=========合作企业=========</option>\n\t\t\t<option value=\"#\">海尔集团</option>\n\t\t\t<option value=\"#\">中创软件工程股份有限公司</option>\n\t\t</select>\n\t\t<select>\n\t\t\t<option selected=\"selected\" value=\"\">=========教育站点=========</option>\n\t\t\t<option value=\"#\">省教育厅</option>\n\t\t\t<option value=\"#\">省教育招生考试院</option>\n\t\t</select>\n\t\t<select name=\"友情链接\">\n\t\t\t<option selected=\"selected\" value=\"\">=========友情链接=========</option>\n\t\t\t<option value=\"#\">工业和信息化部</option>\n\t\t\t<option value=\"#\">经济和信息化委员会</option>\n\t\t</select>\n\t</div>\n\t<!-- link 友情链接结束 -->\n\t<!-- footer 开始 -->\n\t<footer>\n\t\t<div class=\"footerCon\">\n\t\t\t<div class=\"textlj\">\n\t\t\t\t<img src=\"images/footer1.png\" alt=\"事业单位标识\">\n\t\t\t</div>\n\t\t\t<div class=\"textm\">\n\t\t\t\t版权所有 &copy; 未来信息学院 鲁ICP备0908370049号<br>\n\t\t\t\t本站开通中文网址：未来信息学院.公益&nbsp;&nbsp;关注学院微信公众号：未来信息学院或ficwx<br>\n\t\t\t\t学院地址：东风东街74094号&nbsp;&nbsp;滨海校区：滨海经济开发区智慧南二街5808号<br>\n\t\t\t\t学院办公室：0500-2931600 24小时值班电话：0500-2931799 招生就业指导处：0500-2931828\n\t\t\t</div>\n\t\t\t<div class=\"image1\">\n\t\t\t\t<img src=\"images/ewm.png\" alt=\"官方微信二维码\">\n\t\t\t</div>\n\t\t</div>\n\t</footer>\n\t<!-- footer 结束 -->\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 6,
+          "code": "\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/index.css\">",
+          "comment": "外链公共与主页样式表 css/index.css（其内部引用图片必须使用 ../images/）。"
+        },
+        {
+          "line": 16,
+          "code": "\t\t<ul class=\"navCon\">",
+          "comment": "10 栏导航（每项 120px × 10 = 1200px）并链接到 newsList.html。"
+        },
+        {
+          "line": 31,
+          "code": "\t<div class=\"blank\">",
+          "comment": "学院名片红色滚动条区，完整收录原书 p181 全部 6 条国家级荣誉名片。"
+        },
+        {
+          "line": 48,
+          "code": "\t\t<div id=\"onerow\">",
+          "comment": "第一行：左焦点图 .lbt1（440+20+2=462px）+ 右学校要闻 .imnews1 与宣传横幅 .lbt2。"
+        },
+        {
+          "line": 122,
+          "code": "\t\t\t\t<a href=\"mailto:sdxysjxx@163.com\" class=\"mail1\"><img src=\"images/mail.png\" alt=\"\"></a>",
+          "comment": "第三行 mailto: 协议邮件链接，点击自动呼起默认邮箱客户端写信。"
+        },
+        {
+          "line": 171,
+          "code": "\t\t\t\t<a class=\"more\" href=\"video.html\" target=\"_blank\"><img src=\"images/honor.png\" alt=\"\"></a>",
+          "comment": "第五行视频宣传入口，点击跳转 11.7 视频宣传页 video.html，悬停享 scale(0.9→1) 动效。"
+        }
+      ],
+      "code_number": "任务 11.4 主页",
+      "section_code": "11.4",
+      "title": "制作学院网站主页",
+      "file_name": "index.html",
+      "has_external_css": true,
+      "css_file_name": "css/index.css",
+      "css_source_code": "/* ===== 通用基础与头尾样式（源自原书 css/index.css，供全站 4 页共享） ===== */\n* {\n\tmargin: 0;\n\tpadding: 0;\n\tborder: 0;\n}\nul, li {\n\tlist-style: none;\n}\nbody {\n\tfont-family: \"微软雅黑\";\n\tfont-size: 14px;\n\tcolor: #000;\n\tbackground: url(../images/bodybg.jpg);\n}\na {\n\tfont-family: \"微软雅黑\";\n\tfont-size: 14px;\n\tcolor: #000;\n\ttext-decoration: none;\n}\n/* 头部 */\nheader {\n\twidth: 1200px;\n\theight: 100px;\n\tmargin: 0 auto;\n}\n/* 导航条 */\nnav {\n\twidth: 100%;\n\theight: 42px;\n\tbackground: rgb(28, 75, 169);\n}\nnav .navCon {\n\twidth: 1200px;\n\theight: 42px;\n\tmargin: 0 auto;\n}\n.navCon li {\n\twidth: 120px;\n\theight: 42px;\n\tfloat: left;\n\ttext-align: center;\n}\n.navCon li a {\n\tdisplay: block;\n\twidth: 120px;\n\theight: 42px;\n\tline-height: 42px;\n\tcolor: #FFF;\n}\n/* 滚动文字 */\n.blank {\n\twidth: 1200px;\n\tline-height: 30px;\n\toverflow: hidden;\n\tmargin: 0 auto;\n}\n.blank .left {\n\twidth: 100px;\n\tcolor: rgb(205, 2, 2);\n\tfont-weight: bold;\n\tfloat: left;\n}\n.blank .right {\n\twidth: 1100px;\n\theight: 30px;\n\tfloat: left;\n}\n.blank .right ul {\n\twidth: 1100px;\n\theight: 30px;\n\toverflow: hidden;\n}\n.blank .right ul li {\n\theight: 30px;\n\tline-height: 30px;\n\tfloat: left;\n\tmargin-right: 15px;\n}\n.blank .right ul li a {\n\tcolor: rgb(205, 2, 2);\n}\n/* 主体部分 */\n.main {\n\twidth: 1200px;\n\tmargin: 0 auto;\n\toverflow: hidden;\n}\n/* 友情链接 */\n.link {\n\twidth: 1200px;\n\theight: 30px;\n\tline-height: 30px;\n\tmargin: 0px auto;\n\tmargin-bottom: 20px;\n}\n.link select {\n\twidth: 300px;\n\theight: 30px;\n\tline-height: 30px;\n\tcolor: rgb(104, 104, 104);\n\tmargin-left: 70px;\n}\n/* 版权信息 */\nfooter {\n\tbackground: rgb(26, 74, 168);\n\twidth: 100%;\n\theight: 150px;\n}\nfooter .footerCon {\n\tmargin: 0px auto;\n\twidth: 1200px;\n\tpadding-top: 35px;\n}\n.textlj {\n\twidth: 100px;\n\tpadding-left: 80px;\n\tfloat: left;\n}\n.textlj img {\n\twidth: 100px;\n\tpadding-bottom: 10px;\n}\n.textm {\n\tmargin: 0px auto;\n\twidth: 750px;\n\ttext-align: center;\n\tcolor: #FFF;\n\tline-height: 28px;\n\toverflow: hidden;\n\tfont-size: 12px;\n\tfloat: left;\n}\n.footerCon .image1 {\n\theight: 112px;\n\tmargin-right: 140px;\n\tfloat: right;\n}\n/* 第一行 */\n#onerow {\n\twidth: 1200px;\n\theight: 352px;\n\tmargin-bottom: 15px;\n}\n.lbt1 {\n\tbackground: #fff;\n\tborder: 1px solid #ccc;\n\tfloat: left;\n\twidth: 440px;\n\theight: 330px;\n\tpadding: 10px;\n\tmargin-right: 18px;\n}\n.onerowR {\n\twidth: 720px;\n\tfloat: left;\n\theight: 352px;\n}\n/* 学校要闻 */\n.imnews1 {\n\tbackground: #fff;\n\tborder: 1px solid #ccc;\n\tfloat: left;\n\twidth: 698px;\n\tpadding: 5px 10px 5px 10px;\n\tmargin-bottom: 2px;\n\theight: 236px;\n}\n.imnews1 h2, .imnews2 h2 {\n\tbackground: url(../images/head1.png) no-repeat left center;\n\twidth: 688px;\n\theight: 37px;\n\tline-height: 37px;\n\tcolor: #FFF;\n\tpadding-left: 10px;\n\tfont-size: 14px;\n\tborder-bottom: 1px solid rgb(204, 204, 204);\n\tposition: relative;\n}\n.imnews1 h2 .eng, .imnews2 h2 .eng {\n\tcolor: rgb(115, 115, 115);\n\tfont-size: 14px;\n\tpadding-left: 50px;\n\tfont-weight: normal;\n}\n.imnews1 h2 .more, .imnews2 h2 .more {\n\tcolor: rgb(115, 115, 115);\n\tfont-size: 12px;\n\tfont-weight: normal;\n\tposition: absolute;\n\ttop: 0;\n\tright: 0px;\n}\n.imnews1 h2 .more:hover, .imnews2 h2 .more:hover {\n\tcolor: red;\n}\n.imnews1 .newsimg {\n\twidth: 240px;\n\theight: 173px;\n\tfloat: left;                 /* 左浮动 */\n\tpadding-top: 25px;\n}\n.txt {\n\twidth: 240px;\n\theight: 20px;\n\tline-height: 20px;\n\tpadding-top: 5px;\n\tfont-size: 12px;\n\ttext-align: center;\n}\n.txt a {\n\tcolor: #900;\n}\n.imnews1 .content {\n\twidth: 438px;\n\theight: 188px;\n\tpadding-left: 20px;\n\tpadding-top: 10px;\n\tfloat: left;                 /* 左浮动 */\n}\n.imnews1 .content ul {\n\twidth: 438px;\n\theight: 188px;\n}\n.imnews1 .content ul li {\n\twidth: 423px;\n\theight: 30px;\n\tline-height: 30px;\n\tbackground: url(\"../images/icon.png\") no-repeat left center;\n\tpadding-left: 15px;\n}\n.content ul li a {\n\tfloat: left;\n\tcolor: rgb(60, 60, 60);\n\tdisplay: block;\n\twidth: 320px;\n\twhite-space: nowrap;         /* 文本不换行 */\n\toverflow: hidden;            /* 溢出文本隐藏 */\n\ttext-overflow: ellipsis;     /* 文本显示不完整时显示省略号 */\n}\n.content ul li a:hover {\n\tcolor: rgb(28, 75, 169);\n}\n.content ul li span {\n\tcolor: rgb(160, 160, 160);\n\tfont-size: 11px;\n\tfloat: right;\n}\n.lbt2 {\n\tfloat: left;\n\twidth: 720px;\n\theight: 100px;\n}\n/* 第二行 */\n#tworow {\n\twidth: 1200px;\n\theight: 280px;\n\tmargin-bottom: 15px;\n}\n.notice {                        /* 通知公告 */\n\tbackground: #FFF;\n\tpadding: 5px 10px 10px;\n\tborder: 1px solid rgb(204, 204, 204);\n\twidth: 440px;\n\theight: 263px;\n\tfloat: left;\n\tmargin-right: 18px;\n}\n.nTitle {\n\twidth: 440px;\n\theight: 38px;\n\tline-height: 38px;\n}\n.nTitle h2 {\n\tbackground: rgb(26, 74, 167);\n\twidth: 100px;\n\theight: 38px;\n\tline-height: 38px;\n\ttext-align: center;\n\tfont-size: 14px;\n\tcolor: #FFF;\n\tmargin-left: 20px;\n\tfloat: left;\n}\n.nTitle .more {\n\tcolor: rgb(115, 115, 115);\n\tline-height: 34px;\n\tpadding-top: 4px;\n\tpadding-right: 10px;\n\tfont-size: 12px;\n\tfloat: right;\n}\n.nTitle .more:hover {\n\tcolor: red;\n}\n.nContent {\n\twidth: 440px;\n\theight: 213px;\n\tpadding-top: 10px;\n\tborder-top: 2px solid rgb(26, 74, 167);\n}\n.nContent ul {\n\twidth: 430px;\n\theight: 213px;\n\tpadding-left: 10px;\n}\n.nContent ul li {\n\twidth: 415px;\n\theight: 30px;\n\tline-height: 30px;\n\tbackground: url(\"../images/icon.png\") no-repeat left center;\n\tpadding-left: 15px;\n}\n.nContent ul li a {\n\tcolor: rgb(60, 60, 60);\n}\n.nContent ul li a:hover {\n\tcolor: rgb(28, 75, 169);\n}\n.nContent ul li span {\n\tcolor: rgb(160, 160, 160);\n\tfont-size: 11px;\n\tfloat: right;\n}\n.imnews2 {                       /* 系部动态 */\n\tbackground: #FFF;\n\tborder: 1px solid #ccc;\n\tfloat: left;\n\twidth: 698px;\n\tpadding: 5px 10px;\n\theight: 268px;\n}\n.imnews2 .newsimg {\n\twidth: 240px;\n\theight: 188px;\n\tfloat: left;\n\tpadding-top: 40px;\n}\n.imnews2 .content {\n\twidth: 438px;\n\theight: 218px;\n\tpadding-left: 20px;\n\tpadding-top: 10px;\n\tfloat: left;\n}\n.imnews2 .content ul {\n\twidth: 438px;\n\theight: 218px;\n}\n.imnews2 .content ul li {\n\twidth: 423px;\n\theight: 30px;\n\tline-height: 30px;\n\tbackground: url(\"../images/icon.png\") no-repeat left center;\n\tpadding-left: 15px;\n}\n/* 第三行 */\n#threerow {\n\twidth: 1200px;\n\theight: 80px;\n\tmargin-bottom: 15px;\n}\n.threerowL {\n\twidth: 462px;\n\theight: 80px;\n\tfloat: left;\n\tmargin-right: 18px;\n}\n.enter {\n\twidth: 260px;\n\theight: 70px;\n\tfloat: left;\n}\n.mail1 {\n\twidth: 180px;\n\theight: 35px;\n\tfloat: left;\n\tmargin-left: 22px;\n}\n.mail2 {\n\twidth: 180px;\n\theight: 35px;\n\tfloat: left;\n\tmargin-top: 10px;\n\tmargin-left: 22px;\n}\n.enter:hover {\n\topacity: 0.7;\n}\n.mail1:hover {\n\topacity: 0.7;\n}\n.mail2:hover {\n\topacity: 0.7;\n}\n.threerowR {\n\twidth: 720px;\n\theight: 80px;\n\tfloat: left;\n}\n.threerowR:hover {\n\topacity: 0.7;\n}\n/* 第四行 */\n#fourrow {\n\twidth: 1200px;\n\theight: 120px;\n\tmargin-bottom: 15px;\n}\n.fourrowL, .fourrowM {\n\twidth: 374px;\n\theight: 120px;\n\tborder: 1px solid #ccc;\n\tborder-left: 3px solid rgb(28, 75, 169);\n\tfloat: left;\n\tpadding-left: 10px;\n\tbackground: #FFF;\n}\n.fourrowM {\n\tmargin-left: 18px;\n}\n#fourrow h2 {\n\twidth: 374px;\n\theight: 40px;\n\tline-height: 40px;\n\tcolor: rgb(28, 75, 169);\n\tfont-size: 24px;\n\tfont-weight: normal;\n}\n.cont a {\n\tline-height: 26px;\n\tcolor: #666;\n}\n.cont a:hover {\n\tcolor: rgb(28, 75, 169);\n}\n/* 第五行 */\n#fiverow {\n\twidth: 1200px;\n\theight: 120px;\n\tmargin-bottom: 15px;\n\tbackground: #FFF;\n\tborder: 1px solid rgb(204, 204, 204);\n}\n.honor {\n\twidth: 120px;\n\theight: 120px;\n\tfloat: left;\n}\n.honorsp {\n\twidth: 1060px;\n\theight: 100px;\n\tpadding: 10px;\n\tfloat: left;\n}\n.sptp {\n\twidth: 254px;\n\theight: 100px;\n\tfloat: left;\n\ttransform: scale(0.9);\n\ttransition: all 0.6s;\n}\n.sptp:hover {\n\topacity: 0.7;\n\ttransform: scale(1);\n}"
+    },
+    {
+      "example_id": "newsList",
+      "book_label": "11.5 新闻列表页主体结构与样式（newsList.html + css/list.css）",
+      "project_folder": "chapter11",
+      "filename": "newsList.html",
+      "external_css_filename": "css/list.css",
+      "pages": [
+        194,
+        195,
+        196,
+        197,
+        198
+      ],
+      "description": "完整复现原书 11.5（p194–p198）：复制主页头尾复用 css/index.css，叠加外部 css/list.css 打造左 282px 新闻栏目与 10 条通知公告 + 右 858px 新闻列表与分页栏。",
+      "required_assets": [
+        "images/head2.png",
+        "images/arror1.png",
+        "images/line.png",
+        "images/dot1.jpg",
+        "images/icon.png"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>新闻中心 - 未来信息学院</title>\n\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/index.css\">\n\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/list.css\">\n</head>\n<body>\n\t<!-- header 头部开始 -->\n\t<header>\n\t\t<img src=\"images/header.png\" alt=\"未来信息学院\">\n\t</header>\n\t<!-- header 头部结束 -->\n\t<!-- nav 导航条开始 -->\n\t<nav>\n\t\t<ul class=\"navCon\">\n\t\t\t<li><a href=\"index.html\">网站首页</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">学院概况</a></li>\n\t\t\t<li><a href=\"newsList.html\" target=\"_blank\">新闻中心</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">机构设置</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">教学科研</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">团学在线</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">招生就业</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">公共服务</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">信息公开</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">统一信息门户</a></li>\n\t\t</ul>\n\t</nav>\n\t<!-- nav 导航条结束 -->\n\t<!-- blank 滚动文字开始 -->\n\t<div class=\"blank\">\n\t\t<div class=\"left\">学院名片&gt;&gt;</div>\n\t\t<div class=\"right\">\n\t\t\t<ul>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\" title=\"教育部、中央军委政治工作部、中央军委国防动员部定向培养士官试点院校\">&#8226;教育部、中央军委政治工作部、中央军委国防动员部定向培养士官试点院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;电子信息产业国家高技能人才培训基地</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;国家示范性高职单独招生试点院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;“3+2”对口贯通分段培养本科院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;国家级示范性软件职业技术学院</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;全国信息产业系统先进集体</a></li>\n\t\t\t</ul>\n\t\t</div>\n\t</div>\n\t<!-- blank 滚动文字结束 -->\n\t<!-- main -->\n\t<div class=\"main\">\n\t\t<!-- listL 左侧内容开始 -->\n\t\t<div id=\"listL\">\n\t\t\t<div class=\"Lnews\">\n\t\t\t\t<h2>新闻中心</h2>\n\t\t\t\t<ul class=\"Lnewscont\">\n\t\t\t\t\t<li><a href=\"#\">学校要闻</a></li>\n\t\t\t\t\t<li><a href=\"#\">系部动态</a></li>\n\t\t\t\t\t<li><a href=\"#\">通知公告</a></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t\t<div class=\"Lnotice\">\n\t\t\t\t<h2>通知公告<span><a href=\"#\" target=\"_blank\">更多&gt;&gt;</a></span></h2>\n\t\t\t\t<ul class=\"Lcon\">\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">关于滨海校区供水改造工程项目询价结果公示</a><span>2021-04-09</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">关于制作安装公寓标志牌及文化宣传板的询价公告</a><span>2021-04-08</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于采购部分外墙涂料等材料的询价公告</a><span>2021-04-07</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于购买公共浴室淋浴花洒询价公告</a><span>2021-04-07</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院2021年图书和2022年期刊采购项目竞争性磋商公告</a><span>2021-04-06</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于购买木工维修材料询价公告</a><span>2021-04-06</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于购买电工维修材料询价公告</a><span>2021-03-31</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院标兵宿舍、文明宿舍奖品询价公告</a><span>2021-03-30</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院滨海校区生活垃圾清运招标公告</a><span>2021-03-29</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院VR中心无人机采购项目公开招标公告</a><span>2021-03-25</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- 左侧内容结束 -->\n\t\t<!-- 右侧内容开始 -->\n\t\t<div id=\"listR\">\n\t\t\t<div class=\"Rtop\">\n\t\t\t\t<h2>新闻中心</h2>\n\t\t\t\t<span>当前位置：<a href=\"index.html\">首页</a> &gt; <a target=\"_blank\" href=\"#\">新闻中心</a> &gt; 列表</span>\n\t\t\t</div>\n\t\t\t<div class=\"Rcon\">\n\t\t\t\t<ul>\n\t\t\t\t\t<li><span class=\"date\">2021-04-09</span><a href=\"newsDetail.html\" target=\"_blank\">学校联合发起成立软件行业产教联盟</a></li>\n\t\t\t\t\t<li><span class=\"date\">2021-04-07</span><a href=\"#\" target=\"_blank\">软件与大数据系举办摄影知识与技巧培训会</a></li>\n\t\t\t\t\t<li><span class=\"date\">2021-04-02</span><a href=\"#\" target=\"_blank\">学校召开2021年度体育工作会议</a></li>\n\t\t\t\t\t<li><span class=\"date\">2021-04-01</span><a href=\"#\" target=\"_blank\">我校举行“铭记历史 缅怀先烈”清明节祭扫先烈活动</a></li>\n\t\t\t\t\t<li><span class=\"date\">2021-03-30</span><a href=\"#\" target=\"_blank\">中国工业互联网研究院来我校交流访问</a></li>\n\t\t\t\t\t<li><span class=\"date\">2021-03-30</span><a href=\"#\" target=\"_blank\">学校召开党务干部业务培训会议</a></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t\t<br>\n\t\t\t<div>共 30 条记录 1/2 页&nbsp;<a href=\"#\">首页</a> <a href=\"#\">上一页</a>&nbsp;<a href=\"#\">下一页</a> <a href=\"#\">尾页</a>\n\t\t\t\t&nbsp;第\n\t\t\t\t<select>\n\t\t\t\t\t<option value=\"1\" selected=\"selected\">1</option>\n\t\t\t\t\t<option value=\"2\">2</option>\n\t\t\t\t</select>页\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- 右侧内容结束 -->\n\t</div>\n\t<!-- main 结束 -->\n\t<!-- link 友情链接开始 -->\n\t<div class=\"link\">\n\t\t<select>\n\t\t\t<option selected=\"selected\" value=\"\">=========合作企业=========</option>\n\t\t\t<option value=\"#\">海尔集团</option>\n\t\t\t<option value=\"#\">中创软件工程股份有限公司</option>\n\t\t</select>\n\t\t<select>\n\t\t\t<option selected=\"selected\" value=\"\">=========教育站点=========</option>\n\t\t\t<option value=\"#\">省教育厅</option>\n\t\t\t<option value=\"#\">省教育招生考试院</option>\n\t\t</select>\n\t\t<select name=\"友情链接\">\n\t\t\t<option selected=\"selected\" value=\"\">=========友情链接=========</option>\n\t\t\t<option value=\"#\">工业和信息化部</option>\n\t\t\t<option value=\"#\">经济和信息化委员会</option>\n\t\t</select>\n\t</div>\n\t<!-- link 友情链接结束 -->\n\t<!-- footer 开始 -->\n\t<footer>\n\t\t<div class=\"footerCon\">\n\t\t\t<div class=\"textlj\">\n\t\t\t\t<img src=\"images/footer1.png\" alt=\"事业单位标识\">\n\t\t\t</div>\n\t\t\t<div class=\"textm\">\n\t\t\t\t版权所有 &copy; 未来信息学院 鲁ICP备0908370049号<br>\n\t\t\t\t本站开通中文网址：未来信息学院.公益&nbsp;&nbsp;关注学院微信公众号：未来信息学院或ficwx<br>\n\t\t\t\t学院地址：东风东街74094号&nbsp;&nbsp;滨海校区：滨海经济开发区智慧南二街5808号<br>\n\t\t\t\t学院办公室：0500-2931600 24小时值班电话：0500-2931799 招生就业指导处：0500-2931828\n\t\t\t</div>\n\t\t\t<div class=\"image1\">\n\t\t\t\t<img src=\"images/ewm.png\" alt=\"官方微信二维码\">\n\t\t\t</div>\n\t\t</div>\n\t</footer>\n\t<!-- footer 结束 -->\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 7,
+          "code": "\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/list.css\">",
+          "comment": "同时外链公共 css/index.css 与列表专属 css/list.css，实现模块化样式复用。"
+        },
+        {
+          "line": 49,
+          "code": "\t\t<div id=\"listL\">",
+          "comment": "左侧栏 282px：包含新闻中心二级分类与完整 10 条通知公告。"
+        },
+        {
+          "line": 79,
+          "code": "\t\t\t\t<span>当前位置：<a href=\"index.html\">首页</a> &gt; <a target=\"_blank\" href=\"#\">新闻中心</a> &gt; 列表</span>",
+          "comment": "面包屑导航：明确告知用户所在层级并可一键返回 index.html。"
+        },
+        {
+          "line": 83,
+          "code": "\t\t\t\t\t<li><span class=\"date\">2021-04-09</span><a href=\"newsDetail.html\" target=\"_blank\">学校联合发起成立软件行业产教联盟</a></li>",
+          "comment": "点击首条新闻标题直接跳转到 11.6 新闻详情页 newsDetail.html。"
+        },
+        {
+          "line": 92,
+          "code": "\t\t\t<div>共 30 条记录 1/2 页&nbsp;<a href=\"#\">首页</a> <a href=\"#\">上一页</a>&nbsp;<a href=\"#\">下一页</a> <a href=\"#\">尾页</a>",
+          "comment": "底部分页栏搭配 <select> 页码跳转下拉框。"
+        }
+      ],
+      "code_number": "任务 11.5 新闻列表页",
+      "section_code": "11.5",
+      "title": "制作新闻列表页",
+      "file_name": "newsList.html",
+      "has_external_css": true,
+      "css_file_name": "css/list.css",
+      "css_source_code": "/* ===== 通用基础与头尾样式（源自原书 css/index.css，供全站 4 页共享） ===== */\n* {\n\tmargin: 0;\n\tpadding: 0;\n\tborder: 0;\n}\nul, li {\n\tlist-style: none;\n}\nbody {\n\tfont-family: \"微软雅黑\";\n\tfont-size: 14px;\n\tcolor: #000;\n\tbackground: url(../images/bodybg.jpg);\n}\na {\n\tfont-family: \"微软雅黑\";\n\tfont-size: 14px;\n\tcolor: #000;\n\ttext-decoration: none;\n}\n/* 头部 */\nheader {\n\twidth: 1200px;\n\theight: 100px;\n\tmargin: 0 auto;\n}\n/* 导航条 */\nnav {\n\twidth: 100%;\n\theight: 42px;\n\tbackground: rgb(28, 75, 169);\n}\nnav .navCon {\n\twidth: 1200px;\n\theight: 42px;\n\tmargin: 0 auto;\n}\n.navCon li {\n\twidth: 120px;\n\theight: 42px;\n\tfloat: left;\n\ttext-align: center;\n}\n.navCon li a {\n\tdisplay: block;\n\twidth: 120px;\n\theight: 42px;\n\tline-height: 42px;\n\tcolor: #FFF;\n}\n/* 滚动文字 */\n.blank {\n\twidth: 1200px;\n\tline-height: 30px;\n\toverflow: hidden;\n\tmargin: 0 auto;\n}\n.blank .left {\n\twidth: 100px;\n\tcolor: rgb(205, 2, 2);\n\tfont-weight: bold;\n\tfloat: left;\n}\n.blank .right {\n\twidth: 1100px;\n\theight: 30px;\n\tfloat: left;\n}\n.blank .right ul {\n\twidth: 1100px;\n\theight: 30px;\n\toverflow: hidden;\n}\n.blank .right ul li {\n\theight: 30px;\n\tline-height: 30px;\n\tfloat: left;\n\tmargin-right: 15px;\n}\n.blank .right ul li a {\n\tcolor: rgb(205, 2, 2);\n}\n/* 主体部分 */\n.main {\n\twidth: 1200px;\n\tmargin: 0 auto;\n\toverflow: hidden;\n}\n/* 友情链接 */\n.link {\n\twidth: 1200px;\n\theight: 30px;\n\tline-height: 30px;\n\tmargin: 0px auto;\n\tmargin-bottom: 20px;\n}\n.link select {\n\twidth: 300px;\n\theight: 30px;\n\tline-height: 30px;\n\tcolor: rgb(104, 104, 104);\n\tmargin-left: 70px;\n}\n/* 版权信息 */\nfooter {\n\tbackground: rgb(26, 74, 168);\n\twidth: 100%;\n\theight: 150px;\n}\nfooter .footerCon {\n\tmargin: 0px auto;\n\twidth: 1200px;\n\tpadding-top: 35px;\n}\n.textlj {\n\twidth: 100px;\n\tpadding-left: 80px;\n\tfloat: left;\n}\n.textlj img {\n\twidth: 100px;\n\tpadding-bottom: 10px;\n}\n.textm {\n\tmargin: 0px auto;\n\twidth: 750px;\n\ttext-align: center;\n\tcolor: #FFF;\n\tline-height: 28px;\n\toverflow: hidden;\n\tfont-size: 12px;\n\tfloat: left;\n}\n.footerCon .image1 {\n\theight: 112px;\n\tmargin-right: 140px;\n\tfloat: right;\n}\n/* ===== 原书 css/list.css（p196–p198 新闻列表页专属样式） ===== */\n/* 左侧内容 */\n#listL {\n\twidth: 282px;\n\tfloat: left;\n\toverflow: hidden;\n\tmargin-right: 15px;\n}\n/* 新闻中心 */\n.Lnews {\n\twidth: 280px;\n\theight: 166px;\n\tbackground: #fff;\n\tborder: 1px solid #ccc;\n\tmargin-bottom: 15px;\n}\n.Lnews h2 {\n\twidth: 240px;\n\theight: 38px;\n\tline-height: 38px;\n\tbackground: url(../images/head2.png) no-repeat;\n\tcolor: #fff;\n\tfont-size: 14px;\n\tpadding-left: 40px;\n}\n.Lnewscont {\n\twidth: 240px;\n\theight: 110px;\n\tpadding: 10px 20px;\n}\n.Lnewscont li {\n\twidth: 225px;\n\theight: 30px;\n\tline-height: 30px;\n\tbackground: url(../images/arror1.png) no-repeat left center;\n\tborder-bottom: 1px dashed #666;\n\tpadding-left: 15px;\n}\n.Lnewscont li a:hover {\n\tfont-weight: bold;\n}\n/* 通知公告 */\n.Lnotice {\n\tbackground: #fff;\n\tfloat: left;\n\twidth: 260px;\n\theight: 400px;\n\tborder: 1px solid #ccc;\n\tpadding: 10px;\n\tmargin-bottom: 15px;\n}\n.Lnotice h2 {\n\twidth: 240px;\n\theight: 36px;\n\tline-height: 36px;\n\tbackground: url(../images/line.png) no-repeat left bottom;\n\tcolor: #1a4aa7;\n\tfont-size: 14px;\n\tpadding-left: 20px;\n\tposition: relative;          /* 相对定位 */\n}\n.Lnotice h2 span {\n\tposition: absolute;          /* 绝对定位 */\n\tright: 0;\n\ttop: 0;\n\tfont-weight: normal;\n}\n.Lnotice h2 span a {\n\tcolor: #9f9f9f;\n}\n.Lnotice h2 span a:hover {\n\tcolor: #F00;\n}\n.Lcon {\n\twidth: 260px;\n\theight: 344px;\n\tpadding: 15px 0px 5px 0px;\n}\n.Lcon li {\n\twidth: 250px;\n\theight: 34px;\n\tline-height: 34px;\n\tbackground: url(../images/dot1.jpg) no-repeat left center;\n\tpadding-left: 10px;\n\tborder-bottom: 1px dashed #666;\n\toverflow: hidden;\n}\n.Lcon li span {\n\tcolor: #a0a0a0;\n\tfloat: right;\n\tfont-size: 11px;\n}\n.Lcon li a:hover {               /* 鼠标指针悬停 */\n\tcolor: #0251b2;\n}\n/* 右边 */\n#listR {\n\twidth: 858px;\n\tborder: 1px solid #ccc;\n\tbackground: #FFF;\n\tfloat: right;\n\tpadding: 10px 20px;\n\toverflow: hidden;            /* 溢出内容隐藏 */\n\tmargin-bottom: 20px;\n}\n.Rtop {\n\twidth: 858px;\n\theight: 30px;\n\tline-height: 30px;\n}\n.Rtop h2 {\n\twidth: 75px;\n\theight: 30px;\n\ttext-align: center;\n\tborder-bottom: 2px solid rgb(2, 81, 178);\n\tfont-size: 14px;\n\tcolor: #1a4aa7;\n\tfloat: left;\n}\n.Rtop span {\n\tdisplay: inline-block;       /* 转换为行内块元素 */\n\twidth: 783px;\n\theight: 31px;\n\tborder-bottom: 1px solid #999;\n\tfont-size: 14px;\n}\n.Rtop span a {\n\tcolor: #000;\n}\n.Rcon {                          /* 右边列表内容 */\n\twidth: 858px;\n\tmin-height: 600px;\n}\n.Rcon ul li {\n\twidth: 843px;\n\theight: 34px;\n\tline-height: 34px;\n\tbackground: url(../images/icon.png) no-repeat left center;\n\tpadding-left: 15px;\n\tborder-bottom: 1px dashed #999;\n\tfloat: left;\n}\n.Rcon ul li .date {\n\tfloat: right;\n}\n.Rcon ul li a {\n\tcolor: #3c3c3c;\n}\n.Rcon ul li a:hover {\n\tcolor: #00F;\n}"
+    },
+    {
+      "example_id": "newsDetail",
+      "book_label": "11.6 新闻详情页正文模块（newsDetail.html + list.css 勘误修正版）",
+      "project_folder": "chapter11",
+      "filename": "newsDetail.html",
+      "external_css_filename": "css/list.css",
+      "pages": [
+        199,
+        200
+      ],
+      "description": "完整复现原书 11.6（p199–p200）：复用 newsList.html 头尾与左侧栏，在 css/list.css 末尾追加详情页橙色标题、虚线正文与上下篇导航样式（已修正 p200 `font-size:16px;s` 勘误）。",
+      "required_assets": [
+        "images/lianmeng.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学校联合发起成立软件行业产教联盟 - 未来信息学院</title>\n\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/index.css\">\n\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/list.css\">\n</head>\n<body>\n\t<!-- header 头部开始 -->\n\t<header>\n\t\t<img src=\"images/header.png\" alt=\"未来信息学院\">\n\t</header>\n\t<!-- header 头部结束 -->\n\t<!-- nav 导航条开始 -->\n\t<nav>\n\t\t<ul class=\"navCon\">\n\t\t\t<li><a href=\"index.html\">网站首页</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">学院概况</a></li>\n\t\t\t<li><a href=\"newsList.html\" target=\"_blank\">新闻中心</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">机构设置</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">教学科研</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">团学在线</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">招生就业</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">公共服务</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">信息公开</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">统一信息门户</a></li>\n\t\t</ul>\n\t</nav>\n\t<!-- nav 导航条结束 -->\n\t<!-- blank 滚动文字开始 -->\n\t<div class=\"blank\">\n\t\t<div class=\"left\">学院名片&gt;&gt;</div>\n\t\t<div class=\"right\">\n\t\t\t<ul>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\" title=\"教育部、中央军委政治工作部、中央军委国防动员部定向培养士官试点院校\">&#8226;教育部、中央军委政治工作部、中央军委国防动员部定向培养士官试点院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;电子信息产业国家高技能人才培训基地</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;国家示范性高职单独招生试点院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;“3+2”对口贯通分段培养本科院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;国家级示范性软件职业技术学院</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;全国信息产业系统先进集体</a></li>\n\t\t\t</ul>\n\t\t</div>\n\t</div>\n\t<!-- blank 滚动文字结束 -->\n\t<!-- main -->\n\t<div class=\"main\">\n\t\t<!-- listL 左侧内容开始 -->\n\t\t<div id=\"listL\">\n\t\t\t<div class=\"Lnews\">\n\t\t\t\t<h2>新闻中心</h2>\n\t\t\t\t<ul class=\"Lnewscont\">\n\t\t\t\t\t<li><a href=\"#\">学校要闻</a></li>\n\t\t\t\t\t<li><a href=\"#\">系部动态</a></li>\n\t\t\t\t\t<li><a href=\"#\">通知公告</a></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t\t<div class=\"Lnotice\">\n\t\t\t\t<h2>通知公告<span><a href=\"#\" target=\"_blank\">更多&gt;&gt;</a></span></h2>\n\t\t\t\t<ul class=\"Lcon\">\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">关于滨海校区供水改造工程项目询价结果公示</a><span>2021-04-09</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">关于制作安装公寓标志牌及文化宣传板的询价公告</a><span>2021-04-08</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于采购部分外墙涂料等材料的询价公告</a><span>2021-04-07</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于购买公共浴室淋浴花洒询价公告</a><span>2021-04-07</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院2021年图书和2022年期刊采购项目竞争性磋商公告</a><span>2021-04-06</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于购买木工维修材料询价公告</a><span>2021-04-06</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于购买电工维修材料询价公告</a><span>2021-03-31</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院标兵宿舍、文明宿舍奖品询价公告</a><span>2021-03-30</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院滨海校区生活垃圾清运招标公告</a><span>2021-03-29</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院VR中心无人机采购项目公开招标公告</a><span>2021-03-25</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- 左侧内容结束 -->\n\t\t<!-- 右侧内容开始 -->\n\t\t<div id=\"listR\">\n\t\t\t<div class=\"Rtop\">\n\t\t\t\t<h2>新闻中心</h2>\n\t\t\t\t<span>当前位置：<a href=\"index.html\">首页</a> &gt; <a target=\"_blank\" href=\"newsList.html\">新闻中心</a> &gt; <a target=\"_blank\" href=\"#\">学校要闻</a> &gt; 正文</span>\n\t\t\t</div>\n\t\t\t<div class=\"Rcon\">\n\t\t\t\t<h2>学校联合发起成立软件行业产教联盟</h2>\n\t\t\t\t<h3>撰稿人：软件与大数据系 时间：2021-04-09 20:33:17 浏览次数：181次</h3>\n\t\t\t\t<div class=\"DetailCon\">\n\t\t\t\t\t<p>4月9日，软件行业产教联盟成立大会在济南举行。会议举行了省优秀软件企业和优秀软件产品颁奖仪式，主题演讲活动于同日举办。</p>\n\t\t\t\t\t<p>软件行业产教联盟是在省工业和信息化厅指导下，由我校和浪潮集团、省软件行业协会联合发起成立，联盟有企业会员196家、高校会员55所。我校任联盟副理事长。</p>\n\t\t\t\t\t<p class=\"cent\"><img src=\"images/lianmeng.jpg\" alt=\"成立现场\"></p>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"preNext\">\n\t\t\t\t上一篇：<a href=\"#\">软件与大数据系举办摄影知识与技巧培训会</a><br>\n\t\t\t\t下一篇：<a href=\"#\">我院在省新一代信息技术创新应用大赛——工业信息安全技能大赛中荣获三等奖</a>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- 右侧内容结束 -->\n\t</div>\n\t<!-- main 结束 -->\n\t<!-- link 友情链接开始 -->\n\t<div class=\"link\">\n\t\t<select>\n\t\t\t<option selected=\"selected\" value=\"\">=========合作企业=========</option>\n\t\t\t<option value=\"#\">海尔集团</option>\n\t\t\t<option value=\"#\">中创软件工程股份有限公司</option>\n\t\t</select>\n\t\t<select>\n\t\t\t<option selected=\"selected\" value=\"\">=========教育站点=========</option>\n\t\t\t<option value=\"#\">省教育厅</option>\n\t\t\t<option value=\"#\">省教育招生考试院</option>\n\t\t</select>\n\t\t<select name=\"友情链接\">\n\t\t\t<option selected=\"selected\" value=\"\">=========友情链接=========</option>\n\t\t\t<option value=\"#\">工业和信息化部</option>\n\t\t\t<option value=\"#\">经济和信息化委员会</option>\n\t\t</select>\n\t</div>\n\t<!-- link 友情链接结束 -->\n\t<!-- footer 开始 -->\n\t<footer>\n\t\t<div class=\"footerCon\">\n\t\t\t<div class=\"textlj\">\n\t\t\t\t<img src=\"images/footer1.png\" alt=\"事业单位标识\">\n\t\t\t</div>\n\t\t\t<div class=\"textm\">\n\t\t\t\t版权所有 &copy; 未来信息学院 鲁ICP备0908370049号<br>\n\t\t\t\t本站开通中文网址：未来信息学院.公益&nbsp;&nbsp;关注学院微信公众号：未来信息学院或ficwx<br>\n\t\t\t\t学院地址：东风东街74094号&nbsp;&nbsp;滨海校区：滨海经济开发区智慧南二街5808号<br>\n\t\t\t\t学院办公室：0500-2931600 24小时值班电话：0500-2931799 招生就业指导处：0500-2931828\n\t\t\t</div>\n\t\t\t<div class=\"image1\">\n\t\t\t\t<img src=\"images/ewm.png\" alt=\"官方微信二维码\">\n\t\t\t</div>\n\t\t</div>\n\t</footer>\n\t<!-- footer 结束 -->\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 7,
+          "code": "\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/list.css\">",
+          "comment": "沿用 css/index.css + 追加了详情页规则的 css/list.css，无需新建第 3 个 CSS 文件！"
+        },
+        {
+          "line": 82,
+          "code": "\t\t\t\t<h2>学校联合发起成立软件行业产教联盟</h2>",
+          "comment": "新闻大标题：#ff7200 醒目橙色 20px 居中。"
+        },
+        {
+          "line": 87,
+          "code": "\t\t\t\t\t<p class=\"cent\"><img src=\"images/lianmeng.jpg\" alt=\"成立现场\"></p>",
+          "comment": "正文现场配图，所在段落使用 class=\"cent\" 居中排布。"
+        },
+        {
+          "line": 90,
+          "code": "\t\t\t<div class=\"preNext\">",
+          "comment": "文章底部“上一篇 / 下一篇”快速切换导航区。"
+        }
+      ],
+      "code_number": "任务 11.6 新闻详情页",
+      "section_code": "11.6",
+      "title": "制作新闻详情页",
+      "file_name": "newsDetail.html",
+      "has_external_css": true,
+      "css_file_name": "css/list.css",
+      "css_source_code": "/* ===== 通用基础与头尾样式（源自原书 css/index.css，供全站 4 页共享） ===== */\n* {\n\tmargin: 0;\n\tpadding: 0;\n\tborder: 0;\n}\nul, li {\n\tlist-style: none;\n}\nbody {\n\tfont-family: \"微软雅黑\";\n\tfont-size: 14px;\n\tcolor: #000;\n\tbackground: url(../images/bodybg.jpg);\n}\na {\n\tfont-family: \"微软雅黑\";\n\tfont-size: 14px;\n\tcolor: #000;\n\ttext-decoration: none;\n}\n/* 头部 */\nheader {\n\twidth: 1200px;\n\theight: 100px;\n\tmargin: 0 auto;\n}\n/* 导航条 */\nnav {\n\twidth: 100%;\n\theight: 42px;\n\tbackground: rgb(28, 75, 169);\n}\nnav .navCon {\n\twidth: 1200px;\n\theight: 42px;\n\tmargin: 0 auto;\n}\n.navCon li {\n\twidth: 120px;\n\theight: 42px;\n\tfloat: left;\n\ttext-align: center;\n}\n.navCon li a {\n\tdisplay: block;\n\twidth: 120px;\n\theight: 42px;\n\tline-height: 42px;\n\tcolor: #FFF;\n}\n/* 滚动文字 */\n.blank {\n\twidth: 1200px;\n\tline-height: 30px;\n\toverflow: hidden;\n\tmargin: 0 auto;\n}\n.blank .left {\n\twidth: 100px;\n\tcolor: rgb(205, 2, 2);\n\tfont-weight: bold;\n\tfloat: left;\n}\n.blank .right {\n\twidth: 1100px;\n\theight: 30px;\n\tfloat: left;\n}\n.blank .right ul {\n\twidth: 1100px;\n\theight: 30px;\n\toverflow: hidden;\n}\n.blank .right ul li {\n\theight: 30px;\n\tline-height: 30px;\n\tfloat: left;\n\tmargin-right: 15px;\n}\n.blank .right ul li a {\n\tcolor: rgb(205, 2, 2);\n}\n/* 主体部分 */\n.main {\n\twidth: 1200px;\n\tmargin: 0 auto;\n\toverflow: hidden;\n}\n/* 友情链接 */\n.link {\n\twidth: 1200px;\n\theight: 30px;\n\tline-height: 30px;\n\tmargin: 0px auto;\n\tmargin-bottom: 20px;\n}\n.link select {\n\twidth: 300px;\n\theight: 30px;\n\tline-height: 30px;\n\tcolor: rgb(104, 104, 104);\n\tmargin-left: 70px;\n}\n/* 版权信息 */\nfooter {\n\tbackground: rgb(26, 74, 168);\n\twidth: 100%;\n\theight: 150px;\n}\nfooter .footerCon {\n\tmargin: 0px auto;\n\twidth: 1200px;\n\tpadding-top: 35px;\n}\n.textlj {\n\twidth: 100px;\n\tpadding-left: 80px;\n\tfloat: left;\n}\n.textlj img {\n\twidth: 100px;\n\tpadding-bottom: 10px;\n}\n.textm {\n\tmargin: 0px auto;\n\twidth: 750px;\n\ttext-align: center;\n\tcolor: #FFF;\n\tline-height: 28px;\n\toverflow: hidden;\n\tfont-size: 12px;\n\tfloat: left;\n}\n.footerCon .image1 {\n\theight: 112px;\n\tmargin-right: 140px;\n\tfloat: right;\n}\n/* ===== 原书 css/list.css（p196–p198 新闻列表页专属样式） ===== */\n/* 左侧内容 */\n#listL {\n\twidth: 282px;\n\tfloat: left;\n\toverflow: hidden;\n\tmargin-right: 15px;\n}\n/* 新闻中心 */\n.Lnews {\n\twidth: 280px;\n\theight: 166px;\n\tbackground: #fff;\n\tborder: 1px solid #ccc;\n\tmargin-bottom: 15px;\n}\n.Lnews h2 {\n\twidth: 240px;\n\theight: 38px;\n\tline-height: 38px;\n\tbackground: url(../images/head2.png) no-repeat;\n\tcolor: #fff;\n\tfont-size: 14px;\n\tpadding-left: 40px;\n}\n.Lnewscont {\n\twidth: 240px;\n\theight: 110px;\n\tpadding: 10px 20px;\n}\n.Lnewscont li {\n\twidth: 225px;\n\theight: 30px;\n\tline-height: 30px;\n\tbackground: url(../images/arror1.png) no-repeat left center;\n\tborder-bottom: 1px dashed #666;\n\tpadding-left: 15px;\n}\n.Lnewscont li a:hover {\n\tfont-weight: bold;\n}\n/* 通知公告 */\n.Lnotice {\n\tbackground: #fff;\n\tfloat: left;\n\twidth: 260px;\n\theight: 400px;\n\tborder: 1px solid #ccc;\n\tpadding: 10px;\n\tmargin-bottom: 15px;\n}\n.Lnotice h2 {\n\twidth: 240px;\n\theight: 36px;\n\tline-height: 36px;\n\tbackground: url(../images/line.png) no-repeat left bottom;\n\tcolor: #1a4aa7;\n\tfont-size: 14px;\n\tpadding-left: 20px;\n\tposition: relative;          /* 相对定位 */\n}\n.Lnotice h2 span {\n\tposition: absolute;          /* 绝对定位 */\n\tright: 0;\n\ttop: 0;\n\tfont-weight: normal;\n}\n.Lnotice h2 span a {\n\tcolor: #9f9f9f;\n}\n.Lnotice h2 span a:hover {\n\tcolor: #F00;\n}\n.Lcon {\n\twidth: 260px;\n\theight: 344px;\n\tpadding: 15px 0px 5px 0px;\n}\n.Lcon li {\n\twidth: 250px;\n\theight: 34px;\n\tline-height: 34px;\n\tbackground: url(../images/dot1.jpg) no-repeat left center;\n\tpadding-left: 10px;\n\tborder-bottom: 1px dashed #666;\n\toverflow: hidden;\n}\n.Lcon li span {\n\tcolor: #a0a0a0;\n\tfloat: right;\n\tfont-size: 11px;\n}\n.Lcon li a:hover {               /* 鼠标指针悬停 */\n\tcolor: #0251b2;\n}\n/* 右边 */\n#listR {\n\twidth: 858px;\n\tborder: 1px solid #ccc;\n\tbackground: #FFF;\n\tfloat: right;\n\tpadding: 10px 20px;\n\toverflow: hidden;            /* 溢出内容隐藏 */\n\tmargin-bottom: 20px;\n}\n.Rtop {\n\twidth: 858px;\n\theight: 30px;\n\tline-height: 30px;\n}\n.Rtop h2 {\n\twidth: 75px;\n\theight: 30px;\n\ttext-align: center;\n\tborder-bottom: 2px solid rgb(2, 81, 178);\n\tfont-size: 14px;\n\tcolor: #1a4aa7;\n\tfloat: left;\n}\n.Rtop span {\n\tdisplay: inline-block;       /* 转换为行内块元素 */\n\twidth: 783px;\n\theight: 31px;\n\tborder-bottom: 1px solid #999;\n\tfont-size: 14px;\n}\n.Rtop span a {\n\tcolor: #000;\n}\n.Rcon {                          /* 右边列表内容 */\n\twidth: 858px;\n\tmin-height: 600px;\n}\n.Rcon ul li {\n\twidth: 843px;\n\theight: 34px;\n\tline-height: 34px;\n\tbackground: url(../images/icon.png) no-repeat left center;\n\tpadding-left: 15px;\n\tborder-bottom: 1px dashed #999;\n\tfloat: left;\n}\n.Rcon ul li .date {\n\tfloat: right;\n}\n.Rcon ul li a {\n\tcolor: #3c3c3c;\n}\n.Rcon ul li a:hover {\n\tcolor: #00F;\n}\n/* ===== 追加至 css/list.css（p200 右边详情内容） ===== */\n.Rcon h2 {\n\twidth: 858px;\n\theight: 40px;\n\tline-height: 40px;\n\ttext-align: center;\n\tcolor: #ff7200;\n\tfont-size: 20px;\n}\n.Rcon h3 {\n\tcolor: #6f6f6f;\n\tfont-size: 14px;\n\theight: 40px;\n\tline-height: 40px;\n\ttext-align: center;\n\tfont-weight: normal;\n}\n.DetailCon {\n\tborder-top: 1px dashed #ccc;\n\tborder-bottom: 1px dashed #ccc;\n\tpadding-top: 5px;\n}\n.DetailCon p {\n\twidth: 858px;\n\tcolor: #161616;\n\tfont-size: 16px;             /* 已修正原书 p200 多印的字母 s（原印 font-size:16px;s） */\n\tline-height: 26px;\n\tpadding-top: 15px;\n\ttext-indent: 2em;\n}\n.DetailCon p.cent {\n\ttext-align: center;\n}\n.preNext {\n\tline-height: 30px;\n\tmargin-top: 20px;\n}\n.preNext a {\n\tcolor: #999;\n}\n.preNext a:hover {\n\tcolor: #1a4aa7;\n}"
+    },
+    {
+      "example_id": "video",
+      "book_label": "11.7 视频宣传页与 HTML5 <video>/<audio> 多媒体标签（video.html）",
+      "project_folder": "chapter11",
+      "filename": "video.html",
+      "external_css_filename": "css/list.css",
+      "pages": [
+        200,
+        201,
+        202
+      ],
+      "description": "完整复现原书 11.7（p200–p202）：复用详情页外壳，在正文区嵌入 HTML5 原生 <video> 播放器并在 css/list.css 末尾追加 `.DetailCon video { width:100%; height:500px; }`。",
+      "required_assets": [
+        "images/video.mp4"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学院视频宣传片 - 未来信息学院</title>\n\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/index.css\">\n\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/list.css\">\n</head>\n<body>\n\t<!-- header 头部开始 -->\n\t<header>\n\t\t<img src=\"images/header.png\" alt=\"未来信息学院\">\n\t</header>\n\t<!-- header 头部结束 -->\n\t<!-- nav 导航条开始 -->\n\t<nav>\n\t\t<ul class=\"navCon\">\n\t\t\t<li><a href=\"index.html\">网站首页</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">学院概况</a></li>\n\t\t\t<li><a href=\"newsList.html\" target=\"_blank\">新闻中心</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">机构设置</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">教学科研</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">团学在线</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">招生就业</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">公共服务</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">信息公开</a></li>\n\t\t\t<li><a href=\"#\" target=\"_blank\">统一信息门户</a></li>\n\t\t</ul>\n\t</nav>\n\t<!-- nav 导航条结束 -->\n\t<!-- blank 滚动文字开始 -->\n\t<div class=\"blank\">\n\t\t<div class=\"left\">学院名片&gt;&gt;</div>\n\t\t<div class=\"right\">\n\t\t\t<ul>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\" title=\"教育部、中央军委政治工作部、中央军委国防动员部定向培养士官试点院校\">&#8226;教育部、中央军委政治工作部、中央军委国防动员部定向培养士官试点院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;电子信息产业国家高技能人才培训基地</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;国家示范性高职单独招生试点院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;“3+2”对口贯通分段培养本科院校</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;国家级示范性软件职业技术学院</a></li>\n\t\t\t\t<li><a target=\"_blank\" href=\"#\">&#8226;全国信息产业系统先进集体</a></li>\n\t\t\t</ul>\n\t\t</div>\n\t</div>\n\t<!-- blank 滚动文字结束 -->\n\t<!-- main -->\n\t<div class=\"main\">\n\t\t<!-- listL 左侧内容开始 -->\n\t\t<div id=\"listL\">\n\t\t\t<div class=\"Lnews\">\n\t\t\t\t<h2>新闻中心</h2>\n\t\t\t\t<ul class=\"Lnewscont\">\n\t\t\t\t\t<li><a href=\"#\">学校要闻</a></li>\n\t\t\t\t\t<li><a href=\"#\">系部动态</a></li>\n\t\t\t\t\t<li><a href=\"#\">通知公告</a></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t\t<div class=\"Lnotice\">\n\t\t\t\t<h2>通知公告<span><a href=\"#\" target=\"_blank\">更多&gt;&gt;</a></span></h2>\n\t\t\t\t<ul class=\"Lcon\">\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">关于滨海校区供水改造工程项目询价结果公示</a><span>2021-04-09</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">关于制作安装公寓标志牌及文化宣传板的询价公告</a><span>2021-04-08</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于采购部分外墙涂料等材料的询价公告</a><span>2021-04-07</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于购买公共浴室淋浴花洒询价公告</a><span>2021-04-07</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院2021年图书和2022年期刊采购项目竞争性磋商公告</a><span>2021-04-06</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于购买木工维修材料询价公告</a><span>2021-04-06</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院关于购买电工维修材料询价公告</a><span>2021-03-31</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院标兵宿舍、文明宿舍奖品询价公告</a><span>2021-03-30</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院滨海校区生活垃圾清运招标公告</a><span>2021-03-29</span></li>\n\t\t\t\t\t<li><a href=\"#\" target=\"_blank\">未来信息学院VR中心无人机采购项目公开招标公告</a><span>2021-03-25</span></li>\n\t\t\t\t</ul>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- 左侧内容结束 -->\n\t\t<!-- 右侧内容开始 -->\n\t\t<div id=\"listR\">\n\t\t\t<div class=\"Rtop\">\n\t\t\t\t<h2>新闻中心</h2>\n\t\t\t\t<span>当前位置：<a href=\"index.html\">首页</a> &gt; <a target=\"_blank\" href=\"newsList.html\">新闻中心</a> &gt; <a target=\"_blank\" href=\"#\">学校要闻</a> &gt; 正文</span>\n\t\t\t</div>\n\t\t\t<div class=\"Rcon\">\n\t\t\t\t<h2>学院视频宣传片</h2>\n\t\t\t\t<h3>撰稿人：学院办公室&nbsp;&nbsp;时间：2018-09-02 15:49:10&nbsp;&nbsp;浏览次数：2354次</h3>\n\t\t\t\t<div class=\"DetailCon\">\n\t\t\t\t\t<!-- 现代浏览器自动播放需配合 muted 静音属性 -->\n\t\t\t\t\t<video src=\"images/video.mp4\" controls autoplay muted loop></video>\n\t\t\t\t</div>\n\t\t\t</div>\n\t\t\t<div class=\"preNext\">\n\t\t\t\t上一篇：<a href=\"#\">软件与大数据系举办摄影知识与技巧培训会</a><br>\n\t\t\t\t下一篇：<a href=\"#\">我院在省新一代信息技术创新应用大赛——工业信息安全技能大赛中荣获三等奖</a>\n\t\t\t</div>\n\t\t</div>\n\t\t<!-- 右侧内容结束 -->\n\t</div>\n\t<!-- main 结束 -->\n\t<!-- link 友情链接开始 -->\n\t<div class=\"link\">\n\t\t<select>\n\t\t\t<option selected=\"selected\" value=\"\">=========合作企业=========</option>\n\t\t\t<option value=\"#\">海尔集团</option>\n\t\t\t<option value=\"#\">中创软件工程股份有限公司</option>\n\t\t</select>\n\t\t<select>\n\t\t\t<option selected=\"selected\" value=\"\">=========教育站点=========</option>\n\t\t\t<option value=\"#\">省教育厅</option>\n\t\t\t<option value=\"#\">省教育招生考试院</option>\n\t\t</select>\n\t\t<select name=\"友情链接\">\n\t\t\t<option selected=\"selected\" value=\"\">=========友情链接=========</option>\n\t\t\t<option value=\"#\">工业和信息化部</option>\n\t\t\t<option value=\"#\">经济和信息化委员会</option>\n\t\t</select>\n\t</div>\n\t<!-- link 友情链接结束 -->\n\t<!-- footer 开始 -->\n\t<footer>\n\t\t<div class=\"footerCon\">\n\t\t\t<div class=\"textlj\">\n\t\t\t\t<img src=\"images/footer1.png\" alt=\"事业单位标识\">\n\t\t\t</div>\n\t\t\t<div class=\"textm\">\n\t\t\t\t版权所有 &copy; 未来信息学院 鲁ICP备0908370049号<br>\n\t\t\t\t本站开通中文网址：未来信息学院.公益&nbsp;&nbsp;关注学院微信公众号：未来信息学院或ficwx<br>\n\t\t\t\t学院地址：东风东街74094号&nbsp;&nbsp;滨海校区：滨海经济开发区智慧南二街5808号<br>\n\t\t\t\t学院办公室：0500-2931600 24小时值班电话：0500-2931799 招生就业指导处：0500-2931828\n\t\t\t</div>\n\t\t\t<div class=\"image1\">\n\t\t\t\t<img src=\"images/ewm.png\" alt=\"官方微信二维码\">\n\t\t\t</div>\n\t\t</div>\n\t</footer>\n\t<!-- footer 结束 -->\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 7,
+          "code": "\t<link rel=\"stylesheet\" type=\"text/css\" href=\"css/list.css\">",
+          "comment": "继续在 css/list.css 末尾追加 4 行 .DetailCon video 尺寸规则即可完工！"
+        },
+        {
+          "line": 82,
+          "code": "\t\t\t\t<h2>学院视频宣传片</h2>",
+          "comment": "视频页橙色标题与撰稿人/时间/浏览次数元信息栏。"
+        },
+        {
+          "line": 86,
+          "code": "\t\t\t\t\t<video src=\"images/video.mp4\" controls autoplay muted loop></video>",
+          "comment": "HTML5 原生视频播放器：controls 控条 + autoplay muted 静音自播 + loop 循环；支持 MP4/WebM/Ogg。"
+        }
+      ],
+      "code_number": "任务 11.7 视频宣传页",
+      "section_code": "11.7",
+      "title": "制作视频宣传页",
+      "file_name": "video.html",
+      "has_external_css": true,
+      "css_file_name": "css/list.css",
+      "css_source_code": "/* ===== 通用基础与头尾样式（源自原书 css/index.css，供全站 4 页共享） ===== */\n* {\n\tmargin: 0;\n\tpadding: 0;\n\tborder: 0;\n}\nul, li {\n\tlist-style: none;\n}\nbody {\n\tfont-family: \"微软雅黑\";\n\tfont-size: 14px;\n\tcolor: #000;\n\tbackground: url(../images/bodybg.jpg);\n}\na {\n\tfont-family: \"微软雅黑\";\n\tfont-size: 14px;\n\tcolor: #000;\n\ttext-decoration: none;\n}\n/* 头部 */\nheader {\n\twidth: 1200px;\n\theight: 100px;\n\tmargin: 0 auto;\n}\n/* 导航条 */\nnav {\n\twidth: 100%;\n\theight: 42px;\n\tbackground: rgb(28, 75, 169);\n}\nnav .navCon {\n\twidth: 1200px;\n\theight: 42px;\n\tmargin: 0 auto;\n}\n.navCon li {\n\twidth: 120px;\n\theight: 42px;\n\tfloat: left;\n\ttext-align: center;\n}\n.navCon li a {\n\tdisplay: block;\n\twidth: 120px;\n\theight: 42px;\n\tline-height: 42px;\n\tcolor: #FFF;\n}\n/* 滚动文字 */\n.blank {\n\twidth: 1200px;\n\tline-height: 30px;\n\toverflow: hidden;\n\tmargin: 0 auto;\n}\n.blank .left {\n\twidth: 100px;\n\tcolor: rgb(205, 2, 2);\n\tfont-weight: bold;\n\tfloat: left;\n}\n.blank .right {\n\twidth: 1100px;\n\theight: 30px;\n\tfloat: left;\n}\n.blank .right ul {\n\twidth: 1100px;\n\theight: 30px;\n\toverflow: hidden;\n}\n.blank .right ul li {\n\theight: 30px;\n\tline-height: 30px;\n\tfloat: left;\n\tmargin-right: 15px;\n}\n.blank .right ul li a {\n\tcolor: rgb(205, 2, 2);\n}\n/* 主体部分 */\n.main {\n\twidth: 1200px;\n\tmargin: 0 auto;\n\toverflow: hidden;\n}\n/* 友情链接 */\n.link {\n\twidth: 1200px;\n\theight: 30px;\n\tline-height: 30px;\n\tmargin: 0px auto;\n\tmargin-bottom: 20px;\n}\n.link select {\n\twidth: 300px;\n\theight: 30px;\n\tline-height: 30px;\n\tcolor: rgb(104, 104, 104);\n\tmargin-left: 70px;\n}\n/* 版权信息 */\nfooter {\n\tbackground: rgb(26, 74, 168);\n\twidth: 100%;\n\theight: 150px;\n}\nfooter .footerCon {\n\tmargin: 0px auto;\n\twidth: 1200px;\n\tpadding-top: 35px;\n}\n.textlj {\n\twidth: 100px;\n\tpadding-left: 80px;\n\tfloat: left;\n}\n.textlj img {\n\twidth: 100px;\n\tpadding-bottom: 10px;\n}\n.textm {\n\tmargin: 0px auto;\n\twidth: 750px;\n\ttext-align: center;\n\tcolor: #FFF;\n\tline-height: 28px;\n\toverflow: hidden;\n\tfont-size: 12px;\n\tfloat: left;\n}\n.footerCon .image1 {\n\theight: 112px;\n\tmargin-right: 140px;\n\tfloat: right;\n}\n/* ===== 原书 css/list.css（p196–p198 新闻列表页专属样式） ===== */\n/* 左侧内容 */\n#listL {\n\twidth: 282px;\n\tfloat: left;\n\toverflow: hidden;\n\tmargin-right: 15px;\n}\n/* 新闻中心 */\n.Lnews {\n\twidth: 280px;\n\theight: 166px;\n\tbackground: #fff;\n\tborder: 1px solid #ccc;\n\tmargin-bottom: 15px;\n}\n.Lnews h2 {\n\twidth: 240px;\n\theight: 38px;\n\tline-height: 38px;\n\tbackground: url(../images/head2.png) no-repeat;\n\tcolor: #fff;\n\tfont-size: 14px;\n\tpadding-left: 40px;\n}\n.Lnewscont {\n\twidth: 240px;\n\theight: 110px;\n\tpadding: 10px 20px;\n}\n.Lnewscont li {\n\twidth: 225px;\n\theight: 30px;\n\tline-height: 30px;\n\tbackground: url(../images/arror1.png) no-repeat left center;\n\tborder-bottom: 1px dashed #666;\n\tpadding-left: 15px;\n}\n.Lnewscont li a:hover {\n\tfont-weight: bold;\n}\n/* 通知公告 */\n.Lnotice {\n\tbackground: #fff;\n\tfloat: left;\n\twidth: 260px;\n\theight: 400px;\n\tborder: 1px solid #ccc;\n\tpadding: 10px;\n\tmargin-bottom: 15px;\n}\n.Lnotice h2 {\n\twidth: 240px;\n\theight: 36px;\n\tline-height: 36px;\n\tbackground: url(../images/line.png) no-repeat left bottom;\n\tcolor: #1a4aa7;\n\tfont-size: 14px;\n\tpadding-left: 20px;\n\tposition: relative;          /* 相对定位 */\n}\n.Lnotice h2 span {\n\tposition: absolute;          /* 绝对定位 */\n\tright: 0;\n\ttop: 0;\n\tfont-weight: normal;\n}\n.Lnotice h2 span a {\n\tcolor: #9f9f9f;\n}\n.Lnotice h2 span a:hover {\n\tcolor: #F00;\n}\n.Lcon {\n\twidth: 260px;\n\theight: 344px;\n\tpadding: 15px 0px 5px 0px;\n}\n.Lcon li {\n\twidth: 250px;\n\theight: 34px;\n\tline-height: 34px;\n\tbackground: url(../images/dot1.jpg) no-repeat left center;\n\tpadding-left: 10px;\n\tborder-bottom: 1px dashed #666;\n\toverflow: hidden;\n}\n.Lcon li span {\n\tcolor: #a0a0a0;\n\tfloat: right;\n\tfont-size: 11px;\n}\n.Lcon li a:hover {               /* 鼠标指针悬停 */\n\tcolor: #0251b2;\n}\n/* 右边 */\n#listR {\n\twidth: 858px;\n\tborder: 1px solid #ccc;\n\tbackground: #FFF;\n\tfloat: right;\n\tpadding: 10px 20px;\n\toverflow: hidden;            /* 溢出内容隐藏 */\n\tmargin-bottom: 20px;\n}\n.Rtop {\n\twidth: 858px;\n\theight: 30px;\n\tline-height: 30px;\n}\n.Rtop h2 {\n\twidth: 75px;\n\theight: 30px;\n\ttext-align: center;\n\tborder-bottom: 2px solid rgb(2, 81, 178);\n\tfont-size: 14px;\n\tcolor: #1a4aa7;\n\tfloat: left;\n}\n.Rtop span {\n\tdisplay: inline-block;       /* 转换为行内块元素 */\n\twidth: 783px;\n\theight: 31px;\n\tborder-bottom: 1px solid #999;\n\tfont-size: 14px;\n}\n.Rtop span a {\n\tcolor: #000;\n}\n.Rcon {                          /* 右边列表内容 */\n\twidth: 858px;\n\tmin-height: 600px;\n}\n.Rcon ul li {\n\twidth: 843px;\n\theight: 34px;\n\tline-height: 34px;\n\tbackground: url(../images/icon.png) no-repeat left center;\n\tpadding-left: 15px;\n\tborder-bottom: 1px dashed #999;\n\tfloat: left;\n}\n.Rcon ul li .date {\n\tfloat: right;\n}\n.Rcon ul li a {\n\tcolor: #3c3c3c;\n}\n.Rcon ul li a:hover {\n\tcolor: #00F;\n}\n/* ===== 追加至 css/list.css（p200 右边详情内容） ===== */\n.Rcon h2 {\n\twidth: 858px;\n\theight: 40px;\n\tline-height: 40px;\n\ttext-align: center;\n\tcolor: #ff7200;\n\tfont-size: 20px;\n}\n.Rcon h3 {\n\tcolor: #6f6f6f;\n\tfont-size: 14px;\n\theight: 40px;\n\tline-height: 40px;\n\ttext-align: center;\n\tfont-weight: normal;\n}\n.DetailCon {\n\tborder-top: 1px dashed #ccc;\n\tborder-bottom: 1px dashed #ccc;\n\tpadding-top: 5px;\n}\n.DetailCon p {\n\twidth: 858px;\n\tcolor: #161616;\n\tfont-size: 16px;             /* 已修正原书 p200 多印的字母 s（原印 font-size:16px;s） */\n\tline-height: 26px;\n\tpadding-top: 15px;\n\ttext-indent: 2em;\n}\n.DetailCon p.cent {\n\ttext-align: center;\n}\n.preNext {\n\tline-height: 30px;\n\tmargin-top: 20px;\n}\n.preNext a {\n\tcolor: #999;\n}\n.preNext a:hover {\n\tcolor: #1a4aa7;\n}\n/* ===== 追加至 css/list.css（p201 视频样式） ===== */\n.DetailCon video {\n\twidth: 100%;\n\theight: 500px;\n}"
+    }
+  ],
+  "lab_config": {
+    "lab_type": "capstone-site-assembler",
+    "title": "学院官网 4 页整站装配蓝图 & 一键打包实验室",
+    "subtitle": "在首页、新闻列表页、新闻详情页、视频宣传页之间切换调试，调配主题配色并导出完整 ZIP 网站工程",
+    "default_preset_id": "task11-book-index",
+    "presets": [
+      {
+        "id": "task11-book-index",
+        "example_id": "index",
+        "name": "11.4 学院官网主页 · index.html",
+        "file_name": "index.html",
+        "css_file_name": "css/index.css",
+        "description": "集全书大成！调整导航栏主题蓝、新闻标题省略号宽度与视频卡片缩放比例，一键体验完整门户站点装配。",
+        "default_xray_on": false,
+        "has_box_sizing_toggle": false,
+        "assets_included": [
+          "bodybg.jpg",
+          "header.png",
+          "2.jpg",
+          "10.jpg",
+          "6.jpg",
+          "11.jpg",
+          "honor.png"
+        ],
+        "sliders": [
+          {
+            "id": "news-link-width",
+            "label": "新闻标题截断宽 (.content ul li a)",
+            "cssProperty": "width",
+            "cssSelector": ".content ul li a",
+            "unit": "px",
+            "min": 180,
+            "max": 340,
+            "step": 10,
+            "defaultValue": 320,
+            "plainTip": "往左拖动，亲眼看超长新闻标题自动变成优雅的“...”省略号！",
+            "highlightKeyword": "text-overflow:"
+          },
+          {
+            "id": "row-gap-11",
+            "label": "主体行间距 (#onerow margin-bottom)",
+            "cssProperty": "margin-bottom",
+            "cssSelector": "#onerow",
+            "unit": "px",
+            "min": 4,
+            "max": 32,
+            "step": 2,
+            "defaultValue": 15,
+            "plainTip": "调整各大版块行之间的呼吸间距",
+            "highlightKeyword": "margin-bottom:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t11-ellipsis",
+            "label": "使用 text-overflow: ellipsis 防止长新闻标题换行撑破",
+            "hint": "保留 text-overflow: ellipsis;",
+            "type": "source-contains",
+            "expected": "text-overflow: ellipsis"
+          },
+          {
+            "id": "t11-semantic",
+            "label": "包含完整 <header>、<nav>、<footer> 语义骨架",
+            "hint": "保留三大语义容器",
+            "type": "tag-exists",
+            "selector": "footer"
+          },
+          {
+            "id": "t11-links",
+            "label": "导航条串联 newsList.html 与视频页 video.html",
+            "hint": "确保存在指向 newsList.html 或 video.html 的链接",
+            "type": "source-contains",
+            "expected": "newsList.html"
+          }
+        ],
+        "has_external_css": true
+      },
+      {
+        "id": "task11-book-video",
+        "example_id": "video",
+        "name": "11.7 视频宣传页 · video.html（HTML5 原生播放器）",
+        "file_name": "video.html",
+        "css_file_name": "css/list.css",
+        "description": "实操 HTML5 <video> 播放器尺寸与 controls / autoplay / muted / loop 属性。",
+        "default_xray_on": false,
+        "has_box_sizing_toggle": false,
+        "assets_included": [
+          "video.mp4"
+        ],
+        "sliders": [
+          {
+            "id": "video-height",
+            "label": "播放器高度 (.DetailCon video height)",
+            "cssProperty": "height",
+            "cssSelector": ".DetailCon video",
+            "unit": "px",
+            "min": 280,
+            "max": 560,
+            "step": 20,
+            "defaultValue": 500,
+            "plainTip": "16:9 高清比例建议设为 480px 左右",
+            "highlightKeyword": "height:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t11-video-tag",
+            "label": "包含 HTML5 <video> 视频标记",
+            "hint": "<video ...></video>",
+            "type": "tag-exists",
+            "selector": "video"
+          },
+          {
+            "id": "t11-video-controls",
+            "label": "启用 controls 播放控制条",
+            "hint": "保留 controls 属性",
+            "type": "source-contains",
+            "expected": "controls"
+          }
+        ],
+        "has_external_css": true
+      }
+    ]
+  },
+  "task_summary": {
+    "pages": [
+      202
+    ],
+    "text": "本任务完整地制作了一个学院网站，通过该网站可学会静态网站的规划、效果图设计、主页与内页多页联动制作的完整流程。",
+    "mindmap": {
+      "root": "任务11 完整项目：制作学院网站",
+      "branches": [
+        {
+          "name": "网站规划",
+          "items": [
+            "分析网站需求",
+            "定位网站风格",
+            "规划网站草图",
+            "制定开发流程"
+          ]
+        },
+        {
+          "name": "效果图设计",
+          "items": [
+            "效果图设计原则",
+            "效果图设计步骤",
+            "效果图切片导出素材"
+          ]
+        },
+        {
+          "name": "制作网站主页",
+          "items": [
+            "创建项目",
+            "创建样式表",
+            "从上往下制作主页的各部分"
+          ]
+        },
+        {
+          "name": "制作新闻列表页",
+          "items": [
+            "搭建新闻列表页结构",
+            "定义新闻列表页样式"
+          ]
+        },
+        {
+          "name": "制作新闻详情页",
+          "items": [
+            "搭建新闻详情页结构",
+            "定义新闻详情页样式"
+          ]
+        },
+        {
+          "name": "制作视频宣传页",
+          "items": [
+            "搭建视频宣传页结构",
+            "定义视频宣传页样式"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "pages": [
+      172,
+      173,
+      179,
+      184,
+      201,
+      202,
+      203
+    ],
+    "is_synthesized_review": true,
+    "book_note": "原书任务11为期末综合大项目（安排了任务小结、实训11的9项整站规范及扩展阅读，未单列“习题11”）；以下 8 道综合验收题 100% 基于原书 p172–p203 核心知识点编制，便于期末自测与项目答辩。",
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "在任务 11.3.1 中，网页效果图设计的正确顺序原则是（ ）。",
+        "options": {
+          "A": "先前景后背景，先下后上，先右后左",
+          "B": "先背景后前景，先上后下，先左后右",
+          "C": "先切片后设计，先写代码后定风格",
+          "D": "直接把所有纯色区域全部切图保存"
+        },
+        "answer": "B",
+        "explanation": "原书 p173 明确给出效果图设计原则：先背景后前景，先上后下，先左后右；而且纯色背景区域根本不需要切图，直接写 CSS background 颜色即可！"
+      },
+      {
+        "number": 2,
+        "question": "项目目录中样式文件位于 `css/index.css`，背景图位于 `images/bodybg.jpg`，在 `index.css` 中引用该背景图的正确路径是（ ）。",
+        "options": {
+          "A": "url(images/bodybg.jpg)",
+          "B": "url(../images/bodybg.jpg)",
+          "C": "url(/css/images/bodybg.jpg)",
+          "D": "url(bodybg.jpg)"
+        },
+        "answer": "B",
+        "explanation": "CSS 文件中的相对路径永远以“CSS 文件自身所在目录”为起点！因为 index.css 住在 css/ 文件夹里，必须先用 `../` 退回项目根目录，再进入 images/ 文件夹，即 `../images/bodybg.jpg`。"
+      },
+      {
+        "number": 3,
+        "question": "在学院主页新闻列表中，为了让超长标题不换行并在末尾自动显示“...”，必须同时搭配哪三项 CSS 属性？（ ）",
+        "options": {
+          "A": "white-space: nowrap; overflow: hidden; text-overflow: ellipsis;",
+          "B": "word-wrap: break-word; overflow: scroll; text-align: center;",
+          "C": "display: inline; text-indent: 2em; line-height: 30px;",
+          "D": "float: left; margin: 0 auto; border-collapse: collapse;"
+        },
+        "answer": "A",
+        "explanation": "原书 p184 经典三件套：先强制不换行（nowrap），再把超出部分隐藏（overflow: hidden），最后在截断处补上省略号（text-overflow: ellipsis）！"
+      },
+      {
+        "number": 4,
+        "question": "在 HTML5 视频宣传页中，`<video>` 标签用来显示播放/暂停进度条控件的属性是（ ）。",
+        "options": {
+          "A": "src",
+          "B": "loop",
+          "C": "controls",
+          "D": "autoplay"
+        },
+        "answer": "C",
+        "explanation": "原书 p201：controls 用于显示播放控制菜单；src 指定视频路径，autoplay 表示自动播放（现代浏览器需配 muted），loop 表示循环播放。"
+      },
+      {
+        "number": 5,
+        "question": "根据原书 p203 扩展阅读《网页的配色原则》，整个网页的主辅色彩数量最好控制在（ ）种以内。",
+        "options": {
+          "A": "1 种",
+          "B": "3 种",
+          "C": "8 种",
+          "D": "越多越好看，没有限制"
+        },
+        "answer": "B",
+        "explanation": "原书 p203 明确指出：选定 1 种主色调后搭配 1–2 种辅助色，整个网页的色彩最好控制在 3 种以内，界面才专业清爽不花哨。"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "HTML5 的 <video> 支持 Ogg、MP4、WebM 等视频格式，<audio> 支持 Ogg、MP3、WAV 等音频格式，且二者属性基本通用。",
+        "answer": true,
+        "explanation": "正确！原书 p201–p202 明确列出二者支持的常见格式，且 controls、autoplay、loop、src 等核心属性完全通用。"
+      },
+      {
+        "number": 2,
+        "statement": "设计网页效果图切片时，所有纯色背景块和平铺底纹都必须整张大图切出来保存，才能保证网页不失真。",
+        "answer": false,
+        "explanation": "错误！原书 p178 切片技巧明确强调：能平铺的图案只需切一小块重复平铺，纯色背景根本不需要切图，直接用 CSS 设置 background 颜色既省流量又清晰！"
+      },
+      {
+        "number": 3,
+        "statement": "制作学院网站的新闻列表页、新闻详情页和视频宣传页时，可以复用公共样式 index.css 保持全站头尾风格统一，再用 list.css 单独定义内页主体样式。",
+        "answer": true,
+        "explanation": "正确！这就是“公共样式 + 页面专属样式”的模块化开发思路，大幅减少重复代码并保证整站视觉一致性。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训11",
+    "pages": [
+      202,
+      203
+    ],
+    "qr_code_label": null,
+    "objectives": [
+      "综合利用本学期所学全部 HTML5+CSS3 内容，独立规划并制作一个多页静态专题网站。"
+    ],
+    "tasks": [
+      "（1）自定网站主题（如个人作品集、社团官网、家乡文旅、美食专题等），利用 HTML5+CSS3 制作静态网站。",
+      "（2）所创建的网站包括 1~3 个页面：第 1 个页面为首页（index.html），第 2 个页面为列表页，第 3 个页面为详情页。",
+      "（3）采用 HTML5+CSS3 布局，必须包含导航栏（栏目 6~10 项），所有页面链接外部样式表控制外观。",
+      "（4）主题突出、内容专精，选择 1 种主色调配辅助色（全站不超过 3 色），正文 12~14px、标题 16~20px，建议版心宽度 1000~1200px，图片大小合理，各页链接有效跳转。",
+      "（5）页脚尾部信息中清晰包含版权信息、制作者的班级、学号、姓名与联系方式。"
+    ],
+    "summary_questions": [
+      {
+        "q": "请总结本次完整项目实训的收获与不足，并分享一条你觉得最实用的多页建站小技巧。",
+        "a": "核心收获：打通了“需求规划 → 配色选图 → 1200px 通栏骨架 → 公共头尾复用 → 多页互链 → 多媒体嵌入”的完整前端闭环。最实用技巧：① 永远先把 `css/`、`images/` 目录规划好并统一小写文件名；② 把公共导航与页脚抽进 `index.css`，各内页只需维护各自的 `list.css`；③ 遇到样式不生效第一时间检查相对路径（`../images/`）和 CSS 拼写分号！"
+      }
+    ],
+    "starter_filename": "index.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t<title>我的期末专题网站 · 首页</title>\n\t<style type=\"text/css\">\n\t\t* { box-sizing: border-box; margin: 0; padding: 0; }\n\t\t:root { --brand: #1c4ba9; --bg: #f5f7fb; --card: #ffffff; --text: #222; }\n\t\tbody.dark { --bg: #14161a; --card: #1e2229; --text: #eef1f6; }\n\t\tbody { font-family: \"微软雅黑\", sans-serif; font-size: 14px; background: var(--bg); color: var(--text); transition: background 0.3s, color 0.3s; }\n\t\t.wrap { max-width: 1200px; width: 94%; margin: 0 auto; }\n\t\theader { padding: 24px 0; display: flex; justify-content: space-between; align-items: center; }\n\t\tnav { background: var(--brand); }\n\t\tnav ul { list-style: none; display: flex; flex-wrap: wrap; }\n\t\tnav li a { display: block; padding: 12px 20px; color: #fff; text-decoration: none; }\n\t\tnav li a:hover { background: rgba(255,255,255,0.16); }\n\t\tmain { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin: 20px auto; }\n\t\t.card { background: var(--card); padding: 18px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }\n\t\tfooter { background: var(--brand); color: #fff; text-align: center; padding: 24px 0; margin-top: 32px; font-size: 12px; }\n\t\tbutton { padding: 6px 14px; border-radius: 6px; border: 1px solid var(--brand); background: transparent; color: var(--text); cursor: pointer; }\n\t</style>\n</head>\n<body>\n\t<header class=\"wrap\">\n\t\t<h1>我的期末专题网站</h1>\n\t\t<button id=\"themeBtn\">切换暗黑模式</button>\n\t</header>\n\t<nav>\n\t\t<ul class=\"wrap\">\n\t\t\t<li><a href=\"index.html\">网站首页</a></li>\n\t\t\t<li><a href=\"newsList.html\">专题列表</a></li>\n\t\t\t<li><a href=\"newsDetail.html\">精选详情</a></li>\n\t\t\t<li><a href=\"video.html\">视频展示</a></li>\n\t\t\t<li><a href=\"#\">风采图集</a></li>\n\t\t\t<li><a href=\"#\">关于作者</a></li>\n\t\t</ul>\n\t</nav>\n\t<main class=\"wrap\">\n\t\t<section class=\"card\"><h2>核心动态</h2><p>这里放置你的专题首页精选动态内容。</p></section>\n\t\t<section class=\"card\"><h2>通知公告</h2><p>支持电脑三列、手机自动单列的现代 Grid 布局。</p></section>\n\t\t<section class=\"card\"><h2>精彩视频</h2><p>点击顶部“视频展示”体验 HTML5 原生视频播放器。</p></section>\n\t</main>\n\t<footer>\n\t\t<div class=\"wrap\">版权所有 &copy; 2026 | 班级：计应1班 | 学号：2026010101 | 姓名：李华</div>\n\t</footer>\n\t<script>\n\t\tdocument.getElementById('themeBtn').onclick = () => document.body.classList.toggle('dark');\n\t</script>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "包含首页、列表页、详情页（1~3 页）且页面之间超链接跳转无 404 断链",
+      "导航栏包含 6~10 个清晰栏目且全部由外部样式表美化",
+      "全站色彩严格控制在 3 种主辅色以内，版心 1000~1200px 居中",
+      "页脚包含版权信息及制作者班级、学号、姓名与联系方式"
+    ]
+  },
+  "extended_reading": {
+    "title": "网页的配色原则",
+    "pages": [
+      203
+    ],
+    "summary": "色彩是网页最先抓住访客眼球的元素，好的配色能立刻传递品牌气质。设计网站配色需牢记三大核心原则。",
+    "rules": [
+      "1. 选好网页主色调：结合行业与气质定主色——蓝色代表清凉、深远、理智与科技（适合高校、科技、金融、交通）；红色代表热情、奔放与活力（适合食品、时尚、电商）。",
+      "2. 限制使用色彩的数量：选定 1 种主色调后再配 1–2 种辅助色（可用同类色、邻近色或对比色），整个网页色彩最好控制在 3 种以内，避免眼花缭乱。",
+      "3. 关注跨设备色彩一致性（网页安全色）：传统强调使用网页安全色减少不同显示器偏色；现代虽然高清屏普及不再受限 216 色，但仍需检查对比度（WCAG 清晰可读）和暗色模式适配。"
+    ]
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_11_css_relative_path",
+      "title": "把 CSS 移进 `css/index.css` 后，祥云背景图和图标瞬间全裂了！",
+      "bad_code": "/* 在 css/index.css 里面错写成： */\nbody { background: url(images/bodybg.jpg); } /* 浏览器会去 css/images/ 里找，根本找不到！ */",
+      "good_code": "/* 在 css/index.css 里必须先退回上一级目录： */\nbody { background: url(../images/bodybg.jpg); }",
+      "symptom": "HTML 里的 <img> 全都正常显示，唯独写在 CSS 里的背景图一个也不出来。",
+      "fix_tip": "死记硬背相对路径铁律：HTML 里的路径相对于 HTML 文件，CSS 里的路径相对于 CSS 文件本身！`css/index.css` 找 `images/` 永远要写 `../images/`！"
+    },
+    {
+      "id": "pitfall_11_typo_breaks_next_line",
+      "title": "原书 p200 惊天小坑：`font-size:16px;s` 多一个字母害死下一行行高！",
+      "bad_code": ".DetailCon p {\n  font-size: 16px;s\n  line-height: 26px;\n} /* 浏览器把 s 和 line-height 连读成无效属性，行高彻底失效！ */",
+      "good_code": ".DetailCon p {\n  font-size: 16px;\n  line-height: 26px;\n}",
+      "symptom": "明明写了 `line-height: 26px;`，文字却紧紧挤成一团完全没拉宽行距。",
+      "fix_tip": "CSS 属性之间哪怕多出一个孤零零的字母或少一个分号，都会殃及下一条样式！养成在 VS Code 里看红色波浪线报错提示的好习惯。"
+    },
+    {
+      "id": "pitfall_11_video_autoplay_blocked",
+      "title": "照书给 `<video>` 写了 `autoplay`，打开网页视频却一动不动！",
+      "bad_code": "<video src=\"images/video.mp4\" controls autoplay loop></video>",
+      "good_code": "<video src=\"images/video.mp4\" controls autoplay muted loop></video>",
+      "symptom": "刷新页面后视频停在第一帧黑屏不动，必须手动点播放键才开始放。",
+      "fix_tip": "现代 Chrome / Edge / Safari 禁止带声音的视频偷跑自动播放！只要加上 `muted`（静音），视频就能立刻自动循环播放，用户想听声音自己点喇叭即可。"
+    },
+    {
+      "id": "pitfall_11_ellipsis_missing_three",
+      "title": "只写了 `text-overflow: ellipsis;`，超长新闻标题根本没变省略号！",
+      "bad_code": ".content li a {\n  text-overflow: ellipsis;\n} /* 缺宽度、缺不换行、缺溢出隐藏！ */",
+      "good_code": ".content li a {\n  display: block;\n  width: 320px;\n  white-space: nowrap;\n  overflow: hidden;\n  text-overflow: ellipsis;\n}",
+      "symptom": "标题照样折成两行，把下面一条新闻直接盖住挤乱了。",
+      "fix_tip": "单行省略号必须凑齐四位一体：块/行内块固定宽 + `white-space: nowrap` + `overflow: hidden` + `text-overflow: ellipsis`，少一个都不生效！"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "js_bridge_dark_mode",
+      "category": "轻量 JS 敲门砖（5 行彩蛋）",
+      "title": "5 行 CSS 变量 + JS：给学院官网装上一键“夜间护眼暗黑模式”！",
+      "summary": "只需把背景色和字色抽成 CSS 变量（`--bg`、`--text`），再用 3 行极简 JavaScript 切换 `body.dark` 类名并存进 `localStorage`，你的期末项目答辩现场点一下按钮全站丝滑切暗黑，直接惊艳全场！",
+      "code": "<button id=\"themeBtn\">切换日/夜间模式</button>\n<script>\n  const btn = document.getElementById('themeBtn');\n  if (localStorage.theme === 'dark') document.body.classList.add('dark');\n  btn.onclick = () => {\n    const isDark = document.body.classList.toggle('dark');\n    localStorage.theme = isDark ? 'dark' : 'light';\n  };\n</script>"
+    },
+    {
+      "id": "free_deploy_3min",
+      "category": "作品 3 分钟免费上线",
+      "title": "别只躺在本机 D 盘！3 分钟免费把学院官网发布到真实公网",
+      "summary": "完成实训 11 的静态网站（index.html + newsList.html + css/ + images/）后，可以零费用部署到全球可访问的 HTTPS 网址，把链接直接贴进简历、微信朋友圈或实验报告！\n① 方案 A（国内访问极快）：登录腾讯云 EdgeOne Pages 或 Cloudflare Pages，直接把整个 `chapter11` 文件夹拖进网页，30 秒生成公网链接；\n② 方案 B（程序员标配）：上传代码到 GitHub 仓库 → Settings → Pages → 选中 `main` 分支保存，1 分钟拿到 `https://你的用户名.github.io/项目名/`！"
+    },
+    {
+      "id": "component_thinking_preview",
+      "category": "迈向 React / Vue 现代工程",
+      "title": "告别“改一个导航字要改 4 个 HTML 文件”：认识组件化复用",
+      "summary": "在原书 11.5–11.7 中，我们把 `index.html` 复制成了 `newsList.html`、`newsDetail.html`、`video.html` 共 4 份文件；一旦学院改名或导航加个栏目，4 份文件得一个个手动改。这就是你下一步学习 React / Vue 框架的核心动力——把 `<Header />`、`<Nav />`、`<Footer />` 写成一份共享组件，改一处、全站 100 个页面瞬间同步生效！"
+    },
+    {
+      "id": "ai_mindset_task11",
+      "category": "AI 时代前端心法",
+      "title": "全书收官心法：你已经是能统筹全局的“前端导演”",
+      "summary": "学完这 11 个任务，你不仅会手写 HTML5 + CSS3，更拥有了驾驭 AI 编程的“透视眼”：拿到 AI 生成的整站代码，你能一眼看出语义结构对不对、盒模型有没有爆框、相对路径是不是差了 `../`、有没有加手机响应式和无障碍细节——从今天起，开始打造属于你自己的线上作品集吧！"
+    }
+  ]
+}

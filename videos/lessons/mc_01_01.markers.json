@@ -1,0 +1,316 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_01_01",
+  "lessonId": "mc_01_01",
+  "code": "微课 1-1",
+  "title": "微课 1-1 · Web前端开发的前世今生",
+  "task_number": 1,
+  "section": "1.1 / 1.2.1",
+  "page": 2,
+  "theme_id": "t01",
+  "theme_name": "建筑白蓝图",
+  "hall_name": "启程山门",
+  "verify_badge": "WEB STANDARDS · W3C 3-LAYER ✓",
+  "video_file": "mc_01_01.mp4",
+  "vtt_file": "mc_01_01.vtt",
+  "poster_file": "/videos/posters/mc_01_01.jpg",
+  "duration_sec": 43.644,
+  "durationSec": 43.644,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.416,
+      "endSec": 6.416,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.416,
+      "startSec": 6.416,
+      "end": 14.423,
+      "endSec": 14.423,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.423,
+      "startSec": 14.423,
+      "end": 34.531,
+      "endSec": 34.531,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.531,
+      "startSec": 34.531,
+      "end": 43.644,
+      "endSec": 43.644,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.416,
+      "endSec": 6.416,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.416,
+      "startSec": 6.416,
+      "end": 14.423,
+      "endSec": 14.423,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.423,
+      "startSec": 14.423,
+      "end": 34.531,
+      "endSec": 34.531,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.531,
+      "startSec": 34.531,
+      "end": 43.644,
+      "endSec": 43.644,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-01-01-1",
+      "atSec": 13.92,
+      "triggerSec": 13.92,
+      "ratio": 0.3189,
+      "title": "前端三层结构",
+      "conceptTag": "前端三层结构",
+      "question": "把网页比作盖房子时，负责“立钢筋骨架、放文字图片内容”的核心语言是？",
+      "options": [
+        "HTML",
+        "CSS",
+        "Photoshop"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "判断很准！HTML 专职搭网页内容骨架，CSS 管颜值装修，JS 管交互动作。",
+      "praise": "判断很准！HTML 专职搭网页内容骨架，CSS 管颜值装修，JS 管交互动作。",
+      "wrongHint": "提示：HTML（超文本标记语言）负责搭建内容骨架，CSS 负责外观样式，Photoshop 只是图片设计软件。",
+      "hint": "提示：HTML（超文本标记语言）负责搭建内容骨架，CSS 负责外观样式，Photoshop 只是图片设计软件。",
+      "sandboxFile": "chapter01/example01.html"
+    },
+    {
+      "id": "cp-01-01-2",
+      "atSec": 25.48,
+      "triggerSec": 25.48,
+      "ratio": 0.5838,
+      "title": "URL 概念",
+      "conceptTag": "URL 概念",
+      "question": "浏览器地址栏里输入的网址（URL），它的中文全称是？",
+      "options": [
+        "超文本传输协议",
+        "统一资源定位符",
+        "超文本标记语言"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "稳稳记住！URL 是统一资源定位符，HTTP 才是超文本传输协议，HTML 是超文本标记语言。",
+      "praise": "稳稳记住！URL 是统一资源定位符，HTTP 才是超文本传输协议，HTML 是超文本标记语言。",
+      "wrongHint": "小口诀：L 是 Locator（定位符）对应 URL；P 是 Protocol（协议）对应 HTTP。",
+      "hint": "小口诀：L 是 Locator（定位符）对应 URL；P 是 Protocol（协议）对应 HTTP。",
+      "sandboxFile": "chapter01/example01.html"
+    },
+    {
+      "id": "cp-01-01-3",
+      "atSec": 37.53,
+      "triggerSec": 37.53,
+      "ratio": 0.8599,
+      "title": "HTML5 特性",
+      "conceptTag": "HTML5 特性",
+      "question": "关于 HTML5 的说法，以下哪一项是正确的？",
+      "options": [
+        "必须购买付费软件才能编写 HTML5 网页",
+        "HTML5 具备良好的跨平台移植性，纯文本编辑器即可编写",
+        "HTML5 代码在浏览器中无法查看源代码"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "太棒了！HTML5 本质是开放的纯文本规范，记事本或免费 VS Code 都能写，且全平台通用。",
+      "praise": "太棒了！HTML5 本质是开放的纯文本规范，记事本或免费 VS Code 都能写，且全平台通用。",
+      "wrongHint": "点拨：HTML5 是开放跨平台标准，免费编辑器就能写，且浏览器右键可直接查看网页源代码。",
+      "hint": "点拨：HTML5 是开放跨平台标准，免费编辑器就能写，且浏览器右键可直接查看网页源代码。",
+      "sandboxFile": "chapter01/example01.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_01_01_hook_01",
+      "start": 0.35,
+      "end": 6.286,
+      "summary": "为什么同一个网址，电脑和手机点开都不变形？秘密藏在前端三剑客的分工里。"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_01_01_analogy_02",
+      "start": 6.566,
+      "end": 14.233,
+      "summary": "把做网页想成盖房子：HTML 搭钢筋骨架，CSS 刷漆软装，JavaScript 接通智能开关。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_01_01_demo_03",
+      "start": 14.573,
+      "end": 23.783,
+      "summary": "浏览器像施工队，读到 <h1> 就竖起大标题，读到 CSS 就涂上颜色，1991 年至今一路演进到 HTML5。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_01_01_demo_detail",
+      "start": 24.103,
+      "end": 34.361,
+      "summary": "拆解原书实操细节：打开任何网站，浏览器都在同时解析三层代码：HTML 搭钢筋骨架，CSS 刷墙面装修，JavaScript 装开关与动效。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_01_01_modern_04",
+      "start": 34.681,
+      "end": 42.164,
+      "summary": "记住 W3C 结构、表现、行为分离，你不仅能写网页，还能精准指挥 AI 生成页面。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-01-01-1",
+      "time_sec": 13.92,
+      "title": "前端三层结构",
+      "prompt": "把网页比作盖房子时，负责“立钢筋骨架、放文字图片内容”的核心语言是？",
+      "filename": "chapter01/example01.html",
+      "code_before": "<!-- 纯文本，毫无结构 -->\n未来信息学院 欢迎访问",
+      "code_after": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<body>\n  <h1>未来信息学院</h1>\n  <p>HTML搭骨架 · CSS做装修</p>\n</body>\n</html>",
+      "highlight_lines": [
+        4,
+        5
+      ],
+      "verify_badge": "WEB STANDARDS · W3C 3-LAYER ✓"
+    },
+    {
+      "id": "cp-01-01-2",
+      "time_sec": 25.48,
+      "title": "URL 概念",
+      "prompt": "浏览器地址栏里输入的网址（URL），它的中文全称是？",
+      "filename": "chapter01/example01.html",
+      "code_before": "<!-- 纯文本，毫无结构 -->\n未来信息学院 欢迎访问",
+      "code_after": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<body>\n  <h1>未来信息学院</h1>\n  <p>HTML搭骨架 · CSS做装修</p>\n</body>\n</html>",
+      "highlight_lines": [
+        4,
+        5
+      ],
+      "verify_badge": "WEB STANDARDS · W3C 3-LAYER ✓"
+    },
+    {
+      "id": "cp-01-01-3",
+      "time_sec": 37.53,
+      "title": "HTML5 特性",
+      "prompt": "关于 HTML5 的说法，以下哪一项是正确的？",
+      "filename": "chapter01/example01.html",
+      "code_before": "<!-- 纯文本，毫无结构 -->\n未来信息学院 欢迎访问",
+      "code_after": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<body>\n  <h1>未来信息学院</h1>\n  <p>HTML搭骨架 · CSS做装修</p>\n</body>\n</html>",
+      "highlight_lines": [
+        4,
+        5
+      ],
+      "verify_badge": "WEB STANDARDS · W3C 3-LAYER ✓"
+    }
+  ]
+}

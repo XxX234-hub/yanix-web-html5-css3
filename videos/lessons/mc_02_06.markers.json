@@ -1,0 +1,325 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_02_06",
+  "lessonId": "mc_02_06",
+  "code": "微课 2-6",
+  "title": "微课 2-6 · 任务实现：搭建简单学院网站",
+  "task_number": 2,
+  "section": "2.3",
+  "page": 32,
+  "theme_id": "t02",
+  "theme_name": "新中式松墨卷轴",
+  "hall_name": "临水听书斋",
+  "verify_badge": "4-PAGE SITE · LINKED OK ✓",
+  "video_file": "mc_02_06.mp4",
+  "vtt_file": "mc_02_06.vtt",
+  "poster_file": "/videos/posters/mc_02_06.jpg",
+  "duration_sec": 44.59,
+  "durationSec": 44.59,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.245,
+      "endSec": 6.245,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.245,
+      "startSec": 6.245,
+      "end": 15.951,
+      "endSec": 15.951,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.951,
+      "startSec": 15.951,
+      "end": 35.728,
+      "endSec": 35.728,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.728,
+      "startSec": 35.728,
+      "end": 44.59,
+      "endSec": 44.59,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.245,
+      "endSec": 6.245,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.245,
+      "startSec": 6.245,
+      "end": 15.951,
+      "endSec": 15.951,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.951,
+      "startSec": 15.951,
+      "end": 35.728,
+      "endSec": 35.728,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.728,
+      "startSec": 35.728,
+      "end": 44.59,
+      "endSec": 44.59,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-02-06-1",
+      "atSec": 15.45,
+      "triggerSec": 15.45,
+      "ratio": 0.3465,
+      "title": "首页命名规范",
+      "conceptTag": "首页命名规范",
+      "question": "规划学院网站目录时，网站默认入口首页通常应命名并存放在？",
+      "options": [
+        "根目录下的 index.html",
+        "images 文件夹里的 shouye.html",
+        "桌面上的 首页.html"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "工程化思维已经上线！根目录 index.html 是全世界服务器的默认入口。",
+      "praise": "工程化思维已经上线！根目录 index.html 是全世界服务器的默认入口。",
+      "wrongHint": "点拨：网站默认入口页必须命名为英文全小写 index.html，且放在站点根目录。",
+      "hint": "点拨：网站默认入口页必须命名为英文全小写 index.html，且放在站点根目录。",
+      "sandboxFile": "chapter02/school/index.html"
+    },
+    {
+      "id": "cp-02-06-2",
+      "atSec": 26.83,
+      "triggerSec": 26.83,
+      "ratio": 0.6017,
+      "title": "网站与网页关系",
+      "conceptTag": "网站与网页关系",
+      "question": "下列说法中，哪一项准确描述了“网站”和“网页”的关系？",
+      "options": [
+        "制作一个网站就等于只制作一个网页",
+        "网站是由多个通过超链接相互关联的网页及素材组成的整体",
+        "一个网站里不能放图片文件夹"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "理解透彻！原书习题 2 判断题也考到过这句，千万别掉坑。",
+      "praise": "理解透彻！原书习题 2 判断题也考到过这句，千万别掉坑。",
+      "wrongHint": "点拨：单个 HTML 文件只是网页，把首页、简介、新闻等多个网页用超链接串起来才是网站。",
+      "hint": "点拨：单个 HTML 文件只是网页，把首页、简介、新闻等多个网页用超链接串起来才是网站。",
+      "sandboxFile": "chapter02/school/index.html"
+    },
+    {
+      "id": "cp-02-06-3",
+      "atSec": 38.73,
+      "triggerSec": 38.73,
+      "ratio": 0.8686,
+      "title": "多页互联",
+      "conceptTag": "多页互联",
+      "question": "在 school/news.html 中引用 school/images/banner.jpg，正确的 src 路径是？",
+      "options": [
+        "images/banner.jpg",
+        "../images/banner.jpg",
+        "school/banner.jpg"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "零失误！news.html 与 images 文件夹同在 school/ 目录下，直接写 images/banner.jpg。",
+      "praise": "零失误！news.html 与 images 文件夹同在 school/ 目录下，直接写 images/banner.jpg。",
+      "wrongHint": "点拨：news.html 和 images 文件夹是同级邻居，进入子文件夹直接写 images/banner.jpg 即可。",
+      "hint": "点拨：news.html 和 images 文件夹是同级邻居，进入子文件夹直接写 images/banner.jpg 即可。",
+      "sandboxFile": "chapter02/school/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_02_06_hook_01",
+      "start": 0.35,
+      "end": 6.115,
+      "summary": "单页会写了，怎么把首页、简介、新闻和详情四张网页串成一座真正的网站？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_02_06_analogy_02",
+      "start": 6.395,
+      "end": 15.761,
+      "summary": "就像建展馆先画平面图：首页固定叫 index.html 当大堂，图片统统归入 images 仓库，导航就是连通各展厅的走廊。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_02_06_demo_03",
+      "start": 16.101,
+      "end": 24.379,
+      "summary": "四页共用同一条导航栏，首页放滨海校区全景图，新闻页用 ul 列表链接到详情页，每页末尾都能一键回首页。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_02_06_demo_detail",
+      "start": 24.699,
+      "end": 35.558,
+      "summary": "拆解原书实操细节：做多页网站绝不能把所有文件乱丢一地！先建站点根目录 school/，内设 images/ 专放图片，主页固定命名为 index.html。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_02_06_modern_04",
+      "start": 35.878,
+      "end": 43.11,
+      "summary": "虽然还是素颜骨架，但整座学院网站已经能自由穿梭点击，下一章就用 CSS3 给它换上高定皮肤！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-02-06-1",
+      "time_sec": 15.45,
+      "title": "首页命名规范",
+      "prompt": "规划学院网站目录时，网站默认入口首页通常应命名并存放在？",
+      "filename": "chapter02/school/index.html",
+      "code_before": "<!-- 零散单页无导航互连 -->\n<p>学院首页</p>",
+      "code_after": "<h1>未来信息学院</h1>\n<nav>\n  <a href=\"index.html\">首页</a> |\n  <a href=\"intr.html\">学院简介</a> |\n  <a href=\"news.html\">学院新闻</a>\n</nav>\n<img src=\"images/binhai.jpg\" width=\"420\" alt=\"滨海校区\">",
+      "highlight_lines": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "verify_badge": "4-PAGE SITE · LINKED OK ✓"
+    },
+    {
+      "id": "cp-02-06-2",
+      "time_sec": 26.83,
+      "title": "网站与网页关系",
+      "prompt": "下列说法中，哪一项准确描述了“网站”和“网页”的关系？",
+      "filename": "chapter02/school/index.html",
+      "code_before": "<!-- 零散单页无导航互连 -->\n<p>学院首页</p>",
+      "code_after": "<h1>未来信息学院</h1>\n<nav>\n  <a href=\"index.html\">首页</a> |\n  <a href=\"intr.html\">学院简介</a> |\n  <a href=\"news.html\">学院新闻</a>\n</nav>\n<img src=\"images/binhai.jpg\" width=\"420\" alt=\"滨海校区\">",
+      "highlight_lines": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "verify_badge": "4-PAGE SITE · LINKED OK ✓"
+    },
+    {
+      "id": "cp-02-06-3",
+      "time_sec": 38.73,
+      "title": "多页互联",
+      "prompt": "在 school/news.html 中引用 school/images/banner.jpg，正确的 src 路径是？",
+      "filename": "chapter02/school/index.html",
+      "code_before": "<!-- 零散单页无导航互连 -->\n<p>学院首页</p>",
+      "code_after": "<h1>未来信息学院</h1>\n<nav>\n  <a href=\"index.html\">首页</a> |\n  <a href=\"intr.html\">学院简介</a> |\n  <a href=\"news.html\">学院新闻</a>\n</nav>\n<img src=\"images/binhai.jpg\" width=\"420\" alt=\"滨海校区\">",
+      "highlight_lines": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "verify_badge": "4-PAGE SITE · LINKED OK ✓"
+    }
+  ]
+}

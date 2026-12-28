@@ -1,0 +1,2613 @@
+{
+  "book_id": "web-html5-css3",
+  "platform": "yanix.top",
+  "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+  "authors": "李志云、董文华 主编",
+  "publisher": "人民邮电出版社",
+  "stats": {
+    "total_tasks": 11,
+    "total_micro_courses": 57,
+    "total_practice_qr_guides": 10,
+    "total_content_pages_available": 203,
+    "pilot_ready_tasks": [
+      1,
+      4
+    ],
+    "content_ready_tasks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "video_ready_count": 6,
+    "video_ready_lessons": [
+      "mc_01_02",
+      "mc_02_04",
+      "mc_03_03",
+      "mc_04_02",
+      "mc_05_03",
+      "mc_09_03"
+    ]
+  },
+  "modern_tracks": [
+    {
+      "id": "track_1_responsive",
+      "title": "现代布局与手机适配",
+      "desc": "对比 float / 固定宽，融入 Flexbox、Grid 与 @media 手机端自适应"
+    },
+    {
+      "id": "track_2_xray",
+      "title": "中文 X 光透视镜与 Emmet 提速",
+      "desc": "内嵌 Figma 标尺像素透视仪替代复杂英文 F12，搭配中文 VS Code Emmet 缩写"
+    },
+    {
+      "id": "track_3_showcase",
+      "title": "跨专业实用作品与免费上线",
+      "desc": "个人数字名片、课程汇报交互页、活动海报与 3 分钟免费部署"
+    },
+    {
+      "id": "track_4_ai",
+      "title": "AI 时代前端心法",
+      "desc": "凭 HTML 骨架与盒模型直觉精准指挥 AI 改样式、排错"
+    },
+    {
+      "id": "track_5_js_bridge",
+      "title": "轻量 JavaScript 敲门砖",
+      "desc": "在任务 8（表单）与任务 11（完整项目）融入 5 行极简 JS 交互彩蛋"
+    }
+  ],
+  "tasks": [
+    {
+      "task_number": 1,
+      "task_id": "task01",
+      "title": "任务1 创建第一个HTML5网页",
+      "short_title": "创建第一个 HTML5 网页",
+      "status": "ready",
+      "content_file": "task01_content.json",
+      "pilot_video": "pilot_task01_first_html5.mp4",
+      "page_start": 1,
+      "page_end": 11,
+      "sections": [
+        {
+          "code": "1.1",
+          "title": "任务描述",
+          "page": 2,
+          "level": 1,
+          "file": "17bb6a7e439404147b20e3385ee4403d.jpg"
+        },
+        {
+          "code": "1.2",
+          "title": "知识准备",
+          "page": 2,
+          "level": 1,
+          "file": "17bb6a7e439404147b20e3385ee4403d.jpg"
+        },
+        {
+          "code": "1.2.1",
+          "title": "认识 Web 前端开发",
+          "page": 2,
+          "level": 2,
+          "file": "17bb6a7e439404147b20e3385ee4403d.jpg"
+        },
+        {
+          "code": "1.2.2",
+          "title": "Web 相关概念",
+          "page": 2,
+          "level": 2,
+          "file": "17bb6a7e439404147b20e3385ee4403d.jpg"
+        },
+        {
+          "code": "1.2.3",
+          "title": "HTML5 概述",
+          "page": 5,
+          "level": 2,
+          "file": "ea8f02083a8a9b2e79a55cfa66e44d96.jpg"
+        },
+        {
+          "code": "1.2.4",
+          "title": "常用的浏览器",
+          "page": 5,
+          "level": 2,
+          "file": "ea8f02083a8a9b2e79a55cfa66e44d96.jpg"
+        },
+        {
+          "code": "1.2.5",
+          "title": "网页编辑软件",
+          "page": 6,
+          "level": 2,
+          "file": "795989a837a3a6a015bd560f168a90c4.jpg"
+        },
+        {
+          "code": "1.3",
+          "title": "任务实现",
+          "page": 6,
+          "level": 1,
+          "file": "795989a837a3a6a015bd560f168a90c4.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 8,
+          "level": 1,
+          "file": "deadf6b655683e72571dad37f23818b1.jpg"
+        },
+        {
+          "code": "习题1",
+          "title": "习题 1",
+          "page": 9,
+          "level": 1,
+          "file": "a9a8a851028738915d4d05405a560f74.jpg"
+        },
+        {
+          "code": "实训1",
+          "title": "实训 1",
+          "page": 10,
+          "level": 1,
+          "file": "6b823950a7f5cd81e4bbea6afe60b62e.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读：Web 前端开发的前世和今生",
+          "page": 10,
+          "level": 1,
+          "file": "6b823950a7f5cd81e4bbea6afe60b62e.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 1-1",
+          "title": "Web前端开发的前世今生",
+          "page": 2,
+          "section": "1.1 / 1.2.1",
+          "pacing": "capsule_45_75s",
+          "global_index": 1,
+          "file": "17bb6a7e439404147b20e3385ee4403d.jpg",
+          "id": "mc_01_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 1-2",
+          "title": "任务实现",
+          "page": 6,
+          "section": "1.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 2,
+          "file": "795989a837a3a6a015bd560f168a90c4.jpg",
+          "id": "mc_01_02",
+          "status": "ready"
+        }
+      ],
+      "practice_qr": {
+        "code": "1-3",
+        "title": "实训1参考步骤",
+        "page": 10,
+        "file": "6b823950a7f5cd81e4bbea6afe60b62e.jpg"
+      },
+      "modern_extension_hook": "中文版 VS Code + Live Server 零门槛工作流、Emmet `!` 一秒生成骨架、AI 时代看懂 HTML 骨架心法",
+      "cover_file": "a174f6511777db1b87e40239a695d70e.jpg",
+      "page_count": 11,
+      "microLessons": [
+        {
+          "id": "mc_01_01",
+          "number": 1,
+          "code": "微课 1-1",
+          "title": "Web前端开发的前世今生",
+          "sectionCode": "1.1 / 1.2.1",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P2"
+        },
+        {
+          "id": "mc_01_02",
+          "number": 2,
+          "code": "微课 1-2",
+          "title": "任务实现",
+          "sectionCode": "1.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "ready",
+          "pageRef": "P6"
+        }
+      ],
+      "microLessonCount": 2
+    },
+    {
+      "task_number": 2,
+      "task_id": "task02",
+      "title": "任务2 搭建简单学院网站",
+      "short_title": "搭建简单学院网站",
+      "status": "ready",
+      "page_start": 12,
+      "page_end": 39,
+      "sections": [
+        {
+          "code": "2.1",
+          "title": "任务描述",
+          "page": 13,
+          "level": 1,
+          "file": "a951ff2af2fb1a95710a85e1c51051d2.jpg"
+        },
+        {
+          "code": "2.2",
+          "title": "知识准备",
+          "page": 13,
+          "level": 1,
+          "file": "a951ff2af2fb1a95710a85e1c51051d2.jpg"
+        },
+        {
+          "code": "2.2.1",
+          "title": "HTML5 文档的基本结构",
+          "page": 14,
+          "level": 2,
+          "file": "186ee2c0c6150a18d5cbb44069e541bb.jpg"
+        },
+        {
+          "code": "2.2.2",
+          "title": "HTML 标记及其属性",
+          "page": 15,
+          "level": 2,
+          "file": "c7d334947cd5bce3aeb337c6e874cd3b.jpg"
+        },
+        {
+          "code": "2.2.3",
+          "title": "HTML 文本标记",
+          "page": 16,
+          "level": 2,
+          "file": "7941bbc72987ff5a7198577b6f23532f.jpg"
+        },
+        {
+          "code": "2.2.4",
+          "title": "HTML 列表标记",
+          "page": 22,
+          "level": 2,
+          "file": "a8ec9ec855c2732437baced3e8810802.jpg"
+        },
+        {
+          "code": "2.2.5",
+          "title": "HTML 超链接标记",
+          "page": 26,
+          "level": 2,
+          "file": "8570a25ed41f9b7befc8a1ab9e985933.jpg"
+        },
+        {
+          "code": "2.2.6",
+          "title": "HTML 图像标记",
+          "page": 29,
+          "level": 2,
+          "file": "846fdfc8c338029203e00a9ab0367a00.jpg"
+        },
+        {
+          "code": "2.3",
+          "title": "任务实现",
+          "page": 32,
+          "level": 1,
+          "file": "8cef6dbf5708c6bf743de5384184b74c.jpg"
+        },
+        {
+          "code": "2.3.1",
+          "title": "创建网站目录",
+          "page": 32,
+          "level": 2,
+          "file": "8cef6dbf5708c6bf743de5384184b74c.jpg"
+        },
+        {
+          "code": "2.3.2",
+          "title": "创建网站首页",
+          "page": 32,
+          "level": 2,
+          "file": "8cef6dbf5708c6bf743de5384184b74c.jpg"
+        },
+        {
+          "code": "2.3.3",
+          "title": "创建学院简介页面",
+          "page": 33,
+          "level": 2,
+          "file": "99368220ef6b3adc38613551b5bdbb30.jpg"
+        },
+        {
+          "code": "2.3.4",
+          "title": "创建学院新闻页面",
+          "page": 33,
+          "level": 2,
+          "file": "99368220ef6b3adc38613551b5bdbb30.jpg"
+        },
+        {
+          "code": "2.3.5",
+          "title": "创建新闻详情页面",
+          "page": 34,
+          "level": 2,
+          "file": "db0b9b91ebdfd2a4ef43f9b733ff1a9a.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 35,
+          "level": 1,
+          "file": "fe4567aaf25b8bd9e038f707084066c5.jpg"
+        },
+        {
+          "code": "习题2",
+          "title": "习题 2",
+          "page": 36,
+          "level": 1,
+          "file": "a4129e72ee0a77be21cdc85122bfb87c.jpg"
+        },
+        {
+          "code": "实训2",
+          "title": "实训 2",
+          "page": 37,
+          "level": 1,
+          "file": "1094b5a842b3e79306bffc5b9098a202.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读：W3C 与网页设计色彩",
+          "page": 38,
+          "level": 1,
+          "file": "676e53a338b4c5722e719148b29eb71e.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 2-1",
+          "title": "HTML5文档的基本结构",
+          "page": 14,
+          "section": "2.2.1",
+          "pacing": "capsule_45_75s",
+          "global_index": 3,
+          "file": "186ee2c0c6150a18d5cbb44069e541bb.jpg",
+          "id": "mc_02_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 2-2",
+          "title": "HTML文本标记",
+          "page": 16,
+          "section": "2.2.3",
+          "pacing": "capsule_45_75s",
+          "global_index": 4,
+          "file": "7941bbc72987ff5a7198577b6f23532f.jpg",
+          "id": "mc_02_02",
+          "status": "planned"
+        },
+        {
+          "code": "微课 2-3",
+          "title": "HTML列表标记",
+          "page": 22,
+          "section": "2.2.4",
+          "pacing": "capsule_45_75s",
+          "global_index": 5,
+          "file": "a8ec9ec855c2732437baced3e8810802.jpg",
+          "id": "mc_02_03",
+          "status": "planned"
+        },
+        {
+          "code": "微课 2-4",
+          "title": "HTML超链接标记",
+          "page": 26,
+          "section": "2.2.5",
+          "pacing": "four_act_2_4m",
+          "global_index": 6,
+          "file": "8570a25ed41f9b7befc8a1ab9e985933.jpg",
+          "id": "mc_02_04",
+          "status": "ready"
+        },
+        {
+          "code": "微课 2-5",
+          "title": "HTML图像标记",
+          "page": 29,
+          "section": "2.2.6",
+          "pacing": "capsule_45_75s",
+          "global_index": 7,
+          "file": "846fdfc8c338029203e00a9ab0367a00.jpg",
+          "id": "mc_02_05",
+          "status": "planned"
+        },
+        {
+          "code": "微课 2-6",
+          "title": "任务实现",
+          "page": 32,
+          "section": "2.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 8,
+          "file": "8cef6dbf5708c6bf743de5384184b74c.jpg",
+          "id": "mc_02_06",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": {
+        "code": "2-7",
+        "title": "实训2参考步骤",
+        "page": 37,
+        "file": "1094b5a842b3e79306bffc5b9098a202.jpg"
+      },
+      "modern_extension_hook": "语义化标签直觉、现代 WebP/SVG 图像格式与相对路径防裂图口诀、Emmet 列表速写 `ul>li*5`",
+      "cover_file": "3ab4d3996514062bc32f21983f9f1eda.jpg",
+      "page_count": 28,
+      "content_file": "task02_content.json",
+      "microLessons": [
+        {
+          "id": "mc_02_01",
+          "number": 3,
+          "code": "微课 2-1",
+          "title": "HTML5文档的基本结构",
+          "sectionCode": "2.2.1",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P14"
+        },
+        {
+          "id": "mc_02_02",
+          "number": 4,
+          "code": "微课 2-2",
+          "title": "HTML文本标记",
+          "sectionCode": "2.2.3",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P16"
+        },
+        {
+          "id": "mc_02_03",
+          "number": 5,
+          "code": "微课 2-3",
+          "title": "HTML列表标记",
+          "sectionCode": "2.2.4",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P22"
+        },
+        {
+          "id": "mc_02_04",
+          "number": 6,
+          "code": "微课 2-4",
+          "title": "HTML超链接标记",
+          "sectionCode": "2.2.5",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "ready",
+          "pageRef": "P26"
+        },
+        {
+          "id": "mc_02_05",
+          "number": 7,
+          "code": "微课 2-5",
+          "title": "HTML图像标记",
+          "sectionCode": "2.2.6",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P29"
+        },
+        {
+          "id": "mc_02_06",
+          "number": 8,
+          "code": "微课 2-6",
+          "title": "任务实现",
+          "sectionCode": "2.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P32"
+        }
+      ],
+      "microLessonCount": 6
+    },
+    {
+      "task_number": 3,
+      "task_id": "task03",
+      "title": "任务3 美化简单学院网站",
+      "short_title": "美化简单学院网站（CSS3 入门）",
+      "status": "ready",
+      "page_start": 40,
+      "page_end": 65,
+      "sections": [
+        {
+          "code": "3.1",
+          "title": "任务描述",
+          "page": 41,
+          "level": 1,
+          "file": "9fb0c0ff117b5c980583c186847741a0.jpg"
+        },
+        {
+          "code": "3.2",
+          "title": "知识准备",
+          "page": 41,
+          "level": 1,
+          "file": "9fb0c0ff117b5c980583c186847741a0.jpg"
+        },
+        {
+          "code": "3.2.1",
+          "title": "什么是 CSS",
+          "page": 41,
+          "level": 2,
+          "file": "9fb0c0ff117b5c980583c186847741a0.jpg"
+        },
+        {
+          "code": "3.2.2",
+          "title": "引入 CSS 样式",
+          "page": 42,
+          "level": 2,
+          "file": "d4bbedaeefd8a6e8e006619dece2155e.jpg"
+        },
+        {
+          "code": "3.2.3",
+          "title": "CSS 常用选择器",
+          "page": 46,
+          "level": 2,
+          "file": "38f33c1042277894533b026f1f96934b.jpg"
+        },
+        {
+          "code": "3.2.4",
+          "title": "CSS 常用文本属性",
+          "page": 52,
+          "level": 2,
+          "file": "299adf18a969ff077fb02f4629cb0e4d.jpg"
+        },
+        {
+          "code": "3.2.5",
+          "title": "CSS 的高级特性",
+          "page": 55,
+          "level": 2,
+          "file": "0bd8de4ae2b531131fdc53e4762dd37e.jpg"
+        },
+        {
+          "code": "3.3",
+          "title": "任务实现",
+          "page": 58,
+          "level": 1,
+          "file": "c0f0333a4546f56f214e21dd3fc08be2.jpg"
+        },
+        {
+          "code": "3.3.1",
+          "title": "美化网站首页",
+          "page": 58,
+          "level": 2,
+          "file": "c0f0333a4546f56f214e21dd3fc08be2.jpg"
+        },
+        {
+          "code": "3.3.2",
+          "title": "美化学院简介页面",
+          "page": 59,
+          "level": 2,
+          "file": "ef6a1607ec9f86ae019e8334c92840a8.jpg"
+        },
+        {
+          "code": "3.3.3",
+          "title": "美化学院新闻页面",
+          "page": 60,
+          "level": 2,
+          "file": "7d591120613556ae867e01ed703af9e6.jpg"
+        },
+        {
+          "code": "3.3.4",
+          "title": "美化新闻详情页面",
+          "page": 61,
+          "level": 2,
+          "file": "e4e59f81683f3550c253639eac639ee4.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 62,
+          "level": 1,
+          "file": "f63df7993eb55e49f7ee1233de4b56ca.jpg"
+        },
+        {
+          "code": "习题3",
+          "title": "习题 3",
+          "page": 63,
+          "level": 1,
+          "file": "4e199660a9de0191d27dd3b20bb8706c.jpg"
+        },
+        {
+          "code": "实训3",
+          "title": "实训 3",
+          "page": 64,
+          "level": 1,
+          "file": "5cddbad263cb77056d9d0ada85a2bf61.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读",
+          "page": 65,
+          "level": 1,
+          "file": "95e019589de43b7acb93b8242c68b15f.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 3-1",
+          "title": "美颜利器——CSS",
+          "page": 41,
+          "section": "3.2.1",
+          "pacing": "capsule_45_75s",
+          "global_index": 9,
+          "file": "9fb0c0ff117b5c980583c186847741a0.jpg",
+          "id": "mc_03_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 3-2",
+          "title": "引入CSS样式",
+          "page": 42,
+          "section": "3.2.2",
+          "pacing": "capsule_45_75s",
+          "global_index": 10,
+          "file": "d4bbedaeefd8a6e8e006619dece2155e.jpg",
+          "id": "mc_03_02",
+          "status": "planned"
+        },
+        {
+          "code": "微课 3-3",
+          "title": "CSS常用选择器",
+          "page": 46,
+          "section": "3.2.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 11,
+          "file": "38f33c1042277894533b026f1f96934b.jpg",
+          "id": "mc_03_03",
+          "status": "ready"
+        },
+        {
+          "code": "微课 3-4",
+          "title": "CSS常用文本属性",
+          "page": 52,
+          "section": "3.2.4",
+          "pacing": "capsule_45_75s",
+          "global_index": 12,
+          "file": "299adf18a969ff077fb02f4629cb0e4d.jpg",
+          "id": "mc_03_04",
+          "status": "planned"
+        },
+        {
+          "code": "微课 3-5",
+          "title": "CSS的高级特性",
+          "page": 55,
+          "section": "3.2.5",
+          "pacing": "four_act_2_4m",
+          "global_index": 13,
+          "file": "0bd8de4ae2b531131fdc53e4762dd37e.jpg",
+          "id": "mc_03_05",
+          "status": "planned"
+        },
+        {
+          "code": "微课 3-6",
+          "title": "任务实现",
+          "page": 58,
+          "section": "3.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 14,
+          "file": "c0f0333a4546f56f214e21dd3fc08be2.jpg",
+          "id": "mc_03_06",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": {
+        "code": "3-7",
+        "title": "实训3参考步骤",
+        "page": 64,
+        "file": "5cddbad263cb77056d9d0ada85a2bf61.jpg"
+      },
+      "modern_extension_hook": "CSS 变量 `--primary` 主题换肤、选择器权重可视化速算、VS Code Color Highlight 实时取色",
+      "cover_file": "cd824295d27dc8893c03184632bead7b.jpg",
+      "page_count": 26,
+      "content_file": "task03_content.json",
+      "microLessons": [
+        {
+          "id": "mc_03_01",
+          "number": 9,
+          "code": "微课 3-1",
+          "title": "美颜利器——CSS",
+          "sectionCode": "3.2.1",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P41"
+        },
+        {
+          "id": "mc_03_02",
+          "number": 10,
+          "code": "微课 3-2",
+          "title": "引入CSS样式",
+          "sectionCode": "3.2.2",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P42"
+        },
+        {
+          "id": "mc_03_03",
+          "number": 11,
+          "code": "微课 3-3",
+          "title": "CSS常用选择器",
+          "sectionCode": "3.2.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "ready",
+          "pageRef": "P46"
+        },
+        {
+          "id": "mc_03_04",
+          "number": 12,
+          "code": "微课 3-4",
+          "title": "CSS常用文本属性",
+          "sectionCode": "3.2.4",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P52"
+        },
+        {
+          "id": "mc_03_05",
+          "number": 13,
+          "code": "微课 3-5",
+          "title": "CSS的高级特性",
+          "sectionCode": "3.2.5",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P55"
+        },
+        {
+          "id": "mc_03_06",
+          "number": 14,
+          "code": "微课 3-6",
+          "title": "任务实现",
+          "sectionCode": "3.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P58"
+        }
+      ],
+      "microLessonCount": 6
+    },
+    {
+      "task_number": 4,
+      "task_id": "task04",
+      "title": "任务4 制作学院介绍页面",
+      "short_title": "制作学院介绍页面（盒子模型）",
+      "status": "ready",
+      "content_file": "task04_content.json",
+      "pilot_video": "pilot_task04_box_model.mp4",
+      "page_start": 66,
+      "page_end": 86,
+      "sections": [
+        {
+          "code": "4.1",
+          "title": "任务描述",
+          "page": 67,
+          "level": 1,
+          "file": "23e4a18f5ade1dd4be9a67e81c3b4470.jpg"
+        },
+        {
+          "code": "4.2",
+          "title": "知识准备",
+          "page": 67,
+          "level": 1,
+          "file": "23e4a18f5ade1dd4be9a67e81c3b4470.jpg"
+        },
+        {
+          "code": "4.2.1",
+          "title": "盒子模型的概念",
+          "page": 67,
+          "level": 2,
+          "file": "23e4a18f5ade1dd4be9a67e81c3b4470.jpg"
+        },
+        {
+          "code": "4.2.2",
+          "title": "盒子模型的相关属性",
+          "page": 69,
+          "level": 2,
+          "file": "0098cd85c3130b15fc8833108186d506.jpg"
+        },
+        {
+          "code": "4.2.3",
+          "title": "背景属性",
+          "page": 74,
+          "level": 2,
+          "file": "9b7d0365dad506e90fa0eac55d617474.jpg"
+        },
+        {
+          "code": "4.2.4",
+          "title": "不透明度属性",
+          "page": 80,
+          "level": 2,
+          "file": "46337da40093b527cb829eb2c915ba11.jpg"
+        },
+        {
+          "code": "4.3",
+          "title": "任务实现",
+          "page": 81,
+          "level": 1,
+          "file": "e6400ec181787c11178247e6b93cfb96.jpg"
+        },
+        {
+          "code": "4.3.1",
+          "title": "搭建学院介绍页面结构",
+          "page": 81,
+          "level": 2,
+          "file": "e6400ec181787c11178247e6b93cfb96.jpg"
+        },
+        {
+          "code": "4.3.2",
+          "title": "定义学院介绍页面 CSS 样式",
+          "page": 82,
+          "level": 2,
+          "file": "3f03fb003c2436a4c2db254002aeecb8.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 82,
+          "level": 1,
+          "file": "3f03fb003c2436a4c2db254002aeecb8.jpg"
+        },
+        {
+          "code": "习题4",
+          "title": "习题 4",
+          "page": 83,
+          "level": 1,
+          "file": "4161772155bf4eed1341f6812d88bdf4.jpg"
+        },
+        {
+          "code": "实训4",
+          "title": "实训 4",
+          "page": 85,
+          "level": 1,
+          "file": "bfc3e13e65039ff90f2ddc23a2bd94b7.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读：HTML5 代码书写规范",
+          "page": 85,
+          "level": 1,
+          "file": "bfc3e13e65039ff90f2ddc23a2bd94b7.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 4-1",
+          "title": "收纳神器—盒子模型",
+          "page": 67,
+          "section": "4.2.1",
+          "pacing": "four_act_2_4m",
+          "global_index": 15,
+          "file": "23e4a18f5ade1dd4be9a67e81c3b4470.jpg",
+          "id": "mc_04_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 4-2",
+          "title": "盒子模型的相关属性",
+          "page": 69,
+          "section": "4.2.2",
+          "pacing": "four_act_2_4m",
+          "global_index": 16,
+          "file": "0098cd85c3130b15fc8833108186d506.jpg",
+          "id": "mc_04_02",
+          "status": "ready"
+        },
+        {
+          "code": "微课 4-3",
+          "title": "背景属性",
+          "page": 74,
+          "section": "4.2.3",
+          "pacing": "capsule_45_75s",
+          "global_index": 17,
+          "file": "9b7d0365dad506e90fa0eac55d617474.jpg",
+          "id": "mc_04_03",
+          "status": "planned"
+        },
+        {
+          "code": "微课 4-4",
+          "title": "不透明度属性",
+          "page": 80,
+          "section": "4.2.4",
+          "pacing": "capsule_45_75s",
+          "global_index": 18,
+          "file": "46337da40093b527cb829eb2c915ba11.jpg",
+          "id": "mc_04_04",
+          "status": "planned"
+        },
+        {
+          "code": "微课 4-5",
+          "title": "任务实现",
+          "page": 81,
+          "section": "4.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 19,
+          "file": "e6400ec181787c11178247e6b93cfb96.jpg",
+          "id": "mc_04_05",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": {
+        "code": "4-6",
+        "title": "实训4参考步骤",
+        "page": 85,
+        "file": "bfc3e13e65039ff90f2ddc23a2bd94b7.jpg"
+      },
+      "modern_extension_hook": "`box-sizing: border-box` 终结 858px 心算、`max-width` 手机端响应式、中文 X 光像素透视镜、Flexbox 水平垂直居中",
+      "cover_file": "5f7aec355427b977a8e6ab05a7f0ef4a.jpg",
+      "page_count": 21,
+      "microLessons": [
+        {
+          "id": "mc_04_01",
+          "number": 15,
+          "code": "微课 4-1",
+          "title": "收纳神器—盒子模型",
+          "sectionCode": "4.2.1",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P67"
+        },
+        {
+          "id": "mc_04_02",
+          "number": 16,
+          "code": "微课 4-2",
+          "title": "盒子模型的相关属性",
+          "sectionCode": "4.2.2",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "ready",
+          "pageRef": "P69"
+        },
+        {
+          "id": "mc_04_03",
+          "number": 17,
+          "code": "微课 4-3",
+          "title": "背景属性",
+          "sectionCode": "4.2.3",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P74"
+        },
+        {
+          "id": "mc_04_04",
+          "number": 18,
+          "code": "微课 4-4",
+          "title": "不透明度属性",
+          "sectionCode": "4.2.4",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P80"
+        },
+        {
+          "id": "mc_04_05",
+          "number": 19,
+          "code": "微课 4-5",
+          "title": "任务实现",
+          "sectionCode": "4.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P81"
+        }
+      ],
+      "microLessonCount": 5
+    },
+    {
+      "task_number": 5,
+      "task_id": "task05",
+      "title": "任务5 制作学院网站导航条",
+      "short_title": "制作学院网站导航条",
+      "status": "ready",
+      "page_start": 87,
+      "page_end": 98,
+      "sections": [
+        {
+          "code": "5.1",
+          "title": "任务描述",
+          "page": 88,
+          "level": 1,
+          "file": "1254f60908c9e6c08ee347e3c2a75777.jpg"
+        },
+        {
+          "code": "5.2",
+          "title": "知识准备",
+          "page": 88,
+          "level": 1,
+          "file": "1254f60908c9e6c08ee347e3c2a75777.jpg"
+        },
+        {
+          "code": "5.2.1",
+          "title": "无序列表样式设置",
+          "page": 88,
+          "level": 2,
+          "file": "1254f60908c9e6c08ee347e3c2a75777.jpg"
+        },
+        {
+          "code": "5.2.2",
+          "title": "超链接样式设置",
+          "page": 89,
+          "level": 2,
+          "file": "5e6f68b63b111e1d1354625adcba42e9.jpg"
+        },
+        {
+          "code": "5.2.3",
+          "title": "元素的类型与转换",
+          "page": 91,
+          "level": 2,
+          "file": "ad9915d504ee3ca32db2bab6f84b8cb9.jpg"
+        },
+        {
+          "code": "5.3",
+          "title": "任务实现",
+          "page": 94,
+          "level": 1,
+          "file": "72084a70ca2e5f02382d78cb567ef6cc.jpg"
+        },
+        {
+          "code": "5.3.1",
+          "title": "搭建学院网站导航条结构",
+          "page": 94,
+          "level": 2,
+          "file": "72084a70ca2e5f02382d78cb567ef6cc.jpg"
+        },
+        {
+          "code": "5.3.2",
+          "title": "定义学院网站导航条 CSS 样式",
+          "page": 95,
+          "level": 2,
+          "file": "8e2013ec9cb83cda464cc7f983374a4c.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 96,
+          "level": 1,
+          "file": "937f747469d06a5b9c1334082ee88716.jpg"
+        },
+        {
+          "code": "习题5",
+          "title": "习题 5",
+          "page": 96,
+          "level": 1,
+          "file": "937f747469d06a5b9c1334082ee88716.jpg"
+        },
+        {
+          "code": "实训5",
+          "title": "实训 5",
+          "page": 97,
+          "level": 1,
+          "file": "3581ff755ae842ad8c7c1231cce44f15.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读",
+          "page": 98,
+          "level": 1,
+          "file": "8181a0732261eee57f46c04e22d7ec21.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 5-1",
+          "title": "无序列表样式设置",
+          "page": 88,
+          "section": "5.2.1",
+          "pacing": "capsule_45_75s",
+          "global_index": 20,
+          "file": "1254f60908c9e6c08ee347e3c2a75777.jpg",
+          "id": "mc_05_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 5-2",
+          "title": "超链接样式设置",
+          "page": 89,
+          "section": "5.2.2",
+          "pacing": "capsule_45_75s",
+          "global_index": 21,
+          "file": "5e6f68b63b111e1d1354625adcba42e9.jpg",
+          "id": "mc_05_02",
+          "status": "planned"
+        },
+        {
+          "code": "微课 5-3",
+          "title": "元素的类型与转换",
+          "page": 91,
+          "section": "5.2.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 22,
+          "file": "ad9915d504ee3ca32db2bab6f84b8cb9.jpg",
+          "id": "mc_05_03",
+          "status": "ready"
+        },
+        {
+          "code": "微课 5-4",
+          "title": "制作垂直导航条",
+          "page": 92,
+          "section": "5.2.3",
+          "pacing": "capsule_45_75s",
+          "global_index": 23,
+          "file": "ad2f8c3978dc859f203b140d2d23f32e.jpg",
+          "id": "mc_05_04",
+          "status": "planned"
+        },
+        {
+          "code": "微课 5-5",
+          "title": "任务实现",
+          "page": 94,
+          "section": "5.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 24,
+          "file": "72084a70ca2e5f02382d78cb567ef6cc.jpg",
+          "id": "mc_05_05",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": {
+        "code": "5-6",
+        "title": "实训5参考步骤",
+        "page": 97,
+        "file": "3581ff755ae842ad8c7c1231cce44f15.jpg"
+      },
+      "modern_extension_hook": "用 Flexbox `display: flex; gap: 16px` 一键替代传统导航排版与手机端换行适配",
+      "cover_file": "217c74de4e476470874c5e014f0d4b2a.jpg",
+      "page_count": 12,
+      "content_file": "task05_content.json",
+      "microLessons": [
+        {
+          "id": "mc_05_01",
+          "number": 20,
+          "code": "微课 5-1",
+          "title": "无序列表样式设置",
+          "sectionCode": "5.2.1",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P88"
+        },
+        {
+          "id": "mc_05_02",
+          "number": 21,
+          "code": "微课 5-2",
+          "title": "超链接样式设置",
+          "sectionCode": "5.2.2",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P89"
+        },
+        {
+          "id": "mc_05_03",
+          "number": 22,
+          "code": "微课 5-3",
+          "title": "元素的类型与转换",
+          "sectionCode": "5.2.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "ready",
+          "pageRef": "P91"
+        },
+        {
+          "id": "mc_05_04",
+          "number": 23,
+          "code": "微课 5-4",
+          "title": "制作垂直导航条",
+          "sectionCode": "5.2.3",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P92"
+        },
+        {
+          "id": "mc_05_05",
+          "number": 24,
+          "code": "微课 5-5",
+          "title": "任务实现",
+          "sectionCode": "5.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P94"
+        }
+      ],
+      "microLessonCount": 5
+    },
+    {
+      "task_number": 6,
+      "task_id": "task06",
+      "title": "任务6 制作学院新闻块",
+      "short_title": "制作学院新闻块（浮动与边距）",
+      "status": "ready",
+      "page_start": 99,
+      "page_end": 114,
+      "sections": [
+        {
+          "code": "6.1",
+          "title": "任务描述",
+          "page": 100,
+          "level": 1,
+          "file": "4c89af4745cb4f802e6b4e6230f0ac18.jpg"
+        },
+        {
+          "code": "6.2",
+          "title": "知识准备",
+          "page": 100,
+          "level": 1,
+          "file": "4c89af4745cb4f802e6b4e6230f0ac18.jpg"
+        },
+        {
+          "code": "6.2.1",
+          "title": "元素的浮动",
+          "page": 100,
+          "level": 2,
+          "file": "4c89af4745cb4f802e6b4e6230f0ac18.jpg"
+        },
+        {
+          "code": "6.2.2",
+          "title": "块元素间的外边距",
+          "page": 104,
+          "level": 2,
+          "file": "40d712f8db7cc33238c1757cbeb73d33.jpg"
+        },
+        {
+          "code": "6.3",
+          "title": "任务实现",
+          "page": 109,
+          "level": 1,
+          "file": "aa6cef41b43087c96668eaf1fe3594f2.jpg"
+        },
+        {
+          "code": "6.3.1",
+          "title": "搭建学院新闻块页面结构",
+          "page": 109,
+          "level": 2,
+          "file": "aa6cef41b43087c96668eaf1fe3594f2.jpg"
+        },
+        {
+          "code": "6.3.2",
+          "title": "定义学院新闻块 CSS 样式",
+          "page": 110,
+          "level": 2,
+          "file": "2b0880542234540ec12dc674ffae3dc0.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 111,
+          "level": 1,
+          "file": "971f971077e8b542411708d304319337.jpg"
+        },
+        {
+          "code": "习题6",
+          "title": "习题 6",
+          "page": 112,
+          "level": 1,
+          "file": "4ce6ffadda7c8fe3c21ae257fcfb4507.jpg"
+        },
+        {
+          "code": "实训6",
+          "title": "实训 6",
+          "page": 112,
+          "level": 1,
+          "file": "4ce6ffadda7c8fe3c21ae257fcfb4507.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读：网页文字排版",
+          "page": 113,
+          "level": 1,
+          "file": "33d17dbf4bd6fd805aee64df84adea88.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 6-1",
+          "title": "元素的浮动",
+          "page": 100,
+          "section": "6.2.1",
+          "pacing": "four_act_2_4m",
+          "global_index": 25,
+          "file": "4c89af4745cb4f802e6b4e6230f0ac18.jpg",
+          "id": "mc_06_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 6-2",
+          "title": "块元素间的外边距",
+          "page": 104,
+          "section": "6.2.2",
+          "pacing": "four_act_2_4m",
+          "global_index": 26,
+          "file": "40d712f8db7cc33238c1757cbeb73d33.jpg",
+          "id": "mc_06_02",
+          "status": "planned"
+        },
+        {
+          "code": "微课 6-3",
+          "title": "创建学院网站中的一行",
+          "page": 106,
+          "section": "6.2.2",
+          "pacing": "four_act_2_4m",
+          "global_index": 27,
+          "file": "b116d4bccab662cf4346ed16081a2660.jpg",
+          "id": "mc_06_03",
+          "status": "planned"
+        },
+        {
+          "code": "微课 6-4",
+          "title": "任务实现",
+          "page": 109,
+          "section": "6.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 28,
+          "file": "aa6cef41b43087c96668eaf1fe3594f2.jpg",
+          "id": "mc_06_04",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": {
+        "code": "6-5",
+        "title": "实训6参考步骤",
+        "page": 112,
+        "file": "4ce6ffadda7c8fe3c21ae257fcfb4507.jpg"
+      },
+      "modern_extension_hook": "对比 `float` 高度塌陷排雷与现代 Flexbox `justify-content: space-between` 零塌陷新闻列表",
+      "cover_file": "bb7502bc2ead4859cc7a762efca2d6c7.jpg",
+      "page_count": 16,
+      "content_file": "task06_content.json",
+      "microLessons": [
+        {
+          "id": "mc_06_01",
+          "number": 25,
+          "code": "微课 6-1",
+          "title": "元素的浮动",
+          "sectionCode": "6.2.1",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P100"
+        },
+        {
+          "id": "mc_06_02",
+          "number": 26,
+          "code": "微课 6-2",
+          "title": "块元素间的外边距",
+          "sectionCode": "6.2.2",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P104"
+        },
+        {
+          "id": "mc_06_03",
+          "number": 27,
+          "code": "微课 6-3",
+          "title": "创建学院网站中的一行",
+          "sectionCode": "6.2.2",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P106"
+        },
+        {
+          "id": "mc_06_04",
+          "number": 28,
+          "code": "微课 6-4",
+          "title": "任务实现",
+          "sectionCode": "6.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P109"
+        }
+      ],
+      "microLessonCount": 4
+    },
+    {
+      "task_number": 7,
+      "task_id": "task07",
+      "title": "任务7 制作学生信息表",
+      "short_title": "制作学生信息表（表格）",
+      "status": "ready",
+      "page_start": 115,
+      "page_end": 126,
+      "sections": [
+        {
+          "code": "7.1",
+          "title": "任务描述",
+          "page": 116,
+          "level": 1,
+          "file": "eaa636171c9c0773a4f3751a1b7c50c7.jpg"
+        },
+        {
+          "code": "7.2",
+          "title": "知识准备",
+          "page": 116,
+          "level": 1,
+          "file": "eaa636171c9c0773a4f3751a1b7c50c7.jpg"
+        },
+        {
+          "code": "7.2.1",
+          "title": "表格标记",
+          "page": 116,
+          "level": 2,
+          "file": "eaa636171c9c0773a4f3751a1b7c50c7.jpg"
+        },
+        {
+          "code": "7.2.2",
+          "title": "合并单元格",
+          "page": 118,
+          "level": 2,
+          "file": "20c7c0c134fae59a0544a2385b6cb3ca.jpg"
+        },
+        {
+          "code": "7.2.3",
+          "title": "使用 CSS 定义表格样式",
+          "page": 119,
+          "level": 2,
+          "file": "682cadf47477d5dec3b751a9b2a9698c.jpg"
+        },
+        {
+          "code": "7.3",
+          "title": "任务实现",
+          "page": 121,
+          "level": 1,
+          "file": "a6158dcd9727c55fc9244529e933c590.jpg"
+        },
+        {
+          "code": "7.3.1",
+          "title": "搭建学生信息表结构",
+          "page": 121,
+          "level": 2,
+          "file": "a6158dcd9727c55fc9244529e933c590.jpg"
+        },
+        {
+          "code": "7.3.2",
+          "title": "定义学生信息表 CSS 样式",
+          "page": 123,
+          "level": 2,
+          "file": "7e0fb696f2c29432d51729d4f29a5e19.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 124,
+          "level": 1,
+          "file": "1aed95def10ea0209d0fff1544f60479.jpg"
+        },
+        {
+          "code": "习题7",
+          "title": "习题 7",
+          "page": 125,
+          "level": 1,
+          "file": "44bd4c22b7aedf79588b01437dfae775.jpg"
+        },
+        {
+          "code": "实训7",
+          "title": "实训 7",
+          "page": 125,
+          "level": 1,
+          "file": "44bd4c22b7aedf79588b01437dfae775.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读",
+          "page": 126,
+          "level": 1,
+          "file": "c7c1bb5f7ced82363b95173d06de54d5.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 7-1",
+          "title": "表格标记",
+          "page": 116,
+          "section": "7.2.1",
+          "pacing": "capsule_45_75s",
+          "global_index": 29,
+          "file": "eaa636171c9c0773a4f3751a1b7c50c7.jpg",
+          "id": "mc_07_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 7-2",
+          "title": "合并单元格",
+          "page": 118,
+          "section": "7.2.2",
+          "pacing": "four_act_2_4m",
+          "global_index": 30,
+          "file": "20c7c0c134fae59a0544a2385b6cb3ca.jpg",
+          "id": "mc_07_02",
+          "status": "planned"
+        },
+        {
+          "code": "微课 7-3",
+          "title": "使用CSS定义表格样式",
+          "page": 119,
+          "section": "7.2.3",
+          "pacing": "capsule_45_75s",
+          "global_index": 31,
+          "file": "682cadf47477d5dec3b751a9b2a9698c.jpg",
+          "id": "mc_07_03",
+          "status": "planned"
+        },
+        {
+          "code": "微课 7-4",
+          "title": "任务实现",
+          "page": 121,
+          "section": "7.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 32,
+          "file": "a6158dcd9727c55fc9244529e933c590.jpg",
+          "id": "mc_07_04",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": {
+        "code": "7-5",
+        "title": "实训7参考步骤",
+        "page": 125,
+        "file": "44bd4c22b7aedf79588b01437dfae775.jpg"
+      },
+      "modern_extension_hook": "手机端宽表格横向滑动容器 `overflow-x: auto`、斑马纹 `nth-child(even)` 与悬停高亮",
+      "cover_file": "610f3531b7da31e64ef630d70c2233be.jpg",
+      "page_count": 12,
+      "content_file": "task07_content.json",
+      "microLessons": [
+        {
+          "id": "mc_07_01",
+          "number": 29,
+          "code": "微课 7-1",
+          "title": "表格标记",
+          "sectionCode": "7.2.1",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P116"
+        },
+        {
+          "id": "mc_07_02",
+          "number": 30,
+          "code": "微课 7-2",
+          "title": "合并单元格",
+          "sectionCode": "7.2.2",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P118"
+        },
+        {
+          "id": "mc_07_03",
+          "number": 31,
+          "code": "微课 7-3",
+          "title": "使用CSS定义表格样式",
+          "sectionCode": "7.2.3",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P119"
+        },
+        {
+          "id": "mc_07_04",
+          "number": 32,
+          "code": "微课 7-4",
+          "title": "任务实现",
+          "sectionCode": "7.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P121"
+        }
+      ],
+      "microLessonCount": 4
+    },
+    {
+      "task_number": 8,
+      "task_id": "task08",
+      "title": "任务8 制作学生问卷调查表单",
+      "short_title": "制作学生问卷调查表单",
+      "status": "ready",
+      "page_start": 127,
+      "page_end": 140,
+      "sections": [
+        {
+          "code": "8.1",
+          "title": "任务描述",
+          "page": 128,
+          "level": 1,
+          "file": "cbb6dd2faaf828b5306a451ff0d9752c.jpg"
+        },
+        {
+          "code": "8.2",
+          "title": "知识准备",
+          "page": 128,
+          "level": 1,
+          "file": "cbb6dd2faaf828b5306a451ff0d9752c.jpg"
+        },
+        {
+          "code": "8.2.1",
+          "title": "认识表单",
+          "page": 128,
+          "level": 2,
+          "file": "cbb6dd2faaf828b5306a451ff0d9752c.jpg"
+        },
+        {
+          "code": "8.2.2",
+          "title": "表单标记",
+          "page": 129,
+          "level": 2,
+          "file": "ba591474a705c7aa2c1ca53ca10c41c0.jpg"
+        },
+        {
+          "code": "8.2.3",
+          "title": "表单控件",
+          "page": 129,
+          "level": 2,
+          "file": "ba591474a705c7aa2c1ca53ca10c41c0.jpg"
+        },
+        {
+          "code": "8.2.4",
+          "title": "使用 CSS 定义表单样式",
+          "page": 133,
+          "level": 2,
+          "file": "c1b88e28010be815153eba174ff0dda4.jpg"
+        },
+        {
+          "code": "8.3",
+          "title": "任务实现",
+          "page": 135,
+          "level": 1,
+          "file": "caefa503eff45d1d6482d44e04867a42.jpg"
+        },
+        {
+          "code": "8.3.1",
+          "title": "搭建学生问卷调查表单页面结构",
+          "page": 135,
+          "level": 2,
+          "file": "caefa503eff45d1d6482d44e04867a42.jpg"
+        },
+        {
+          "code": "8.3.2",
+          "title": "使用 CSS 定义学生问卷调查表单页面样式",
+          "page": 137,
+          "level": 2,
+          "file": "44d6772e0f8fa5945844e11e0d5b50bd.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 138,
+          "level": 1,
+          "file": "78b1a197b91999f00186aa5978dd4232.jpg"
+        },
+        {
+          "code": "习题8",
+          "title": "习题 8",
+          "page": 138,
+          "level": 1,
+          "file": "78b1a197b91999f00186aa5978dd4232.jpg"
+        },
+        {
+          "code": "实训8",
+          "title": "实训 8",
+          "page": 140,
+          "level": 1,
+          "file": "38a1f2f2f7dd6cb80a67f9d14ec3cee0.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读",
+          "page": 140,
+          "level": 1,
+          "file": "38a1f2f2f7dd6cb80a67f9d14ec3cee0.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 8-1",
+          "title": "表单及表单标记",
+          "page": 128,
+          "section": "8.2.1 / 8.2.2",
+          "pacing": "capsule_45_75s",
+          "global_index": 33,
+          "file": "cbb6dd2faaf828b5306a451ff0d9752c.jpg",
+          "id": "mc_08_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 8-2",
+          "title": "input控件",
+          "page": 130,
+          "section": "8.2.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 34,
+          "file": "688c02caca24d7b956a624260bead5d0.jpg",
+          "id": "mc_08_02",
+          "status": "planned"
+        },
+        {
+          "code": "微课 8-3",
+          "title": "textarea控件",
+          "page": 131,
+          "section": "8.2.3",
+          "pacing": "capsule_45_75s",
+          "global_index": 35,
+          "file": "fe6a4677fc598fd7b2fa8bc9aeea3c86.jpg",
+          "id": "mc_08_03",
+          "status": "planned"
+        },
+        {
+          "code": "微课 8-4",
+          "title": "select控件",
+          "page": 132,
+          "section": "8.2.3",
+          "pacing": "capsule_45_75s",
+          "global_index": 36,
+          "file": "940ce386faa1c2fa1c620730fd0e1be3.jpg",
+          "id": "mc_08_04",
+          "status": "planned"
+        },
+        {
+          "code": "微课 8-5",
+          "title": "使用CSS定义表单样式",
+          "page": 133,
+          "section": "8.2.4",
+          "pacing": "capsule_45_75s",
+          "global_index": 37,
+          "file": "c1b88e28010be815153eba174ff0dda4.jpg",
+          "id": "mc_08_05",
+          "status": "planned"
+        },
+        {
+          "code": "微课 8-6",
+          "title": "任务实现",
+          "page": 135,
+          "section": "8.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 38,
+          "file": "caefa503eff45d1d6482d44e04867a42.jpg",
+          "id": "mc_08_06",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": {
+        "code": "8-7",
+        "title": "实训8参考步骤",
+        "page": 140,
+        "file": "38a1f2f2f7dd6cb80a67f9d14ec3cee0.jpg"
+      },
+      "modern_extension_hook": "5 行极简 JavaScript 敲门砖：拦截表单提交并弹出友好校验提示 + 现代 `:focus-visible` 高亮",
+      "cover_file": "862ef024ae5d36b3362f2c0a6759bd1d.jpg",
+      "page_count": 14,
+      "content_file": "task08_content.json",
+      "microLessons": [
+        {
+          "id": "mc_08_01",
+          "number": 33,
+          "code": "微课 8-1",
+          "title": "表单及表单标记",
+          "sectionCode": "8.2.1 / 8.2.2",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P128"
+        },
+        {
+          "id": "mc_08_02",
+          "number": 34,
+          "code": "微课 8-2",
+          "title": "input控件",
+          "sectionCode": "8.2.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P130"
+        },
+        {
+          "id": "mc_08_03",
+          "number": 35,
+          "code": "微课 8-3",
+          "title": "textarea控件",
+          "sectionCode": "8.2.3",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P131"
+        },
+        {
+          "id": "mc_08_04",
+          "number": 36,
+          "code": "微课 8-4",
+          "title": "select控件",
+          "sectionCode": "8.2.3",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P132"
+        },
+        {
+          "id": "mc_08_05",
+          "number": 37,
+          "code": "微课 8-5",
+          "title": "使用CSS定义表单样式",
+          "sectionCode": "8.2.4",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P133"
+        },
+        {
+          "id": "mc_08_06",
+          "number": 38,
+          "code": "微课 8-6",
+          "title": "任务实现",
+          "sectionCode": "8.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P135"
+        }
+      ],
+      "microLessonCount": 6
+    },
+    {
+      "task_number": 9,
+      "task_id": "task09",
+      "title": "任务9 制作学院风景墙页面",
+      "short_title": "制作学院风景墙页面（过渡与变形）",
+      "status": "ready",
+      "page_start": 141,
+      "page_end": 156,
+      "sections": [
+        {
+          "code": "9.1",
+          "title": "任务描述",
+          "page": 142,
+          "level": 1,
+          "file": "2dd5545fd20fcc027cd7beb79dca69cb.jpg"
+        },
+        {
+          "code": "9.2",
+          "title": "知识准备",
+          "page": 142,
+          "level": 1,
+          "file": "2dd5545fd20fcc027cd7beb79dca69cb.jpg"
+        },
+        {
+          "code": "9.2.1",
+          "title": "过渡属性",
+          "page": 142,
+          "level": 2,
+          "file": "2dd5545fd20fcc027cd7beb79dca69cb.jpg"
+        },
+        {
+          "code": "9.2.2",
+          "title": "变形属性",
+          "page": 148,
+          "level": 2,
+          "file": "a9b12bf38824cc2c34e4c77374befd69.jpg"
+        },
+        {
+          "code": "9.3",
+          "title": "任务实现",
+          "page": 151,
+          "level": 1,
+          "file": "9a8abee5450d463db0de2b2b0b2723ce.jpg"
+        },
+        {
+          "code": "9.3.1",
+          "title": "搭建学院风景墙页面结构",
+          "page": 151,
+          "level": 2,
+          "file": "9a8abee5450d463db0de2b2b0b2723ce.jpg"
+        },
+        {
+          "code": "9.3.2",
+          "title": "定义学院风景墙页面 CSS 样式",
+          "page": 152,
+          "level": 2,
+          "file": "151fd580d2ce295a9da343302ef320cc.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 153,
+          "level": 1,
+          "file": "f113196476ce7415fa5fa3986e32a854.jpg"
+        },
+        {
+          "code": "习题9",
+          "title": "习题 9",
+          "page": 154,
+          "level": 1,
+          "file": "f8988623819b1b02e9deb5a34432f7f0.jpg"
+        },
+        {
+          "code": "实训9",
+          "title": "实训 9",
+          "page": 155,
+          "level": 1,
+          "file": "587064561340237d9eff433ca74974e6.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读：HTML5 的 canvas 元素",
+          "page": 156,
+          "level": 1,
+          "file": "64296afee6e7aac560caf17b65478929.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 9-1",
+          "title": "过渡属性",
+          "page": 142,
+          "section": "9.2.1",
+          "pacing": "four_act_2_4m",
+          "global_index": 39,
+          "file": "2dd5545fd20fcc027cd7beb79dca69cb.jpg",
+          "id": "mc_09_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 9-2",
+          "title": "遮罩效果",
+          "page": 146,
+          "section": "9.2.1",
+          "pacing": "four_act_2_4m",
+          "global_index": 40,
+          "file": "28c34058fd178c3b6a1eae8f0a6c1b89.jpg",
+          "id": "mc_09_02",
+          "status": "planned"
+        },
+        {
+          "code": "微课 9-3",
+          "title": "变形属性",
+          "page": 148,
+          "section": "9.2.2",
+          "pacing": "four_act_2_4m",
+          "global_index": 41,
+          "file": "a9b12bf38824cc2c34e4c77374befd69.jpg",
+          "id": "mc_09_03",
+          "status": "ready"
+        },
+        {
+          "code": "微课 9-4",
+          "title": "任务实现",
+          "page": 151,
+          "section": "9.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 42,
+          "file": "9a8abee5450d463db0de2b2b0b2723ce.jpg",
+          "id": "mc_09_04",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": {
+        "code": "9-5",
+        "title": "实训9参考步骤",
+        "page": 155,
+        "file": "587064561340237d9eff433ca74974e6.jpg"
+      },
+      "modern_extension_hook": "CSS Grid 自适应相册墙 `grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))` 与平滑微交互",
+      "cover_file": "ab6e049de5bbac5a819a987b70fa1b95.jpg",
+      "page_count": 16,
+      "content_file": "task09_content.json",
+      "microLessons": [
+        {
+          "id": "mc_09_01",
+          "number": 39,
+          "code": "微课 9-1",
+          "title": "过渡属性",
+          "sectionCode": "9.2.1",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P142"
+        },
+        {
+          "id": "mc_09_02",
+          "number": 40,
+          "code": "微课 9-2",
+          "title": "遮罩效果",
+          "sectionCode": "9.2.1",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P146"
+        },
+        {
+          "id": "mc_09_03",
+          "number": 41,
+          "code": "微课 9-3",
+          "title": "变形属性",
+          "sectionCode": "9.2.2",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "ready",
+          "pageRef": "P148"
+        },
+        {
+          "id": "mc_09_04",
+          "number": 42,
+          "code": "微课 9-4",
+          "title": "任务实现",
+          "sectionCode": "9.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P151"
+        }
+      ],
+      "microLessonCount": 4
+    },
+    {
+      "task_number": 10,
+      "task_id": "task10",
+      "title": "任务10 布局学院网站主页",
+      "short_title": "布局学院网站主页（多列与通栏）",
+      "status": "ready",
+      "page_start": 157,
+      "page_end": 170,
+      "sections": [
+        {
+          "code": "10.1",
+          "title": "任务描述",
+          "page": 158,
+          "level": 1,
+          "file": "94c954971f369f9cf563e85ca902f43d.jpg"
+        },
+        {
+          "code": "10.2",
+          "title": "知识准备",
+          "page": 158,
+          "level": 1,
+          "file": "94c954971f369f9cf563e85ca902f43d.jpg"
+        },
+        {
+          "code": "10.2.1",
+          "title": "单列布局",
+          "page": 158,
+          "level": 2,
+          "file": "94c954971f369f9cf563e85ca902f43d.jpg"
+        },
+        {
+          "code": "10.2.2",
+          "title": "二列布局",
+          "page": 160,
+          "level": 2,
+          "file": "7900631625ecfc10225b69e220f6d7e7.jpg"
+        },
+        {
+          "code": "10.2.3",
+          "title": "三列布局",
+          "page": 162,
+          "level": 2,
+          "file": "728bf9301d5ae64e8aaa8411cda69e9f.jpg"
+        },
+        {
+          "code": "10.2.4",
+          "title": "通栏布局",
+          "page": 164,
+          "level": 2,
+          "file": "7f658a7869f7567ff5644b11382d140b.jpg"
+        },
+        {
+          "code": "10.3",
+          "title": "任务实现",
+          "page": 164,
+          "level": 1,
+          "file": "7f658a7869f7567ff5644b11382d140b.jpg"
+        },
+        {
+          "code": "10.3.1",
+          "title": "搭建布局块结构",
+          "page": 164,
+          "level": 2,
+          "file": "7f658a7869f7567ff5644b11382d140b.jpg"
+        },
+        {
+          "code": "10.3.2",
+          "title": "定义布局块 CSS 样式",
+          "page": 165,
+          "level": 2,
+          "file": "3cf3212fe5a74bbff30976db7f5be179.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 168,
+          "level": 1,
+          "file": "c936de250c64f5290fe2a4f330671656.jpg"
+        },
+        {
+          "code": "习题10",
+          "title": "习题 10",
+          "page": 169,
+          "level": 1,
+          "file": "667030728c61f4fbd274518777b9373c.jpg"
+        },
+        {
+          "code": "实训10",
+          "title": "实训 10",
+          "page": 169,
+          "level": 1,
+          "file": "667030728c61f4fbd274518777b9373c.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读：响应式布局",
+          "page": 170,
+          "level": 1,
+          "file": "476fc13c6f6edfeb356885e7a3725ac7.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 10-1",
+          "title": "单列布局",
+          "page": 158,
+          "section": "10.2.1",
+          "pacing": "capsule_45_75s",
+          "global_index": 43,
+          "file": "94c954971f369f9cf563e85ca902f43d.jpg",
+          "id": "mc_10_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 10-2",
+          "title": "二列布局",
+          "page": 160,
+          "section": "10.2.2",
+          "pacing": "four_act_2_4m",
+          "global_index": 44,
+          "file": "7900631625ecfc10225b69e220f6d7e7.jpg",
+          "id": "mc_10_02",
+          "status": "planned"
+        },
+        {
+          "code": "微课 10-3",
+          "title": "三列布局",
+          "page": 162,
+          "section": "10.2.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 45,
+          "file": "728bf9301d5ae64e8aaa8411cda69e9f.jpg",
+          "id": "mc_10_03",
+          "status": "planned"
+        },
+        {
+          "code": "微课 10-4",
+          "title": "任务实现",
+          "page": 164,
+          "section": "10.3",
+          "pacing": "four_act_2_4m",
+          "global_index": 46,
+          "file": "7f658a7869f7567ff5644b11382d140b.jpg",
+          "id": "mc_10_04",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": {
+        "code": "10-5",
+        "title": "实训10参考步骤",
+        "page": 169,
+        "file": "667030728c61f4fbd274518777b9373c.jpg"
+      },
+      "modern_extension_hook": "Flexbox + Grid 重构二列/三列/通栏布局 + `@media (max-width: 768px)` 手机端自动折叠单列",
+      "cover_file": "dc352d364643deff0babfd75e1672fb0.jpg",
+      "page_count": 14,
+      "content_file": "task10_content.json",
+      "microLessons": [
+        {
+          "id": "mc_10_01",
+          "number": 43,
+          "code": "微课 10-1",
+          "title": "单列布局",
+          "sectionCode": "10.2.1",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P158"
+        },
+        {
+          "id": "mc_10_02",
+          "number": 44,
+          "code": "微课 10-2",
+          "title": "二列布局",
+          "sectionCode": "10.2.2",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P160"
+        },
+        {
+          "id": "mc_10_03",
+          "number": 45,
+          "code": "微课 10-3",
+          "title": "三列布局",
+          "sectionCode": "10.2.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P162"
+        },
+        {
+          "id": "mc_10_04",
+          "number": 46,
+          "code": "微课 10-4",
+          "title": "任务实现",
+          "sectionCode": "10.3",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P164"
+        }
+      ],
+      "microLessonCount": 4
+    },
+    {
+      "task_number": 11,
+      "task_id": "task11",
+      "title": "任务11 完整项目：制作学院网站",
+      "short_title": "完整项目：制作学院网站",
+      "status": "ready",
+      "page_start": 171,
+      "page_end": 203,
+      "sections": [
+        {
+          "code": "11.1",
+          "title": "任务描述",
+          "page": 172,
+          "level": 1,
+          "file": "6511bb112615dc3d68cb9d3bd63bdead.jpg"
+        },
+        {
+          "code": "11.2",
+          "title": "网站规划",
+          "page": 172,
+          "level": 1,
+          "file": "6511bb112615dc3d68cb9d3bd63bdead.jpg"
+        },
+        {
+          "code": "11.3",
+          "title": "效果图设计",
+          "page": 173,
+          "level": 1,
+          "file": "226c4e32e2ee7e0a5c70b129b62fab7b.jpg"
+        },
+        {
+          "code": "11.3.1",
+          "title": "效果图设计原则",
+          "page": 173,
+          "level": 2,
+          "file": "226c4e32e2ee7e0a5c70b129b62fab7b.jpg"
+        },
+        {
+          "code": "11.3.2",
+          "title": "效果图设计步骤",
+          "page": 173,
+          "level": 2,
+          "file": "226c4e32e2ee7e0a5c70b129b62fab7b.jpg"
+        },
+        {
+          "code": "11.3.3",
+          "title": "效果图切片导出素材",
+          "page": 178,
+          "level": 2,
+          "file": "3505544c0a4b633b4eff5386f66b99bb.jpg"
+        },
+        {
+          "code": "11.4",
+          "title": "制作网站主页",
+          "page": 178,
+          "level": 1,
+          "file": "3505544c0a4b633b4eff5386f66b99bb.jpg"
+        },
+        {
+          "code": "11.5",
+          "title": "制作新闻列表页",
+          "page": 194,
+          "level": 1,
+          "file": "5382333349713fa86314606fe5df36dd.jpg"
+        },
+        {
+          "code": "11.6",
+          "title": "制作新闻详情页",
+          "page": 199,
+          "level": 1,
+          "file": "21495ee675be53114fc3d06036751253.jpg"
+        },
+        {
+          "code": "11.7",
+          "title": "制作视频宣传页",
+          "page": 200,
+          "level": 1,
+          "file": "d81617502da3f66e291f76e90b228e60.jpg"
+        },
+        {
+          "code": "任务小结",
+          "title": "任务小结",
+          "page": 202,
+          "level": 1,
+          "file": "44e074c70195dbcdcafdfb698b7be7ba.jpg"
+        },
+        {
+          "code": "实训11",
+          "title": "实训 11",
+          "page": 202,
+          "level": 1,
+          "file": "44e074c70195dbcdcafdfb698b7be7ba.jpg"
+        },
+        {
+          "code": "扩展阅读",
+          "title": "扩展阅读：网页的配色原则",
+          "page": 203,
+          "level": 1,
+          "file": "1b77699e7e6c235480ac097391e72f81.jpg"
+        }
+      ],
+      "micro_courses": [
+        {
+          "code": "微课 11-1",
+          "title": "网站规划",
+          "page": 172,
+          "section": "11.2",
+          "pacing": "capsule_45_75s",
+          "global_index": 47,
+          "file": "6511bb112615dc3d68cb9d3bd63bdead.jpg",
+          "id": "mc_11_01",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-2",
+          "title": "效果图设计步骤",
+          "page": 173,
+          "section": "11.3.2",
+          "pacing": "four_act_2_4m",
+          "global_index": 48,
+          "file": "226c4e32e2ee7e0a5c70b129b62fab7b.jpg",
+          "id": "mc_11_02",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-3",
+          "title": "制作主页上部",
+          "page": 178,
+          "section": "11.4",
+          "pacing": "four_act_2_4m",
+          "global_index": 49,
+          "file": "3505544c0a4b633b4eff5386f66b99bb.jpg",
+          "id": "mc_11_03",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-4",
+          "title": "制作主体部分第一行",
+          "page": 182,
+          "section": "11.4",
+          "pacing": "four_act_2_4m",
+          "global_index": 50,
+          "file": "4fc681e4c8551c19d472f8834340e95f.jpg",
+          "id": "mc_11_04",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-5",
+          "title": "制作主体部分第二行",
+          "page": 185,
+          "section": "11.4",
+          "pacing": "four_act_2_4m",
+          "global_index": 51,
+          "file": "84c0998d05f0898bab00a069dbf6120b.jpg",
+          "id": "mc_11_05",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-6",
+          "title": "制作主体部分第三行",
+          "page": 188,
+          "section": "11.4",
+          "pacing": "four_act_2_4m",
+          "global_index": 52,
+          "file": "12559018d19f40fd0bb22816f2c56ad6.jpg",
+          "id": "mc_11_06",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-7",
+          "title": "制作主体部分第四行和第五行",
+          "page": 189,
+          "section": "11.4",
+          "pacing": "four_act_2_4m",
+          "global_index": 53,
+          "file": "6a4c544f5a3b226fc60f801c87f400d1.jpg",
+          "id": "mc_11_07",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-8",
+          "title": "制作友情链接和版权信息部分",
+          "page": 192,
+          "section": "11.4",
+          "pacing": "capsule_45_75s",
+          "global_index": 54,
+          "file": "9ed2c06ad6431147a3f8ad2c01321ed8.jpg",
+          "id": "mc_11_08",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-9",
+          "title": "制作新闻列表页",
+          "page": 194,
+          "section": "11.5",
+          "pacing": "four_act_2_4m",
+          "global_index": 55,
+          "file": "5382333349713fa86314606fe5df36dd.jpg",
+          "id": "mc_11_09",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-10",
+          "title": "制作新闻详情页",
+          "page": 199,
+          "section": "11.6",
+          "pacing": "four_act_2_4m",
+          "global_index": 56,
+          "file": "21495ee675be53114fc3d06036751253.jpg",
+          "id": "mc_11_10",
+          "status": "planned"
+        },
+        {
+          "code": "微课 11-11",
+          "title": "制作视频宣传页",
+          "page": 201,
+          "section": "11.7",
+          "pacing": "four_act_2_4m",
+          "global_index": 57,
+          "file": "bb01bf670d54ac97a772be936e85e0d8.jpg",
+          "id": "mc_11_11",
+          "status": "planned"
+        }
+      ],
+      "practice_qr": null,
+      "modern_extension_hook": "5 行极简 JS 暗黑模式切换 + 3 分钟免费部署上线（GitHub Pages / EdgeOne Pages / Vercel）",
+      "cover_file": "2060756f929f0501f3045e4e7ae7a951.jpg",
+      "page_count": 33,
+      "content_file": "task11_content.json",
+      "microLessons": [
+        {
+          "id": "mc_11_01",
+          "number": 47,
+          "code": "微课 11-1",
+          "title": "网站规划",
+          "sectionCode": "11.2",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P172"
+        },
+        {
+          "id": "mc_11_02",
+          "number": 48,
+          "code": "微课 11-2",
+          "title": "效果图设计步骤",
+          "sectionCode": "11.3.2",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P173"
+        },
+        {
+          "id": "mc_11_03",
+          "number": 49,
+          "code": "微课 11-3",
+          "title": "制作主页上部",
+          "sectionCode": "11.4",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P178"
+        },
+        {
+          "id": "mc_11_04",
+          "number": 50,
+          "code": "微课 11-4",
+          "title": "制作主体部分第一行",
+          "sectionCode": "11.4",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P182"
+        },
+        {
+          "id": "mc_11_05",
+          "number": 51,
+          "code": "微课 11-5",
+          "title": "制作主体部分第二行",
+          "sectionCode": "11.4",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P185"
+        },
+        {
+          "id": "mc_11_06",
+          "number": 52,
+          "code": "微课 11-6",
+          "title": "制作主体部分第三行",
+          "sectionCode": "11.4",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P188"
+        },
+        {
+          "id": "mc_11_07",
+          "number": 53,
+          "code": "微课 11-7",
+          "title": "制作主体部分第四行和第五行",
+          "sectionCode": "11.4",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P189"
+        },
+        {
+          "id": "mc_11_08",
+          "number": 54,
+          "code": "微课 11-8",
+          "title": "制作友情链接和版权信息部分",
+          "sectionCode": "11.4",
+          "durationHint": "45-75 秒",
+          "format": "capsule",
+          "status": "planned",
+          "pageRef": "P192"
+        },
+        {
+          "id": "mc_11_09",
+          "number": 55,
+          "code": "微课 11-9",
+          "title": "制作新闻列表页",
+          "sectionCode": "11.5",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P194"
+        },
+        {
+          "id": "mc_11_10",
+          "number": 56,
+          "code": "微课 11-10",
+          "title": "制作新闻详情页",
+          "sectionCode": "11.6",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P199"
+        },
+        {
+          "id": "mc_11_11",
+          "number": 57,
+          "code": "微课 11-11",
+          "title": "制作视频宣传页",
+          "sectionCode": "11.7",
+          "durationHint": "2-4 分钟",
+          "format": "four-act",
+          "status": "planned",
+          "pageRef": "P201"
+        }
+      ],
+      "microLessonCount": 11
+    }
+  ]
+}

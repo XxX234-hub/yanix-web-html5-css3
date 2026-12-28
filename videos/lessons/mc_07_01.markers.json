@@ -1,0 +1,334 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_07_01",
+  "lessonId": "mc_07_01",
+  "code": "微课 7-1",
+  "title": "微课 7-1 · 表格标记",
+  "task_number": 7,
+  "section": "7.2.1",
+  "page": 116,
+  "theme_id": "t07",
+  "theme_name": "精密坐标制表台",
+  "hall_name": "拾级小阁",
+  "verify_badge": "TABLE GRID · TR/TH/TD ✓",
+  "video_file": "mc_07_01.mp4",
+  "vtt_file": "mc_07_01.vtt",
+  "poster_file": "/videos/posters/mc_07_01.jpg",
+  "duration_sec": 54.878,
+  "durationSec": 54.878,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.086,
+      "endSec": 5.086,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.086,
+      "startSec": 5.086,
+      "end": 14.487,
+      "endSec": 14.487,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.487,
+      "startSec": 14.487,
+      "end": 33.784,
+      "endSec": 33.784,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.784,
+      "startSec": 33.784,
+      "end": 54.878,
+      "endSec": 54.878,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.086,
+      "endSec": 5.086,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.086,
+      "startSec": 5.086,
+      "end": 14.487,
+      "endSec": 14.487,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.487,
+      "startSec": 14.487,
+      "end": 33.784,
+      "endSec": 33.784,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.784,
+      "startSec": 33.784,
+      "end": 54.878,
+      "endSec": 54.878,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-07-01-1",
+      "atSec": 13.99,
+      "triggerSec": 13.99,
+      "ratio": 0.2549,
+      "title": "表头标记",
+      "conceptTag": "表头标记",
+      "question": "在 HTML 表格中，专门用来定义“自动加粗且居中显示”的表头单元格标记是？",
+      "options": [
+        "<th>",
+        "<td>",
+        "<tr>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "精准记忆！th = table header，td = table data，tr = table row。",
+      "praise": "精准记忆！th = table header，td = table data，tr = table row。",
+      "wrongHint": "点拨：这是原书习题 7 原题！tr 是行，td 是普通数据格，th 才是默认加粗居中的表头单元格。",
+      "hint": "点拨：这是原书习题 7 原题！tr 是行，td 是普通数据格，th 才是默认加粗居中的表头单元格。",
+      "sandboxFile": "chapter07/example01.html"
+    },
+    {
+      "id": "cp-07-01-2",
+      "atSec": 25.1,
+      "triggerSec": 25.1,
+      "ratio": 0.4574,
+      "title": "列数决定机制",
+      "conceptTag": "列数决定机制",
+      "question": "在没有合并单元格的普通 HTML 表格里，表格一共有多少列取决于？",
+      "options": [
+        "一行 <tr> 中包含的单元格（th/td）数量",
+        "一共写了多少个 <table> 标签",
+        "表格 border 属性的数值"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "结构透彻！<tr> 决定行数，每行里的单元格数决定列数。",
+      "praise": "结构透彻！<tr> 决定行数，每行里的单元格数决定列数。",
+      "wrongHint": "点拨：HTML 没有专门的“列容器”，一行里有 5 个 td/th，表格就有 5 列。",
+      "hint": "点拨：HTML 没有专门的“列容器”，一行里有 5 个 td/th，表格就有 5 列。",
+      "sandboxFile": "chapter07/example01.html"
+    },
+    {
+      "id": "cp-07-01-3",
+      "atSec": 36.78,
+      "triggerSec": 36.78,
+      "ratio": 0.6702,
+      "title": "表格语义规范",
+      "conceptTag": "表格语义规范",
+      "question": "为整张学生成绩表添加顶部居中表格标题，标准 HTML 语义标签是？",
+      "options": [
+        "<caption>",
+        "<title>",
+        "<th>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "细节满满！<caption> 紧贴 <table> 开始标签之后写，语义最地道。",
+      "praise": "细节满满！<caption> 紧贴 <table> 开始标签之后写，语义最地道。",
+      "wrongHint": "点拨：<title> 是浏览器标签页标题，表格专属的标题标记是 <caption>。",
+      "hint": "点拨：<title> 是浏览器标签页标题，表格专属的标题标记是 <caption>。",
+      "sandboxFile": "chapter07/example01.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_07_01_hook_01",
+      "start": 0.35,
+      "end": 4.956,
+      "summary": "敲了一堆 table 和 td，打开浏览器怎么一条表格线都看不见？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_07_01_analogy_02",
+      "start": 5.236,
+      "end": 14.297,
+      "summary": "表格默认是不画线的隐形账簿：记住三层口诀——table 是整张表，tr 画出一横行，th 是加粗表头，td 才是装数据的格子。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_07_01_demo_03",
+      "start": 14.637,
+      "end": 22.57,
+      "summary": "表头用 th 会自动居中加粗，数据乖乖放进 tbody 的 td 里，再配 CSS 细边框，学生名册瞬间规整。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_07_01_demo_detail",
+      "start": 22.89,
+      "end": 33.614,
+      "summary": "拆解原书实操细节：HTML 表格按“先画整表 -> 再画每一行 tr -> 每行里切分单元格 th/td”的顺序搭建，列数由一行里的单元格个数决定。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_07_01_pitfall_check",
+      "start": 33.934,
+      "end": 47.384,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“HTML 表格默认边框为 0，且必须按 table > tr > th/td 三层严格嵌套”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_07_01_modern_04",
+      "start": 47.724,
+      "end": 53.398,
+      "summary": "永远别拿 table 去画整个网页大布局，表格专职展示二维数据表才最专业。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-07-01-1",
+      "time_sec": 13.99,
+      "title": "表头标记",
+      "prompt": "在 HTML 表格中，专门用来定义“自动加粗且居中显示”的表头单元格标记是？",
+      "filename": "chapter07/example01.html",
+      "code_before": "<table><tr><td>张三</td><td>软件1班</td></tr></table> <!-- 零边框看不出是表 -->",
+      "code_after": "<table>\n  <thead>\n    <tr><th>学号</th><th>姓名</th><th>班级</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>202601</td><td>李华</td><td>软件1班</td></tr>\n  </tbody>\n</table>",
+      "highlight_lines": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "verify_badge": "TABLE GRID · TR/TH/TD ✓"
+    },
+    {
+      "id": "cp-07-01-2",
+      "time_sec": 25.1,
+      "title": "列数决定机制",
+      "prompt": "在没有合并单元格的普通 HTML 表格里，表格一共有多少列取决于？",
+      "filename": "chapter07/example01.html",
+      "code_before": "<table><tr><td>张三</td><td>软件1班</td></tr></table> <!-- 零边框看不出是表 -->",
+      "code_after": "<table>\n  <thead>\n    <tr><th>学号</th><th>姓名</th><th>班级</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>202601</td><td>李华</td><td>软件1班</td></tr>\n  </tbody>\n</table>",
+      "highlight_lines": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "verify_badge": "TABLE GRID · TR/TH/TD ✓"
+    },
+    {
+      "id": "cp-07-01-3",
+      "time_sec": 36.78,
+      "title": "表格语义规范",
+      "prompt": "为整张学生成绩表添加顶部居中表格标题，标准 HTML 语义标签是？",
+      "filename": "chapter07/example01.html",
+      "code_before": "<table><tr><td>张三</td><td>软件1班</td></tr></table> <!-- 零边框看不出是表 -->",
+      "code_after": "<table>\n  <thead>\n    <tr><th>学号</th><th>姓名</th><th>班级</th></tr>\n  </thead>\n  <tbody>\n    <tr><td>202601</td><td>李华</td><td>软件1班</td></tr>\n  </tbody>\n</table>",
+      "highlight_lines": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "verify_badge": "TABLE GRID · TR/TH/TD ✓"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+  <defs>
+    <linearGradient id="shieldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#35685B"/>
+      <stop offset="100%" stop-color="#1A362E"/>
+    </linearGradient>
+    <linearGradient id="goldEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DC94"/>
+      <stop offset="50%" stop-color="#C9A45C"/>
+      <stop offset="100%" stop-color="#9A7228"/>
+    </linearGradient>
+  </defs>
+  <!-- 学院盾徽 -->
+  <path d="M72,8 L126,28 V70 C126,104 102,126 72,136 C42,126 18,104 18,70 V28 Z"
+        fill="url(#shieldBg)" stroke="url(#goldEdge)" stroke-width="6"/>
+  <path d="M72,20 L114,35 V69 C114,96 95,114 72,123 C49,114 30,96 30,69 V35 Z"
+        fill="none" stroke="rgba(247,220,148,0.45)" stroke-width="2.5"/>
+  <!-- 展卷书页 + 未来信息星芒 -->
+  <path d="M44,86 C54,79 64,79 72,86 C80,79 90,79 100,86 V56 C90,50 80,50 72,57 C64,50 54,50 44,56 Z"
+        fill="none" stroke="#F4F5F2" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="72" y1="57" x2="72" y2="86" stroke="#F7DC94" stroke-width="4"/>
+  <!-- 信息科技节点星芒 -->
+  <circle cx="72" cy="39" r="6" fill="#F7DC94"/>
+  <circle cx="52" cy="102" r="3.5" fill="#7DE2C6"/>
+  <circle cx="72" cy="106" r="4" fill="#F7DC94"/>
+  <circle cx="92" cy="102" r="3.5" fill="#7DE2C6"/>
+  <path d="M52,102 L72,106 L92,102" fill="none" stroke="#7DE2C6" stroke-width="2.5"/>
+</svg>

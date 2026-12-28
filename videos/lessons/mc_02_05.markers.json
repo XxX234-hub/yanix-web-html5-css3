@@ -1,0 +1,313 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_02_05",
+  "lessonId": "mc_02_05",
+  "code": "微课 2-5",
+  "title": "微课 2-5 · HTML图像标记",
+  "task_number": 2,
+  "section": "2.2.6",
+  "page": 29,
+  "theme_id": "t02",
+  "theme_name": "新中式松墨卷轴",
+  "hall_name": "临水听书斋",
+  "verify_badge": "IMAGE RATIO · ZERO BROKEN IMG ✓",
+  "video_file": "mc_02_05.mp4",
+  "vtt_file": "mc_02_05.vtt",
+  "poster_file": "/videos/posters/mc_02_05.jpg",
+  "duration_sec": 43.499,
+  "durationSec": 43.499,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.474,
+      "endSec": 6.474,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.474,
+      "startSec": 6.474,
+      "end": 13.729,
+      "endSec": 13.729,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.729,
+      "startSec": 13.729,
+      "end": 34.112,
+      "endSec": 34.112,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.112,
+      "startSec": 34.112,
+      "end": 43.499,
+      "endSec": 43.499,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.474,
+      "endSec": 6.474,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.474,
+      "startSec": 6.474,
+      "end": 13.729,
+      "endSec": 13.729,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.729,
+      "startSec": 13.729,
+      "end": 34.112,
+      "endSec": 34.112,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.112,
+      "startSec": 34.112,
+      "end": 43.499,
+      "endSec": 43.499,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-02-05-1",
+      "atSec": 13.23,
+      "triggerSec": 13.23,
+      "ratio": 0.3041,
+      "title": "alt vs title",
+      "conceptTag": "alt vs title",
+      "question": "当图片因网络中断或路径错误无法显示时，浏览器在裂图位置展示的替代文字由哪个属性定义？",
+      "options": [
+        "title",
+        "alt",
+        "src"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "区分得一清二楚！alt 是裂图替代文本，title 是鼠标悬停提示。",
+      "praise": "区分得一清二楚！alt 是裂图替代文本，title 是鼠标悬停提示。",
+      "wrongHint": "点拨：alt 是 alternative（替代）的缩写，图挂了就靠它告诉用户原图内容；title 是悬停提示。",
+      "hint": "点拨：alt 是 alternative（替代）的缩写，图挂了就靠它告诉用户原图内容；title 是悬停提示。",
+      "sandboxFile": "chapter02/example14.html"
+    },
+    {
+      "id": "cp-02-05-2",
+      "atSec": 24.94,
+      "triggerSec": 24.94,
+      "ratio": 0.5733,
+      "title": "等比缩放",
+      "conceptTag": "等比缩放",
+      "question": "插入一张宽 1200×高 800 的校园风景照，希望缩小到宽 300px 且不拉扁变形，最省心的写法是？",
+      "options": [
+        "只写 width=\"300\"，省略 height",
+        "同时写 width=\"300\" height=\"300\"",
+        "把图片改名为 small.jpg"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "很聪明！只设宽或只设高，浏览器自动算出 200px 高度，完美保比例。",
+      "praise": "很聪明！只设宽或只设高，浏览器自动算出 200px 高度，完美保比例。",
+      "wrongHint": "点拨：1200×800 是 3:2 比例，硬写 300×300 会被压扁成正方形；只写 width=\"300\" 会自动等比缩放。",
+      "hint": "点拨：1200×800 是 3:2 比例，硬写 300×300 会被压扁成正方形；只写 width=\"300\" 会自动等比缩放。",
+      "sandboxFile": "chapter02/example14.html"
+    },
+    {
+      "id": "cp-02-05-3",
+      "atSec": 37.11,
+      "triggerSec": 37.11,
+      "ratio": 0.8531,
+      "title": "图片超链接",
+      "conceptTag": "图片超链接",
+      "question": "想让用户点击学院校徽图片就能跳转到 index.html，正确的嵌套顺序是？",
+      "options": [
+        "<img src=\"logo.png\"><a href=\"index.html\"></a>",
+        "<a href=\"index.html\"><img src=\"logo.png\" alt=\"校徽\"></a>",
+        "<img href=\"index.html\" src=\"logo.png\">"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "嵌套完美！用 <a> 把 <img> 严严实实包起来，整张图就成了可点击按钮。",
+      "praise": "嵌套完美！用 <a> 把 <img> 严严实实包起来，整张图就成了可点击按钮。",
+      "wrongHint": "点拨：<img> 本身没有 href 属性，必须把 <img> 放在 <a> 与 </a> 之间。",
+      "hint": "点拨：<img> 本身没有 href 属性，必须把 <img> 放在 <a> 与 </a> 之间。",
+      "sandboxFile": "chapter02/example14.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_02_05_hook_01",
+      "start": 0.35,
+      "end": 6.344,
+      "summary": "图片插进网页却裂成一个小问号，或者把校园建筑压成了大扁饼？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_02_05_analogy_02",
+      "start": 6.624,
+      "end": 13.539,
+      "summary": "记住两个保命法则：<img> 是单标签，只设宽度让高度自动等比跟着走，图片就永远不会变形。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_02_05_demo_03",
+      "start": 13.879,
+      "end": 22.786,
+      "summary": "src 严格对齐 images/school1.jpg 全小写路径，再补上 alt 说明文字，就算断网用户也知道图里是什么。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_02_05_demo_detail",
+      "start": 23.106,
+      "end": 33.942,
+      "summary": "拆解原书实操细节：<img> 是单标记，用 src 指路找图；alt 在图裂开时兜底说明并服务读屏器，title 在鼠标悬停时浮现提示文字。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_02_05_modern_04",
+      "start": 34.262,
+      "end": 42.019,
+      "summary": "上线服务器对文件名大小写极度敏感，统一小写配现代 object-fit: cover，彻底告别裂图拉伸。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-02-05-1",
+      "time_sec": 13.23,
+      "title": "alt vs title",
+      "prompt": "当图片因网络中断或路径错误无法显示时，浏览器在裂图位置展示的替代文字由哪个属性定义？",
+      "filename": "chapter02/example14.html",
+      "code_before": "<img src=\"School1.JPG\" width=\"300\" height=\"80\">",
+      "code_after": "<img src=\"images/school1.jpg\" width=\"240\" alt=\"未来信息学院教学楼\">",
+      "highlight_lines": [
+        1
+      ],
+      "verify_badge": "IMAGE RATIO · ZERO BROKEN IMG ✓"
+    },
+    {
+      "id": "cp-02-05-2",
+      "time_sec": 24.94,
+      "title": "等比缩放",
+      "prompt": "插入一张宽 1200×高 800 的校园风景照，希望缩小到宽 300px 且不拉扁变形，最省心的写法是？",
+      "filename": "chapter02/example14.html",
+      "code_before": "<img src=\"School1.JPG\" width=\"300\" height=\"80\">",
+      "code_after": "<img src=\"images/school1.jpg\" width=\"240\" alt=\"未来信息学院教学楼\">",
+      "highlight_lines": [
+        1
+      ],
+      "verify_badge": "IMAGE RATIO · ZERO BROKEN IMG ✓"
+    },
+    {
+      "id": "cp-02-05-3",
+      "time_sec": 37.11,
+      "title": "图片超链接",
+      "prompt": "想让用户点击学院校徽图片就能跳转到 index.html，正确的嵌套顺序是？",
+      "filename": "chapter02/example14.html",
+      "code_before": "<img src=\"School1.JPG\" width=\"300\" height=\"80\">",
+      "code_after": "<img src=\"images/school1.jpg\" width=\"240\" alt=\"未来信息学院教学楼\">",
+      "highlight_lines": [
+        1
+      ],
+      "verify_badge": "IMAGE RATIO · ZERO BROKEN IMG ✓"
+    }
+  ]
+}

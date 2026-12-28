@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_07_02",
+  "lessonId": "mc_07_02",
+  "code": "微课 7-2",
+  "title": "微课 7-2 · 合并单元格",
+  "task_number": 7,
+  "section": "7.2.2",
+  "page": 118,
+  "theme_id": "t07",
+  "theme_name": "精密坐标制表台",
+  "hall_name": "拾级小阁",
+  "verify_badge": "SPAN MERGE · ZERO OVERFLOW ✓",
+  "video_file": "mc_07_02.mp4",
+  "vtt_file": "mc_07_02.vtt",
+  "poster_file": "/videos/posters/mc_07_02.jpg",
+  "duration_sec": 41.062,
+  "durationSec": 41.062,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.739,
+      "endSec": 6.739,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.739,
+      "startSec": 6.739,
+      "end": 14.436,
+      "endSec": 14.436,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.436,
+      "startSec": 14.436,
+      "end": 33.336,
+      "endSec": 33.336,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.336,
+      "startSec": 33.336,
+      "end": 41.062,
+      "endSec": 41.062,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.739,
+      "endSec": 6.739,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.739,
+      "startSec": 6.739,
+      "end": 14.436,
+      "endSec": 14.436,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.436,
+      "startSec": 14.436,
+      "end": 33.336,
+      "endSec": 33.336,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.336,
+      "startSec": 33.336,
+      "end": 41.062,
+      "endSec": 41.062,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-07-02-1",
+      "atSec": 13.94,
+      "triggerSec": 13.94,
+      "ratio": 0.3395,
+      "title": "colspan vs rowspan",
+      "conceptTag": "colspan vs rowspan",
+      "question": "要把同一横行里相邻的 3 个单元格横向合并成一个大格，应使用哪个属性？",
+      "options": [
+        "colspan=\"3\"",
+        "rowspan=\"3\"",
+        "merge=\"3\""
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "方向感满分！横向跨列是 colspan（column），纵向跨行才是 rowspan。",
+      "praise": "方向感满分！横向跨列是 colspan（column），纵向跨行才是 rowspan。",
+      "wrongHint": "点拨：记英文词根：col = column（列，横着数），row = 行（竖着数）。",
+      "hint": "点拨：记英文词根：col = column（列，横着数），row = 行（竖着数）。",
+      "sandboxFile": "chapter07/example02.html"
+    },
+    {
+      "id": "cp-07-02-2",
+      "atSec": 24.83,
+      "triggerSec": 24.83,
+      "ratio": 0.6047,
+      "title": "删除被占格",
+      "conceptTag": "删除被占格",
+      "question": "一张 5 列宽的表格，第 1 行第 1 格写了 rowspan=\"2\"，那么第 2 行 <tr> 里应该只写几个单元格？",
+      "options": [
+        "4 个",
+        "5 个",
+        "6 个"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "零错位大师！第 2 行第 1 列已经被上面跨下来占住了，只需补齐剩下 4 格。",
+      "praise": "零错位大师！第 2 行第 1 列已经被上面跨下来占住了，只需补齐剩下 4 格。",
+      "wrongHint": "点拨：总列数是 5，第 1 格被上一行 rowspan 占去，本行若还写 5 个就会多挤出一格凸在外面。",
+      "hint": "点拨：总列数是 5，第 1 格被上一行 rowspan 占去，本行若还写 5 个就会多挤出一格凸在外面。",
+      "sandboxFile": "chapter07/example02.html"
+    },
+    {
+      "id": "cp-07-02-3",
+      "atSec": 36.04,
+      "triggerSec": 36.04,
+      "ratio": 0.8777,
+      "title": "合并跨行判断",
+      "conceptTag": "合并跨行判断",
+      "question": "判断题：HTML 表格中的 colspan 属性是用来纵向合并多行的。这种说法？",
+      "options": [
+        "错误，rowspan 才用于纵向跨行",
+        "正确，colspan 专管合并行",
+        "colspan 只能用在 <tr> 上"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "火眼金睛避开原书习题 7 判断陷阱！而且 colspan/rowspan 只能写在 th/td 上。",
+      "praise": "火眼金睛避开原书习题 7 判断陷阱！而且 colspan/rowspan 只能写在 th/td 上。",
+      "wrongHint": "点拨：colspan 横向跨列，rowspan 纵向跨行，并且两个属性都要写在 <td> 或 <th> 标签上。",
+      "hint": "点拨：colspan 横向跨列，rowspan 纵向跨行，并且两个属性都要写在 <td> 或 <th> 标签上。",
+      "sandboxFile": "chapter07/example02.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_07_02_hook_01",
+      "start": 0.35,
+      "end": 6.609,
+      "summary": "给表格加上 colspan 合并两列，结果右边硬生生多戳出一格尾巴，整张表直接歪掉？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_07_02_analogy_02",
+      "start": 6.889,
+      "end": 14.246,
+      "summary": "合并就像一张大桌子占了两个座：colspan 横向吃掉右边格子，rowspan 纵向吃掉下边格子，被吃掉的 td 必须立刻删掉！"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_07_02_demo_03",
+      "start": 14.586,
+      "end": 22.323,
+      "summary": "看右侧矩阵：第一列写了 rowspan=\"2\"，第二行就直接少写一个 td；底行 colspan=\"2\" 跨两列，后面只留一格总分。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_07_02_demo_detail",
+      "start": 22.643,
+      "end": 33.166,
+      "summary": "拆解原书实操细节：col 是 column（列）的缩写：给左边第 1 个格加 colspan=\"4\" 向右吞并 3 格，并把同行的那 3 个多余 <th> 删掉！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_07_02_modern_04",
+      "start": 33.486,
+      "end": 39.582,
+      "summary": "永远核对每行占格总数一致，复杂课表和成绩单你都能一笔拼严丝合缝。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-07-02-1",
+      "time_sec": 13.94,
+      "title": "colspan vs rowspan",
+      "prompt": "要把同一横行里相邻的 3 个单元格横向合并成一个大格，应使用哪个属性？",
+      "filename": "chapter07/example02.html",
+      "code_before": "<tr><td colspan=\"2\">合计</td><td>多余格子!</td></tr> <!-- 戳出第3列 -->",
+      "code_after": "<tr>\n  <td rowspan=\"2\">一班</td>\n  <td>李华</td><td>95</td>\n</tr>\n<tr>\n  <!-- 已被上面 rowspan 占领，直接少写 1 个 td -->\n  <td>王明</td><td>92</td>\n</tr>\n<tr>\n  <td colspan=\"2\">平均分</td><td>93.5</td>\n</tr>",
+      "highlight_lines": [
+        2,
+        6,
+        10
+      ],
+      "verify_badge": "SPAN MERGE · ZERO OVERFLOW ✓"
+    },
+    {
+      "id": "cp-07-02-2",
+      "time_sec": 24.83,
+      "title": "删除被占格",
+      "prompt": "一张 5 列宽的表格，第 1 行第 1 格写了 rowspan=\"2\"，那么第 2 行 <tr> 里应该只写几个单元格？",
+      "filename": "chapter07/example02.html",
+      "code_before": "<tr><td colspan=\"2\">合计</td><td>多余格子!</td></tr> <!-- 戳出第3列 -->",
+      "code_after": "<tr>\n  <td rowspan=\"2\">一班</td>\n  <td>李华</td><td>95</td>\n</tr>\n<tr>\n  <!-- 已被上面 rowspan 占领，直接少写 1 个 td -->\n  <td>王明</td><td>92</td>\n</tr>\n<tr>\n  <td colspan=\"2\">平均分</td><td>93.5</td>\n</tr>",
+      "highlight_lines": [
+        2,
+        6,
+        10
+      ],
+      "verify_badge": "SPAN MERGE · ZERO OVERFLOW ✓"
+    },
+    {
+      "id": "cp-07-02-3",
+      "time_sec": 36.04,
+      "title": "合并跨行判断",
+      "prompt": "判断题：HTML 表格中的 colspan 属性是用来纵向合并多行的。这种说法？",
+      "filename": "chapter07/example02.html",
+      "code_before": "<tr><td colspan=\"2\">合计</td><td>多余格子!</td></tr> <!-- 戳出第3列 -->",
+      "code_after": "<tr>\n  <td rowspan=\"2\">一班</td>\n  <td>李华</td><td>95</td>\n</tr>\n<tr>\n  <!-- 已被上面 rowspan 占领，直接少写 1 个 td -->\n  <td>王明</td><td>92</td>\n</tr>\n<tr>\n  <td colspan=\"2\">平均分</td><td>93.5</td>\n</tr>",
+      "highlight_lines": [
+        2,
+        6,
+        10
+      ],
+      "verify_badge": "SPAN MERGE · ZERO OVERFLOW ✓"
+    }
+  ]
+}

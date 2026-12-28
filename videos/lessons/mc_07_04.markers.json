@@ -1,0 +1,331 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_07_04",
+  "lessonId": "mc_07_04",
+  "code": "微课 7-4",
+  "title": "微课 7-4 · 任务实现：学生信息表",
+  "task_number": 7,
+  "section": "7.3",
+  "page": 121,
+  "theme_id": "t07",
+  "theme_name": "精密坐标制表台",
+  "hall_name": "拾级小阁",
+  "verify_badge": "STUDENT TABLE · COMPLETE ✓",
+  "video_file": "mc_07_04.mp4",
+  "vtt_file": "mc_07_04.vtt",
+  "poster_file": "/videos/posters/mc_07_04.jpg",
+  "duration_sec": 54.339,
+  "durationSec": 54.339,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.648,
+      "endSec": 5.648,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.648,
+      "startSec": 5.648,
+      "end": 13.052,
+      "endSec": 13.052,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.052,
+      "startSec": 13.052,
+      "end": 32.503,
+      "endSec": 32.503,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.503,
+      "startSec": 32.503,
+      "end": 54.339,
+      "endSec": 54.339,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.648,
+      "endSec": 5.648,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.648,
+      "startSec": 5.648,
+      "end": 13.052,
+      "endSec": 13.052,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.052,
+      "startSec": 13.052,
+      "end": 32.503,
+      "endSec": 32.503,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.503,
+      "startSec": 32.503,
+      "end": 54.339,
+      "endSec": 54.339,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-07-04-1",
+      "atSec": 12.55,
+      "triggerSec": 12.55,
+      "ratio": 0.231,
+      "title": "复合表头计算",
+      "conceptTag": "复合表头计算",
+      "question": "在 7 列学生信息表中，第 1 行前 4 格写了 rowspan=\"2\"，第 5 格写了 colspan=\"3\"，则第 2 行表头 <tr> 里只需写几个 <th>？",
+      "options": [
+        "3 个",
+        "7 个",
+        "4 个"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "账算得清清楚楚！前 4 列已被上行竖占，只需补齐成绩那 3 个子表头。",
+      "praise": "账算得清清楚楚！前 4 列已被上行竖占，只需补齐成绩那 3 个子表头。",
+      "wrongHint": "点拨：第 2 行的前 4 个位置已经被第 1 行的 rowspan=\"2\" 占满，只剩下右侧 3 列填科目名。",
+      "hint": "点拨：第 2 行的前 4 个位置已经被第 1 行的 rowspan=\"2\" 占满，只剩下右侧 3 列填科目名。",
+      "sandboxFile": "chapter07/students.html"
+    },
+    {
+      "id": "cp-07-04-2",
+      "atSec": 23.75,
+      "triggerSec": 23.75,
+      "ratio": 0.4371,
+      "title": "表格整体居中",
+      "conceptTag": "表格整体居中",
+      "question": "让整张宽 780px 的学生信息表在网页中水平居中，应该给 <table> 设置？",
+      "options": [
+        "margin: 0 auto;",
+        "text-align: center;",
+        "float: center;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "概念零混淆！margin: 0 auto 管表格盒子自身居中，text-align: center 管格内文字居中。",
+      "praise": "概念零混淆！margin: 0 auto 管表格盒子自身居中，text-align: center 管格内文字居中。",
+      "wrongHint": "点拨：text-align 只会让格子里的文字居中，想让整张表格在页面居中需要 margin: 0 auto;。",
+      "hint": "点拨：text-align 只会让格子里的文字居中，想让整张表格在页面居中需要 margin: 0 auto;。",
+      "sandboxFile": "chapter07/students.html"
+    },
+    {
+      "id": "cp-07-04-3",
+      "atSec": 35.5,
+      "triggerSec": 35.5,
+      "ratio": 0.6533,
+      "title": "汇总行合并",
+      "conceptTag": "汇总行合并",
+      "question": "在 7 列成绩表底部新增“班级平均分”汇总行，想让“班级平均分”占满前 4 列、后面留 3 列填三科均分，该格应写？",
+      "options": [
+        "<th colspan=\"4\">班级平均分</th>",
+        "<th rowspan=\"4\">班级平均分</th>",
+        "<td colspan=\"7\">班级平均分</td>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "实战融会贯通！4 + 3 = 7 列完美对准上面三门课程。",
+      "praise": "实战融会贯通！4 + 3 = 7 列完美对准上面三门课程。",
+      "wrongHint": "点拨：横向跨越前 4 列是 colspan=\"4\"，剩下 3 格正好对齐三门课程成绩。",
+      "hint": "点拨：横向跨越前 4 列是 colspan=\"4\"，剩下 3 格正好对齐三门课程成绩。",
+      "sandboxFile": "chapter07/students.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_07_04_hook_01",
+      "start": 0.35,
+      "end": 5.518,
+      "summary": "把表头、合并和单细线全串起来，两分钟做出出版级学生信息表！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_07_04_analogy_02",
+      "start": 5.798,
+      "end": 12.862,
+      "summary": "好表格的秘诀不在花哨，而在“留白”：单元格内边距撑开 10 像素，数字居中、表头深色压阵。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_07_04_demo_03",
+      "start": 13.202,
+      "end": 20.585,
+      "summary": "用 caption 写清表格标题，border-collapse 合并边框，最后补上斑马纹与悬停反馈，完整还原任务七。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_07_04_demo_detail",
+      "start": 20.905,
+      "end": 32.333,
+      "summary": "拆解原书实操细节：学号、姓名、性别、年龄四列纵向跨 2 行（rowspan=\"2\"），“各科成绩”横向跨 3 列（colspan=\"3\"），第 2 行只补写 3 门课程名！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_07_04_pitfall_check",
+      "start": 32.653,
+      "end": 47.586,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“结构、合并、单细线边框与居中留白全流程贯通”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_07_04_modern_04",
+      "start": 47.925,
+      "end": 52.859,
+      "summary": "这份表格样式可直接复用到课程表、社团名单与数据报表，任务七圆满过关！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-07-04-1",
+      "time_sec": 12.55,
+      "title": "复合表头计算",
+      "prompt": "在 7 列学生信息表中，第 1 行前 4 格写了 rowspan=\"2\"，第 5 格写了 colspan=\"3\"，则第 2 行表头 <tr> 里只需写几个 <th>？",
+      "filename": "chapter07/students.html",
+      "code_before": "<!-- 裸数据表格 -->",
+      "code_after": "<table class=\"stu-table\">\n  <caption>2026 级学生信息一览表</caption>\n  <thead><tr><th>学号</th><th>姓名</th><th>系别</th><th>状态</th></tr></thead>\n  <tbody><tr><td>01</td><td>李华</td><td>软件与大数据系</td><td>在读</td></tr></tbody>\n</table>",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "STUDENT TABLE · COMPLETE ✓"
+    },
+    {
+      "id": "cp-07-04-2",
+      "time_sec": 23.75,
+      "title": "表格整体居中",
+      "prompt": "让整张宽 780px 的学生信息表在网页中水平居中，应该给 <table> 设置？",
+      "filename": "chapter07/students.html",
+      "code_before": "<!-- 裸数据表格 -->",
+      "code_after": "<table class=\"stu-table\">\n  <caption>2026 级学生信息一览表</caption>\n  <thead><tr><th>学号</th><th>姓名</th><th>系别</th><th>状态</th></tr></thead>\n  <tbody><tr><td>01</td><td>李华</td><td>软件与大数据系</td><td>在读</td></tr></tbody>\n</table>",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "STUDENT TABLE · COMPLETE ✓"
+    },
+    {
+      "id": "cp-07-04-3",
+      "time_sec": 35.5,
+      "title": "汇总行合并",
+      "prompt": "在 7 列成绩表底部新增“班级平均分”汇总行，想让“班级平均分”占满前 4 列、后面留 3 列填三科均分，该格应写？",
+      "filename": "chapter07/students.html",
+      "code_before": "<!-- 裸数据表格 -->",
+      "code_after": "<table class=\"stu-table\">\n  <caption>2026 级学生信息一览表</caption>\n  <thead><tr><th>学号</th><th>姓名</th><th>系别</th><th>状态</th></tr></thead>\n  <tbody><tr><td>01</td><td>李华</td><td>软件与大数据系</td><td>在读</td></tr></tbody>\n</table>",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "STUDENT TABLE · COMPLETE ✓"
+    }
+  ]
+}

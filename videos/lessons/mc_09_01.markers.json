@@ -1,0 +1,316 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_09_01",
+  "lessonId": "mc_09_01",
+  "code": "微课 9-1",
+  "title": "微课 9-1 · 过渡属性",
+  "task_number": 9,
+  "section": "9.2.1",
+  "page": 142,
+  "theme_id": "t09",
+  "theme_name": "暗房光学示波器",
+  "hall_name": "西岭藏书轩",
+  "verify_badge": "TRANSITION · SMOOTH CURVE ✓",
+  "video_file": "mc_09_01.mp4",
+  "vtt_file": "mc_09_01.vtt",
+  "poster_file": "/videos/posters/mc_09_01.jpg",
+  "duration_sec": 38.143,
+  "durationSec": 38.143,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.101,
+      "endSec": 5.101,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.101,
+      "startSec": 5.101,
+      "end": 12.085,
+      "endSec": 12.085,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 12.085,
+      "startSec": 12.085,
+      "end": 29.209,
+      "endSec": 29.209,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 29.209,
+      "startSec": 29.209,
+      "end": 38.143,
+      "endSec": 38.143,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.101,
+      "endSec": 5.101,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.101,
+      "startSec": 5.101,
+      "end": 12.085,
+      "endSec": 12.085,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 12.085,
+      "startSec": 12.085,
+      "end": 29.209,
+      "endSec": 29.209,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 29.209,
+      "startSec": 29.209,
+      "end": 38.143,
+      "endSec": 38.143,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-09-01-1",
+      "atSec": 11.59,
+      "triggerSec": 11.59,
+      "ratio": 0.3039,
+      "title": "默认速度曲线",
+      "conceptTag": "默认速度曲线",
+      "question": "CSS3 中 transition-timing-function 用来定义过渡速度曲线，它的默认值是？",
+      "options": [
+        "ease",
+        "linear",
+        "ease-in"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "秒杀原书习题 9 单选第 1 题！ease 默认呈现自然的“慢起-加速-缓停”曲线。",
+      "praise": "秒杀原书习题 9 单选第 1 题！ease 默认呈现自然的“慢起-加速-缓停”曲线。",
+      "wrongHint": "点拨：不写速度曲线时浏览器默认使用 ease（平滑缓入缓出），linear 才是匀速直线。",
+      "hint": "点拨：不写速度曲线时浏览器默认使用 ease（平滑缓入缓出），linear 才是匀速直线。",
+      "sandboxFile": "chapter09/example02.html"
+    },
+    {
+      "id": "cp-09-01-2",
+      "atSec": 21.5,
+      "triggerSec": 21.5,
+      "ratio": 0.5637,
+      "title": "transition 位置铁律",
+      "conceptTag": "transition 位置铁律",
+      "question": "想让鼠标移入和移出卡片时都拥有顺滑的过渡动画，transition 属性应该写在？",
+      "options": [
+        "元素的常规状态（如 .card）中",
+        "只写在 .card:hover 状态中",
+        "写在 HTML 的 <title> 标签里"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "丝滑秘诀到手！写在常态选择器里，进场退场双向都享受 60fps 阻尼。",
+      "praise": "丝滑秘诀到手！写在常态选择器里，进场退场双向都享受 60fps 阻尼。",
+      "wrongHint": "点拨：只写在 :hover 里时，鼠标移出瞬间 :hover 失效，动画属性消失导致生硬跳回。",
+      "hint": "点拨：只写在 :hover 里时，鼠标移出瞬间 :hover 失效，动画属性消失导致生硬跳回。",
+      "sandboxFile": "chapter09/example02.html"
+    },
+    {
+      "id": "cp-09-01-3",
+      "atSec": 32.21,
+      "triggerSec": 32.21,
+      "ratio": 0.8445,
+      "title": "简写顺序",
+      "conceptTag": "简写顺序",
+      "question": "设置“border 属性过渡、持续 2s、速度曲线 ease、延迟 1s 后开始”的规范简写是？",
+      "options": [
+        "transition: border 2s ease 1s;",
+        "transition: 1s border ease 2s;",
+        "transition: ease border 2s;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "分毫不差！两个时间出现时，第一个永远是持续时长，第二个永远是延迟时间。",
+      "praise": "分毫不差！两个时间出现时，第一个永远是持续时长，第二个永远是延迟时间。",
+      "wrongHint": "点拨：原书习题 9 第 4 题原题！标准顺序：属性(border) + 时长(2s) + 曲线(ease) + 延迟(1s)。",
+      "hint": "点拨：原书习题 9 第 4 题原题！标准顺序：属性(border) + 时长(2s) + 曲线(ease) + 延迟(1s)。",
+      "sandboxFile": "chapter09/example02.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_09_01_hook_01",
+      "start": 0.35,
+      "end": 4.971,
+      "summary": "鼠标移上按钮是慢慢变色了，怎么一移开就“啪”地生硬弹回原样？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_09_01_analogy_02",
+      "start": 5.251,
+      "end": 11.895,
+      "summary": "因为你把 transition 写进了 hover 里！这就好比只给去程装了减震器，回程直接拆了，必须装在常态本体上才双程丝滑。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_09_01_demo_03",
+      "start": 12.235,
+      "end": 19.662,
+      "summary": "transition 四个参数：改哪个属性、花多少秒、走什么缓动曲线、延迟多久，日常简写 0.35 秒 ease-out 最耐看。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_09_01_demo_detail",
+      "start": 19.982,
+      "end": 29.039,
+      "summary": "拆解原书实操细节：没有过渡的悬停变色像开关灯一样生硬闪变；加上 transition 后，浏览器会自动补齐中间 60fps 每一帧丝滑动画！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_09_01_modern_04",
+      "start": 29.359,
+      "end": 36.663,
+      "summary": "拒绝 0.1 秒闪瞎眼和 2 秒慢动作，0.25 到 0.4 秒就是专业 UI 的黄金手感区间。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-09-01-1",
+      "time_sec": 11.59,
+      "title": "默认速度曲线",
+      "prompt": "CSS3 中 transition-timing-function 用来定义过渡速度曲线，它的默认值是？",
+      "filename": "chapter09/example02.html",
+      "code_before": ".btn:hover { transition: 0.4s; background: #C45732; } /* 移开瞬间生硬弹回! */",
+      "code_after": ".btn {\n  background: #2A2624;\n  transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1);\n}\n.btn:hover {\n  background: #C45732;\n}",
+      "highlight_lines": [
+        3,
+        6
+      ],
+      "verify_badge": "TRANSITION · SMOOTH CURVE ✓"
+    },
+    {
+      "id": "cp-09-01-2",
+      "time_sec": 21.5,
+      "title": "transition 位置铁律",
+      "prompt": "想让鼠标移入和移出卡片时都拥有顺滑的过渡动画，transition 属性应该写在？",
+      "filename": "chapter09/example02.html",
+      "code_before": ".btn:hover { transition: 0.4s; background: #C45732; } /* 移开瞬间生硬弹回! */",
+      "code_after": ".btn {\n  background: #2A2624;\n  transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1);\n}\n.btn:hover {\n  background: #C45732;\n}",
+      "highlight_lines": [
+        3,
+        6
+      ],
+      "verify_badge": "TRANSITION · SMOOTH CURVE ✓"
+    },
+    {
+      "id": "cp-09-01-3",
+      "time_sec": 32.21,
+      "title": "简写顺序",
+      "prompt": "设置“border 属性过渡、持续 2s、速度曲线 ease、延迟 1s 后开始”的规范简写是？",
+      "filename": "chapter09/example02.html",
+      "code_before": ".btn:hover { transition: 0.4s; background: #C45732; } /* 移开瞬间生硬弹回! */",
+      "code_after": ".btn {\n  background: #2A2624;\n  transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1);\n}\n.btn:hover {\n  background: #C45732;\n}",
+      "highlight_lines": [
+        3,
+        6
+      ],
+      "verify_badge": "TRANSITION · SMOOTH CURVE ✓"
+    }
+  ]
+}

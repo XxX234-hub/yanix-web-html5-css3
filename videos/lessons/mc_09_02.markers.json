@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_09_02",
+  "lessonId": "mc_09_02",
+  "code": "微课 9-2",
+  "title": "微课 9-2 · 遮罩效果",
+  "task_number": 9,
+  "section": "9.2.1",
+  "page": 146,
+  "theme_id": "t09",
+  "theme_name": "暗房光学示波器",
+  "hall_name": "西岭藏书轩",
+  "verify_badge": "MASK OVERLAY · OVERFLOW CLIP ✓",
+  "video_file": "mc_09_02.mp4",
+  "vtt_file": "mc_09_02.vtt",
+  "poster_file": "/videos/posters/mc_09_02.jpg",
+  "duration_sec": 44.184,
+  "durationSec": 44.184,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.965,
+      "endSec": 7.965,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 7.965,
+      "startSec": 7.965,
+      "end": 17.121,
+      "endSec": 17.121,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.121,
+      "startSec": 17.121,
+      "end": 35.925,
+      "endSec": 35.925,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.925,
+      "startSec": 35.925,
+      "end": 44.184,
+      "endSec": 44.184,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.965,
+      "endSec": 7.965,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 7.965,
+      "startSec": 7.965,
+      "end": 17.121,
+      "endSec": 17.121,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.121,
+      "startSec": 17.121,
+      "end": 35.925,
+      "endSec": 35.925,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.925,
+      "startSec": 35.925,
+      "end": 44.184,
+      "endSec": 44.184,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-09-02-1",
+      "atSec": 16.62,
+      "triggerSec": 16.62,
+      "ratio": 0.3762,
+      "title": "子绝父相定位",
+      "conceptTag": "子绝父相定位",
+      "question": "制作图片遮罩时，希望绝对定位（position: absolute）的遮罩严格以图片相框 .box 为参考边界，必须给父级 .box 加？",
+      "options": [
+        "position: relative;",
+        "float: left;",
+        "display: inline;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "定位法则拿捏！子绝父相，父元素加 relative 后自身不脱标还能当牢靠坐标系。",
+      "praise": "定位法则拿捏！子绝父相，父元素加 relative 后自身不脱标还能当牢靠坐标系。",
+      "wrongHint": "点拨：absolute 会向上寻找最近的定位祖先；给父级 .box 写 position: relative; 就能锁住参考框。",
+      "hint": "点拨：absolute 会向上寻找最近的定位祖先；给父级 .box 写 position: relative; 就能锁住参考框。",
+      "sandboxFile": "chapter09/example04.html"
+    },
+    {
+      "id": "cp-09-02-2",
+      "atSec": 27.46,
+      "triggerSec": 27.46,
+      "ratio": 0.6215,
+      "title": "溢出裁切藏遮罩",
+      "conceptTag": "溢出裁切藏遮罩",
+      "question": "初始状态下遮罩层被挪到了相框上方（top: -200px），为了不让它在相框外露出来穿帮，父级 .box 必须设置？",
+      "options": [
+        "overflow: hidden;",
+        "opacity: 1;",
+        "border-collapse: collapse;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "零穿帮！overflow: hidden 就像给相框开了取景窗，框外部分干干净净裁掉。",
+      "praise": "零穿帮！overflow: hidden 就像给相框开了取景窗，框外部分干干净净裁掉。",
+      "wrongHint": "点拨：overflow: hidden 会将超出父容器边界的所有子元素内容裁切隐藏。",
+      "hint": "点拨：overflow: hidden 会将超出父容器边界的所有子元素内容裁切隐藏。",
+      "sandboxFile": "chapter09/example04.html"
+    },
+    {
+      "id": "cp-09-02-3",
+      "atSec": 38.82,
+      "triggerSec": 38.82,
+      "ratio": 0.8786,
+      "title": "父悬停控子",
+      "conceptTag": "父悬停控子",
+      "question": "鼠标移到相框 .box 上时触发内部遮罩 .mask 滑出，以下哪个选择器写法才是正确的？",
+      "options": [
+        ".box:hover .mask",
+        ".mask:hover .box",
+        ".box .mask:visited"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "太透彻了！先捕获 .box:hover，再通过后代空格精准控制里面的 .mask。",
+      "praise": "太透彻了！先捕获 .box:hover，再通过后代空格精准控制里面的 .mask。",
+      "wrongHint": "点拨：初始时 .mask 藏在框外鼠标碰不到，必须监听父级 .box:hover 再控制后代 .mask。",
+      "hint": "点拨：初始时 .mask 藏在框外鼠标碰不到，必须监听父级 .box:hover 再控制后代 .mask。",
+      "sandboxFile": "chapter09/example04.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_09_02_hook_01",
+      "start": 0.35,
+      "end": 7.835,
+      "summary": "高端作品集网站，鼠标一落到照片上，底部说明幕布就丝滑升起来——背后其实只用了三行 CSS！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_09_02_analogy_02",
+      "start": 8.115,
+      "end": 16.931,
+      "summary": "核心是“相框藏幕布”：给照片框加 overflow: hidden 当裁剪窗，幕布平时躲在相框底沿外面，一悬停就推上来。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_09_02_demo_03",
+      "start": 17.271,
+      "end": 25.647,
+      "summary": "用 rgba 半透明暗底衬托象牙白字，绝不遮死原图美感，再加 0.35 秒过渡，质感瞬间像电影字幕。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_09_02_demo_detail",
+      "start": 25.967,
+      "end": 35.755,
+      "summary": "拆解原书实操细节：把半透明黑色标题层绝对定位（position: absolute）藏在父相框（position: relative）的外面，再靠父框 overflow: hidden 藏匿起来。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_09_02_modern_04",
+      "start": 36.075,
+      "end": 42.704,
+      "summary": "用 translateY 推拉代替改 top 位置，浏览器直接走显卡合成，60 帧稳如磐石。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-09-02-1",
+      "time_sec": 16.62,
+      "title": "子绝父相定位",
+      "prompt": "制作图片遮罩时，希望绝对定位（position: absolute）的遮罩严格以图片相框 .box 为参考边界，必须给父级 .box 加？",
+      "filename": "chapter09/example04.html",
+      "code_before": ".mask { position: absolute; bottom: -60px; } /* 没写 overflow:hidden 露在框外! */",
+      "code_after": ".photo-box { position: relative; overflow: hidden; border-radius: 10px; }\n.mask {\n  position: absolute; left: 0; right: 0; bottom: 0;\n  background: rgba(18, 17, 20, 0.78); color: #F4ECE0;\n  transform: translateY(100%); transition: transform 0.35s ease;\n}\n.photo-box:hover .mask { transform: translateY(0); }",
+      "highlight_lines": [
+        1,
+        5,
+        7
+      ],
+      "verify_badge": "MASK OVERLAY · OVERFLOW CLIP ✓"
+    },
+    {
+      "id": "cp-09-02-2",
+      "time_sec": 27.46,
+      "title": "溢出裁切藏遮罩",
+      "prompt": "初始状态下遮罩层被挪到了相框上方（top: -200px），为了不让它在相框外露出来穿帮，父级 .box 必须设置？",
+      "filename": "chapter09/example04.html",
+      "code_before": ".mask { position: absolute; bottom: -60px; } /* 没写 overflow:hidden 露在框外! */",
+      "code_after": ".photo-box { position: relative; overflow: hidden; border-radius: 10px; }\n.mask {\n  position: absolute; left: 0; right: 0; bottom: 0;\n  background: rgba(18, 17, 20, 0.78); color: #F4ECE0;\n  transform: translateY(100%); transition: transform 0.35s ease;\n}\n.photo-box:hover .mask { transform: translateY(0); }",
+      "highlight_lines": [
+        1,
+        5,
+        7
+      ],
+      "verify_badge": "MASK OVERLAY · OVERFLOW CLIP ✓"
+    },
+    {
+      "id": "cp-09-02-3",
+      "time_sec": 38.82,
+      "title": "父悬停控子",
+      "prompt": "鼠标移到相框 .box 上时触发内部遮罩 .mask 滑出，以下哪个选择器写法才是正确的？",
+      "filename": "chapter09/example04.html",
+      "code_before": ".mask { position: absolute; bottom: -60px; } /* 没写 overflow:hidden 露在框外! */",
+      "code_after": ".photo-box { position: relative; overflow: hidden; border-radius: 10px; }\n.mask {\n  position: absolute; left: 0; right: 0; bottom: 0;\n  background: rgba(18, 17, 20, 0.78); color: #F4ECE0;\n  transform: translateY(100%); transition: transform 0.35s ease;\n}\n.photo-box:hover .mask { transform: translateY(0); }",
+      "highlight_lines": [
+        1,
+        5,
+        7
+      ],
+      "verify_badge": "MASK OVERLAY · OVERFLOW CLIP ✓"
+    }
+  ]
+}

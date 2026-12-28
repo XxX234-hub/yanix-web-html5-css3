@@ -1,0 +1,780 @@
+{
+  "task_number": 6,
+  "task_id": "task06",
+  "title": "任务6 制作学院新闻块",
+  "short_title": "制作学院新闻块（浮动与边距）",
+  "fresh_analogy": "给子盒子加 float 浮动就像把箱子里的重积木换成了氦气球——气球浮起来横向排成一排，但下面的箱子突然觉得自己空了，瞬间瘪成一条线（高度塌陷）；给父箱子加一句 overflow: hidden，就像拉上拉链把气球罩住，箱子立刻重新鼓起来撑住高度！",
+  "key_takeaways": [
+    "float: left / right 会让元素脱离标准流向左或向右靠齐，直到碰到父边框或前一个浮动元素。",
+    "浮动带来两大常见副作用：① 后续文字/块缠绕上浮（对后续元素写 clear: both; 清除）；② 父容器未设高度时塌陷为 0（给父容器加 overflow: hidden; 或现代 display: flow-root 撑开）。",
+    "块元素间外边距铁律：上下垂直相邻取「较大者」（10px 碰 30px = 30px，俗称外边距合并）；左右水平相邻取「两者之和」（10px + 30px = 40px）。",
+    "例 6-6 多栏浮动容错为 0：3 个子块实际总宽（width + padding + border + margin）必须 ≤ 父宽 1200px，哪怕多 1px 第 3 块也会瞬间掉行。",
+    "新闻列表「左标题 + 右日期」经典写法：原书用日期 <span> 配合 float: right;，现代更推荐给 <li> 加 display: flex; justify-content: space-between;。"
+  ],
+  "lab_config": {
+    "mode": "float_collapse_simulator",
+    "default_example_id": "example03",
+    "controls": [
+      {
+        "prop": "childFloat",
+        "label": "子盒子浮动 float",
+        "options": [
+          "none",
+          "left",
+          "right"
+        ],
+        "default": "left"
+      },
+      {
+        "prop": "parentClear",
+        "label": "父容器清除塌陷",
+        "options": [
+          "none",
+          "overflow_hidden",
+          "flex_modern"
+        ],
+        "default": "none"
+      },
+      {
+        "prop": "marginTopBox2",
+        "label": "垂直外边距测试 (box2 margin-top)",
+        "min": 0,
+        "max": 60,
+        "step": 5,
+        "default": 30,
+        "unit": "px"
+      }
+    ]
+  },
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 99,
+    "end": 114
+  },
+  "source_pages": [
+    {
+      "page": 99,
+      "file": "bb7502bc2ead4859cc7a762efca2d6c7.jpg",
+      "summary": "任务6扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 100,
+      "file": "4c89af4745cb4f802e6b4e6230f0ac18.jpg",
+      "summary": "6.1 任务描述（图6-1 学院新闻块）、6.2 知识准备、6.2.1 元素的浮动（含微课6-1）"
+    },
+    {
+      "page": 101,
+      "file": "69a8989b59b2dc1dd214ba1e1d030254.jpg",
+      "summary": "例6-1（example01.html）不浮动与左浮动对比（图6-2/6-3）"
+    },
+    {
+      "page": 102,
+      "file": "eae970cba9c35ad94d19249935719440.jpg",
+      "summary": "例6-2（example02.html）浮动对后续段落的影响、2. 清除浮动 clear 属性"
+    },
+    {
+      "page": 103,
+      "file": "8304598b141a56a24eba158b8f4e8f3f.jpg",
+      "summary": "图6-4~6-6 清除浮动对比、例6-3（example03.html）父容器高度塌陷代码"
+    },
+    {
+      "page": 104,
+      "file": "40d712f8db7cc33238c1757cbeb73d33.jpg",
+      "summary": "overflow: hidden 撑开父容器（图6-7/6-8）、6.2.2 块元素间的外边距（含微课6-2）、例6-4开头"
+    },
+    {
+      "page": 105,
+      "file": "a3f1ff247aceb844034825b3901eb309.jpg",
+      "summary": "例6-4（example04.html 垂直外边距合并图6-9）、2. 水平外边距、例6-5开头"
+    },
+    {
+      "page": 106,
+      "file": "b116d4bccab662cf4346ed16081a2660.jpg",
+      "summary": "例6-5（example05.html 水平外边距相加图6-10）、例6-6 学院网站中的一行（含微课6-3、图6-11）"
+    },
+    {
+      "page": 107,
+      "file": "8c9861088ecd2303909096e5ea3bd615.jpg",
+      "summary": "例6-6（example06.html）HTML 结构代码"
+    },
+    {
+      "page": 108,
+      "file": "bfd09bb0e66fce5844600889a01dda83.jpg",
+      "summary": "图6-12 结构效果、例6-6 CSS 样式代码（1200px 精算）"
+    },
+    {
+      "page": 109,
+      "file": "aa6cef41b43087c96668eaf1fe3594f2.jpg",
+      "summary": "例6-6 样式收尾与 1200px 提示、6.3 任务实现（含微课6-4）、6.3.1 搭建学院新闻块结构 news.html"
+    },
+    {
+      "page": 110,
+      "file": "2b0880542234540ec12dc674ffae3dc0.jpg",
+      "summary": "news.html 结构收尾（图6-13）、6.3.2 定义学院新闻块 CSS 样式"
+    },
+    {
+      "page": 111,
+      "file": "971f971077e8b542411708d304319337.jpg",
+      "summary": "6.3.2 样式收尾、任务小结（图6-14 知识导图）"
+    },
+    {
+      "page": 112,
+      "file": "4ce6ffadda7c8fe3c21ae257fcfb4507.jpg",
+      "summary": "习题6（单选3题+判断5题）、实训6（含二维码6-5实训6参考步骤）"
+    },
+    {
+      "page": 113,
+      "file": "33d17dbf4bd6fd805aee64df84adea88.jpg",
+      "summary": "实训6 图6-15 通知公告块与总结、扩展阅读：网页文字排版（1–3）"
+    },
+    {
+      "page": 114,
+      "file": "af3589ee814fef38cf5d522b7a2b7af2.jpg",
+      "summary": "扩展阅读：网页文字排版（4–5）"
+    }
+  ],
+  "scenario_intro": "李华发现网页中不仅有导航条，还有许多版块，比如新闻块、公告块等。本任务就来制作学院网站中的学院新闻块，使用 HTML 标题标记和无序列表标记构建新闻块的内容，使用 CSS 定义新闻块的样式。通过本任务，同学们可以掌握新闻块的实现方法，能轻松制作网页中其他类似的版块。",
+  "learning_objectives": [
+    "掌握元素的浮动属性的运用，能为元素设置和清除浮动；",
+    "掌握块元素间的外边距的计算方法；",
+    "学会新闻块的制作方法；",
+    "养成不惧困难、积极进取的劳动者精神。"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 6-1",
+      "title": "元素的浮动",
+      "type": "video",
+      "page": 100,
+      "file": "4c89af4745cb4f802e6b4e6230f0ac18.jpg",
+      "section": "6.2.1 元素的浮动"
+    },
+    {
+      "code": "微课 6-2",
+      "title": "块元素间的外边距",
+      "type": "video",
+      "page": 104,
+      "file": "40d712f8db7cc33238c1757cbeb73d33.jpg",
+      "section": "6.2.2 块元素间的外边距"
+    },
+    {
+      "code": "微课 6-3",
+      "title": "创建学院网站中的一行",
+      "type": "video",
+      "page": 106,
+      "file": "b116d4bccab662cf4346ed16081a2660.jpg",
+      "section": "6.2.2 块元素间的外边距（例6-6）"
+    },
+    {
+      "code": "微课 6-4",
+      "title": "任务实现",
+      "type": "video",
+      "page": 109,
+      "file": "aa6cef41b43087c96668eaf1fe3594f2.jpg",
+      "section": "6.3 任务实现"
+    },
+    {
+      "code": "6-5",
+      "title": "实训 6 参考步骤",
+      "type": "practice_guide_qr",
+      "page": 112,
+      "file": "4ce6ffadda7c8fe3c21ae257fcfb4507.jpg",
+      "section": "实训 6"
+    }
+  ],
+  "required_assets": [
+    {
+      "path": "images/bodybg.jpg",
+      "used_in": [
+        "example06.html (例6-6)",
+        "news.html (6.3 任务实现)"
+      ],
+      "description": "学院网站淡雅祥云平铺底纹背景（复用任务 4）",
+      "recommended_size": "320x320px 无缝平铺"
+    },
+    {
+      "path": "images/head1.png",
+      "used_in": [
+        "news.html (6.3 任务实现)"
+      ],
+      "description": "学院新闻块「学校要闻」左侧深蓝色装饰底标图（高约 32–37px，宽约 100–115px，放置于 h2 左侧 left center）",
+      "recommended_size": "110x34px 透明底 PNG"
+    },
+    {
+      "path": "images/icon.png",
+      "used_in": [
+        "news.html (6.3 任务实现)"
+      ],
+      "description": "新闻条目左侧小圆点/小方块项目符号图标（放置在 31px 高 li 左侧 left center）",
+      "recommended_size": "8x8px 透明底 PNG"
+    }
+  ],
+  "book_errata": [],
+  "sections": [
+    {
+      "id": "6.1",
+      "title": "6.1 任务描述",
+      "page": 100,
+      "book_text": "制作学院新闻块，该块中上面是标题行，标题行下面是新闻条目。使用 HTML 标记搭建新闻块中的内容结构，并定义相关元素的 CSS 属性，浏览效果如图 6-1 所示，具体要求如下：\n（1）块的宽度 width 属性值为 458px，高度 height 属性值为 228px，块的背景颜色为白色。\n（2）块的边框为 1px 的灰色（#ccc）实线，上、下内边距各为 5px，左、右内边距各为 10px。上、下外边距各为 20px，左、右外边距均为 auto。\n（3）标题行采用二级标题，标题行高度为 37px，文字大小为 16px，左侧背景图像为 head1.png。\n（4）列表项均为超链接文字，所有文字采用微软雅黑字体，文字大小为 14px，文字颜色为深灰色（#333），行高为 31px，文字无下画线。列表项的项目符号图像为 icon.png。\n（5）鼠标指针移到新闻条目文字上时，文字颜色变为蓝色（#1c4ba9）。",
+      "figures": [
+        {
+          "id": "图6-1",
+          "caption": "学院新闻块浏览效果",
+          "detail": "白色边框卡片居中于祥云底纹上，顶部“学校要闻 || College News”，下方 6 条新闻左侧小蓝点、右侧灰色发布日期右对齐。"
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "title": "6.2 知识准备",
+      "page": 100,
+      "subsections": [
+        {
+          "id": "6.2.1",
+          "title": "6.2.1 元素的浮动",
+          "pages": [
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "summary": "默认块元素按标准流自上而下垂直排列；使用 `float: left | right | none;` 可让元素脱离标准流水平移动，直到碰到父边框或另一浮动元素边框。清除浮动对后续元素的影响用 `clear: left | right | both;`；清除子元素浮动导致的父容器高度塌陷用父元素 `overflow: hidden;`。",
+          "figures": [
+            {
+              "id": "图6-2",
+              "caption": "没有设置元素浮动时的效果"
+            },
+            {
+              "id": "图6-3",
+              "caption": "设置元素浮动时的效果"
+            },
+            {
+              "id": "图6-4",
+              "caption": "不设置元素浮动时的效果"
+            },
+            {
+              "id": "图6-5",
+              "caption": "文字与块环绕的效果"
+            },
+            {
+              "id": "图6-6",
+              "caption": "对段落元素清除浮动后的效果"
+            },
+            {
+              "id": "图6-7",
+              "caption": "子元素浮动对父元素的影响"
+            },
+            {
+              "id": "图6-8",
+              "caption": "使用overflow属性清除浮动影响"
+            }
+          ]
+        },
+        {
+          "id": "6.2.2",
+          "title": "6.2.2 块元素间的外边距",
+          "pages": [
+            104,
+            105,
+            106,
+            107,
+            108,
+            109
+          ],
+          "summary": "① 垂直外边距（上下相邻块）：不是两者之和，而是取两者中的**较大者**（例 6-4 中 10px 与 30px 合并为 30px）；② 水平外边距（左右相邻浮动块）：是**两者之和**（例 6-5 中 10px + 30px = 40px）；③ 多列左浮动排版必须精确计算所有子块的宽、边框、内外边距总和不得超过父容器宽度（例 6-6 中 3 块总和恰好为 1200px）。",
+          "figures": [
+            {
+              "id": "图6-9",
+              "caption": "块元素间的垂直外边距"
+            },
+            {
+              "id": "图6-10",
+              "caption": "块元素间的水平外边距"
+            },
+            {
+              "id": "图6-11",
+              "caption": "学院网站中的一行"
+            },
+            {
+              "id": "图6-12",
+              "caption": "学院网站中的一行的结构"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "title": "6.3 任务实现",
+      "pages": [
+        109,
+        110,
+        111
+      ],
+      "subsections": [
+        {
+          "id": "6.3.1",
+          "title": "6.3.1 搭建学院新闻块页面结构",
+          "pages": [
+            109,
+            110
+          ],
+          "summary": "在 chapter06 中新建 `news.html`，外层 `<div class=\"news\">` 包裹 `<h2>` 标题行（内含 `<span class=\"eng\">`）与 `<ul class=\"content\">` 6 条新闻列表（每项 `<li>` 内嵌日期 `<span>` 与新闻标题 `<a>`）。",
+          "figures": [
+            {
+              "id": "图6-13",
+              "caption": "学院新闻块页面结构"
+            }
+          ]
+        },
+        {
+          "id": "6.3.2",
+          "title": "6.3.2 定义学院新闻块 CSS 样式",
+          "pages": [
+            110,
+            111
+          ],
+          "summary": "精确控制 `.news`（458×228）、`h2`（448px + 10px 左内边距）、`.content`（高 190px = 228 - 38）、`.content li`（宽 443px + 15px 左内边距 + `images/icon.png` 背景符号），并让 `.content li span` 设置 `float: right;` 实现日期靠右对齐。"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "example01",
+      "book_label": "例6-1 元素的浮动（标准流垂直 vs float: left 水平）",
+      "project_folder": "chapter06",
+      "filename": "example01.html",
+      "pages": [
+        101
+      ],
+      "description": "对比两个 200×100 盒子不设 float（上下堆叠）与均加 float: left（左右并排）的效果。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>元素不浮动</title>\n\t<style type=\"text/css\">\n\t\t.one {                        /* 定义第一个盒子的样式 */\n\t\t\twidth: 200px;\n\t\t\theight: 100px;\n\t\t\tbackground-color: #F00;\n\t\t\tfloat: left;              /* 去掉此行即为原书图6-2不浮动状态，加上为图6-3左浮动 */\n\t\t}\n\t\t.two {                        /* 定义第二个盒子的样式 */\n\t\t\twidth: 200px;\n\t\t\theight: 100px;\n\t\t\tbackground-color: #0F0;\n\t\t\tfloat: left;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"one\">第一个盒子</div>\n\t<div class=\"two\">第二个盒子</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 11,
+          "code": "\t\t\tfloat: left;",
+          "comment": "设置左浮动：第一个红盒子靠最左边停靠。"
+        },
+        {
+          "line": 17,
+          "code": "\t\t\tfloat: left;",
+          "comment": "第二个绿盒子也向左浮动，碰到红盒子右边框后紧挨停下，实现并排。"
+        }
+      ],
+      "code_number": "例 6-1",
+      "section_code": "6.2.1",
+      "title": "元素的浮动（垂直标准流 vs float: left）",
+      "file_name": "example01.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example02",
+      "book_label": "例6-2 浮动对后续元素的影响与 clear: both 清除浮动",
+      "project_folder": "chapter06",
+      "filename": "example02.html",
+      "pages": [
+        102,
+        103
+      ],
+      "description": "两盒左浮动后导致下方段落文字环绕上浮，给 p 加上 clear: both; 后恢复落到盒子正下方。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>清除浮动</title>\n\t<style type=\"text/css\">\n\t\t.one {                        /* 定义第一个盒子的样式 */\n\t\t\twidth: 200px;\n\t\t\theight: 100px;\n\t\t\tbackground-color: #F00;\n\t\t\tfloat: left;              /* 设置左浮动 */\n\t\t}\n\t\t.two {                        /* 定义第二个盒子的样式 */\n\t\t\twidth: 200px;\n\t\t\theight: 100px;\n\t\t\tbackground-color: #0F0;\n\t\t\tfloat: left;              /* 设置左浮动 */\n\t\t}\n\t\tp { clear: both; }            /* 清除浮动的影响（删掉此行即见图6-5文字环绕效果） */\n\t</style>\n</head>\n<body>\n\t<div class=\"one\">第一个盒子</div>\n\t<div class=\"two\">第二个盒子</div>\n\t<p>默认情况下，网页中的块元素会以标准流的方式垂直排列，即块元素从上到下一一罗列。但在网页实际排版时，有时需要将块元素水平排列，这就需要为元素设置浮动属性。</p>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 19,
+          "code": "\t\tp { clear: both; }",
+          "comment": "clear: both 表示“左右两边都不要挨着浮动元素”，强迫段落老老实实掉到下面另起一行。"
+        }
+      ],
+      "code_number": "例 6-2",
+      "section_code": "6.2.1",
+      "title": "清除浮动（clear: both）",
+      "file_name": "example02.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example03",
+      "book_label": "例6-3 子元素浮动导致父容器高度塌陷与 overflow: hidden 修复",
+      "project_folder": "chapter06",
+      "filename": "example03.html",
+      "pages": [
+        103,
+        104
+      ],
+      "description": "经典必考演示：大盒子 .box 未设 height，内部两个小盒子均 float: left 后蓝底父盒完全消失，加上 overflow: hidden; 后父盒自动撑开。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>大盒子包含小盒子</title>\n\t<style type=\"text/css\">\n\t\t.box {                        /* 定义大盒子的样式，不设置高度 */\n\t\t\twidth: 450px;\n\t\t\tbackground: #00F;\n\t\t\toverflow: hidden;         /* 清除浮动影响，使父元素适应子元素的高度（删掉此行即见图6-7父盒塌陷） */\n\t\t}\n\t\t.one {                        /* 定义小盒子的样式 */\n\t\t\twidth: 200px;\n\t\t\theight: 100px;\n\t\t\tbackground-color: #F00;\n\t\t\tfloat: left;              /* 设置左浮动 */\n\t\t\tmargin: 10px;\n\t\t}\n\t\t.two {                        /* 定义小盒子的样式 */\n\t\t\twidth: 200px;\n\t\t\theight: 100px;\n\t\t\tbackground-color: #0F0;\n\t\t\tfloat: left;              /* 设置左浮动 */\n\t\t\tmargin: 10px;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"box\">\n\t\t<div class=\"one\">第一个小盒子</div>\n\t\t<div class=\"two\">第二个小盒子</div>\n\t</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 10,
+          "code": "\t\t\toverflow: hidden;",
+          "comment": "触发父容器 BFC（块级格式化上下文），强制把浮动子盒也算进父容器高度里，蓝底瞬间现身！"
+        }
+      ],
+      "code_number": "例 6-3",
+      "section_code": "6.2.1",
+      "title": "父容器高度塌陷与 overflow: hidden 修复",
+      "file_name": "example03.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example04",
+      "book_label": "例6-4 块元素间的垂直外边距（合并取较大值 30px）",
+      "project_folder": "chapter06",
+      "filename": "example04.html",
+      "pages": [
+        104,
+        105
+      ],
+      "description": "演示垂直相邻块的外边距塌陷：10px 与 30px 相遇后实际间隔为 30px 而非 40px。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>块元素间的垂直外边距</title>\n\t<style type=\"text/css\">\n\t\t.one{\n\t\t\twidth:200px;\n\t\t\theight:100px;\n\t\t\tbackground:#F00;\n\t\t\tmargin-bottom:10px;       /* 定义第一个块元素的下外边距 */\n\t\t}\n\t\t.two{\n\t\t\twidth:200px;\n\t\t\theight:100px;\n\t\t\tbackground:#0F0;\n\t\t\tmargin-top:30px;          /* 定义第二个块元素的上外边距 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"one\">第一个块</div>\n\t<div class=\"two\">第二个块</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 11,
+          "code": "\t\t\tmargin-bottom:10px;",
+          "comment": "上方块往下推 10px。"
+        },
+        {
+          "line": 17,
+          "code": "\t\t\tmargin-top:30px;",
+          "comment": "下方块往上推 30px。垂直相遇时谁大听谁的，最终间隔 = max(10, 30) = 30px！"
+        }
+      ],
+      "code_number": "例 6-4",
+      "section_code": "6.2.2",
+      "title": "块元素间的垂直外边距（合并取大值 30px）",
+      "file_name": "example04.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example05",
+      "book_label": "例6-5 块元素间的水平外边距（相加等于 40px）",
+      "project_folder": "chapter06",
+      "filename": "example05.html",
+      "pages": [
+        105,
+        106
+      ],
+      "description": "演示水平相邻浮动块的外边距叠加：10px 与 30px 相加等于 40px。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>块元素间的水平外边距</title>\n\t<style type=\"text/css\">\n\t\t.one{\n\t\t\twidth:200px;\n\t\t\theight:100px;\n\t\t\tbackground:#F00;\n\t\t\tfloat:left;               /* 设置块左浮动 */\n\t\t\tmargin-right:10px;        /* 定义第一个块元素的右外边距 */\n\t\t}\n\t\t.two{\n\t\t\twidth:200px;\n\t\t\theight:100px;\n\t\t\tbackground:#0F0;\n\t\t\tfloat:left;               /* 设置块左浮动 */\n\t\t\tmargin-left:30px;         /* 定义第二个块元素的左外边距 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"one\">第一个块</div>\n\t<div class=\"two\">第二个块</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 12,
+          "code": "\t\t\tmargin-right:10px;",
+          "comment": "左块右侧留白 10px。"
+        },
+        {
+          "line": 19,
+          "code": "\t\t\tmargin-left:30px;",
+          "comment": "右块左侧留白 30px。水平外边距绝不合并，直接相加 = 10 + 30 = 40px！"
+        }
+      ],
+      "code_number": "例 6-5",
+      "section_code": "6.2.2",
+      "title": "块元素间的水平外边距（相加 40px）",
+      "file_name": "example05.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example06",
+      "book_label": "例6-6 创建学院网站中的一行（三列左浮动 1200px 严丝合缝精算）",
+      "project_folder": "chapter06",
+      "filename": "example06.html",
+      "pages": [
+        106,
+        107,
+        108,
+        109
+      ],
+      "description": "在 1200px 容器 #row 内水平排布「教学系部」「专题站点」「热点导航」三个子块，严密验证 388×3 + 18×2 = 1200px。",
+      "required_assets": [
+        "images/bodybg.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学院网站中的一行</title>\n\t<style type=\"text/css\">\n\t\tbody,h2 {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t}\n\t\tbody {\n\t\t\tfont-family: \"微软雅黑\";\n\t\t\tfont-size: 14px;\n\t\t\tcolor: #000;\n\t\t\tbackground: url(images/bodybg.jpg);\n\t\t}\n\t\ta {\n\t\t\ttext-decoration: none;\n\t\t}\n\t\t#row {                                /* 大块的样式 */\n\t\t\twidth: 1200px;\n\t\t\theight: 120px;\n\t\t\tmargin: 20px auto;\n\t\t}\n\t\t.rowL,.rowM {                         /* 3 个子块的样式同时设置 */\n\t\t\twidth: 374px;\n\t\t\theight: 120px;\n\t\t\tborder: 1px solid #ccc;\n\t\t\tborder-left: 3px solid #1c4ba9;   /* 左边框 */\n\t\t\tfloat: left;                      /* 左浮动 */\n\t\t\tpadding-left: 10px;\n\t\t\tbackground: #FFF;\n\t\t}\n\t\t.rowM {\n\t\t\tmargin-left: 18px;                /* 第二个子块和第三个子块的左外边距 */\n\t\t}\n\t\t#row h2 {\n\t\t\twidth: 374px;\n\t\t\theight: 40px;\n\t\t\tline-height: 40px;\n\t\t\tcolor: #1c4ba9;\n\t\t\tfont-size: 24px;\n\t\t\tfont-weight: normal;\n\t\t}\n\t\t.cont a {\n\t\t\tline-height: 26px;\n\t\t\tcolor: #666;\n\t\t}\n\t\t.cont a:hover {\n\t\t\tcolor: #1c4ba9;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div id=\"row\">\n\t\t<div class=\"rowL\">\n\t\t\t<h2>教学系部</h2>\n\t\t\t<div class=\"cont\">\n\t\t\t\t<a href=\"#\" target=\"_blank\">电子与通信系</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">软件与大数据系</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">数字媒体系</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">智能制造系</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">现代服务系</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">经济与管理系</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">基础教学部</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">士官学院</a>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"rowM\">\n\t\t\t<h2>专题站点</h2>\n\t\t\t<div class=\"cont\">\n\t\t\t\t<a href=\"#\" target=\"_blank\">信院文明网</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">语言文字工作专题</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">教学辅助平台</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">人才培养数据采集</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">省级品牌专业群</a>\n\t\t\t</div>\n\t\t</div>\n\t\t<div class=\"rowM\">\n\t\t\t<h2>热点导航</h2>\n\t\t\t<div class=\"cont\">\n\t\t\t\t<a href=\"#\" target=\"_blank\">党史学习</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">精品课程</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">教务管理系统</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">特色专业</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">教学团队</a>\n\t\t\t\t<a href=\"#\" target=\"_blank\">空中乘务</a>\n\t\t\t</div>\n\t\t</div>\n\t</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 26,
+          "code": "\t\t\twidth: 374px;",
+          "comment": "单块总宽 = 374(内容) + 10(左内边距) + 3(左蓝边框) + 1(右灰边框) = 388px。"
+        },
+        {
+          "line": 35,
+          "code": "\t\t\tmargin-left: 18px;",
+          "comment": "总账校验：388×3 + 18×2 = 1164 + 36 = 1200px，不多不少正好填满 #row！"
+        }
+      ],
+      "code_number": "例 6-6",
+      "section_code": "6.2.2",
+      "title": "创建学院网站中的一行（三栏 1200px 精算）",
+      "file_name": "example06.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "news",
+      "book_label": "6.3 任务实现：制作学院新闻块（核心主案例）",
+      "project_folder": "chapter06",
+      "filename": "news.html",
+      "pages": [
+        109,
+        110,
+        111
+      ],
+      "description": "完整制作「学校要闻 || College News」新闻卡片：自定义背景标题、自定义小图标列表项、日期右浮动靠齐。",
+      "required_assets": [
+        "images/bodybg.jpg",
+        "images/head1.png",
+        "images/icon.png"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学校要闻</title>\n\t<style type=\"text/css\">\n\t\tbody,h2,ul,li {                                      /* 设置元素的初始属性 */\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t\tlist-style: none;                                /* 去掉列表项默认的项目符号 */\n\t\t}\n\t\tbody {\n\t\t\tbackground: url(\"images/bodybg.jpg\");            /* 背景图像默认是平铺的 */\n\t\t\tfont-family: \"微软雅黑\";\n\t\t\tfont-size: 14px;\n\t\t\tcolor: #000;\n\t\t}\n\t\ta {                                                  /* 设置超链接文字的样式 */\n\t\t\tcolor: #333;\n\t\t\ttext-decoration: none;                           /* 去掉超链接文字的下画线 */\n\t\t}\n\t\t.news {                                              /* 设置块的样式 */\n\t\t\tbackground: #FFF;\n\t\t\tborder: 1px solid #ccc;\n\t\t\twidth: 458px;\n\t\t\theight: 228px;\n\t\t\tpadding: 5px 10px;\n\t\t\tmargin: 20px auto;\n\t\t}\n\t\t.news h2 {                                           /* 设置标题的样式 */\n\t\t\tbackground: url(images/head1.png) no-repeat left center;\n\t\t\twidth: 448px;\n\t\t\theight: 37px;\n\t\t\tline-height: 37px;\n\t\t\tcolor: #FFF;\n\t\t\tfont-size: 16px;\n\t\t\tpadding-left: 10px;\n\t\t\tborder-bottom: 1px solid #ccc;                   /* 添加标题下方的水平线 */\n\t\t}\n\t\t.news h2 .eng {                                      /* 设置标题中英文文字的样式 */\n\t\t\tcolor: #737373;\n\t\t\tpadding-left: 50px;\n\t\t\tfont-weight: normal;\n\t\t}\n\t\t.news .content {\n\t\t\twidth: 458px;\n\t\t\theight: 190px;                                   /* 高度是块的高度减去标题的高度，即 228px-38px */\n\t\t}\n\t\t.news .content li {\n\t\t\twidth: 443px;                                    /* 宽度是 458px-15px */\n\t\t\theight: 31px;\n\t\t\tline-height: 31px;\n\t\t\tbackground: url(\"images/icon.png\") no-repeat left center; /* 设置列表项的项目符号 */\n\t\t\tpadding-left: 15px;\n\t\t}\n\t\t.news .content li a:hover {\n\t\t\tcolor: #1c4ba9;                                  /* 设置鼠标指针悬停到超链接文字时的颜色 */\n\t\t}\n\t\t.news .content li span {                             /* 设置列表项中日期的样式 */\n\t\t\tcolor: #737373;\n\t\t\tfont-size: 11px;\n\t\t\tfloat: right;                                    /* 使日期显示在列表项的右边 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"news\">\n\t\t<h2>学校要闻<span class=\"eng\">|| &nbsp;College News</span></h2>\n\t\t<ul class=\"content\">\n\t\t\t<li><span>2021-04-09</span><a href=\"newsDetail.html\" target=\"_blank\">学校联合发起成立软件行业产教联盟</a></li>\n\t\t\t<li><span>2021-04-08</span><a href=\"#\" target=\"_blank\">学校“四个推进”掀起党史学习教育热潮</a></li>\n\t\t\t<li><span>2021-04-02</span><a href=\"#\" target=\"_blank\">学校召开2021年度体育工作会议</a></li>\n\t\t\t<li><span>2021-04-01</span><a href=\"#\" target=\"_blank\">我校举行“铭记历史 缅怀先烈”清明节祭扫先烈活动</a></li>\n\t\t\t<li><span>2021-03-30</span><a href=\"#\" target=\"_blank\">中国工业互联网研究院来我校交流访问</a></li>\n\t\t\t<li><span>2021-03-30</span><a href=\"#\" target=\"_blank\">学校召开党务干部业务培训会议</a></li>\n\t\t</ul>\n\t</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 32,
+          "code": "\t\t\twidth: 448px;",
+          "comment": "448px 内容宽 + 10px 左内边距 = 458px，正好与 .news 内容宽对齐。"
+        },
+        {
+          "line": 47,
+          "code": "\t\t\theight: 190px;",
+          "comment": "228px 减去 h2 占去的 38px（37px 高 + 1px 底边框）= 190px。"
+        },
+        {
+          "line": 50,
+          "code": "\t\t\twidth: 443px;",
+          "comment": "443px + 15px 左内边距（给小图标让位）= 458px。"
+        },
+        {
+          "line": 62,
+          "code": "\t\t\tfloat: right;",
+          "comment": "让日期 <span> 贴到最右端，左侧留给新闻标题文字。"
+        }
+      ],
+      "auto_check_rules": [
+        {
+          "id": "has_news_box",
+          "label": "外层 .news 宽 458px、高 228px、白色背景与 1px 灰框",
+          "check": "newsBoxDims"
+        },
+        {
+          "id": "has_6_items",
+          "label": "包含 6 条新闻 <li> 列表项",
+          "check": "liCount === 6"
+        },
+        {
+          "id": "has_date_float_right",
+          "label": "日期 <span> 设置 float: right 靠右对齐",
+          "check": "spanFloatRight"
+        },
+        {
+          "id": "has_hover_blue",
+          "label": "新闻链接悬停变学院蓝 #1c4ba9",
+          "check": "hoverBlue"
+        }
+      ],
+      "code_number": "任务 6.3 实现",
+      "section_code": "6.3",
+      "title": "制作学院新闻块",
+      "file_name": "news.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    }
+  ],
+  "task_summary": {
+    "page": 111,
+    "text": "本任务围绕学院新闻块的制作，介绍了元素的浮动、块元素间的外边距等内容。在网站设计中，元素的浮动是非常重要的内容，请同学们一定要多多练习，加深理解。",
+    "mindmap": {
+      "root": "任务6 制作学院新闻块",
+      "branches": [
+        {
+          "name": "元素的浮动",
+          "items": [
+            "浮动属性 — float属性",
+            "清除浮动 — clear属性 / overflow属性"
+          ]
+        },
+        {
+          "name": "块元素间的外边距",
+          "items": [
+            "块元素间的垂直外边距 — 垂直外边距是两者中的较大者",
+            "块元素间的水平外边距 — 水平外边距是两者之和"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "page": 112,
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "float 用于定义元素的浮动属性，下列选项中不属于 float 属性常用属性值的是（ ）。",
+        "options": {
+          "A": "left",
+          "B": "right",
+          "C": "none",
+          "D": "visible"
+        },
+        "answer": "D",
+        "explanation": "float 只有 left（左浮动）、right（右浮动）、none（不浮动）三个常用值；visible 是 overflow 或 visibility 的属性值。"
+      },
+      {
+        "number": 2,
+        "question": "下列样式代码中，不可以清除元素浮动影响的是（ ）。",
+        "options": {
+          "A": "clear: left;",
+          "B": "clear: right;",
+          "C": "clear: both;",
+          "D": "clear: all;"
+        },
+        "answer": "D",
+        "explanation": "clear 同时清除左右浮动必须写 clear: both;，CSS 里并没有 clear: all; 这个写法！"
+      },
+      {
+        "number": 3,
+        "question": "下列样式代码中，可对父元素清除元素浮动影响的是（ ）。",
+        "options": {
+          "A": ".box{ overflow: hidden;}",
+          "B": ".box{ clear:both;}",
+          "C": ".box{ overflow: hide;}",
+          "D": ".box{ clear: all;}"
+        },
+        "answer": "A",
+        "explanation": "父子是嵌套关系而非兄弟左右关系，clear: both 对父容器塌陷无效，给父容器加 overflow: hidden; 才能让父容器包住浮动子元素（C 拼写错成了 hide）。"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "当两个相邻的块元素水平排列时，如果左边的元素有右外边距 margin-right，右边的元素有左外边距 margin-left，则它们之间的水平外边距是两者之和。",
+        "answer": true,
+        "explanation": "正确！水平方向不会发生外边距合并，比如 10px + 30px = 40px。"
+      },
+      {
+        "number": 2,
+        "statement": "当上下相邻的两个块元素相遇时，如果上面的元素有下外边距 margin-bottom，下面的元素有上外边距 margin-top，则它们之间的垂直外边距不是两者之和，而是两者中的较大者。",
+        "answer": true,
+        "explanation": "正确！这就是 CSS 经典的外边距塌陷（合并）规则，比如 10px 与 30px 相遇后实际只留 30px。"
+      },
+      {
+        "number": 3,
+        "statement": "页面上定义的两个盒子都没有设置 float 属性时，盒子会水平排列。",
+        "answer": false,
+        "explanation": "错误！未设 float（且未用 Flex/Grid）时，块级盒子默认按标准流从上到下垂直排列。"
+      },
+      {
+        "number": 4,
+        "statement": "父元素包含的子元素设置浮动后，若父元素没有设置高度，则受子元素浮动的影响，父元素将不显示。",
+        "answer": true,
+        "explanation": "正确！浮动子元素脱离文档流，未设高度的父元素会塌陷成 0px 高，其背景色/边框仿佛凭空消失（需加 overflow: hidden; 等清除浮动）。"
+      },
+      {
+        "number": 5,
+        "statement": "在 CSS 中，可以通过 position 属性为元素设置浮动。",
+        "answer": false,
+        "explanation": "错误！设置浮动用的是 float 属性，position 属性用于设置定位。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训6",
+    "pages": [
+      112,
+      113
+    ],
+    "qr_code_label": "6-5: 实训6参考步骤",
+    "objectives": [
+      "掌握元素的浮动属性。",
+      "掌握新闻块的实现方法。"
+    ],
+    "tasks": [
+      "根据提供的素材制作「通知公告块」（图 6-15，原书地址 chapter06/exercise01.html），具体要求：\n（1）块的实际宽度为 462px，高度为 280px。\n（2）标题文本背景颜色为蓝色（#1c4ba9），右侧带“更多>>”链接。\n（3）新闻列表条目的超链接文字采用微软雅黑字体，文字大小为 14px，文字颜色为灰色（#333），无下画线。\n（4）鼠标指针移到列表条目文字时文字颜色变为蓝色（#1c4ba9）。"
+    ],
+    "summary_questions": [
+      {
+        "q": "为何要设置盒子的浮动属性？",
+        "a": "默认块元素按标准流自上而下独占一行排列；通过 float 属性可以让多个块元素实现水平并排（如多列卡片、图文混排、日期靠右对齐）。"
+      },
+      {
+        "q": "块元素间的水平外边距和垂直外边距分别如何计算？",
+        "a": "水平外边距（左右相邻）等于两者之和（margin-right + margin-left）；垂直外边距（上下相邻）发生合并，等于两者中的较大者（max(margin-bottom, margin-top)）。"
+      }
+    ],
+    "starter_filename": "exercise01.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>通知公告块</title>\n\t<style type=\"text/css\">\n\t\tbody, h2, ul, li { margin: 0; padding: 0; list-style: none; }\n\t\tbody { font-family: \"微软雅黑\", sans-serif; font-size: 14px; background: #f4f6f9; }\n\t\ta { color: #333; text-decoration: none; }\n\t\t.notice {\n\t\t\tbox-sizing: border-box;\n\t\t\twidth: 462px;\n\t\t\theight: 280px;\n\t\t\tbackground: #fff;\n\t\t\tborder: 1px solid #ccc;\n\t\t\tpadding: 10px 14px;\n\t\t\tmargin: 24px auto;\n\t\t}\n\t\t.notice .header {\n\t\t\theight: 36px;\n\t\t\tline-height: 36px;\n\t\t\tborder-bottom: 1px solid #d9d9d9;\n\t\t\tmargin-bottom: 8px;\n\t\t\toverflow: hidden;\n\t\t}\n\t\t.notice h2 {\n\t\t\tfloat: left;\n\t\t\tbackground: #1c4ba9;\n\t\t\tcolor: #fff;\n\t\t\tfont-size: 15px;\n\t\t\tpadding: 0 14px;\n\t\t}\n\t\t.notice .more {\n\t\t\tfloat: right;\n\t\t\tfont-size: 12px;\n\t\t\tcolor: #666;\n\t\t}\n\t\t.notice .more:hover { color: #1c4ba9; }\n\t\t.notice ul li {\n\t\t\theight: 30px;\n\t\t\tline-height: 30px;\n\t\t\toverflow: hidden;\n\t\t}\n\t\t.notice ul li a:hover { color: #1c4ba9; }\n\t\t.notice ul li span {\n\t\t\tfloat: right;\n\t\t\tcolor: #888;\n\t\t\tfont-size: 12px;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"notice\">\n\t\t<div class=\"header\">\n\t\t\t<h2>通知公告</h2>\n\t\t\t<a class=\"more\" href=\"#\">更多&gt;&gt;</a>\n\t\t</div>\n\t\t<ul>\n\t\t\t<li><span>2021-04-09</span><a href=\"#\">· 未来信息学院滨海校区锅炉工招聘启事</a></li>\n\t\t\t<li><span>2021-04-06</span><a href=\"#\">· 关于学院处置废旧金属物品项目结果公示</a></li>\n\t\t\t<li><span>2021-04-05</span><a href=\"#\">· 未来信息学院训练服装询价公告</a></li>\n\t\t\t<li><span>2021-03-26</span><a href=\"#\">· 关于学院教职工乒乓球赛奖品项目询价结果公示</a></li>\n\t\t\t<li><span>2021-03-22</span><a href=\"#\">· 关于学院采购计算机、打印机项目询价结果公示</a></li>\n\t\t\t<li><span>2021-03-16</span><a href=\"#\">· 关于学院南区篮球场地安装球场照明工程项目询价公告</a></li>\n\t\t\t<li><span>2021-03-11</span><a href=\"#\">· 未来信息学院关于购买维修材料询价公告</a></li>\n\t\t</ul>\n\t</div>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "卡片实际总宽为 462px、总高 280px",
+      "顶部左侧蓝底白字“通知公告”，右侧“更多>>”靠右对齐",
+      "每条公告日期右对齐，鼠标悬停标题文字变学院蓝 #1c4ba9"
+    ]
+  },
+  "extended_reading": {
+    "title": "网页文字排版",
+    "pages": [
+      113,
+      114
+    ],
+    "summary": "网页文字排版五大核心法则：① 文字大小：常用 12px/14px/16px/18px 等偶数字号，区分标题/提要/正文主次；② 文字行高：行间距设为文本高度的约 30%（即 line-height ≈ 1.3~1.6 倍）最清晰；③ 文字行宽：桌面端每行控制约 30 字、移动端约 15~20 字最护眼；④ 字体种类：全站控制在 2~3 种以内防视觉杂乱；⑤ 视觉对比：做好文字与背景对比、标题与正文大小对比、主次信息色值对比。"
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_06_parent_collapse",
+      "title": "子元素一加 float: left，父盒子的背景色和边框瞬间蒸发！",
+      "bad_code": ".box { width: 450px; background: #00F; }\n.one, .two { float: left; width: 200px; height: 100px; }",
+      "good_code": ".box { width: 450px; background: #00F; overflow: hidden; } /* 或现代写法 display: flow-root; */",
+      "symptom": "明明给父盒写了蓝色背景，网页上却只看见红绿小块飘着，蓝底彻底不见了。",
+      "fix_tip": "子元素浮动后脱离文档流，未设高度的父盒会塌陷为 0px！给父盒加 overflow: hidden;（或更现代的无裁切副作用写法 display: flow-root;）立刻恢复。"
+    },
+    {
+      "id": "pitfall_06_float_wrap_drop",
+      "title": "三栏浮动多出 1px，第三栏突然掉到第二行",
+      "bad_code": ".rowL, .rowM { width: 380px; border: 1px solid #ccc; border-left: 3px solid #1c4ba9; padding-left: 10px; } /* 3 块总宽超了 1200px！ */",
+      "good_code": "/* 原书精算 374px，或直接开启 box-sizing: border-box + display: flex; gap: 18px; */",
+      "symptom": "前两栏好好的，第三栏被无情挤到下一行最左边。",
+      "fix_tip": "传统 float 布局对像素误差零容忍；现代改用 Flexbox（display: flex; gap: 18px; 子项 flex: 1;），永远自动均分绝不掉行！"
+    },
+    {
+      "id": "pitfall_06_float_right_order",
+      "title": "新闻日期右浮动后跑到下一行去了",
+      "bad_code": "<li><a href=\"#\">新闻标题文字...</a><span>2021-04-09</span></li>",
+      "good_code": "<!-- 原书 float 技巧：把右浮动的 span 写在 a 前面！或直接给 li 写 display: flex; justify-content: space-between; -->\n<li><span>2021-04-09</span><a href=\"#\">新闻标题文字...</a></li>",
+      "symptom": "在某些宽度下，写在后面的右浮动日期掉到标题下一行右侧。",
+      "fix_tip": "使用传统 float: right 时把右浮动元素放前面最稳妥；或者直接升级为 Flexbox 两端对齐，顺序怎么写都完美对齐一行！"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "flex_replace_float",
+      "category": "现代布局革命",
+      "title": "用 Flexbox 彻底告别 float 高度塌陷与掉行噩梦",
+      "summary": "在现代前端中，float 已回归“文字环绕图片”的初衷；新闻列表两端对齐与三列卡片统一使用 Flexbox：父容器永不塌陷、间距用 gap 一键设好、超长新闻标题还能配 `text-overflow: ellipsis` 自动省略号！",
+      "code": ".news .content li {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 12px;\n}\n#row {\n  display: flex;\n  gap: 18px; /* 告别 .rowL / .rowM 拆分与 374px 心算！ */\n}\n#row > div { flex: 1; }"
+    },
+    {
+      "id": "display_flow_root",
+      "category": "现代 BFC 标准",
+      "title": "比 overflow: hidden 更优雅的清除浮动：`display: flow-root;`",
+      "summary": "如果父容器里还挂着下拉菜单或阴影，`overflow: hidden` 会不小心把溢出的阴影切掉；现代浏览器只需写一句 `display: flow-root;`，专职撑开浮动高度且绝不裁切任何投影或弹窗！"
+    }
+  ]
+}

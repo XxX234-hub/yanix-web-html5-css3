@@ -1,0 +1,331 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_09_04",
+  "lessonId": "mc_09_04",
+  "code": "微课 9-4",
+  "title": "微课 9-4 · 任务实现：学院风景墙页面",
+  "task_number": 9,
+  "section": "9.3",
+  "page": 151,
+  "theme_id": "t09",
+  "theme_name": "暗房光学示波器",
+  "hall_name": "西岭藏书轩",
+  "verify_badge": "GALLERY WALL · GRID + 3D ✓",
+  "video_file": "mc_09_04.mp4",
+  "vtt_file": "mc_09_04.vtt",
+  "poster_file": "/videos/posters/mc_09_04.jpg",
+  "duration_sec": 53.122,
+  "durationSec": 53.122,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.902,
+      "endSec": 5.902,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.902,
+      "startSec": 5.902,
+      "end": 13.428,
+      "endSec": 13.428,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.428,
+      "startSec": 13.428,
+      "end": 30.917,
+      "endSec": 30.917,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 30.917,
+      "startSec": 30.917,
+      "end": 53.122,
+      "endSec": 53.122,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.902,
+      "endSec": 5.902,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.902,
+      "startSec": 5.902,
+      "end": 13.428,
+      "endSec": 13.428,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.428,
+      "startSec": 13.428,
+      "end": 30.917,
+      "endSec": 30.917,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 30.917,
+      "startSec": 30.917,
+      "end": 53.122,
+      "endSec": 53.122,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-09-04-1",
+      "atSec": 12.93,
+      "triggerSec": 12.93,
+      "ratio": 0.2434,
+      "title": "悬停回正放大",
+      "conceptTag": "悬停回正放大",
+      "question": "风景墙中原本倾斜 10° 的拍立得照片，想在鼠标悬停时摆正并放大到 1.2 倍，应写？",
+      "options": [
+        "transform: rotate(0deg) scale(1.2);",
+        "transform: rotate(10deg);",
+        "scale: 120px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "丝滑摆正！rotate(0deg) 取消原本的倾斜角，scale(1.2) 同步放大。",
+      "praise": "丝滑摆正！rotate(0deg) 取消原本的倾斜角，scale(1.2) 同步放大。",
+      "wrongHint": "点拨：把倾斜照片“回正”就是重新设置 rotate(0deg)，并用空格拼上 scale(1.2)。",
+      "hint": "点拨：把倾斜照片“回正”就是重新设置 rotate(0deg)，并用空格拼上 scale(1.2)。",
+      "sandboxFile": "chapter09/photos.html"
+    },
+    {
+      "id": "cp-09-04-2",
+      "atSec": 23.05,
+      "triggerSec": 23.05,
+      "ratio": 0.4339,
+      "title": "z-index 生效前提",
+      "conceptTag": "z-index 生效前提",
+      "question": "给悬停放大的照片写了 z-index: 10; 却依然被旁边的照片压住，最可能漏写了哪一行？",
+      "options": [
+        "position: relative;",
+        "float: left;",
+        "opacity: 0.9;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "排雷王者！z-index 在普通静态流里无效，必须配合 position（relative/absolute/fixed）才起作用。",
+      "praise": "排雷王者！z-index 在普通静态流里无效，必须配合 position（relative/absolute/fixed）才起作用。",
+      "wrongHint": "点拨：z-index 只对定位元素（或 Flex/Grid 子项）生效，传统布局下漏写 position: relative 会导致 z-index 失效。",
+      "hint": "点拨：z-index 只对定位元素（或 Flex/Grid 子项）生效，传统布局下漏写 position: relative 会导致 z-index 失效。",
+      "sandboxFile": "chapter09/photos.html"
+    },
+    {
+      "id": "cp-09-04-3",
+      "atSec": 33.92,
+      "triggerSec": 33.92,
+      "ratio": 0.6385,
+      "title": "自适应相片墙",
+      "conceptTag": "自适应相片墙",
+      "question": "想用现代 CSS Grid 写出“电脑 3 列、手机自动变 1 列”且每张图最窄不低于 220px 的相片墙，核心代码是？",
+      "options": [
+        "grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));",
+        "grid-template-columns: 220px 220px 220px;",
+        "float: left; width: 900px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "现代前端功力大成！auto-fit 搭配 minmax 自动根据视口宽度决定放几列。",
+      "praise": "现代前端功力大成！auto-fit 搭配 minmax 自动根据视口宽度决定放几列。",
+      "wrongHint": "点拨：写死三个 220px 在手机上会撑爆；auto-fit + minmax(220px, 1fr) 会智能折列并铺满。",
+      "hint": "点拨：写死三个 220px 在手机上会撑爆；auto-fit + minmax(220px, 1fr) 会智能折列并铺满。",
+      "sandboxFile": "chapter09/photos.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_09_04_hook_01",
+      "start": 0.35,
+      "end": 5.772,
+      "summary": "把刚学的过渡、遮罩和变形三招合体，亲手点亮学院的暗房风景照片墙！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_09_04_analogy_02",
+      "start": 6.052,
+      "end": 13.238,
+      "summary": "平时每张拍立得相片微微斜贴在墙上，鼠标指向哪一张，它立刻回正、放大、投出深阴影浮到最前排。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_09_04_demo_03",
+      "start": 13.578,
+      "end": 20.158,
+      "summary": "记得给悬停态加一句 z-index: 10，否则放大的相片边缘会被右边邻居压住穿帮。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_09_04_demo_detail",
+      "start": 20.478,
+      "end": 30.747,
+      "summary": "拆解原书实操细节：每张照片套上白色内边距相框 + 柔和外阴影，偶数张用 :nth-child(even) 默认俏皮倾斜 10°，奇偶错落立刻鲜活起来！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_09_04_pitfall_check",
+      "start": 31.067,
+      "end": 43.956,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“照片排成散乱竖列、悬停缺层次感”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_09_04_modern_04",
+      "start": 44.296,
+      "end": 51.642,
+      "summary": "再用 CSS Grid 的 auto-fit 托底，电脑横屏和手机竖屏都自带画廊质感，任务九完美收官！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-09-04-1",
+      "time_sec": 12.93,
+      "title": "悬停回正放大",
+      "prompt": "风景墙中原本倾斜 10° 的拍立得照片，想在鼠标悬停时摆正并放大到 1.2 倍，应写？",
+      "filename": "chapter09/photos.html",
+      "code_before": "<!-- 静止平铺照片 -->",
+      "code_after": ".wall { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }\n.wall figure { transition: transform 0.35s ease, box-shadow 0.35s ease; }\n.wall figure:hover { transform: scale(1.06) rotate(0deg); z-index: 10; }",
+      "highlight_lines": [
+        1,
+        2,
+        3
+      ],
+      "verify_badge": "GALLERY WALL · GRID + 3D ✓"
+    },
+    {
+      "id": "cp-09-04-2",
+      "time_sec": 23.05,
+      "title": "z-index 生效前提",
+      "prompt": "给悬停放大的照片写了 z-index: 10; 却依然被旁边的照片压住，最可能漏写了哪一行？",
+      "filename": "chapter09/photos.html",
+      "code_before": "<!-- 静止平铺照片 -->",
+      "code_after": ".wall { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }\n.wall figure { transition: transform 0.35s ease, box-shadow 0.35s ease; }\n.wall figure:hover { transform: scale(1.06) rotate(0deg); z-index: 10; }",
+      "highlight_lines": [
+        1,
+        2,
+        3
+      ],
+      "verify_badge": "GALLERY WALL · GRID + 3D ✓"
+    },
+    {
+      "id": "cp-09-04-3",
+      "time_sec": 33.92,
+      "title": "自适应相片墙",
+      "prompt": "想用现代 CSS Grid 写出“电脑 3 列、手机自动变 1 列”且每张图最窄不低于 220px 的相片墙，核心代码是？",
+      "filename": "chapter09/photos.html",
+      "code_before": "<!-- 静止平铺照片 -->",
+      "code_after": ".wall { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }\n.wall figure { transition: transform 0.35s ease, box-shadow 0.35s ease; }\n.wall figure:hover { transform: scale(1.06) rotate(0deg); z-index: 10; }",
+      "highlight_lines": [
+        1,
+        2,
+        3
+      ],
+      "verify_badge": "GALLERY WALL · GRID + 3D ✓"
+    }
+  ]
+}

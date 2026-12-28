@@ -1,0 +1,316 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_06",
+  "lessonId": "mc_11_06",
+  "code": "微课 11-6",
+  "title": "微课 11-6 · 制作主体部分第三行",
+  "task_number": 11,
+  "section": "11.4",
+  "page": 188,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 制作主体部分第三行 ✓",
+  "video_file": "mc_11_06.mp4",
+  "vtt_file": "mc_11_06.vtt",
+  "poster_file": "/videos/posters/mc_11_06.jpg",
+  "duration_sec": 44.843,
+  "durationSec": 44.843,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 4.521,
+      "endSec": 4.521,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 4.521,
+      "startSec": 4.521,
+      "end": 17.852,
+      "endSec": 17.852,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.852,
+      "startSec": 17.852,
+      "end": 38.308,
+      "endSec": 38.308,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 38.308,
+      "startSec": 38.308,
+      "end": 44.843,
+      "endSec": 44.843,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 4.521,
+      "endSec": 4.521,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 4.521,
+      "startSec": 4.521,
+      "end": 17.852,
+      "endSec": 17.852,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.852,
+      "startSec": 17.852,
+      "end": 38.308,
+      "endSec": 38.308,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 38.308,
+      "startSec": 38.308,
+      "end": 44.843,
+      "endSec": 44.843,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-06-1",
+      "atSec": 17.35,
+      "triggerSec": 17.35,
+      "ratio": 0.3869,
+      "title": "图片叠字可读性",
+      "conceptTag": "图片叠字可读性",
+      "question": "在明亮的校园风景照片底部叠加白色标题文字，为了既不遮挡上半部分蓝天、又让白字无比清晰，最佳 CSS 方案是？",
+      "options": [
+        "给标题层加 linear-gradient(to top, rgba(0,0,0,0.75), transparent) 渐变底",
+        "把整张照片设成 opacity: 0.1",
+        "把文字颜色也改成浅黄色"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "专业 UI 质感！渐变遮罩是门户网站、流媒体封面护字的行业通解。",
+      "praise": "专业 UI 质感！渐变遮罩是门户网站、流媒体封面护字的行业通解。",
+      "wrongHint": "点拨：从底部深半透渐变到上方透明，既托住白字高对比度，又不影响照片主体的通透感。",
+      "hint": "点拨：从底部深半透渐变到上方透明，既托住白字高对比度，又不影响照片主体的通透感。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-06-2",
+      "atSec": 29.1,
+      "triggerSec": 29.1,
+      "ratio": 0.6489,
+      "title": "整卡可点",
+      "conceptTag": "整卡可点",
+      "question": "想让包含图片和说明文字的整张宣传片入口卡片 <a class=\"promo-card\"> 支持设置宽高和溢出裁切，应给它设置？",
+      "options": [
+        "display: block; overflow: hidden;",
+        "display: inline;",
+        "list-style: square;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "基础融会贯通！<a> 默认行内元素，转为 block 才能化身稳固的整卡按钮。",
+      "praise": "基础融会贯通！<a> 默认行内元素，转为 block 才能化身稳固的整卡按钮。",
+      "wrongHint": "点拨：<a> 转成 display: block 后即可控制盒模型宽高、定位和 overflow: hidden 裁切。",
+      "hint": "点拨：<a> 转成 display: block 后即可控制盒模型宽高、定位和 overflow: hidden 裁切。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-06-3",
+      "atSec": 40.34,
+      "triggerSec": 40.34,
+      "ratio": 0.8996,
+      "title": "动效复盘",
+      "conceptTag": "动效复盘",
+      "question": "鼠标悬停卡片时让内部图片缓慢放大到 1.06 倍且不撑出圆角边框，以下哪组搭配正确？",
+      "options": [
+        "卡片 overflow: hidden + 图片常态 transition + :hover 时 transform: scale(1.06)",
+        "图片常态 scale(1.06) + :hover 时 display: none",
+        "卡片 overflow: visible + 仅在 :hover 写 transition"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "第 9 章知识活学活用到第 11 章官网大项目里了，太棒了！",
+      "praise": "第 9 章知识活学活用到第 11 章官网大项目里了，太棒了！",
+      "wrongHint": "点拨：记住三要素：父框 overflow: hidden、常态写 transition、悬停写 transform: scale(1.06)。",
+      "hint": "点拨：记住三要素：父框 overflow: hidden、常态写 transition、悬停写 transform: scale(1.06)。",
+      "sandboxFile": "chapter11/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_06_hook_01",
+      "start": 0.35,
+      "end": 4.391,
+      "summary": "怎么给单调的新闻流插一道抓眼的「专题入口 / 智慧校园横幅」？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_06_analogy_02",
+      "start": 4.671,
+      "end": 17.662,
+      "summary": "视觉节奏呼吸带：4 枚专题卡片管实训基地 / 校企合作 / 智慧校园 / 招生，悬停微抬管translateY(-4px) 轻反馈，色块区分负责打破纯文字倦怠。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_06_demo_03",
+      "start": 18.002,
+      "end": 27.495,
+      "summary": "网页滑到中段全是文字容易累？第三行插入四枚横向专题入口卡片，用图标加悬停微抬打破视觉疲劳，让整张首页有松有紧。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_06_demo_detail",
+      "start": 27.835,
+      "end": 38.138,
+      "summary": "拆解原书实操细节：长页面不能连续堆五排文字列表！主体第 3 行切入高画质图文展板与“学院宣传视频”直达入口，把任务 9 的悬停放大也融进来！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_06_modern_04",
+      "start": 38.458,
+      "end": 43.343,
+      "summary": "在长官网中段插入图形化专题带，立刻重拉用户视觉注意力。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-06-1",
+      "time_sec": 17.35,
+      "title": "图片叠字可读性",
+      "prompt": "在明亮的校园风景照片底部叠加白色标题文字，为了既不遮挡上半部分蓝天、又让白字无比清晰，最佳 CSS 方案是？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 连续四屏纯文字链接 -->",
+      "code_after": ".topic-strip {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n  gap: 16px;\n}\n.topic-card:hover { transform: translateY(-4px); border-color: #DFA867; }",
+      "highlight_lines": [
+        3,
+        6
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第三行 ✓"
+    },
+    {
+      "id": "cp-11-06-2",
+      "time_sec": 29.1,
+      "title": "整卡可点",
+      "prompt": "想让包含图片和说明文字的整张宣传片入口卡片 <a class=\"promo-card\"> 支持设置宽高和溢出裁切，应给它设置？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 连续四屏纯文字链接 -->",
+      "code_after": ".topic-strip {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n  gap: 16px;\n}\n.topic-card:hover { transform: translateY(-4px); border-color: #DFA867; }",
+      "highlight_lines": [
+        3,
+        6
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第三行 ✓"
+    },
+    {
+      "id": "cp-11-06-3",
+      "time_sec": 40.34,
+      "title": "动效复盘",
+      "prompt": "鼠标悬停卡片时让内部图片缓慢放大到 1.06 倍且不撑出圆角边框，以下哪组搭配正确？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 连续四屏纯文字链接 -->",
+      "code_after": ".topic-strip {\n  display: grid;\n  grid-template-columns: repeat(4, 1fr);\n  gap: 16px;\n}\n.topic-card:hover { transform: translateY(-4px); border-color: #DFA867; }",
+      "highlight_lines": [
+        3,
+        6
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第三行 ✓"
+    }
+  ]
+}

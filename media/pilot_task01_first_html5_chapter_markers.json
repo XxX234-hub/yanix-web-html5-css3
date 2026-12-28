@@ -1,0 +1,213 @@
+{
+  "video_id": "pilot_task01_first_html5",
+  "title": "任务 1 · 用中文 VS Code 写下你的第一个 HTML5 网页",
+  "video_file": "pilot_task01_first_html5.mp4",
+  "vtt_file": "pilot_task01_first_html5.vtt",
+  "duration_sec": 172.483,
+  "fps": 60,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 效果钩子与类比",
+      "short_label": "效果钩子与类比",
+      "start": 0.0,
+      "end": 29.589,
+      "beats": [
+        "b01",
+        "b02",
+        "b03"
+      ]
+    },
+    {
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 中文 VS Code 真机实操",
+      "short_label": "中文 VS Code 实操",
+      "start": 29.589,
+      "end": 123.145,
+      "beats": [
+        "b04",
+        "b05",
+        "b06",
+        "b07",
+        "b08",
+        "b09",
+        "b10",
+        "b11",
+        "b12"
+      ]
+    },
+    {
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 新手翻车排雷剧场",
+      "short_label": "翻车排雷剧场",
+      "start": 123.145,
+      "end": 146.621,
+      "beats": [
+        "b13",
+        "b14"
+      ]
+    },
+    {
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 现代前端升维彩蛋",
+      "short_label": "现代升维彩蛋",
+      "start": 146.621,
+      "end": 172.483,
+      "beats": [
+        "b15",
+        "b16"
+      ]
+    }
+  ],
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "scene": "t1_act1_hook",
+      "code_anchor": "overview",
+      "start": 0.6,
+      "end": 6.539,
+      "summary": "三分钟后，你就能亲手在浏览器里点亮你的第一个 HTML5 网页！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "scene": "t1_act1_analogy",
+      "code_anchor": "web_standard",
+      "start": 7.039,
+      "end": 18.535,
+      "summary": "别被代码吓到，做网页就像盖房子：HTML 搭钢筋骨架，CSS 负责刷漆装修，JavaScript 让开关动起来。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 1,
+      "scene": "t1_act1_bridge",
+      "code_anchor": "task01_goal",
+      "start": 19.085,
+      "end": 28.909,
+      "summary": "今天咱们跟着原书任务一，用行业标配的中文版 VS Code，从零新建 chapter01 和 example01.html。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "scene": "t1_act2_open_vscode",
+      "code_anchor": "step_create_file",
+      "start": 29.589,
+      "end": 38.401,
+      "summary": "看左边，这就是装好简体中文包的 VS Code 深色现代界面，干净护眼，和专业程序员用的一模一样。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 2,
+      "scene": "t1_act2_new_file",
+      "code_anchor": "filename_example01",
+      "start": 38.881,
+      "end": 48.805,
+      "summary": "我们在 chapter01 文件夹下新建网页文件，严格按原书起名 example01.html，后缀必须是点 html。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 2,
+      "scene": "t1_act2_emmet_bang",
+      "code_anchor": "emmet_bang",
+      "start": 49.325,
+      "end": 58.497,
+      "summary": "接下来见证第一个魔法：切到英文输入法，只敲一个感叹号 !，再按一下 Tab 键——哗啦，整套 HTML5 骨架一秒生成！"
+    },
+    {
+      "beat_id": "b07",
+      "act": 2,
+      "scene": "t1_act2_anatomy_doctype",
+      "code_anchor": "line_doctype",
+      "start": 59.117,
+      "end": 70.776,
+      "summary": "快速认清这几行：第一行 <!DOCTYPE html> 是浏览器身份证，声明这是 HTML5；下面的 UTF-8 是中文防乱码护身符。"
+    },
+    {
+      "beat_id": "b08",
+      "act": 2,
+      "scene": "t1_act2_head_body",
+      "code_anchor": "line_head_body",
+      "start": 71.276,
+      "end": 81.744,
+      "summary": "记住黄金二分法：<head> 里放给浏览器看的幕后配置，比如标签页标题；<body> 里才是用户肉眼看见的网页舞台。"
+    },
+    {
+      "beat_id": "b09",
+      "act": 2,
+      "scene": "t1_act2_type_title",
+      "code_anchor": "line_title",
+      "start": 82.244,
+      "end": 90.288,
+      "summary": "咱们把 <title> 里面的默认英文改成“第一个网页”，待会儿它就会稳稳显示在浏览器最顶部的标签栏上。"
+    },
+    {
+      "beat_id": "b10",
+      "act": 2,
+      "scene": "t1_act2_type_p",
+      "code_anchor": "line_p",
+      "start": 90.768,
+      "end": 101.069,
+      "summary": "接着来到 <body> 里，敲一对段落标签 <p>，写上原书的寄语：“只争朝夕，不负韶华。”——注意结束标签自带斜杠。"
+    },
+    {
+      "beat_id": "b11",
+      "act": 2,
+      "scene": "t1_act2_save_live",
+      "code_anchor": "live_server_preview",
+      "start": 101.569,
+      "end": 112.545,
+      "summary": "按下 Ctrl + S 保存，点右下角 Go Live 启动本地服务！看右屏 Chrome，标签页和正文瞬间同步亮起来了！"
+    },
+    {
+      "beat_id": "b12",
+      "act": 2,
+      "scene": "t1_act2_url_loopback",
+      "code_anchor": "url_127",
+      "start": 113.065,
+      "end": 122.425,
+      "summary": "顺便瞄一眼地址栏里的 127.0.0.1，它就是本机回环 IP 地址，相当于你的电脑自己当服务器，给你实时预览网页。"
+    },
+    {
+      "beat_id": "b13",
+      "act": 3,
+      "scene": "t1_act3_pitfall_fullwidth",
+      "code_anchor": "pitfall_fullwidth",
+      "start": 123.145,
+      "end": 134.513,
+      "summary": "等等！新手九成都会踩第一个坑：忘了切输入法，把标签敲成了中文全角尖括号，结果浏览器直接把代码印在了屏幕上！"
+    },
+    {
+      "beat_id": "b14",
+      "act": 3,
+      "scene": "t1_act3_fix_autosave",
+      "code_anchor": "pitfall_autosave",
+      "start": 135.063,
+      "end": 145.901,
+      "summary": "切回英文半角尖括号一秒恢复正常！顺手点开左上角“文件”，勾选“自动保存”，以后改完代码再也不用怕忘按保存了。"
+    },
+    {
+      "beat_id": "b15",
+      "act": 4,
+      "scene": "t1_act4_emmet_pro",
+      "code_anchor": "modern_emmet",
+      "start": 146.621,
+      "end": 157.193,
+      "summary": "最后送你两个现代提速彩蛋：写复杂结构也不用死敲，像这样用 Emmet 缩写敲一行，按 Tab 瞬间展开一整张名片！"
+    },
+    {
+      "beat_id": "b16",
+      "act": 4,
+      "scene": "t1_act4_ai_close",
+      "code_anchor": "modern_ai_mindset",
+      "start": 157.693,
+      "end": 170.333,
+      "summary": "在 AI 时代，你不需要背下所有标签，但看懂了网页骨架，就能精准指挥 AI 帮你改页面。去右侧实训区动手试一试吧，任务一通关！"
+    }
+  ]
+}

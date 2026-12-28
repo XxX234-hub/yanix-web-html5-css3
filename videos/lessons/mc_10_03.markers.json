@@ -1,0 +1,331 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_10_03",
+  "lessonId": "mc_10_03",
+  "code": "微课 10-3",
+  "title": "微课 10-3 · 三列布局",
+  "task_number": 10,
+  "section": "10.2.3",
+  "page": 162,
+  "theme_id": "t10",
+  "theme_name": "建筑总图蓝晒室",
+  "hall_name": "东崖听松阁",
+  "verify_badge": "3-COL GRID + @MEDIA 768PX ✓",
+  "video_file": "mc_10_03.mp4",
+  "vtt_file": "mc_10_03.vtt",
+  "poster_file": "/videos/posters/mc_10_03.jpg",
+  "duration_sec": 58.139,
+  "durationSec": 58.139,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.878,
+      "endSec": 6.878,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.878,
+      "startSec": 6.878,
+      "end": 14.718,
+      "endSec": 14.718,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.718,
+      "startSec": 14.718,
+      "end": 35.211,
+      "endSec": 35.211,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.211,
+      "startSec": 35.211,
+      "end": 58.139,
+      "endSec": 58.139,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.878,
+      "endSec": 6.878,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.878,
+      "startSec": 6.878,
+      "end": 14.718,
+      "endSec": 14.718,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.718,
+      "startSec": 14.718,
+      "end": 35.211,
+      "endSec": 35.211,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.211,
+      "startSec": 35.211,
+      "end": 58.139,
+      "endSec": 58.139,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-10-03-1",
+      "atSec": 14.22,
+      "triggerSec": 14.22,
+      "ratio": 0.2446,
+      "title": "三列比例 Grid",
+      "conceptTag": "三列比例 Grid",
+      "question": "想用 CSS Grid 实现“左 1 份、中 2 份、右 1 份”的三列弹性布局，grid-template-columns 应写为？",
+      "options": [
+        "1fr 2fr 1fr",
+        "1px 2px 1px",
+        "repeat(3, 2fr)"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "比例感绝佳！1fr 2fr 1fr 自动将剩余宽度分成 4 份，中间独占 2 份。",
+      "praise": "比例感绝佳！1fr 2fr 1fr 自动将剩余宽度分成 4 份，中间独占 2 份。",
+      "wrongHint": "点拨：fr 表示弹性份数，1fr 2fr 1fr 即可让左中右严格保持 1:2:1 比例。",
+      "hint": "点拨：fr 表示弹性份数，1fr 2fr 1fr 即可让左中右严格保持 1:2:1 比例。",
+      "sandboxFile": "chapter10/example03.html"
+    },
+    {
+      "id": "cp-10-03-2",
+      "atSec": 25.99,
+      "triggerSec": 25.99,
+      "ratio": 0.447,
+      "title": "手机端断点折叠",
+      "conceptTag": "手机端断点折叠",
+      "question": "为了让电脑端的三列网格在宽度不超过 768px 的手机屏幕上自动折叠为清晰单列，应写？",
+      "options": [
+        "@media (max-width: 768px) { .cols { grid-template-columns: 1fr; } }",
+        "@media (min-width: 2000px) { .cols { display: none; } }",
+        "float: mobile;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "响应式通关！max-width: 768px 命中平板与手机，切回 1fr 单列阅读体验拉满。",
+      "praise": "响应式通关！max-width: 768px 命中平板与手机，切回 1fr 单列阅读体验拉满。",
+      "wrongHint": "点拨：媒体查询 @media (max-width: 768px) 针对 <= 768px 的窄屏生效，把列模板改为单列 1fr 即可。",
+      "hint": "点拨：媒体查询 @media (max-width: 768px) 针对 <= 768px 的窄屏生效，把列模板改为单列 1fr 即可。",
+      "sandboxFile": "chapter10/example03.html"
+    },
+    {
+      "id": "cp-10-03-3",
+      "atSec": 38.21,
+      "triggerSec": 38.21,
+      "ratio": 0.6572,
+      "title": "三列不掉行",
+      "conceptTag": "三列不掉行",
+      "question": "传统三列浮动布局中，每个子列写了 width: 33.33%; padding: 10px; 却忘了 box-sizing: border-box，会出现什么现象？",
+      "options": [
+        "总宽超过 100%，第 3 列被迫掉到下一行",
+        "浏览器自动把 padding 删掉",
+        "三列完美对齐在一行"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "排雷直觉敏锐！33.33%×3 + 60px 超过 100%，立刻掉行；换 Grid 或加 border-box 根治。",
+      "praise": "排雷直觉敏锐！33.33%×3 + 60px 超过 100%，立刻掉行；换 Grid 或加 border-box 根治。",
+      "wrongHint": "点拨：标准盒模型下 padding 会加在 33.33% 之外，导致三列总宽超出父容器 100% 而掉行。",
+      "hint": "点拨：标准盒模型下 padding 会加在 33.33% 之外，导致三列总宽超出父容器 100% 而掉行。",
+      "sandboxFile": "chapter10/example03.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_10_03_hook_01",
+      "start": 0.35,
+      "end": 6.748,
+      "summary": "学院官网常见的左、中、右三列版面，传统浮动写完高矮不齐，手机打开还挤成三条细线？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_10_03_analogy_02",
+      "start": 7.028,
+      "end": 14.528,
+      "summary": "换成 CSS Grid 就像给三间展厅装上同一块天花板和地板，不管里面放多少字，三列永远齐平。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_10_03_demo_03",
+      "start": 14.868,
+      "end": 22.966,
+      "summary": "电脑上写 220px 1fr 240px 三列舒展；再用 @media 规定屏幕小于 768 像素时自动切回 1fr 单列竖排。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_10_03_demo_detail",
+      "start": 23.286,
+      "end": 35.041,
+      "summary": "拆解原书实操细节：门户首页常用“左右辅助栏 + 中间大焦点”三列结构：三块依次浮动并精留两道 5px 间隙（200+5+590+5+200=1000px）。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_10_03_pitfall_check",
+      "start": 35.361,
+      "end": 50.865,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“三列浮动算宽和等高噩梦，CSS Grid + @media 五行完美通杀”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_10_03_modern_04",
+      "start": 51.205,
+      "end": 56.659,
+      "summary": "短短七行代码搞定双端自适应，这就是现代布局的降维打击。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-10-03-1",
+      "time_sec": 14.22,
+      "title": "三列比例 Grid",
+      "prompt": "想用 CSS Grid 实现“左 1 份、中 2 份、右 1 份”的三列弹性布局，grid-template-columns 应写为？",
+      "filename": "chapter10/example03.html",
+      "code_before": "/* 传统三列浮动：高度参差不齐，手机挤成三条竖线 */",
+      "code_after": ".layout-3col {\n  display: grid;\n  grid-template-columns: 220px 1fr 240px;\n  gap: 20px;\n}\n@media (max-width: 768px) {\n  .layout-3col { grid-template-columns: 1fr; }\n}",
+      "highlight_lines": [
+        3,
+        6,
+        7
+      ],
+      "verify_badge": "3-COL GRID + @MEDIA 768PX ✓"
+    },
+    {
+      "id": "cp-10-03-2",
+      "time_sec": 25.99,
+      "title": "手机端断点折叠",
+      "prompt": "为了让电脑端的三列网格在宽度不超过 768px 的手机屏幕上自动折叠为清晰单列，应写？",
+      "filename": "chapter10/example03.html",
+      "code_before": "/* 传统三列浮动：高度参差不齐，手机挤成三条竖线 */",
+      "code_after": ".layout-3col {\n  display: grid;\n  grid-template-columns: 220px 1fr 240px;\n  gap: 20px;\n}\n@media (max-width: 768px) {\n  .layout-3col { grid-template-columns: 1fr; }\n}",
+      "highlight_lines": [
+        3,
+        6,
+        7
+      ],
+      "verify_badge": "3-COL GRID + @MEDIA 768PX ✓"
+    },
+    {
+      "id": "cp-10-03-3",
+      "time_sec": 38.21,
+      "title": "三列不掉行",
+      "prompt": "传统三列浮动布局中，每个子列写了 width: 33.33%; padding: 10px; 却忘了 box-sizing: border-box，会出现什么现象？",
+      "filename": "chapter10/example03.html",
+      "code_before": "/* 传统三列浮动：高度参差不齐，手机挤成三条竖线 */",
+      "code_after": ".layout-3col {\n  display: grid;\n  grid-template-columns: 220px 1fr 240px;\n  gap: 20px;\n}\n@media (max-width: 768px) {\n  .layout-3col { grid-template-columns: 1fr; }\n}",
+      "highlight_lines": [
+        3,
+        6,
+        7
+      ],
+      "verify_badge": "3-COL GRID + @MEDIA 768PX ✓"
+    }
+  ]
+}

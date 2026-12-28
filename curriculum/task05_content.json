@@ -1,0 +1,783 @@
+{
+  "task_number": 5,
+  "task_id": "task05",
+  "title": "任务5 制作学院网站导航条",
+  "short_title": "制作学院网站导航条",
+  "fresh_analogy": "做网站导航条就像把书架上竖着叠放的文件夹抽出来，先撕掉圆点贴纸（list-style: none），再横排摆进展示架（float / flex），最后把每个细条文字（行内元素 a）套上大号可点击卡片壳（display: block），手指点到方块任何角落都能稳稳触发跳转。",
+  "key_takeaways": [
+    "导航条标准骨架三件套：<nav> 包裹 <ul>，再嵌套 <li><a>，语义清晰且方便 CSS 精准控制。",
+    "清除默认列表圆点写 list-style: none;，去掉超链接默认下画线写 text-decoration: none;。",
+    "块元素（div/p/li/h1~h6）独占一行可设宽高；行内元素（a/span/strong）同行并排、默认不能设宽高。",
+    "给 <a> 加上 display: block; 是导航条的灵魂——让整块 120×42px 按钮区域都能点击并变色，不再只靠细小文字触发。",
+    "现代水平导航条可用 display: flex; 彻底取代传统 float: left;，无需算死 1200px 宽，也不怕高度塌陷。"
+  ],
+  "lab_config": {
+    "mode": "nav_display_transformer",
+    "default_example_id": "nav",
+    "controls": [
+      {
+        "prop": "display",
+        "label": "超链接类型 display",
+        "options": [
+          "inline",
+          "block",
+          "inline-block",
+          "none"
+        ],
+        "default": "block"
+      },
+      {
+        "prop": "layoutMode",
+        "label": "列表排列模式",
+        "options": [
+          "vertical_default",
+          "float_left",
+          "modern_flex"
+        ],
+        "default": "float_left"
+      },
+      {
+        "prop": "itemWidth",
+        "label": "导航项宽度",
+        "min": 80,
+        "max": 160,
+        "step": 10,
+        "default": 120,
+        "unit": "px"
+      },
+      {
+        "prop": "barHeight",
+        "label": "导航条高度",
+        "min": 32,
+        "max": 64,
+        "step": 2,
+        "default": 42,
+        "unit": "px"
+      }
+    ]
+  },
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 87,
+    "end": 98
+  },
+  "source_pages": [
+    {
+      "page": 87,
+      "file": "217c74de4e476470874c5e014f0d4b2a.jpg",
+      "summary": "任务5扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 88,
+      "file": "1254f60908c9e6c08ee347e3c2a75777.jpg",
+      "summary": "5.1 任务描述（图5-1）、5.2 知识准备、5.2.1 无序列表样式设置（含微课5-1）、例5-1开头"
+    },
+    {
+      "page": 89,
+      "file": "5e6f68b63b111e1d1354625adcba42e9.jpg",
+      "summary": "例5-1（example01.html，images/arrow.jpg）完整代码与图5-2、5.2.2 超链接样式设置（含微课5-2）"
+    },
+    {
+      "page": 90,
+      "file": "75ca4534a7ffcefae815daaa0bb0b2b5.jpg",
+      "summary": "图5-3 超链接标记的4种伪类、例5-2（example02.html）完整代码"
+    },
+    {
+      "page": 91,
+      "file": "ad9915d504ee3ca32db2bab6f84b8cb9.jpg",
+      "summary": "图5-4 超链接文字样式、5.2.3 元素的类型与转换（含微课5-3、块元素、行内元素）"
+    },
+    {
+      "page": 92,
+      "file": "ad2f8c3978dc859f203b140d2d23f32e.jpg",
+      "summary": "3. <span>标记、4. 元素的转换（display属性）、例5-3 垂直导航条（含微课5-4、图5-5/5-6）"
+    },
+    {
+      "page": 93,
+      "file": "6b87ff39c219636bd7cb5e6468fcdfda.jpg",
+      "summary": "例5-3（example03.html）结构代码（图5-7）与 CSS 样式代码"
+    },
+    {
+      "page": 94,
+      "file": "72084a70ca2e5f02382d78cb567ef6cc.jpg",
+      "summary": "例5-3 样式收尾、5.3 任务实现（含微课5-5）、5.3.1 搭建学院网站导航条结构（nav.html）"
+    },
+    {
+      "page": 95,
+      "file": "8e2013ec9cb83cda464cc7f983374a4c.jpg",
+      "summary": "图5-8 导航条结构、5.3.2 定义学院网站导航条 CSS 样式（images/bodybg.jpg）"
+    },
+    {
+      "page": 96,
+      "file": "937f747469d06a5b9c1334082ee88716.jpg",
+      "summary": "5.3.2 样式收尾、任务小结（图5-9 知识导图）、习题5 单项选择题第1题"
+    },
+    {
+      "page": 97,
+      "file": "3581ff755ae842ad8c7c1231cce44f15.jpg",
+      "summary": "习题5 单选2-6与判断1-3、实训5（含二维码5-6实训5参考步骤、图5-10/5-11 水平导航条）"
+    },
+    {
+      "page": 98,
+      "file": "8181a0732261eee57f46c04e22d7ec21.jpg",
+      "summary": "实训5 总结、扩展阅读：网站导航的作用及设计注意事项"
+    }
+  ],
+  "scenario_intro": "李华发现很多网站上都有导航条，通过导航条可以将网站的信息分类，帮助浏览者快速查找所需信息，因此他想知道导航条是如何制作的。本任务制作学院网站的导航条，使用 HTML 的无序列表标记构建导航条的结构，使用 CSS 定义导航条样式。通过本任务，同学们可以掌握导航条的构建及导航条样式设置等。",
+  "learning_objectives": [
+    "掌握无序列表和超链接的样式设置方法；",
+    "掌握网页元素的类型及类型转换方法；",
+    "掌握基本导航条的设计方法；",
+    "在编写代码的过程中养成认真严谨的工匠精神。"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 5-1",
+      "title": "无序列表样式设置",
+      "type": "video",
+      "page": 88,
+      "file": "1254f60908c9e6c08ee347e3c2a75777.jpg",
+      "section": "5.2.1 无序列表样式设置"
+    },
+    {
+      "code": "微课 5-2",
+      "title": "超链接样式设置",
+      "type": "video",
+      "page": 89,
+      "file": "5e6f68b63b111e1d1354625adcba42e9.jpg",
+      "section": "5.2.2 超链接样式设置"
+    },
+    {
+      "code": "微课 5-3",
+      "title": "元素的类型与转换",
+      "type": "video",
+      "page": 91,
+      "file": "ad9915d504ee3ca32db2bab6f84b8cb9.jpg",
+      "section": "5.2.3 元素的类型与转换"
+    },
+    {
+      "code": "微课 5-4",
+      "title": "制作垂直导航条",
+      "type": "video",
+      "page": 92,
+      "file": "ad2f8c3978dc859f203b140d2d23f32e.jpg",
+      "section": "5.2.3 元素的类型与转换（例5-3）"
+    },
+    {
+      "code": "微课 5-5",
+      "title": "任务实现",
+      "type": "video",
+      "page": 94,
+      "file": "72084a70ca2e5f02382d78cb567ef6cc.jpg",
+      "section": "5.3 任务实现"
+    },
+    {
+      "code": "5-6",
+      "title": "实训 5 参考步骤",
+      "type": "practice_guide_qr",
+      "page": 97,
+      "file": "3581ff755ae842ad8c7c1231cce44f15.jpg",
+      "section": "实训 5"
+    }
+  ],
+  "required_assets": [
+    {
+      "path": "images/arrow.jpg",
+      "used_in": [
+        "example01.html (例5-1)"
+      ],
+      "description": "无序列表自定义项目符号用的小箭头图标（放置在 28px 高列表项左侧垂直居中）",
+      "recommended_size": "16x16px"
+    },
+    {
+      "path": "images/bodybg.jpg",
+      "used_in": [
+        "nav.html (5.3 任务实现)"
+      ],
+      "description": "学院网站淡雅祥云平铺底纹背景（与任务 4 复用同一文件）",
+      "recommended_size": "320x320px 无缝平铺"
+    }
+  ],
+  "book_errata": [],
+  "sections": [
+    {
+      "id": "5.1",
+      "title": "5.1 任务描述",
+      "page": 88,
+      "book_text": "制作学院网站导航条，浏览效果如图 5-1 所示，具体要求如下：\n（1）导航条的宽度为 100%，高度为 42px。\n（2）导航条的背景颜色为蓝色，即 rgb(28,75,169)。\n（3）每个导航项的宽度为 120px，高度为 42px，文字水平和垂直方向都居中显示。\n（4）每个导航项为超链接，字体采用微软雅黑，文字大小为 14px，文字颜色为白色，无下画线。\n（5）鼠标指针悬停到主菜单项上时，显示白底蓝字。",
+      "figures": [
+        {
+          "id": "图5-1",
+          "caption": "学院网站导航条",
+          "detail": "地址栏 127.0.0.1:8848/chapter05/nav.html，满宽深蓝色（rgb(28,75,169)）通栏导航条，中间 1200px 居中排列 10 个 120px 宽的白色导航项。"
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "5.2 知识准备",
+      "page": 88,
+      "subsections": [
+        {
+          "id": "5.2.1",
+          "title": "5.2.1 无序列表样式设置",
+          "pages": [
+            88,
+            89
+          ],
+          "summary": "导航条通常采用无序列表（<ul><li>）搭建。默认圆点项目符号在实际项目中常需去除或替换：先用 `list-style: none;` 清除默认圆点，再通过给 `<li>` 设置 `background` 背景图 + `padding-left` 留白来定制项目符号。",
+          "figures": [
+            {
+              "id": "图5-2",
+              "caption": "无序列表样式"
+            }
+          ]
+        },
+        {
+          "id": "5.2.2",
+          "title": "5.2.2 超链接样式设置",
+          "pages": [
+            89,
+            90,
+            91
+          ],
+          "summary": "超链接默认是带下画线的蓝色文字，实际网站中需要通过超链接的 4 种伪类控制不同交互状态：未访问（`a:link`）、访问后（`a:visited`）、鼠标悬停（`a:hover`）、鼠标按下不松开（`a:active`）。实战中常简化为直接定义 `a`（常态）和 `a:hover`（悬停态）。",
+          "key_points": [
+            {
+              "term": "a:link",
+              "desc": "未访问时超链接的样式"
+            },
+            {
+              "term": "a:visited",
+              "desc": "访问后超链接的样式"
+            },
+            {
+              "term": "a:hover",
+              "desc": "鼠标指针悬停时超链接的样式（最常用）"
+            },
+            {
+              "term": "a:active",
+              "desc": "按鼠标左键不松开时超链接的样式"
+            },
+            {
+              "term": "LoVe HAte 顺序口诀",
+              "desc": "若同时写 4 个伪类，必须严格按 link → visited → hover → active 的顺序书写，否则悬停样式会被覆盖失效！"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图5-3",
+              "caption": "超链接标记的伪类"
+            },
+            {
+              "id": "图5-4",
+              "caption": "超链接文字样式"
+            }
+          ]
+        },
+        {
+          "id": "5.2.3",
+          "title": "5.2.3 元素的类型与转换",
+          "pages": [
+            91,
+            92,
+            93,
+            94
+          ],
+          "summary": "HTML 元素主要分为块元素（Block Element）与行内元素（Inline Element），并可通过 CSS `display` 属性自由转换。",
+          "key_points": [
+            {
+              "term": "1. 块元素（Block Element）",
+              "desc": "以区域块出现，独占一整行或多行，可设置宽度、高度、对齐方式，默认宽度等于父元素宽度。常见：h1~h6、p、ul、ol、li、div，及 HTML5 新增的 header、nav、article、aside、section、footer。"
+            },
+            {
+              "term": "2. 行内元素（Inline Element）",
+              "desc": "又称内联/内嵌元素，相邻元素排在同一行，默认宽度由自身内容决定，一般不可设置宽高与对齐方式。常见：a、span、strong、ins、em、del（a 和 span 最典型）。"
+            },
+            {
+              "term": "3. <span> 标记",
+              "desc": "行内容器标记，前后不会换行，无结构语义，专门用来给一行文本中的局部内容单独套样式。"
+            },
+            {
+              "term": "4. 元素转换 display 属性",
+              "desc": "`display: inline | block | inline-block | none;`。`inline` 转行内；`block` 转块级；`inline-block` 转行内块（既可设宽高又不独占一行）；`none` 彻底隐藏元素不占位。"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图5-5",
+              "caption": "垂直导航条"
+            },
+            {
+              "id": "图5-6",
+              "caption": "鼠标指针悬停到导航项时的效果"
+            },
+            {
+              "id": "图5-7",
+              "caption": "导航条结构"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "5.3 任务实现",
+      "pages": [
+        94,
+        95,
+        96
+      ],
+      "subsections": [
+        {
+          "id": "5.3.1",
+          "title": "5.3.1 搭建学院网站导航条结构",
+          "page": 94,
+          "summary": "在 chapter05 中新建 `nav.html`，使用 HTML5 新增的 `<nav>` 语义块容器包裹 `<ul class=\"navCon\">`，内含 10 个学院主菜单 `<li><a>` 导航项。",
+          "figures": [
+            {
+              "id": "图5-8",
+              "caption": "导航条结构"
+            }
+          ]
+        },
+        {
+          "id": "5.3.2",
+          "title": "5.3.2 定义学院网站导航条 CSS 样式",
+          "pages": [
+            95,
+            96
+          ],
+          "summary": "清零 `body, ul, li` 默认边距与圆点、给 `nav` 铺满 100% 宽度与 `rgb(28, 75, 169)` 蓝色背景、`.navCon` 定宽 `1200px` 水平居中、`.navCon li` 设宽 `120px` + `float: left` 横排、`.navCon li a` 转 `display: block` 填满 `120×42px` 且 `line-height: 42px` 垂直居中，悬停切换白底蓝字。"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "example01",
+      "book_label": "例5-1 无序列表样式设置（用背景图替代默认圆点）",
+      "project_folder": "chapter05",
+      "filename": "example01.html",
+      "pages": [
+        88,
+        89
+      ],
+      "description": "去除无序列表默认圆点，使用 images/arrow.jpg 作为自定义列表图标，并用 padding-left 错开文字。",
+      "required_assets": [
+        "images/arrow.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>无序列表样式设置</title>\n\t<style type=\"text/css\">\n\t\tli {\n\t\t\tlist-style: none;                                /* 清除列表的默认样式 */\n\t\t\theight: 28px;\n\t\t\tline-height: 28px;\n\t\t\tbackground: url(images/arrow.jpg) no-repeat left center; /* 设置列表项目符号 */\n\t\t\tpadding-left: 25px;                              /* 文字往右移动，使图像与文字不重叠 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<h2>教学系部</h2>\n\t<ul>\n\t\t<li>电子与通信系</li>\n\t\t<li>软件与大数据系</li>\n\t\t<li>数字媒体系</li>\n\t\t<li>智能制造系</li>\n\t\t<li>现代服务系</li>\n\t\t<li>经济与管理系</li>\n\t\t<li>基础教学部</li>\n\t\t<li>士官学院</li>\n\t</ul>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 8,
+          "code": "\t\t\tlist-style: none;",
+          "comment": "去掉 <li> 前面丑丑的默认实心小黑点。"
+        },
+        {
+          "line": 10,
+          "code": "\t\t\tline-height: 28px;",
+          "comment": "行高等于高度 28px，让每一行系部文字垂直居中对齐图标。"
+        },
+        {
+          "line": 11,
+          "code": "\t\t\tbackground: url(images/arrow.jpg) no-repeat left center;",
+          "comment": "在每项最左侧垂直居中贴一张小箭头图片，不重复平铺。"
+        },
+        {
+          "line": 12,
+          "code": "\t\t\tpadding-left: 25px;",
+          "comment": "把文字往右推 25px，给左边小箭头让出位置，避免压字。"
+        }
+      ],
+      "code_number": "例 5-1",
+      "section_code": "5.2.1",
+      "title": "无序列表样式设置（自定义箭头符号）",
+      "file_name": "example01.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example02",
+      "book_label": "例5-2 超链接样式设置（a 与 a:hover）",
+      "project_folder": "chapter05",
+      "filename": "example02.html",
+      "pages": [
+        90,
+        91
+      ],
+      "description": "去掉超链接默认蓝色下画线，常态设为深灰 #4c4c4c，鼠标悬停变为活力橙色 #FF8400 并浮现下画线。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>超链接样式设置</title>\n\t<style type=\"text/css\">\n\t\tbody {\n\t\t\tpadding: 0;\n\t\t\tmargin: 0;\n\t\t\tfont-size: 16px;\n\t\t\tfont-family: \"微软雅黑\";\n\t\t\tcolor: #3c3c3c;\n\t\t}\n\t\ta {\n\t\t\tcolor: #4c4c4c;                 /* 超链接文字的颜色 */\n\t\t\ttext-decoration: none;          /* 设置超链接文字无下画线 */\n\t\t}\n\t\ta:hover {\n\t\t\tcolor: #FF8400;\n\t\t\ttext-decoration: underline;     /* 设置鼠标指针悬停时超链接文字有下画线 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<a href=\"#\">学院简介</a>\n\t<a href=\"#\">学院新闻</a>\n\t<a href=\"#\">专业介绍</a>\n\t<a href=\"#\">招生就业</a>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 15,
+          "code": "\t\t\tcolor: #4c4c4c;",
+          "comment": "注意：<a> 不会继承 body 的文字颜色，必须单独给 a 设 color！"
+        },
+        {
+          "line": 16,
+          "code": "\t\t\ttext-decoration: none;",
+          "comment": "隐藏浏览器默认的超链接下画线。"
+        },
+        {
+          "line": 18,
+          "code": "\t\t\ta:hover {",
+          "comment": "鼠标移到链接上方时触发的伪类状态。"
+        },
+        {
+          "line": 20,
+          "code": "\t\t\ttext-decoration: underline;",
+          "comment": "悬停时变橙色并出现下画线，给用户清晰的可点击反馈。"
+        }
+      ],
+      "code_number": "例 5-2",
+      "section_code": "5.2.2",
+      "title": "超链接样式设置（a 与 a:hover）",
+      "file_name": "example02.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example03",
+      "book_label": "例5-3 制作垂直导航条（display: block 核心实战）",
+      "project_folder": "chapter05",
+      "filename": "example03.html",
+      "pages": [
+        92,
+        93,
+        94
+      ],
+      "description": "用 <nav><ul><li><a> 制作宽 120px 的侧边垂直导航条，将行内元素 <a> 转为块元素，搭配 8px 深蓝左边框与整块悬停变色。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>垂直导航条</title>\n\t<style type=\"text/css\">\n\t\tul,li {\n\t\t\tlist-style: none;                   /* 去掉列表项的项目符号 */\n\t\t\tmargin: 0;                          /* 设置外边距为 0 */\n\t\t\tpadding: 0;                         /* 设置内边距为 0 */\n\t\t}\n\t\tnav {\n\t\t\twidth: 120px;\n\t\t\theight: 240px;\n\t\t\tmargin: 0 auto;\n\t\t}\n\t\tnav ul li {\n\t\t\twidth: 120px;\n\t\t\theight: 29px;\n\t\t\tline-height: 29px;                  /* 设置行高为 29px */\n\t\t\tborder-bottom: 1px solid #FFF;      /* 下边框设置为 1px 的白色实线 */\n\t\t\tbackground-color: #09F;\n\t\t\ttext-align: center;                 /* 设置文字水平居中 */\n\t\t}\n\t\tnav ul li a {\n\t\t\tdisplay: block;                     /* 转换为块元素 */\n\t\t\twidth: 112px;\n\t\t\theight: 29px;\n\t\t\tborder-left: 8px solid #03C;        /* 设置左边框为 8px 的深蓝色实线 */\n\t\t\tfont-size: 14px;\n\t\t\tfont-weight: bold;                  /* 设置文字为粗体效果 */\n\t\t\tcolor: #FFF;\n\t\t\ttext-decoration: none;\n\t\t}\n\t\tnav ul li a:hover {\n\t\t\tbackground-color: #03C;             /* 背景颜色和左边框颜色相同 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<nav>\n\t\t<ul>\n\t\t\t<li><a href=\"#\">首页</a></li>\n\t\t\t<li><a href=\"#\">美食</a></li>\n\t\t\t<li><a href=\"#\">养生</a></li>\n\t\t\t<li><a href=\"#\">保健</a></li>\n\t\t\t<li><a href=\"#\">健身</a></li>\n\t\t\t<li><a href=\"#\">饮料</a></li>\n\t\t\t<li><a href=\"#\">心理</a></li>\n\t\t\t<li><a href=\"#\">论坛</a></li>\n\t\t</ul>\n\t</nav>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 19,
+          "code": "\t\t\theight: 29px;",
+          "comment": "29px 高度 + 1px 白色下边框 = 30px，8 项总高正好 240px！"
+        },
+        {
+          "line": 26,
+          "code": "\t\t\tdisplay: block;",
+          "comment": "点睛之笔！把行内元素 <a> 变成块元素，下面的 width/height 才会真正生效！"
+        },
+        {
+          "line": 27,
+          "code": "\t\t\twidth: 112px;",
+          "comment": "盒模型精算：112px 内容宽 + 8px 左边框 = 120px，与父级 li 严丝合缝！"
+        },
+        {
+          "line": 36,
+          "code": "\t\t\tbackground-color: #03C;",
+          "comment": "悬停时整条按钮融合成深蓝 #03C，视觉交互极其利落。"
+        }
+      ],
+      "code_number": "例 5-3",
+      "section_code": "5.2.3",
+      "title": "制作垂直导航条（display: block）",
+      "file_name": "example03.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "nav",
+      "book_label": "5.3 任务实现：制作学院网站水平导航条（核心主案例）",
+      "project_folder": "chapter05",
+      "filename": "nav.html",
+      "pages": [
+        94,
+        95,
+        96
+      ],
+      "description": "完整实现学院网站 10 栏蓝色通栏水平导航条：外层满宽通栏 + 内层 1200px 居中 + li 左浮动横排 + a 转块级全热区白底蓝字悬停。",
+      "required_assets": [
+        "images/bodybg.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>导航条</title>\n\t<style type=\"text/css\">\n\t\tbody,ul,li {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t\tlist-style: none;                   /* 去掉列表项的项目符号 */\n\t\t}\n\t\tbody {\n\t\t\tbackground: url(\"images/bodybg.jpg\"); /* 设置背景图像 */\n\t\t\tfont-family: \"微软雅黑\";\n\t\t\tfont-size: 14px;                    /* 文字大小设置为 14px */\n\t\t}\n\t\ta {\n\t\t\ttext-decoration: none;\n\t\t}\n\t\tnav {                                   /* 导航条的样式 */\n\t\t\tbackground: rgb(28, 75, 169);\n\t\t\tmargin: 50px auto;\n\t\t\theight: 42px;\n\t\t\twidth: 100%;                        /* 设置宽度与浏览器相同 */\n\t\t}\n\t\t.navCon {                               /* 导航条中无序列表的样式 */\n\t\t\tmargin: 0px auto;                   /* 内容在导航条中居中显示 */\n\t\t\twidth: 1200px;\n\t\t\theight: 42px;\n\t\t}\n\t\t.navCon li {                            /* 导航条中每个列表项的样式 */\n\t\t\twidth: 120px;\n\t\t\tfloat: left;                        /* 每个列表项左浮动，使列表项水平排列 */\n\t\t}\n\t\t.navCon li a {                          /* 超链接文字的样式 */\n\t\t\tdisplay: block;                     /* 转换为块元素，可以设置宽度和高度 */\n\t\t\twidth: 120px;\n\t\t\theight: 42px;\n\t\t\tline-height: 42px;\n\t\t\ttext-align: center;\n\t\t\tcolor: #FFF;\n\t\t}\n\t\t.navCon li a:hover {                    /* 鼠标指针悬停到超链接文字上时的样式 */\n\t\t\tcolor: rgb(28, 75, 169);\n\t\t\tbackground: #FFF;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<nav>\n\t\t<ul class=\"navCon\">\n\t\t\t<li><a href=\"#\">网站首页</a></li>\n\t\t\t<li><a href=\"#\">学院概况</a></li>\n\t\t\t<li><a href=\"#\">新闻中心</a></li>\n\t\t\t<li><a href=\"#\">机构设置</a></li>\n\t\t\t<li><a href=\"#\">教学科研</a></li>\n\t\t\t<li><a href=\"#\">团学在线</a></li>\n\t\t\t<li><a href=\"#\">招生就业</a></li>\n\t\t\t<li><a href=\"#\">公共服务</a></li>\n\t\t\t<li><a href=\"#\">信息公开</a></li>\n\t\t\t<li><a href=\"#\">统一信息门户</a></li>\n\t\t</ul>\n\t</nav>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 10,
+          "code": "\t\t\tlist-style: none;",
+          "comment": "第一步清除 ul/li 自带缩进与圆点。"
+        },
+        {
+          "line": 24,
+          "code": "\t\t\twidth: 100%;",
+          "comment": "外层 <nav> 通栏满宽铺开蓝色背景，适配任意大屏。"
+        },
+        {
+          "line": 28,
+          "code": "\t\t\twidth: 1200px;",
+          "comment": "内层版心 1200px 居中（10 个菜单 × 120px = 1200px）。"
+        },
+        {
+          "line": 33,
+          "code": "\t\t\tfloat: left;",
+          "comment": "原书用左浮动把竖排的 <li> 掰横排（现代开发推荐直接给 ul 加 display: flex）。"
+        },
+        {
+          "line": 36,
+          "code": "\t\t\tdisplay: block;",
+          "comment": "把 <a> 转块元素，点击整块 120×42 格子都生效，悬停铺满白底！"
+        },
+        {
+          "line": 44,
+          "code": "\t\t\tcolor: rgb(28, 75, 169); background: #FFF;",
+          "comment": "悬停反色：瞬间切换白底学院蓝字。"
+        }
+      ],
+      "auto_check_rules": [
+        {
+          "id": "has_nav_ul_li_a",
+          "label": "使用 <nav> > <ul> > <li> > <a> 语义化搭建 10 项导航",
+          "check": "navItemsCount === 10"
+        },
+        {
+          "id": "has_list_style_none",
+          "label": "清除列表圆点 list-style: none",
+          "check": "listStyleNone"
+        },
+        {
+          "id": "has_a_block",
+          "label": "超链接转为块元素 display: block 且高 42px",
+          "check": "aDisplayBlock && aHeight === 42"
+        },
+        {
+          "id": "has_hover_invert",
+          "label": "悬停切换白底蓝字反色效果",
+          "check": "hoverInverted"
+        }
+      ],
+      "code_number": "任务 5.3 实现",
+      "section_code": "5.3",
+      "title": "制作学院网站水平导航条",
+      "file_name": "nav.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    }
+  ],
+  "task_summary": {
+    "page": 96,
+    "text": "本任务围绕学院网站导航条的制作，介绍了无序列表和超链接的样式设置方法、元素的类型与转换等，最后综合利用所学知识实现了制作学院网站导航条。",
+    "mindmap": {
+      "root": "任务5 制作学院网站导航条",
+      "branches": [
+        {
+          "name": "无序列表样式设置",
+          "items": [
+            "list-style — 去掉无序列表的项目符号",
+            "background — 定义无序列表的项目符号"
+          ]
+        },
+        {
+          "name": "超链接样式设置",
+          "items": [
+            "a — 定义未访问和访问后的超链接样式",
+            "a:hover — 定义鼠标指针悬停时的超链接样式"
+          ]
+        },
+        {
+          "name": "元素的类型",
+          "items": [
+            "块元素 — h1~h6、p、ul、ol、li、div等",
+            "行内元素 — a、span、strong、ins、em、del等"
+          ]
+        },
+        {
+          "name": "元素的转换",
+          "items": [
+            "display — inline / block / inline-block / none"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "pages": [
+      96,
+      97
+    ],
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "去掉无序列表的项目符号使用的属性是（ ）。",
+        "options": {
+          "A": "list-style:none",
+          "B": "list-type:none",
+          "C": "list-rel: none",
+          "D": "list-href:none"
+        },
+        "answer": "A",
+        "explanation": "清除 <ul> 或 <li> 默认项目圆点的标准 CSS 写法就是 list-style: none;（另外三个属性名都不存在）。"
+      },
+      {
+        "number": 2,
+        "question": "用于设置鼠标指针悬停时的超链接样式的是（ ）。",
+        "options": {
+          "A": "a:link",
+          "B": "a:visited",
+          "C": "a:hover",
+          "D": "a:active"
+        },
+        "answer": "C",
+        "explanation": "hover 的英文含义就是“盘旋、悬停”。A 是未访问，B 是已访问，D 是鼠标按下不松开。"
+      },
+      {
+        "number": 3,
+        "question": "下列样式代码中，可以将块元素转换为行内元素的是（ ）。",
+        "options": {
+          "A": "display:none;",
+          "B": "display:block;",
+          "C": "display:inline-block;",
+          "D": "display:inline;"
+        },
+        "answer": "D",
+        "explanation": "inline 表示行内元素；block 是块元素；inline-block 是行内块元素；none 是隐藏元素。"
+      },
+      {
+        "number": 4,
+        "question": "在 HTML5 中，下面哪个元素可替代<div id=\"nav\"></div>标记来定义导航条？（ ）",
+        "options": {
+          "A": "nav",
+          "B": "header",
+          "C": "aside",
+          "D": "footer"
+        },
+        "answer": "A",
+        "explanation": "<nav>（navigation 缩写）是 HTML5 专门用来表示网站导航链接区的语义化块元素。"
+      },
+      {
+        "number": 5,
+        "question": "<span>标记是网页布局中常见的标记，其元素类型为（ ）。",
+        "options": {
+          "A": "块元素",
+          "B": "行内元素",
+          "C": "行内块元素",
+          "D": "浮动元素"
+        },
+        "answer": "B",
+        "explanation": "<span> 与 <a> 是最典型的行内元素，前后不会换行，常用于在一段话里圈出几个字单独变色加粗。"
+      },
+      {
+        "number": 6,
+        "question": "在 CSS 中，使用什么属性来定义元素的类型？（ ）",
+        "options": {
+          "A": "margin 属性",
+          "B": "padding 属性",
+          "C": "display 属性",
+          "D": "font 属性"
+        },
+        "answer": "C",
+        "explanation": "display（显示模式）属性控制元素按块、行内、行内块、弹性盒还是隐藏方式显示。"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "宽度属性 width 和高度属性 height 对块元素无效。",
+        "answer": false,
+        "explanation": "错误！正好说反了：width 和 height 对块元素完全有效；对行内元素（如默认状态的 a、span）才无效。"
+      },
+      {
+        "number": 2,
+        "statement": "a 是一个行内元素。",
+        "answer": true,
+        "explanation": "正确！超链接 <a> 默认是行内元素，因此做按钮式导航条时必须用 display: block 或 inline-block 转换后才能设宽高。"
+      },
+      {
+        "number": 3,
+        "statement": "div 是一个行内元素，span 是块元素。",
+        "answer": false,
+        "explanation": "错误！记牢黄金对比：div 是大块容器（块元素，会自动换行），span 是行内小容器（行内元素，不换行）。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训5",
+    "pages": [
+      97,
+      98
+    ],
+    "qr_code_label": "5-6: 实训5参考步骤",
+    "objectives": [
+      "掌握常见导航条的制作方法。"
+    ],
+    "tasks": [
+      "创建水平导航条（原书图 5-10 / 5-11 地址栏为 chapter05/exercise01.html，菜单含 8 项：首页、企业简介、新闻动态、产品展示、资质认证、客户留言、售后服务、联系我们），当鼠标指针悬停到导航项上时高亮变色。提示：导航条的背景颜色是渐变颜色。"
+    ],
+    "summary_questions": [
+      {
+        "q": "什么情况下要把行内元素转换为块元素？",
+        "a": "当需要给行内元素（如 <a>、<span>）设置明确的宽度 width、高度 height、上下内外边距或点击铺满整块区域（如导航按钮）时，就要用 display: block; 或 display: inline-block; 进行转换。"
+      },
+      {
+        "q": "如何让一个元素不可见？",
+        "a": "在 CSS 中设置 `display: none;` 可将元素彻底隐藏且不占据页面空间（补充：`visibility: hidden;` 或 `opacity: 0;` 虽看不见但仍会留着占位空洞）。"
+      }
+    ],
+    "starter_filename": "exercise01.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>水平导航条</title>\n\t<style type=\"text/css\">\n\t\tbody, ul, li { margin: 0; padding: 0; list-style: none; }\n\t\tnav {\n\t\t\twidth: 100%;\n\t\t\theight: 44px;\n\t\t\tmargin-top: 30px;\n\t\t\tbackground: linear-gradient(90deg, #1b4b8a, #2c7be5, #1b4b8a);\n\t\t}\n\t\tnav ul {\n\t\t\twidth: 960px;\n\t\t\theight: 44px;\n\t\t\tmargin: 0 auto;\n\t\t\tdisplay: flex;\n\t\t}\n\t\tnav ul li {\n\t\t\tflex: 1;\n\t\t}\n\t\tnav ul li a {\n\t\t\tdisplay: block;\n\t\t\theight: 44px;\n\t\t\tline-height: 44px;\n\t\t\ttext-align: center;\n\t\t\tcolor: #fff;\n\t\t\tfont-size: 14px;\n\t\t\tfont-family: \"微软雅黑\", sans-serif;\n\t\t\ttext-decoration: none;\n\t\t\ttransition: background 0.2s ease;\n\t\t}\n\t\tnav ul li a:hover {\n\t\t\tbackground: rgba(255, 255, 255, 0.22);\n\t\t\tfont-weight: bold;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<nav>\n\t\t<ul>\n\t\t\t<li><a href=\"#\">首页</a></li>\n\t\t\t<li><a href=\"#\">企业简介</a></li>\n\t\t\t<li><a href=\"#\">新闻动态</a></li>\n\t\t\t<li><a href=\"#\">产品展示</a></li>\n\t\t\t<li><a href=\"#\">资质认证</a></li>\n\t\t\t<li><a href=\"#\">客户留言</a></li>\n\t\t\t<li><a href=\"#\">售后服务</a></li>\n\t\t\t<li><a href=\"#\">联系我们</a></li>\n\t\t</ul>\n\t</nav>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "使用 <nav> + <ul> + <li> + <a> 实现 8 项水平导航条",
+      "导航条背景采用 CSS 渐变色（linear-gradient）",
+      "每个超链接均转为块元素，点击整格有效且悬停切换视觉状态"
+    ]
+  },
+  "extended_reading": {
+    "title": "网站导航的作用及设计注意事项",
+    "pages": [
+      98
+    ],
+    "summary": "合理的网站导航能大幅提升用户体验、提高用户转化率，并有利于搜索引擎优化（SEO）。设计网站导航需牢记三大原则：① 易用性（简单易用，内容不藏太深）；② 逻辑性（主导航、次导航、分类导航条理清晰）；③ 层次控制（从主页到最终页面跳转不宜超过 3 次，既方便用户点击也降低搜索引擎蜘蛛爬行难度）。"
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_05_inline_width_ignored",
+      "title": "给 <a> 设了 width: 120px 和 height: 42px，却完全没反应！",
+      "bad_code": ".navCon li a {\n  width: 120px;\n  height: 42px;\n} /* 忘了加 display: block;！ */",
+      "good_code": ".navCon li a {\n  display: block;\n  width: 120px;\n  height: 42px;\n  line-height: 42px;\n}",
+      "symptom": "悬停时只有文字底下一小条变白，点空白蓝条根本跳不动。",
+      "fix_tip": "<a> 天生是行内元素，浏览器会直接忽略它的 width 和 height，加上 display: block; 或 inline-block; 立刻满格生效！"
+    },
+    {
+      "id": "pitfall_05_link_color_not_inherited",
+      "title": "给 nav 写了 color: #FFF;，导航文字却依然是刺眼的默认蓝紫色",
+      "bad_code": "nav {\n  background: rgb(28, 75, 169);\n  color: #FFF;\n} /* <a> 有浏览器默认蓝色，不会继承父级 color！ */",
+      "good_code": ".navCon li a {\n  color: #FFF;\n  text-decoration: none;\n}",
+      "symptom": "深蓝背景上配深蓝链接字，几乎瞎眼看不见。",
+      "fix_tip": "<a> 标签不继承父元素的文字颜色和下画线，颜色与去下画线必须直接写在 a 选择器上！"
+    },
+    {
+      "id": "pitfall_05_hover_order",
+      "title": "写了 a:hover 却死活不变色（伪类顺序写反）",
+      "bad_code": "a:hover { color: orange; }\na:visited { color: gray; } /* 访问过后 visited 盖住了 hover！ */",
+      "good_code": "a:link, a:visited { color: #4c4c4c; }\na:hover { color: #FF8400; }\na:active { color: red; }",
+      "symptom": "点过一次链接之后，鼠标再放上去就再也不变橙色了。",
+      "fix_tip": "记住爱恨口诀 LoVe HAte（Link → Visited → Hover → Active），或直接按原书精简写法只写 a 和 a:hover！"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "flex_navbar",
+      "category": "现代布局升级",
+      "title": "用 2 行 Flexbox 取代 float: left 与 1200px 硬算宽",
+      "summary": "原书为了让 10 个菜单横排，必须给 li 写 float: left 并严算 10×120=1200px，多加 1 个菜单整排立刻掉行！现代只需给 `.navCon` 加 `display: flex; justify-content: center;`，再多再少自动均匀居中排布，手机端还能一句 `flex-wrap: wrap` 自动折行！",
+      "code": ".navCon {\n  max-width: 1200px;\n  margin: 0 auto;\n  display: flex;\n  flex-wrap: wrap;\n}\n.navCon li {\n  flex: 1; /* 无论8项还是10项，自动平分整条宽度 */\n}"
+    },
+    {
+      "id": "sticky_nav",
+      "category": "现代交互体验",
+      "title": "一行 `position: sticky; top: 0;` 让导航条吸顶跟随阅读",
+      "summary": "给 `<nav>` 加上 `position: sticky; top: 0; z-index: 50;`，往下滚看长新闻时导航条始终贴在屏幕最上方，随时一键回首页。"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_03_06",
+  "lessonId": "mc_03_06",
+  "code": "微课 3-6",
+  "title": "微课 3-6 · 任务实现：美化简单学院网站",
+  "task_number": 3,
+  "section": "3.3",
+  "page": 58,
+  "theme_id": "t03",
+  "theme_name": "色谱激光靶场",
+  "hall_name": "渡桥小轩",
+  "verify_badge": "SITE REDESIGN · CSS VARS ✓",
+  "video_file": "mc_03_06.mp4",
+  "vtt_file": "mc_03_06.vtt",
+  "poster_file": "/videos/posters/mc_03_06.jpg",
+  "duration_sec": 56.186,
+  "durationSec": 56.186,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.635,
+      "endSec": 6.635,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.635,
+      "startSec": 6.635,
+      "end": 14.813,
+      "endSec": 14.813,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.813,
+      "startSec": 14.813,
+      "end": 33.964,
+      "endSec": 33.964,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.964,
+      "startSec": 33.964,
+      "end": 56.186,
+      "endSec": 56.186,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.635,
+      "endSec": 6.635,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.635,
+      "startSec": 6.635,
+      "end": 14.813,
+      "endSec": 14.813,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.813,
+      "startSec": 14.813,
+      "end": 33.964,
+      "endSec": 33.964,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.964,
+      "startSec": 33.964,
+      "end": 56.186,
+      "endSec": 56.186,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-03-06-1",
+      "atSec": 14.31,
+      "triggerSec": 14.31,
+      "ratio": 0.2547,
+      "title": "全局基调设置",
+      "conceptTag": "全局基调设置",
+      "question": "美化学院网站时，把全页默认字体和文字颜色写在哪个选择器里最省事？",
+      "options": [
+        "body",
+        "hr",
+        "title"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "高效习惯养成！写在 body 里，正文绝大多数元素都会自动继承。",
+      "praise": "高效习惯养成！写在 body 里，正文绝大多数元素都会自动继承。",
+      "wrongHint": "点拨：利用 CSS 继承性，在 body 中设置 font-family 和 color 可一次性统一全页文字风格。",
+      "hint": "点拨：利用 CSS 继承性，在 body 中设置 font-family 和 color 可一次性统一全页文字风格。",
+      "sandboxFile": "chapter03/school/news1.html"
+    },
+    {
+      "id": "cp-03-06-2",
+      "atSec": 25.35,
+      "triggerSec": 25.35,
+      "ratio": 0.4512,
+      "title": "超链接颜色陷阱",
+      "conceptTag": "超链接颜色陷阱",
+      "question": "已经给 body 写了 color: #333;，为什么导航栏里的 <a> 链接文字依然是浏览器默认蓝紫色？",
+      "options": [
+        "浏览器自带对 <a> 的默认颜色样式，需直接用 a 选择器覆盖",
+        "十六进制颜色 #333 写错了",
+        "超链接永远不能修改文字颜色"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "一眼识破经典坑！<a> 不会乖乖听父级继承色，必须亲自点名 a { color: ... }。",
+      "praise": "一眼识破经典坑！<a> 不会乖乖听父级继承色，必须亲自点名 a { color: ... }。",
+      "wrongHint": "点拨：浏览器内置样式表给 <a> 设定了专属蓝紫色，继承优先级低于直接样式，所以要显式写 a { color: ... }。",
+      "hint": "点拨：浏览器内置样式表给 <a> 设定了专属蓝紫色，继承优先级低于直接样式，所以要显式写 a { color: ... }。",
+      "sandboxFile": "chapter03/school/news1.html"
+    },
+    {
+      "id": "cp-03-06-3",
+      "atSec": 36.96,
+      "triggerSec": 36.96,
+      "ratio": 0.6578,
+      "title": "新闻排版层次",
+      "conceptTag": "新闻排版层次",
+      "question": "新闻详情页中，为了让撰稿日期/作者等次要信息不抢主标题风头，合理的样式处理是？",
+      "options": [
+        "调小字号并降低颜色对比度（如浅灰 #888）",
+        "设成比主标题更大的红色加粗字",
+        "给它加 5 条删除线"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "视觉设计直觉拉满！主次分明才是专业商业级排版。",
+      "praise": "视觉设计直觉拉满！主次分明才是专业商业级排版。",
+      "wrongHint": "点拨：好的信息层级要靠字号、字重和明度对比拉开主次，次要元信息通常较小较淡。",
+      "hint": "点拨：好的信息层级要靠字号、字重和明度对比拉开主次，次要元信息通常较小较淡。",
+      "sandboxFile": "chapter03/school/news1.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_03_06_hook_01",
+      "start": 0.35,
+      "end": 6.505,
+      "summary": "任务二搭好的四张素颜学院页，今天只写一份 style.css，三十秒全站换装！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_03_06_analogy_02",
+      "start": 6.785,
+      "end": 14.623,
+      "summary": "按“先整体、后局部”顺序施工：先给 body 定下全局字体底色，再精修导航链接和新闻条目间距。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_03_06_demo_03",
+      "start": 14.963,
+      "end": 22.766,
+      "summary": "四张页面各自 link 引入同一份 css，刷新首页、简介、新闻和详情，瞬间统一成高定学院风。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_03_06_demo_detail",
+      "start": 23.086,
+      "end": 33.794,
+      "summary": "拆解原书实操细节：为任务 2 的素颜 HTML 穿衣戴帽：用 body 统一定字号字体，用居中对齐与 2em 首行缩进让首页与简介立刻端庄大方。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_03_06_pitfall_check",
+      "start": 34.114,
+      "end": 48.383,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“手忙脚乱逐页改内联样式，四页风格完全不统一”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_03_06_modern_04",
+      "start": 48.724,
+      "end": 54.706,
+      "summary": "加上现代 :root 变量存主色调，以后一键切换夜间和宣纸昼间模式都信手拈来。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-03-06-1",
+      "time_sec": 14.31,
+      "title": "全局基调设置",
+      "prompt": "美化学院网站时，把全页默认字体和文字颜色写在哪个选择器里最省事？",
+      "filename": "chapter03/school/news1.html",
+      "code_before": "/* 素颜阶段：无外部样式表 */",
+      "code_after": ":root { --accent: #DFA867; --brand: #E85D4A; }\nbody { font-family: \"Microsoft YaHei\"; color: #EAE0D2; background: #161412; }\nh1 { color: var(--accent); text-align: center; }\n.news-item { line-height: 2; border-bottom: 1px dashed #3A342E; }",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "SITE REDESIGN · CSS VARS ✓"
+    },
+    {
+      "id": "cp-03-06-2",
+      "time_sec": 25.35,
+      "title": "超链接颜色陷阱",
+      "prompt": "已经给 body 写了 color: #333;，为什么导航栏里的 <a> 链接文字依然是浏览器默认蓝紫色？",
+      "filename": "chapter03/school/news1.html",
+      "code_before": "/* 素颜阶段：无外部样式表 */",
+      "code_after": ":root { --accent: #DFA867; --brand: #E85D4A; }\nbody { font-family: \"Microsoft YaHei\"; color: #EAE0D2; background: #161412; }\nh1 { color: var(--accent); text-align: center; }\n.news-item { line-height: 2; border-bottom: 1px dashed #3A342E; }",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "SITE REDESIGN · CSS VARS ✓"
+    },
+    {
+      "id": "cp-03-06-3",
+      "time_sec": 36.96,
+      "title": "新闻排版层次",
+      "prompt": "新闻详情页中，为了让撰稿日期/作者等次要信息不抢主标题风头，合理的样式处理是？",
+      "filename": "chapter03/school/news1.html",
+      "code_before": "/* 素颜阶段：无外部样式表 */",
+      "code_after": ":root { --accent: #DFA867; --brand: #E85D4A; }\nbody { font-family: \"Microsoft YaHei\"; color: #EAE0D2; background: #161412; }\nh1 { color: var(--accent); text-align: center; }\n.news-item { line-height: 2; border-bottom: 1px dashed #3A342E; }",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "SITE REDESIGN · CSS VARS ✓"
+    }
+  ]
+}

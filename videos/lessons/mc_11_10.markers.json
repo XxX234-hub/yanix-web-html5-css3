@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_10",
+  "lessonId": "mc_11_10",
+  "code": "微课 11-10",
+  "title": "微课 11-10 · 制作新闻详情页",
+  "task_number": 11,
+  "section": "11.6",
+  "page": 199,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 制作新闻详情页 ✓",
+  "video_file": "mc_11_10.mp4",
+  "vtt_file": "mc_11_10.vtt",
+  "poster_file": "/videos/posters/mc_11_10.jpg",
+  "duration_sec": 53.01,
+  "durationSec": 53.01,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.939,
+      "endSec": 5.939,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.939,
+      "startSec": 5.939,
+      "end": 19.221,
+      "endSec": 19.221,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 19.221,
+      "startSec": 19.221,
+      "end": 44.502,
+      "endSec": 44.502,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 44.502,
+      "startSec": 44.502,
+      "end": 53.01,
+      "endSec": 53.01,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.939,
+      "endSec": 5.939,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.939,
+      "startSec": 5.939,
+      "end": 19.221,
+      "endSec": 19.221,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 19.221,
+      "startSec": 19.221,
+      "end": 44.502,
+      "endSec": 44.502,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 44.502,
+      "startSec": 44.502,
+      "end": 53.01,
+      "endSec": 53.01,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-10-1",
+      "atSec": 18.72,
+      "triggerSec": 18.72,
+      "ratio": 0.3531,
+      "title": "独立文章语义标签",
+      "conceptTag": "独立文章语义标签",
+      "question": "新闻详情页中，最适合用来语义化包裹一篇完整独立新闻正文的 HTML5 标签是？",
+      "options": [
+        "<article>",
+        "<nav>",
+        "<table>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "语义精准！<article> 专为新闻报道、博客帖子等独立完整内容块而生。",
+      "praise": "语义精准！<article> 专为新闻报道、博客帖子等独立完整内容块而生。",
+      "wrongHint": "点拨：HTML5 提供了 <article> 标签专门标识可独立传播的一篇文章或一条新闻详情。",
+      "hint": "点拨：HTML5 提供了 <article> 标签专门标识可独立传播的一篇文章或一条新闻详情。",
+      "sandboxFile": "chapter11/newsDetail.html"
+    },
+    {
+      "id": "cp-11-10-2",
+      "atSec": 33.13,
+      "triggerSec": 33.13,
+      "ratio": 0.625,
+      "title": "插图防撑爆",
+      "conceptTag": "插图防撑爆",
+      "question": "编辑误传了一张宽 2400px 的高清合影到 880px 宽的新闻正文栏中，哪两句 CSS 能防止它撑破右侧栏目且不变形？",
+      "options": [
+        "max-width: 100%; height: auto;",
+        "min-width: 2400px; height: 200px;",
+        "float: right; width: 200%;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "防爆神盾已就位！max-width: 100%; height: auto; 是所有图文正文区的必加护身符。",
+      "praise": "防爆神盾已就位！max-width: 100%; height: auto; 是所有图文正文区的必加护身符。",
+      "wrongHint": "点拨：max-width: 100% 限制图片最宽绝不超过父栏宽度，height: auto 自动按原图比例缩放高度。",
+      "hint": "点拨：max-width: 100% 限制图片最宽绝不超过父栏宽度，height: auto 自动按原图比例缩放高度。",
+      "sandboxFile": "chapter11/newsDetail.html"
+    },
+    {
+      "id": "cp-11-10-3",
+      "atSec": 47.48,
+      "triggerSec": 47.48,
+      "ratio": 0.8957,
+      "title": "插图水平居中",
+      "conceptTag": "插图水平居中",
+      "question": "想要让新闻正文里的一张独立 <img> 插图在栏内水平居中，且上下各留 16px 间距，应给该 <img> 加？",
+      "options": [
+        "display: block; margin: 16px auto;",
+        "text-indent: 2em;",
+        "border-collapse: collapse;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "稳！<img> 默认是行内替换元素，先转 block 再写 margin: 16px auto 就稳稳居中了。",
+      "praise": "稳！<img> 默认是行内替换元素，先转 block 再写 margin: 16px auto 就稳稳居中了。",
+      "wrongHint": "点拨：margin: 0 auto 居中需要块级元素生效，给独立插图加 display: block; margin: 16px auto; 最可靠。",
+      "hint": "点拨：margin: 0 auto 居中需要块级元素生效，给独立插图加 display: block; margin: 16px auto; 最可靠。",
+      "sandboxFile": "chapter11/newsDetail.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_10_hook_01",
+      "start": 0.35,
+      "end": 5.809,
+      "summary": "长篇新闻详情页读着费眼？锁定 760px 最佳行宽让文章读感飙升！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_10_analogy_02",
+      "start": 6.089,
+      "end": 19.031,
+      "summary": "精读文章黄金版式：主标题居中管配发布时间/来源元信息，760px 舒适阅读栏管每行 35~42 字不串行，首行缩进 + 配图居中负责出版级阅读节奏。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_10_demo_03",
+      "start": 19.371,
+      "end": 31.696,
+      "summary": "进入新闻详情页，最重要的一条审美法则：正文不要铺满 1200 像素，锁在 760 像素最佳阅读宽，配 1.85 行高和 2em 缩进，长文读起来如翻纸书。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_10_demo_detail",
+      "start": 32.036,
+      "end": 44.332,
+      "summary": "拆解原书实操细节：借助二级页统一母版，直接以 newsList.html 为底板，只把右侧列表替换成新闻标题、发布信息栏、配图与段落正文，5 分钟立出成品！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_10_modern_04",
+      "start": 44.652,
+      "end": 51.51,
+      "summary": "把文章正文锁在 720–780px 黄金阅读宽，每行字数恰到好处，长文越读越顺。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-10-1",
+      "time_sec": 18.72,
+      "title": "独立文章语义标签",
+      "prompt": "新闻详情页中，最适合用来语义化包裹一篇完整独立新闻正文的 HTML5 标签是？",
+      "filename": "chapter11/newsDetail.html",
+      "code_before": ".article { width: 1200px; } /* 一行七十字看串行 */",
+      "code_after": ".article {\n  max-width: 760px;\n  margin: 0 auto;\n  line-height: 1.85;\n}\n.article p { text-indent: 2em; margin-bottom: 18px; }",
+      "highlight_lines": [
+        2,
+        4,
+        6
+      ],
+      "verify_badge": "TASK 11 · 制作新闻详情页 ✓"
+    },
+    {
+      "id": "cp-11-10-2",
+      "time_sec": 33.13,
+      "title": "插图防撑爆",
+      "prompt": "编辑误传了一张宽 2400px 的高清合影到 880px 宽的新闻正文栏中，哪两句 CSS 能防止它撑破右侧栏目且不变形？",
+      "filename": "chapter11/newsDetail.html",
+      "code_before": ".article { width: 1200px; } /* 一行七十字看串行 */",
+      "code_after": ".article {\n  max-width: 760px;\n  margin: 0 auto;\n  line-height: 1.85;\n}\n.article p { text-indent: 2em; margin-bottom: 18px; }",
+      "highlight_lines": [
+        2,
+        4,
+        6
+      ],
+      "verify_badge": "TASK 11 · 制作新闻详情页 ✓"
+    },
+    {
+      "id": "cp-11-10-3",
+      "time_sec": 47.48,
+      "title": "插图水平居中",
+      "prompt": "想要让新闻正文里的一张独立 <img> 插图在栏内水平居中，且上下各留 16px 间距，应给该 <img> 加？",
+      "filename": "chapter11/newsDetail.html",
+      "code_before": ".article { width: 1200px; } /* 一行七十字看串行 */",
+      "code_after": ".article {\n  max-width: 760px;\n  margin: 0 auto;\n  line-height: 1.85;\n}\n.article p { text-indent: 2em; margin-bottom: 18px; }",
+      "highlight_lines": [
+        2,
+        4,
+        6
+      ],
+      "verify_badge": "TASK 11 · 制作新闻详情页 ✓"
+    }
+  ]
+}

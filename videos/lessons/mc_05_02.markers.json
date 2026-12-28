@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_05_02",
+  "lessonId": "mc_05_02",
+  "code": "微课 5-2",
+  "title": "微课 5-2 · 超链接样式设置",
+  "task_number": 5,
+  "section": "5.2.2",
+  "page": 89,
+  "theme_id": "t05",
+  "theme_name": "瑞士网格导航台",
+  "hall_name": "观澜六角亭",
+  "verify_badge": "LINK PSEUDO-CLASSES · LVHA ✓",
+  "video_file": "mc_05_02.mp4",
+  "vtt_file": "mc_05_02.vtt",
+  "poster_file": "/videos/posters/mc_05_02.jpg",
+  "duration_sec": 41.596,
+  "durationSec": 41.596,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.617,
+      "endSec": 6.617,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.617,
+      "startSec": 6.617,
+      "end": 14.485,
+      "endSec": 14.485,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.485,
+      "startSec": 14.485,
+      "end": 33.415,
+      "endSec": 33.415,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.415,
+      "startSec": 33.415,
+      "end": 41.596,
+      "endSec": 41.596,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.617,
+      "endSec": 6.617,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.617,
+      "startSec": 6.617,
+      "end": 14.485,
+      "endSec": 14.485,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.485,
+      "startSec": 14.485,
+      "end": 33.415,
+      "endSec": 33.415,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.415,
+      "startSec": 33.415,
+      "end": 41.596,
+      "endSec": 41.596,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-05-02-1",
+      "atSec": 13.98,
+      "triggerSec": 13.98,
+      "ratio": 0.3361,
+      "title": "LVHA 顺序",
+      "conceptTag": "LVHA 顺序",
+      "question": "同时定义超链接的四个伪类样式时，为确保所有状态都正常生效，正确的书写顺序是？",
+      "options": [
+        ":link -> :visited -> :hover -> :active",
+        ":hover -> :active -> :link -> :visited",
+        ":active -> :hover -> :visited -> :link"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "爱恨法则牢记于心！L-V-H-A 是前端必考经典。",
+      "praise": "爱恨法则牢记于心！L-V-H-A 是前端必考经典。",
+      "wrongHint": "点拨：记英文口诀 LoVe HAte：Link -> Visited -> Hover -> Active。",
+      "hint": "点拨：记英文口诀 LoVe HAte：Link -> Visited -> Hover -> Active。",
+      "sandboxFile": "chapter05/example02.html"
+    },
+    {
+      "id": "cp-05-02-2",
+      "atSec": 24.9,
+      "triggerSec": 24.9,
+      "ratio": 0.5986,
+      "title": "悬停伪类",
+      "conceptTag": "悬停伪类",
+      "question": "用来设置“鼠标指针移动到超链接上方时改变颜色”的伪类选择器是？",
+      "options": [
+        "a:hover",
+        "a:visited",
+        "a:link"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "稳稳得分！原书习题 5 单选第 2 题就是考这个。",
+      "praise": "稳稳得分！原书习题 5 单选第 2 题就是考这个。",
+      "wrongHint": "点拨：hover 英文意为盘旋、悬停，专门负责鼠标放上去时的交互样式。",
+      "hint": "点拨：hover 英文意为盘旋、悬停，专门负责鼠标放上去时的交互样式。",
+      "sandboxFile": "chapter05/example02.html"
+    },
+    {
+      "id": "cp-05-02-3",
+      "atSec": 36.28,
+      "triggerSec": 36.28,
+      "ratio": 0.8722,
+      "title": "语法防错",
+      "conceptTag": "语法防错",
+      "question": "以下哪个超链接悬停样式写法会产生语法语义错误、无法给 <a> 本身变色？",
+      "options": [
+        "a :hover { color: red; }",
+        "a:hover { color: red; }",
+        "nav a:hover { color: red; }"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "火眼金睛！a 和 :hover 中间多了空格就变成选“a 里面的子元素悬停”了。",
+      "praise": "火眼金睛！a 和 :hover 中间多了空格就变成选“a 里面的子元素悬停”了。",
+      "wrongHint": "点拨：伪类冒号必须紧贴在目标标签后面，中间绝对不能插入空格。",
+      "hint": "点拨：伪类冒号必须紧贴在目标标签后面，中间绝对不能插入空格。",
+      "sandboxFile": "chapter05/example02.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_05_02_hook_01",
+      "start": 0.35,
+      "end": 6.487,
+      "summary": "网页里的导航链接自带蓝紫字和下划线，写了 hover 悬停变色还经常失灵？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_05_02_analogy_02",
+      "start": 6.767,
+      "end": 14.295,
+      "summary": "记住英文单词爱恨口诀 LoVe HAte：必须严格按 link、visited、hover、active 顺序写，悬停才不会被覆盖。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_02_demo_03",
+      "start": 14.635,
+      "end": 21.664,
+      "summary": "先用 text-decoration: none 干掉丑下划线，再给 a:hover 换上信号橘亮色，鼠标一滑高级感立马出来。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_02_demo_detail",
+      "start": 21.984,
+      "end": 33.245,
+      "summary": "拆解原书实操细节：超链接有未访问、已访问、鼠标悬停、点击按下四种状态。四者同写时必须严格遵守 LVHA 顺序，否则悬停会被覆盖失效！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_05_02_modern_04",
+      "start": 33.565,
+      "end": 40.116,
+      "summary": "实战中直接写 a 和 a:hover 两段就够覆盖九成场景，再补 0.2 秒过渡手感丝滑。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-05-02-1",
+      "time_sec": 13.98,
+      "title": "LVHA 顺序",
+      "prompt": "同时定义超链接的四个伪类样式时，为确保所有状态都正常生效，正确的书写顺序是？",
+      "filename": "chapter05/example02.html",
+      "code_before": "a:hover { color: orange; }\na:link { color: #333; } /* 顺序写反，hover 失效! */",
+      "code_after": "a {\n  color: #1B2A4A;\n  text-decoration: none;\n  transition: color 0.2s;\n}\na:hover {\n  color: #D94E2A;\n  text-decoration: underline;\n}",
+      "highlight_lines": [
+        3,
+        6,
+        7
+      ],
+      "verify_badge": "LINK PSEUDO-CLASSES · LVHA ✓"
+    },
+    {
+      "id": "cp-05-02-2",
+      "time_sec": 24.9,
+      "title": "悬停伪类",
+      "prompt": "用来设置“鼠标指针移动到超链接上方时改变颜色”的伪类选择器是？",
+      "filename": "chapter05/example02.html",
+      "code_before": "a:hover { color: orange; }\na:link { color: #333; } /* 顺序写反，hover 失效! */",
+      "code_after": "a {\n  color: #1B2A4A;\n  text-decoration: none;\n  transition: color 0.2s;\n}\na:hover {\n  color: #D94E2A;\n  text-decoration: underline;\n}",
+      "highlight_lines": [
+        3,
+        6,
+        7
+      ],
+      "verify_badge": "LINK PSEUDO-CLASSES · LVHA ✓"
+    },
+    {
+      "id": "cp-05-02-3",
+      "time_sec": 36.28,
+      "title": "语法防错",
+      "prompt": "以下哪个超链接悬停样式写法会产生语法语义错误、无法给 <a> 本身变色？",
+      "filename": "chapter05/example02.html",
+      "code_before": "a:hover { color: orange; }\na:link { color: #333; } /* 顺序写反，hover 失效! */",
+      "code_after": "a {\n  color: #1B2A4A;\n  text-decoration: none;\n  transition: color 0.2s;\n}\na:hover {\n  color: #D94E2A;\n  text-decoration: underline;\n}",
+      "highlight_lines": [
+        3,
+        6,
+        7
+      ],
+      "verify_badge": "LINK PSEUDO-CLASSES · LVHA ✓"
+    }
+  ]
+}

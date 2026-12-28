@@ -1,0 +1,331 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_06_03",
+  "lessonId": "mc_06_03",
+  "code": "微课 6-3",
+  "title": "微课 6-3 · 创建学院网站中的一行",
+  "task_number": 6,
+  "section": "6.2.2",
+  "page": 106,
+  "theme_id": "t06",
+  "theme_name": "报刊浮力实验室",
+  "hall_name": "东麓长廊馆",
+  "verify_badge": "TWO-END ROW · FLEX BETWEEN ✓",
+  "video_file": "mc_06_03.mp4",
+  "vtt_file": "mc_06_03.vtt",
+  "poster_file": "/videos/posters/mc_06_03.jpg",
+  "duration_sec": 56.134,
+  "durationSec": 56.134,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.024,
+      "endSec": 6.024,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.024,
+      "startSec": 6.024,
+      "end": 13.432,
+      "endSec": 13.432,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.432,
+      "startSec": 13.432,
+      "end": 32.741,
+      "endSec": 32.741,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.741,
+      "startSec": 32.741,
+      "end": 56.134,
+      "endSec": 56.134,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.024,
+      "endSec": 6.024,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.024,
+      "startSec": 6.024,
+      "end": 13.432,
+      "endSec": 13.432,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.432,
+      "startSec": 13.432,
+      "end": 32.741,
+      "endSec": 32.741,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.741,
+      "startSec": 32.741,
+      "end": 56.134,
+      "endSec": 56.134,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-06-03-1",
+      "atSec": 12.93,
+      "triggerSec": 12.93,
+      "ratio": 0.2303,
+      "title": "三列精算",
+      "conceptTag": "三列精算",
+      "question": "在 1200px 容器里放三列等宽左浮动模块，列间需要 15px 间距（最右列无右边距），每列总宽最大可设？",
+      "options": [
+        "390px",
+        "400px",
+        "385px"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "神算子！1200 减去 2 道 15px 间隔剩 1170，除以 3 正好 390px。",
+      "praise": "神算子！1200 减去 2 道 15px 间隔剩 1170，除以 3 正好 390px。",
+      "wrongHint": "点拨：三列之间只有 2 个间隔（共 30px），(1200 - 30) / 3 = 390px。",
+      "hint": "点拨：三列之间只有 2 个间隔（共 30px），(1200 - 30) / 3 = 390px。",
+      "sandboxFile": "chapter06/example06.html"
+    },
+    {
+      "id": "cp-06-03-2",
+      "atSec": 24.05,
+      "triggerSec": 24.05,
+      "ratio": 0.4284,
+      "title": "最后一列掉行",
+      "conceptTag": "最后一列掉行",
+      "question": "小明把三列宽各设为 390px，且给公共类 .col 统一写了 margin-right: 15px;，结果第 3 列掉到下一行，最省事的修法是？",
+      "options": [
+        "加一条 .col:last-child { margin-right: 0; }",
+        "把三列都改成 display: none;",
+        "删掉第 3 列的内容"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "一针见血！清掉第 3 列多余的 15px 右边距，总宽正好回到 1200px。",
+      "praise": "一针见血！清掉第 3 列多余的 15px 右边距，总宽正好回到 1200px。",
+      "wrongHint": "点拨：390×3 + 15×3 = 1215px 超出了 1200px，用 :last-child 清掉最后一列右边距即可。",
+      "hint": "点拨：390×3 + 15×3 = 1215px 超出了 1200px，用 :last-child 清掉最后一列右边距即可。",
+      "sandboxFile": "chapter06/example06.html"
+    },
+    {
+      "id": "cp-06-03-3",
+      "atSec": 35.74,
+      "triggerSec": 35.74,
+      "ratio": 0.6367,
+      "title": "Grid 三等分",
+      "conceptTag": "Grid 三等分",
+      "question": "改用现代 CSS Grid 实现三等宽列加 15px 间隙，以下哪组声明永不掉行？",
+      "options": [
+        "display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px;",
+        "display: block; float: left; width: 34%;",
+        "display: inline; gap: 15px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "现代布局满分！repeat(3, 1fr) 配合 gap 自动扣除间隙并均分。",
+      "praise": "现代布局满分！repeat(3, 1fr) 配合 gap 自动扣除间隙并均分。",
+      "wrongHint": "点拨：Grid 的 fr 单位会在扣除 gap 之后按份均分剩余宽度，彻底消灭算错掉行。",
+      "hint": "点拨：Grid 的 fr 单位会在扣除 gap 之后按份均分剩余宽度，彻底消灭算错掉行。",
+      "sandboxFile": "chapter06/example06.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_06_03_hook_01",
+      "start": 0.35,
+      "end": 5.894,
+      "summary": "做学院新闻列表，想让标题靠左、日期贴右，结果日期动不动就掉到第二行？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_06_03_analogy_02",
+      "start": 6.174,
+      "end": 13.242,
+      "summary": "因为一行就像一排座位，左栏加右栏再加上边距只要超出 1 像素，后来的就只能挤到下一排坐。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_06_03_demo_03",
+      "start": 13.582,
+      "end": 21.649,
+      "summary": "原书用左浮动配右浮动加严算宽度搞定；现代写法给这一行加 display: flex 和 justify-content: space-between，两端自动弹开。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_06_03_demo_detail",
+      "start": 21.969,
+      "end": 32.571,
+      "summary": "拆解原书实操细节：在 1200px 宽的 #row 容器内放三块浮动栏目：列宽之和加上中间两道间隔必须 <= 1200px，多 1 像素右列就会直接掉行！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_06_03_pitfall_check",
+      "start": 32.891,
+      "end": 48.787,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“左右两栏总宽加上边框边距超过了父行宽度，把右栏挤掉行”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_06_03_modern_04",
+      "start": 49.127,
+      "end": 54.654,
+      "summary": "再顺手补上单行省略号三件套，标题再长也绝不把右侧日期挤走。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-06-03-1",
+      "time_sec": 12.93,
+      "title": "三列精算",
+      "prompt": "在 1200px 容器里放三列等宽左浮动模块，列间需要 15px 间距（最右列无右边距），每列总宽最大可设？",
+      "filename": "chapter06/example06.html",
+      "code_before": ".title { float: left; width: 70%; }\n.date { float: right; width: 35%; } /* 105% 挤掉行! */",
+      "code_after": ".news-row {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 10px 0;\n  border-bottom: 1px dashed #CBD2D9;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "TWO-END ROW · FLEX BETWEEN ✓"
+    },
+    {
+      "id": "cp-06-03-2",
+      "time_sec": 24.05,
+      "title": "最后一列掉行",
+      "prompt": "小明把三列宽各设为 390px，且给公共类 .col 统一写了 margin-right: 15px;，结果第 3 列掉到下一行，最省事的修法是？",
+      "filename": "chapter06/example06.html",
+      "code_before": ".title { float: left; width: 70%; }\n.date { float: right; width: 35%; } /* 105% 挤掉行! */",
+      "code_after": ".news-row {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 10px 0;\n  border-bottom: 1px dashed #CBD2D9;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "TWO-END ROW · FLEX BETWEEN ✓"
+    },
+    {
+      "id": "cp-06-03-3",
+      "time_sec": 35.74,
+      "title": "Grid 三等分",
+      "prompt": "改用现代 CSS Grid 实现三等宽列加 15px 间隙，以下哪组声明永不掉行？",
+      "filename": "chapter06/example06.html",
+      "code_before": ".title { float: left; width: 70%; }\n.date { float: right; width: 35%; } /* 105% 挤掉行! */",
+      "code_after": ".news-row {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  padding: 10px 0;\n  border-bottom: 1px dashed #CBD2D9;\n}",
+      "highlight_lines": [
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "TWO-END ROW · FLEX BETWEEN ✓"
+    }
+  ]
+}

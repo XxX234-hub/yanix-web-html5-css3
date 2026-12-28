@@ -1,0 +1,331 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_06_04",
+  "lessonId": "mc_06_04",
+  "code": "微课 6-4",
+  "title": "微课 6-4 · 任务实现：学院新闻块",
+  "task_number": 6,
+  "section": "6.3",
+  "page": 109,
+  "theme_id": "t06",
+  "theme_name": "报刊浮力实验室",
+  "hall_name": "东麓长廊馆",
+  "verify_badge": "NEWS MODULE · COMPLETE ✓",
+  "video_file": "mc_06_04.mp4",
+  "vtt_file": "mc_06_04.vtt",
+  "poster_file": "/videos/posters/mc_06_04.jpg",
+  "duration_sec": 56.487,
+  "durationSec": 56.487,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.636,
+      "endSec": 6.636,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.636,
+      "startSec": 6.636,
+      "end": 15.142,
+      "endSec": 15.142,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.142,
+      "startSec": 15.142,
+      "end": 34.01,
+      "endSec": 34.01,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.01,
+      "startSec": 34.01,
+      "end": 56.487,
+      "endSec": 56.487,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.636,
+      "endSec": 6.636,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.636,
+      "startSec": 6.636,
+      "end": 15.142,
+      "endSec": 15.142,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.142,
+      "startSec": 15.142,
+      "end": 34.01,
+      "endSec": 34.01,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.01,
+      "startSec": 34.01,
+      "end": 56.487,
+      "endSec": 56.487,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-06-04-1",
+      "atSec": 14.64,
+      "triggerSec": 14.64,
+      "ratio": 0.2592,
+      "title": "左右两端对齐",
+      "conceptTag": "左右两端对齐",
+      "question": "在新闻栏头中，想让“学校要闻”靠左、“More>>”自动贴到最右边，传统浮动做法是？",
+      "options": [
+        "标题 float: left;，More 链接 float: right;",
+        "两者都写 text-align: center;",
+        "给标题加 50 个 &nbsp; 空格"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "干净利落！当然现代写法也可以直接在栏头容器上用 display: flex; justify-content: space-between;。",
+      "praise": "干净利落！当然现代写法也可以直接在栏头容器上用 display: flex; justify-content: space-between;。",
+      "wrongHint": "点拨：靠左用 float: left，靠右用 float: right，绝不能用一长串空格去凑位置。",
+      "hint": "点拨：靠左用 float: left，靠右用 float: right，绝不能用一长串空格去凑位置。",
+      "sandboxFile": "chapter06/news.html"
+    },
+    {
+      "id": "cp-06-04-2",
+      "atSec": 25.52,
+      "triggerSec": 25.52,
+      "ratio": 0.4518,
+      "title": "单行省略号三件套",
+      "conceptTag": "单行省略号三件套",
+      "question": "为了让超长新闻标题不换行并在末尾自动显示“...”，必须同时搭配哪三个 CSS 属性？",
+      "options": [
+        "white-space: nowrap; + overflow: hidden; + text-overflow: ellipsis;",
+        "float: left; + clear: both; + border: none;",
+        "font-size: 12px; + color: gray; + text-indent: 2em;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "背得滚瓜烂熟！不换行 + 溢出裁切 + 省略号，工作与考试双杀神器。",
+      "praise": "背得滚瓜烂熟！不换行 + 溢出裁切 + 省略号，工作与考试双杀神器。",
+      "wrongHint": "点拨：记忆三步：先锁单行（white-space: nowrap），再裁溢出（overflow: hidden），最后补点点（text-overflow: ellipsis）。",
+      "hint": "点拨：记忆三步：先锁单行（white-space: nowrap），再裁溢出（overflow: hidden），最后补点点（text-overflow: ellipsis）。",
+      "sandboxFile": "chapter06/news.html"
+    },
+    {
+      "id": "cp-06-04-3",
+      "atSec": 37.01,
+      "triggerSec": 37.01,
+      "ratio": 0.6552,
+      "title": "虚线分隔",
+      "conceptTag": "虚线分隔",
+      "question": "为每一条新闻底部添加 1 像素浅灰色虚线分隔线，正确写法是？",
+      "options": [
+        "border-bottom: 1px dashed #CCC;",
+        "border-bottom: 1px solid #CCC;",
+        "text-decoration: dashed;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "线型拿捏精准！dashed 是虚线，dotted 是点线，solid 是实线。",
+      "praise": "线型拿捏精准！dashed 是虚线，dotted 是点线，solid 是实线。",
+      "wrongHint": "点拨：solid 是实线，虚线要写 dashed（或点线 dotted），并指明作用在下边框 border-bottom。",
+      "hint": "点拨：solid 是实线，虚线要写 dashed（或点线 dotted），并指明作用在下边框 border-bottom。",
+      "sandboxFile": "chapter06/news.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_06_04_hook_01",
+      "start": 0.35,
+      "end": 6.506,
+      "summary": "把刚学的浮动和两端对齐装进盒子里，三分钟拼出官网首页高频标配——学院新闻块！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_06_04_analogy_02",
+      "start": 6.786,
+      "end": 14.952,
+      "summary": "拆开看像一张精装报刊栏：顶栏左放“学院要闻”右放“更多”，一条深墨实线压底，下面每条新闻左题右日期。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_06_04_demo_03",
+      "start": 15.292,
+      "end": 23.041,
+      "summary": "外框给 1 像素淡灰边框和 16 像素内边距，每行之间用虚线轻轻隔开，视觉立马干净利落。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_06_04_demo_detail",
+      "start": 23.361,
+      "end": 33.84,
+      "summary": "拆解原书实操细节：用左右浮动（或 Flex 两端对齐）把主标题靠左、“更多”按钮推到最右，底部衬一条主题色横线，瞬间拥有门户新闻气质。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_06_04_pitfall_check",
+      "start": 34.16,
+      "end": 48.687,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“头部栏、更多链接和下方新闻条目各飘各的，缺乏模块整体感”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_06_04_modern_04",
+      "start": 49.027,
+      "end": 55.007,
+      "summary": "掌握了新闻块这一套积木，后面任务十一组装整座学院官网主页就成功了一大半。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-06-04-1",
+      "time_sec": 14.64,
+      "title": "左右两端对齐",
+      "prompt": "在新闻栏头中，想让“学校要闻”靠左、“More>>”自动贴到最右边，传统浮动做法是？",
+      "filename": "chapter06/news.html",
+      "code_before": "<h3>学院新闻</h3><p>新闻1</p><p>新闻2</p>",
+      "code_after": ".news-box { width: 420px; border: 1px solid #D5D9DC; padding: 16px; background: #FFF; }\n.news-hd { display: flex; justify-content: space-between; border-bottom: 2px solid #1E2D3D; padding-bottom: 8px; }\n.news-list li { display: flex; justify-content: space-between; line-height: 2.2; border-bottom: 1px dashed #E0E4E8; }",
+      "highlight_lines": [
+        1,
+        2,
+        3
+      ],
+      "verify_badge": "NEWS MODULE · COMPLETE ✓"
+    },
+    {
+      "id": "cp-06-04-2",
+      "time_sec": 25.52,
+      "title": "单行省略号三件套",
+      "prompt": "为了让超长新闻标题不换行并在末尾自动显示“...”，必须同时搭配哪三个 CSS 属性？",
+      "filename": "chapter06/news.html",
+      "code_before": "<h3>学院新闻</h3><p>新闻1</p><p>新闻2</p>",
+      "code_after": ".news-box { width: 420px; border: 1px solid #D5D9DC; padding: 16px; background: #FFF; }\n.news-hd { display: flex; justify-content: space-between; border-bottom: 2px solid #1E2D3D; padding-bottom: 8px; }\n.news-list li { display: flex; justify-content: space-between; line-height: 2.2; border-bottom: 1px dashed #E0E4E8; }",
+      "highlight_lines": [
+        1,
+        2,
+        3
+      ],
+      "verify_badge": "NEWS MODULE · COMPLETE ✓"
+    },
+    {
+      "id": "cp-06-04-3",
+      "time_sec": 37.01,
+      "title": "虚线分隔",
+      "prompt": "为每一条新闻底部添加 1 像素浅灰色虚线分隔线，正确写法是？",
+      "filename": "chapter06/news.html",
+      "code_before": "<h3>学院新闻</h3><p>新闻1</p><p>新闻2</p>",
+      "code_after": ".news-box { width: 420px; border: 1px solid #D5D9DC; padding: 16px; background: #FFF; }\n.news-hd { display: flex; justify-content: space-between; border-bottom: 2px solid #1E2D3D; padding-bottom: 8px; }\n.news-list li { display: flex; justify-content: space-between; line-height: 2.2; border-bottom: 1px dashed #E0E4E8; }",
+      "highlight_lines": [
+        1,
+        2,
+        3
+      ],
+      "verify_badge": "NEWS MODULE · COMPLETE ✓"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_04_01",
+  "lessonId": "mc_04_01",
+  "code": "微课 4-1",
+  "title": "微课 4-1 · 收纳神器—盒子模型",
+  "task_number": 4,
+  "section": "4.2.1",
+  "page": 67,
+  "theme_id": "t04",
+  "theme_name": "Figma 像素标尺室",
+  "hall_name": "盒模型四水归堂",
+  "verify_badge": "BOX MODEL · 310PX VERIFIED ✓",
+  "video_file": "mc_04_01.mp4",
+  "vtt_file": "mc_04_01.vtt",
+  "poster_file": "/videos/posters/mc_04_01.jpg",
+  "duration_sec": 41.969,
+  "durationSec": 41.969,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.402,
+      "endSec": 5.402,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.402,
+      "startSec": 5.402,
+      "end": 12.97,
+      "endSec": 12.97,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 12.97,
+      "startSec": 12.97,
+      "end": 33.479,
+      "endSec": 33.479,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.479,
+      "startSec": 33.479,
+      "end": 41.969,
+      "endSec": 41.969,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.402,
+      "endSec": 5.402,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.402,
+      "startSec": 5.402,
+      "end": 12.97,
+      "endSec": 12.97,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 12.97,
+      "startSec": 12.97,
+      "end": 33.479,
+      "endSec": 33.479,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.479,
+      "startSec": 33.479,
+      "end": 41.969,
+      "endSec": 41.969,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-04-01-1",
+      "atSec": 12.47,
+      "triggerSec": 12.47,
+      "ratio": 0.2971,
+      "title": "盒模型四层顺序",
+      "conceptTag": "盒模型四层顺序",
+      "question": "CSS 盒子模型由内到外的正确层次顺序是？",
+      "options": [
+        "content -> padding -> border -> margin",
+        "content -> margin -> border -> padding",
+        "margin -> border -> padding -> content"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "空间感满分！内到外依次是内容、内边距、边框、外边距。",
+      "praise": "空间感满分！内到外依次是内容、内边距、边框、外边距。",
+      "wrongHint": "点拨：想一幅装裱画：里面画芯(content)、白边内衬(padding)、木框(border)、墙面留白(margin)。",
+      "hint": "点拨：想一幅装裱画：里面画芯(content)、白边内衬(padding)、木框(border)、墙面留白(margin)。",
+      "sandboxFile": "chapter04/example01.html"
+    },
+    {
+      "id": "cp-04-01-2",
+      "atSec": 24.25,
+      "triggerSec": 24.25,
+      "ratio": 0.5778,
+      "title": "标准盒模型算宽",
+      "conceptTag": "标准盒模型算宽",
+      "question": "标准盒模型下，盒子 width: 200px; padding: 20px; border: 5px solid #000;，不含 margin 的盒子可见总宽是？",
+      "options": [
+        "225px",
+        "250px",
+        "200px"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "心算精准！200 + 20×2 + 5×2 = 250px，左右两侧都没漏算。",
+      "praise": "心算精准！200 + 20×2 + 5×2 = 250px，左右两侧都没漏算。",
+      "wrongHint": "点拨：padding 和 border 左右两边各有一份！要算 200 + 20×2 + 5×2 = 250px。",
+      "hint": "点拨：padding 和 border 左右两边各有一份！要算 200 + 20×2 + 5×2 = 250px。",
+      "sandboxFile": "chapter04/example01.html"
+    },
+    {
+      "id": "cp-04-01-3",
+      "atSec": 36.45,
+      "triggerSec": 36.45,
+      "ratio": 0.8685,
+      "title": "padding vs margin",
+      "conceptTag": "padding vs margin",
+      "question": "想要给盒子的文字和它的边框之间留出 20px 呼吸留白（仍保留盒内背景色），应该调大？",
+      "options": [
+        "margin",
+        "padding",
+        "border"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "拿捏得死死的！边框里面留白用 padding，推开外面的邻居才用 margin。",
+      "praise": "拿捏得死死的！边框里面留白用 padding，推开外面的邻居才用 margin。",
+      "wrongHint": "点拨：padding 是边框以内的内边距，会呈现盒子背景；margin 在边框外部，是透明的外间距。",
+      "hint": "点拨：padding 是边框以内的内边距，会呈现盒子背景；margin 在边框外部，是透明的外间距。",
+      "sandboxFile": "chapter04/example01.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_04_01_hook_01",
+      "start": 0.35,
+      "end": 5.272,
+      "summary": "盒子明明写着宽 200 像素，浏览器实际占地怎么涨到了 310 像素？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_04_01_analogy_02",
+      "start": 5.552,
+      "end": 12.78,
+      "summary": "把 div 看成一幅装裱画：画芯是 content，内衬白边是 padding，画框木条是 border，画外空隙才是 margin。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_04_01_demo_03",
+      "start": 13.12,
+      "end": 21.411,
+      "summary": "代入原书例四之一：内容 200，左右内边距 40，左右边框 10，左右外边距 60，加起来刚好 310像素。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_04_01_demo_detail",
+      "start": 21.731,
+      "end": 33.309,
+      "summary": "拆解原书实操细节：打开 X 光透视任何网页，标题、段落、图片、按钮全都是由内而外 4 层套叠的矩形盒子：内容区、内边距、边框、外边距。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_04_01_modern_04",
+      "start": 33.629,
+      "end": 40.489,
+      "summary": "记住左右两边都要乘二，考试计算题和排版防撑爆这一条就够拿满分。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-04-01-1",
+      "time_sec": 12.47,
+      "title": "盒模型四层顺序",
+      "prompt": "CSS 盒子模型由内到外的正确层次顺序是？",
+      "filename": "chapter04/example01.html",
+      "code_before": ".box { width: 200px; height: 200px; background: #ccc; }",
+      "code_after": ".box {\n  width: 200px; height: 200px;\n  padding: 20px;\n  border: 5px solid #E85D4A;\n  margin: 30px;\n  background: #E5EFEA;\n}",
+      "highlight_lines": [
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "BOX MODEL · 310PX VERIFIED ✓"
+    },
+    {
+      "id": "cp-04-01-2",
+      "time_sec": 24.25,
+      "title": "标准盒模型算宽",
+      "prompt": "标准盒模型下，盒子 width: 200px; padding: 20px; border: 5px solid #000;，不含 margin 的盒子可见总宽是？",
+      "filename": "chapter04/example01.html",
+      "code_before": ".box { width: 200px; height: 200px; background: #ccc; }",
+      "code_after": ".box {\n  width: 200px; height: 200px;\n  padding: 20px;\n  border: 5px solid #E85D4A;\n  margin: 30px;\n  background: #E5EFEA;\n}",
+      "highlight_lines": [
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "BOX MODEL · 310PX VERIFIED ✓"
+    },
+    {
+      "id": "cp-04-01-3",
+      "time_sec": 36.45,
+      "title": "padding vs margin",
+      "prompt": "想要给盒子的文字和它的边框之间留出 20px 呼吸留白（仍保留盒内背景色），应该调大？",
+      "filename": "chapter04/example01.html",
+      "code_before": ".box { width: 200px; height: 200px; background: #ccc; }",
+      "code_after": ".box {\n  width: 200px; height: 200px;\n  padding: 20px;\n  border: 5px solid #E85D4A;\n  margin: 30px;\n  background: #E5EFEA;\n}",
+      "highlight_lines": [
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "BOX MODEL · 310PX VERIFIED ✓"
+    }
+  ]
+}

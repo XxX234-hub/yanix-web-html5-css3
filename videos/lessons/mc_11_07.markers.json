@@ -1,0 +1,307 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_07",
+  "lessonId": "mc_11_07",
+  "code": "微课 11-7",
+  "title": "微课 11-7 · 制作主体部分第四行和第五行",
+  "task_number": 11,
+  "section": "11.4",
+  "page": 189,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 制作主体部分第四行和第五行 ✓",
+  "video_file": "mc_11_07.mp4",
+  "vtt_file": "mc_11_07.vtt",
+  "poster_file": "/videos/posters/mc_11_07.jpg",
+  "duration_sec": 37.147,
+  "durationSec": 37.147,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.329,
+      "endSec": 5.329,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.329,
+      "startSec": 5.329,
+      "end": 17.654,
+      "endSec": 17.654,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.654,
+      "startSec": 17.654,
+      "end": 28.54,
+      "endSec": 28.54,
+      "color": "#2563EB",
+      "beats": [
+        "b03"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 28.54,
+      "startSec": 28.54,
+      "end": 37.147,
+      "endSec": 37.147,
+      "color": "#10B981",
+      "beats": [
+        "b04"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.329,
+      "endSec": 5.329,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.329,
+      "startSec": 5.329,
+      "end": 17.654,
+      "endSec": 17.654,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.654,
+      "startSec": 17.654,
+      "end": 28.54,
+      "endSec": 28.54,
+      "color": "#2563EB",
+      "beats": [
+        "b03"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 28.54,
+      "startSec": 28.54,
+      "end": 37.147,
+      "endSec": 37.147,
+      "color": "#10B981",
+      "beats": [
+        "b04"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-07-1",
+      "atSec": 17.15,
+      "triggerSec": 17.15,
+      "ratio": 0.4617,
+      "title": "统一图片比例",
+      "conceptTag": "统一图片比例",
+      "question": "第 4 行校园画廊收集了 4 张原始宽高比各不相同的风景照，想让它们呈现完全一致的 16:10 整齐比例且不拉伸变形，应组合使用？",
+      "options": [
+        "aspect-ratio: 16 / 10; 和 object-fit: cover;",
+        "width: 280px; height: 280px;（不写 object-fit）",
+        "font-size: 16px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "现代 CSS 绝招到手！固定纵横比 + 等比覆盖裁切，杂乱原图秒变杂志画册。",
+      "praise": "现代 CSS 绝招到手！固定纵横比 + 等比覆盖裁切，杂乱原图秒变杂志画册。",
+      "wrongHint": "点拨：直接写死宽和高会把长方形照片压扁变形；搭配 object-fit: cover 才能等比裁切填满。",
+      "hint": "点拨：直接写死宽和高会把长方形照片压扁变形；搭配 object-fit: cover 才能等比裁切填满。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-07-2",
+      "atSec": 23.65,
+      "triggerSec": 23.65,
+      "ratio": 0.6367,
+      "title": "Flex 水平垂直双居中",
+      "conceptTag": "Flex 水平垂直双居中",
+      "question": "制作第 5 行快捷服务瓷砖按钮，要让内部图标和文字在按钮框内同时水平居中 + 垂直居中，最简洁的 Flex 组合是？",
+      "options": [
+        "display: flex; justify-content: center; align-items: center;",
+        "display: block; float: left;",
+        "position: static; margin: 0;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "前端最爱的居中神咒！justify-content 管主轴，align-items 管交叉轴。",
+      "praise": "前端最爱的居中神咒！justify-content 管主轴，align-items 管交叉轴。",
+      "wrongHint": "点拨：Flex 容器里 justify-content: center 水平居中，align-items: center 垂直居中，三行搞定。",
+      "hint": "点拨：Flex 容器里 justify-content: center 水平居中，align-items: center 垂直居中，三行搞定。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-07-3",
+      "atSec": 31.54,
+      "triggerSec": 31.54,
+      "ratio": 0.8491,
+      "title": "响应式分列",
+      "conceptTag": "响应式分列",
+      "question": "4 列校园画廊在宽度 768px 的平板上每列太窄，最合理的响应式调整是把 grid-template-columns 改为？",
+      "options": [
+        "repeat(2, 1fr)",
+        "repeat(8, 1fr)",
+        "500px 500px 500px"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "适配直觉一流！4 -> 2 -> 1 的偶数梯级降列既平衡又绝不落单。",
+      "praise": "适配直觉一流！4 -> 2 -> 1 的偶数梯级降列既平衡又绝不落单。",
+      "wrongHint": "点拨：4 张卡片在平板上改成 2 列（2×2 田字格）观感最协调，在手机上再降为 1 列。",
+      "hint": "点拨：4 张卡片在平板上改成 2 列（2×2 田字格）观感最协调，在手机上再降为 1 列。",
+      "sandboxFile": "chapter11/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_07_hook_01",
+      "start": 0.35,
+      "end": 5.199,
+      "summary": "校园风光图集 + 院系风采展示，如何把任务 9 动效无缝搬进官网？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_07_analogy_02",
+      "start": 5.479,
+      "end": 17.464,
+      "summary": "统一画幅画廊带：aspect-ratio: 4/3管强制全图统一比例，object-fit: cover管智能居中裁切绝不拉伸，悬停放大遮罩负责复用任务 9 暗房动效。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_07_demo_03",
+      "start": 17.804,
+      "end": 28.35,
+      "summary": "装配第四、第五行校园风光与院系风采！记住神级组合 aspect ratio 4 比 3 加 object fit cover，不管原图是横是竖，上墙瞬间整齐划一。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_07_modern_04",
+      "start": 28.69,
+      "end": 35.647,
+      "summary": "aspect-ratio: 4/3 搭配 object-fit: cover，再杂乱的实拍原图都能排成杂志画廊！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-07-1",
+      "time_sec": 17.15,
+      "title": "统一图片比例",
+      "prompt": "第 4 行校园画廊收集了 4 张原始宽高比各不相同的风景照，想让它们呈现完全一致的 16:10 整齐比例且不拉伸变形，应组合使用？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 竖图横图混排高矮不齐 -->",
+      "code_after": ".campus-grid img {\n  width: 100%;\n  aspect-ratio: 4 / 3;\n  object-fit: cover;\n  transition: transform 0.35s ease;\n}",
+      "highlight_lines": [
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第四行和第五行 ✓"
+    },
+    {
+      "id": "cp-11-07-2",
+      "time_sec": 23.65,
+      "title": "Flex 水平垂直双居中",
+      "prompt": "制作第 5 行快捷服务瓷砖按钮，要让内部图标和文字在按钮框内同时水平居中 + 垂直居中，最简洁的 Flex 组合是？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 竖图横图混排高矮不齐 -->",
+      "code_after": ".campus-grid img {\n  width: 100%;\n  aspect-ratio: 4 / 3;\n  object-fit: cover;\n  transition: transform 0.35s ease;\n}",
+      "highlight_lines": [
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第四行和第五行 ✓"
+    },
+    {
+      "id": "cp-11-07-3",
+      "time_sec": 31.54,
+      "title": "响应式分列",
+      "prompt": "4 列校园画廊在宽度 768px 的平板上每列太窄，最合理的响应式调整是把 grid-template-columns 改为？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 竖图横图混排高矮不齐 -->",
+      "code_after": ".campus-grid img {\n  width: 100%;\n  aspect-ratio: 4 / 3;\n  object-fit: cover;\n  transition: transform 0.35s ease;\n}",
+      "highlight_lines": [
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第四行和第五行 ✓"
+    }
+  ]
+}

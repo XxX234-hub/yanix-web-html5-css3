@@ -1,0 +1,331 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_10_04",
+  "lessonId": "mc_10_04",
+  "code": "微课 10-4",
+  "title": "微课 10-4 · 任务实现：布局学院网站主页",
+  "task_number": 10,
+  "section": "10.3",
+  "page": 164,
+  "theme_id": "t10",
+  "theme_name": "建筑总图蓝晒室",
+  "hall_name": "东崖听松阁",
+  "verify_badge": "FULL-BLEED + INNER 1200PX ✓",
+  "video_file": "mc_10_04.mp4",
+  "vtt_file": "mc_10_04.vtt",
+  "poster_file": "/videos/posters/mc_10_04.jpg",
+  "duration_sec": 58.652,
+  "durationSec": 58.652,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.919,
+      "endSec": 6.919,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.919,
+      "startSec": 6.919,
+      "end": 15.159,
+      "endSec": 15.159,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.159,
+      "startSec": 15.159,
+      "end": 33.839,
+      "endSec": 33.839,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.839,
+      "startSec": 33.839,
+      "end": 58.652,
+      "endSec": 58.652,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.919,
+      "endSec": 6.919,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.919,
+      "startSec": 6.919,
+      "end": 15.159,
+      "endSec": 15.159,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.159,
+      "startSec": 15.159,
+      "end": 33.839,
+      "endSec": 33.839,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.839,
+      "startSec": 33.839,
+      "end": 58.652,
+      "endSec": 58.652,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-10-04-1",
+      "atSec": 14.66,
+      "triggerSec": 14.66,
+      "ratio": 0.2499,
+      "title": "混合布局思维",
+      "conceptTag": "混合布局思维",
+      "question": "拿到一张包含顶部导航、二栏新闻和三栏专题的复杂官网设计稿，最高效的切图布局顺序是？",
+      "options": [
+        "先自上而下划分独立“行”区块，再在每行内部分割二列或三列",
+        "把所有元素全部用 position: absolute 手写像素坐标摆上去",
+        "从最底下页脚文字开始一点点往回拼"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "架构师思维！先纵向分行、再横向分列，代码结构稳如泰山。",
+      "praise": "架构师思维！先纵向分行、再横向分列，代码结构稳如泰山。",
+      "wrongHint": "点拨：从宏观到微观、先大块分行再行内分列，每一行独立维护，修改局部绝不牵连整页。",
+      "hint": "点拨：从宏观到微观、先大块分行再行内分列，每一行独立维护，修改局部绝不牵连整页。",
+      "sandboxFile": "chapter10/index.html"
+    },
+    {
+      "id": "cp-10-04-2",
+      "atSec": 25.43,
+      "triggerSec": 25.43,
+      "ratio": 0.4336,
+      "title": "公共版心复用",
+      "conceptTag": "公共版心复用",
+      "question": "官网有 6 个横向区块都需要宽 1000px 并在屏幕水平居中，最符合工程复用原则的 CSS 写法是？",
+      "options": [
+        "定义一个公共类 .container { width: 1000px; margin: 0 auto; } 供 6 处复用",
+        "给 6 个区块各自写一遍完全相同的宽与居中规则",
+        "给每个元素手动加 margin-left: 200px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "干净利落！抽离公共 .container 类，将来把版心从 1000px 升级到 1200px 只需改 1 行！",
+      "praise": "干净利落！抽离公共 .container 类，将来把版心从 1000px 升级到 1200px 只需改 1 行！",
+      "wrongHint": "点拨：DRY 原则（不要重复自己），提取公共版心类一次定义、处处复用，对齐误差为 0。",
+      "hint": "点拨：DRY 原则（不要重复自己），提取公共版心类一次定义、处处复用，对齐误差为 0。",
+      "sandboxFile": "chapter10/index.html"
+    },
+    {
+      "id": "cp-10-04-3",
+      "atSec": 36.84,
+      "triggerSec": 36.84,
+      "ratio": 0.6281,
+      "title": "外链样式表引入",
+      "conceptTag": "外链样式表引入",
+      "question": "任务 10.3 将样式抽离到与 index.html 同级的 style.css，在 index.html 中正确引入的标签是？",
+      "options": [
+        "<link rel=\"stylesheet\" href=\"style.css\">",
+        "<style src=\"style.css\"></style>",
+        "<a href=\"style.css\">样式</a>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "零失误！<link rel=\"stylesheet\" href=\"style.css\"> 写在 <head> 内立刻打通双文件。",
+      "praise": "零失误！<link rel=\"stylesheet\" href=\"style.css\"> 写在 <head> 内立刻打通双文件。",
+      "wrongHint": "点拨：引入外部 CSS 样式表只能用 <link rel=\"stylesheet\" href=\"...\">。",
+      "hint": "点拨：引入外部 CSS 样式表只能用 <link rel=\"stylesheet\" href=\"...\">。",
+      "sandboxFile": "chapter10/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_10_04_hook_01",
+      "start": 0.35,
+      "end": 6.789,
+      "summary": "大厂官网的顶栏和页脚背景都是满屏铺满，可里面的文字却稳稳居中对齐——怎么实现的？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_10_04_analogy_02",
+      "start": 7.069,
+      "end": 14.969,
+      "summary": "秘诀是“外通栏、内居中”双层结构：外层盒子 100% 铺满深色背景，内层 .container 负责 1200 像素水平居中。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_10_04_demo_03",
+      "start": 15.309,
+      "end": 22.838,
+      "summary": "从顶栏、导航、大图轮播到下面多行新闻与页脚，整张学院主页像精密建筑总图一样层层咬合。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_10_04_demo_detail",
+      "start": 23.158,
+      "end": 33.669,
+      "summary": "拆解原书实操细节：从上到下逐行拆解学院官网：第 1 层通栏头部与导航（单列）-> 焦点图文行（二列）-> 系部/专题/热点行（三列）-> 底部版权（单列）！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_10_04_pitfall_check",
+      "start": 33.989,
+      "end": 49.976,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“把通栏背景和定宽内容混在一个 div 里，导致要么背景不满屏要么内容贴死边”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_10_04_modern_04",
+      "start": 50.316,
+      "end": 57.172,
+      "summary": "总图蓝图全部验收完毕，下一章任务十一，咱们把整座未来信息学院官网真正建起来！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-10-04-1",
+      "time_sec": 14.66,
+      "title": "混合布局思维",
+      "prompt": "拿到一张包含顶部导航、二栏新闻和三栏专题的复杂官网设计稿，最高效的切图布局顺序是？",
+      "filename": "chapter10/index.html",
+      "code_before": "<header style=\"width:1200px;margin:0 auto;background:#16242C\"> /* 两侧露白边! */",
+      "code_after": "<header class=\"full-bar\">\n  <div class=\"container\">Logo + 学院导航</div>\n</header>\n<main class=\"container grid-main\">\n  <section>学院新闻</section><aside>通知公告</aside>\n</main>",
+      "highlight_lines": [
+        1,
+        2,
+        4
+      ],
+      "verify_badge": "FULL-BLEED + INNER 1200PX ✓"
+    },
+    {
+      "id": "cp-10-04-2",
+      "time_sec": 25.43,
+      "title": "公共版心复用",
+      "prompt": "官网有 6 个横向区块都需要宽 1000px 并在屏幕水平居中，最符合工程复用原则的 CSS 写法是？",
+      "filename": "chapter10/index.html",
+      "code_before": "<header style=\"width:1200px;margin:0 auto;background:#16242C\"> /* 两侧露白边! */",
+      "code_after": "<header class=\"full-bar\">\n  <div class=\"container\">Logo + 学院导航</div>\n</header>\n<main class=\"container grid-main\">\n  <section>学院新闻</section><aside>通知公告</aside>\n</main>",
+      "highlight_lines": [
+        1,
+        2,
+        4
+      ],
+      "verify_badge": "FULL-BLEED + INNER 1200PX ✓"
+    },
+    {
+      "id": "cp-10-04-3",
+      "time_sec": 36.84,
+      "title": "外链样式表引入",
+      "prompt": "任务 10.3 将样式抽离到与 index.html 同级的 style.css，在 index.html 中正确引入的标签是？",
+      "filename": "chapter10/index.html",
+      "code_before": "<header style=\"width:1200px;margin:0 auto;background:#16242C\"> /* 两侧露白边! */",
+      "code_after": "<header class=\"full-bar\">\n  <div class=\"container\">Logo + 学院导航</div>\n</header>\n<main class=\"container grid-main\">\n  <section>学院新闻</section><aside>通知公告</aside>\n</main>",
+      "highlight_lines": [
+        1,
+        2,
+        4
+      ],
+      "verify_badge": "FULL-BLEED + INNER 1200PX ✓"
+    }
+  ]
+}

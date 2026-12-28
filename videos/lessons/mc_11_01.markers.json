@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_01",
+  "lessonId": "mc_11_01",
+  "code": "微课 11-1",
+  "title": "微课 11-1 · 网站规划",
+  "task_number": 11,
+  "section": "11.2",
+  "page": 172,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 网站规划 ✓",
+  "video_file": "mc_11_01.mp4",
+  "vtt_file": "mc_11_01.vtt",
+  "poster_file": "/videos/posters/mc_11_01.jpg",
+  "duration_sec": 46.533,
+  "durationSec": 46.533,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.053,
+      "endSec": 5.053,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.053,
+      "startSec": 5.053,
+      "end": 17.755,
+      "endSec": 17.755,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.755,
+      "startSec": 17.755,
+      "end": 39.076,
+      "endSec": 39.076,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 39.076,
+      "startSec": 39.076,
+      "end": 46.533,
+      "endSec": 46.533,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.053,
+      "endSec": 5.053,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.053,
+      "startSec": 5.053,
+      "end": 17.755,
+      "endSec": 17.755,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.755,
+      "startSec": 17.755,
+      "end": 39.076,
+      "endSec": 39.076,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 39.076,
+      "startSec": 39.076,
+      "end": 46.533,
+      "endSec": 46.533,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-01-1",
+      "atSec": 17.25,
+      "triggerSec": 17.25,
+      "ratio": 0.3707,
+      "title": "CSS 相对路径退级",
+      "conceptTag": "CSS 相对路径退级",
+      "question": "样式表位于 css/index.css，背景图位于 images/bodybg.jpg，在 index.css 中正确引用该背景图应写？",
+      "options": [
+        "url(../images/bodybg.jpg)",
+        "url(images/bodybg.jpg)",
+        "url(css/images/bodybg.jpg)"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "排雷王者！记住背景图路径永远相对当前 CSS 文件自身所在位置计算。",
+      "praise": "排雷王者！记住背景图路径永远相对当前 CSS 文件自身所在位置计算。",
+      "wrongHint": "点拨：原书任务 11 单选第 2 题原题！先用 ../ 从 css/ 退回根目录，再进入 images/ 找到图片。",
+      "hint": "点拨：原书任务 11 单选第 2 题原题！先用 ../ 从 css/ 退回根目录，再进入 images/ 找到图片。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-01-2",
+      "atSec": 29.48,
+      "triggerSec": 29.48,
+      "ratio": 0.6335,
+      "title": "入口命名",
+      "conceptTag": "入口命名",
+      "question": "整站开发完毕准备部署上线时，网站主页默认入口文件的国际通用命名是？",
+      "options": [
+        "index.html",
+        "shouye.html",
+        "main_page.htm"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "零失误！全世界 Web 服务器默认首先寻找根目录下的 index.html。",
+      "praise": "零失误！全世界 Web 服务器默认首先寻找根目录下的 index.html。",
+      "wrongHint": "点拨：千万别起中文或拼音主页名，统一用全小写 index.html 才能直接通过域名打开。",
+      "hint": "点拨：千万别起中文或拼音主页名，统一用全小写 index.html 才能直接通过域名打开。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-01-3",
+      "atSec": 41.69,
+      "triggerSec": 41.69,
+      "ratio": 0.8959,
+      "title": "公共样式复用",
+      "conceptTag": "公共样式复用",
+      "question": "多页学院网站把页眉、导航条和页脚样式抽离到公共 CSS 文件中，最大的工程收益是？",
+      "options": [
+        "改一次公共样式全站同步生效，大幅减少重复代码与维护成本",
+        "网页会自动变成 3D 动画",
+        "可以省略 <!DOCTYPE html> 声明"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "资深工程思维！公共样式抽离是团队协作与整站维护的命脉。",
+      "praise": "资深工程思维！公共样式抽离是团队协作与整站维护的命脉。",
+      "wrongHint": "点拨：避免在每个页面里复制粘贴相同的头部导航 CSS，抽成公共样式表一处修改全站受益。",
+      "hint": "点拨：避免在每个页面里复制粘贴相同的头部导航 CSS，抽成公共样式表一处修改全站受益。",
+      "sandboxFile": "chapter11/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_01_hook_01",
+      "start": 0.35,
+      "end": 4.923,
+      "summary": "一上来就埋头敲 HTML，写到第三页文件乱成一锅粥？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_01_analogy_02",
+      "start": 5.203,
+      "end": 17.565,
+      "summary": "工程开工总目录树：index.html + 子页管根目录清晰落位，css/ 样式仓库管公共 common + 页面独立样式，images/ & media/负责所有图片视频归档小写。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_01_demo_03",
+      "start": 17.905,
+      "end": 27.794,
+      "summary": "动工建整座学院官网前，千万别急着敲第一行代码！花一分钟画好四页导航架构、配齐 css 和 images 标准目录，整站工程就成功了一半。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_01_demo_detail",
+      "start": 28.134,
+      "end": 38.906,
+      "summary": "拆解原书实操细节：商业级网站开工前绝不盲目敲代码！先确定目标受众（师生与考生）、栏目层级，规划出首页、新闻列表、详情页与视频宣传页。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_01_modern_04",
+      "start": 39.226,
+      "end": 45.033,
+      "summary": "目录规划决定项目成败：先建四大标准目录，全站协作零乱码零裂图。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-01-1",
+      "time_sec": 17.25,
+      "title": "CSS 相对路径退级",
+      "prompt": "样式表位于 css/index.css，背景图位于 images/bodybg.jpg，在 index.css 中正确引用该背景图应写？",
+      "filename": "chapter11/index.html",
+      "code_before": "1.html, a.jpg, test2.css 全扔桌面",
+      "code_after": "college_site/\n├── index.html   (主页)\n├── list.html    (新闻列表)\n├── detail.html  (新闻详情)\n├── video.html   (视频宣传)\n├── css/         (style.css)\n└── images/      (全小写素材)",
+      "highlight_lines": [
+        2,
+        6,
+        7
+      ],
+      "verify_badge": "TASK 11 · 网站规划 ✓"
+    },
+    {
+      "id": "cp-11-01-2",
+      "time_sec": 29.48,
+      "title": "入口命名",
+      "prompt": "整站开发完毕准备部署上线时，网站主页默认入口文件的国际通用命名是？",
+      "filename": "chapter11/index.html",
+      "code_before": "1.html, a.jpg, test2.css 全扔桌面",
+      "code_after": "college_site/\n├── index.html   (主页)\n├── list.html    (新闻列表)\n├── detail.html  (新闻详情)\n├── video.html   (视频宣传)\n├── css/         (style.css)\n└── images/      (全小写素材)",
+      "highlight_lines": [
+        2,
+        6,
+        7
+      ],
+      "verify_badge": "TASK 11 · 网站规划 ✓"
+    },
+    {
+      "id": "cp-11-01-3",
+      "time_sec": 41.69,
+      "title": "公共样式复用",
+      "prompt": "多页学院网站把页眉、导航条和页脚样式抽离到公共 CSS 文件中，最大的工程收益是？",
+      "filename": "chapter11/index.html",
+      "code_before": "1.html, a.jpg, test2.css 全扔桌面",
+      "code_after": "college_site/\n├── index.html   (主页)\n├── list.html    (新闻列表)\n├── detail.html  (新闻详情)\n├── video.html   (视频宣传)\n├── css/         (style.css)\n└── images/      (全小写素材)",
+      "highlight_lines": [
+        2,
+        6,
+        7
+      ],
+      "verify_badge": "TASK 11 · 网站规划 ✓"
+    }
+  ]
+}

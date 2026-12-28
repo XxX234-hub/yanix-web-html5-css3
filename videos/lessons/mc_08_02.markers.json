@@ -1,0 +1,322 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_08_02",
+  "lessonId": "mc_08_02",
+  "code": "微课 8-2",
+  "title": "微课 8-2 · input控件",
+  "task_number": 8,
+  "section": "8.2.3",
+  "page": 130,
+  "theme_id": "t08",
+  "theme_name": "工业控件控制台",
+  "hall_name": "登云中门",
+  "verify_badge": "INPUT RADIO · NAME GROUPED ✓",
+  "video_file": "mc_08_02.mp4",
+  "vtt_file": "mc_08_02.vtt",
+  "poster_file": "/videos/posters/mc_08_02.jpg",
+  "duration_sec": 40.433,
+  "durationSec": 40.433,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.315,
+      "endSec": 5.315,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.315,
+      "startSec": 5.315,
+      "end": 13.167,
+      "endSec": 13.167,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.167,
+      "startSec": 13.167,
+      "end": 33.0,
+      "endSec": 33.0,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.0,
+      "startSec": 33.0,
+      "end": 40.433,
+      "endSec": 40.433,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.315,
+      "endSec": 5.315,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.315,
+      "startSec": 5.315,
+      "end": 13.167,
+      "endSec": 13.167,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 13.167,
+      "startSec": 13.167,
+      "end": 33.0,
+      "endSec": 33.0,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.0,
+      "startSec": 33.0,
+      "end": 40.433,
+      "endSec": 40.433,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-08-02-1",
+      "atSec": 12.67,
+      "triggerSec": 12.67,
+      "ratio": 0.3134,
+      "title": "密码框 type",
+      "conceptTag": "密码框 type",
+      "question": "要创建一个输入时自动显示圆点/星号掩码的密码框，<input> 的 type 属性值应设为？",
+      "options": [
+        "password",
+        "secret",
+        "text"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "秒答原书习题 8 真题！text 是明文文本框，password 是掩码密码框。",
+      "praise": "秒答原书习题 8 真题！text 是明文文本框，password 是掩码密码框。",
+      "wrongHint": "点拨：HTML 标准里密码框类型就是 type=\"password\"，没有 secret 类型。",
+      "hint": "点拨：HTML 标准里密码框类型就是 type=\"password\"，没有 secret 类型。",
+      "sandboxFile": "chapter08/example01.html"
+    },
+    {
+      "id": "cp-08-02-2",
+      "atSec": 24.08,
+      "triggerSec": 24.08,
+      "ratio": 0.5956,
+      "title": "radio 互斥原理",
+      "conceptTag": "radio 互斥原理",
+      "question": "问卷里“男”“女”两个 <input type=\"radio\"> 竟然可以同时被勾选，最根本的原因是？",
+      "options": [
+        "两个单选框没有设置相同的 name 属性值",
+        "漏写了 placeholder 属性",
+        "没有给它们加蓝色边框"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "一眼揪出头号表单 Bug！同一组 radio 必须靠相同的 name 绑定成互斥小组。",
+      "praise": "一眼揪出头号表单 Bug！同一组 radio 必须靠相同的 name 绑定成互斥小组。",
+      "wrongHint": "点拨：浏览器是靠 name 是否相同来判断哪几个单选框属于同一题的。",
+      "hint": "点拨：浏览器是靠 name 是否相同来判断哪几个单选框属于同一题的。",
+      "sandboxFile": "chapter08/example01.html"
+    },
+    {
+      "id": "cp-08-02-3",
+      "atSec": 35.6,
+      "triggerSec": 35.6,
+      "ratio": 0.8805,
+      "title": "布尔属性与默认选中",
+      "conceptTag": "布尔属性与默认选中",
+      "question": "要让某个复选框或单选框在页面刚打开时就默认处于勾选状态，且符合 HTML5 简洁写法，只需加？",
+      "options": [
+        "checked",
+        "selected",
+        "default"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "精准区分！单选/复选默认勾选用 checked，下拉菜单 <option> 默认选中才用 selected。",
+      "praise": "精准区分！单选/复选默认勾选用 checked，下拉菜单 <option> 默认选中才用 selected。",
+      "wrongHint": "点拨：记住对应关系：radio/checkbox 用 checked；下一节的 select 下拉项才用 selected。",
+      "hint": "点拨：记住对应关系：radio/checkbox 用 checked；下一节的 select 下拉项才用 selected。",
+      "sandboxFile": "chapter08/example01.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_08_02_hook_01",
+      "start": 0.35,
+      "end": 5.185,
+      "summary": "做了“男/女”两个单选圆点，一测竟然能把男女同时选上？只因为漏了一个相同属性！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_08_02_analogy_02",
+      "start": 5.465,
+      "end": 12.977,
+      "summary": "input 像变形金刚，换一个 type 就变一种控件：radio 单选必须写相同的 name 才算同一组，否则各选各的互不管束。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_02_demo_03",
+      "start": 13.317,
+      "end": 21.44,
+      "summary": "password 自动藏密码，checkbox 负责多选，HTML5 还贴心附赠 email、date、color 等原生校验控件。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_02_demo_detail",
+      "start": 21.76,
+      "end": 32.83,
+      "summary": "拆解原书实操细节：单行文本 text、密码圆点 password、单选 radio、多选 checkbox、提交 submit、重置 reset，还有 HTML5 新增的 email/number/date/tel！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_08_02_modern_04",
+      "start": 33.15,
+      "end": 38.953,
+      "summary": "记得用 label 把圆点和文字一起包住，点字就能勾选，不用费劲瞄准小圆圈。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-08-02-1",
+      "time_sec": 12.67,
+      "title": "密码框 type",
+      "prompt": "要创建一个输入时自动显示圆点/星号掩码的密码框，<input> 的 type 属性值应设为？",
+      "filename": "chapter08/example01.html",
+      "code_before": "<input type=\"radio\">男 <input type=\"radio\">女 <!-- 没写相同 name! -->",
+      "code_after": "<label><input type=\"radio\" name=\"gender\" value=\"M\" checked> 男</label>\n<label><input type=\"radio\" name=\"gender\" value=\"F\"> 女</label>\n<input type=\"password\" placeholder=\"请输入密码\">\n<input type=\"email\" placeholder=\"student@yanix.top\">",
+      "highlight_lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "INPUT RADIO · NAME GROUPED ✓"
+    },
+    {
+      "id": "cp-08-02-2",
+      "time_sec": 24.08,
+      "title": "radio 互斥原理",
+      "prompt": "问卷里“男”“女”两个 <input type=\"radio\"> 竟然可以同时被勾选，最根本的原因是？",
+      "filename": "chapter08/example01.html",
+      "code_before": "<input type=\"radio\">男 <input type=\"radio\">女 <!-- 没写相同 name! -->",
+      "code_after": "<label><input type=\"radio\" name=\"gender\" value=\"M\" checked> 男</label>\n<label><input type=\"radio\" name=\"gender\" value=\"F\"> 女</label>\n<input type=\"password\" placeholder=\"请输入密码\">\n<input type=\"email\" placeholder=\"student@yanix.top\">",
+      "highlight_lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "INPUT RADIO · NAME GROUPED ✓"
+    },
+    {
+      "id": "cp-08-02-3",
+      "time_sec": 35.6,
+      "title": "布尔属性与默认选中",
+      "prompt": "要让某个复选框或单选框在页面刚打开时就默认处于勾选状态，且符合 HTML5 简洁写法，只需加？",
+      "filename": "chapter08/example01.html",
+      "code_before": "<input type=\"radio\">男 <input type=\"radio\">女 <!-- 没写相同 name! -->",
+      "code_after": "<label><input type=\"radio\" name=\"gender\" value=\"M\" checked> 男</label>\n<label><input type=\"radio\" name=\"gender\" value=\"F\"> 女</label>\n<input type=\"password\" placeholder=\"请输入密码\">\n<input type=\"email\" placeholder=\"student@yanix.top\">",
+      "highlight_lines": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "verify_badge": "INPUT RADIO · NAME GROUPED ✓"
+    }
+  ]
+}

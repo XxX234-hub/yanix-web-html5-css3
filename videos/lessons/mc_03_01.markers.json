@@ -1,0 +1,334 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_03_01",
+  "lessonId": "mc_03_01",
+  "code": "微课 3-1",
+  "title": "微课 3-1 · 美颜利器——CSS",
+  "task_number": 3,
+  "section": "3.2.1",
+  "page": 41,
+  "theme_id": "t03",
+  "theme_name": "色谱激光靶场",
+  "hall_name": "渡桥小轩",
+  "verify_badge": "CSS RULE · SELECTOR + DECL ✓",
+  "video_file": "mc_03_01.mp4",
+  "vtt_file": "mc_03_01.vtt",
+  "poster_file": "/videos/posters/mc_03_01.jpg",
+  "duration_sec": 59.092,
+  "durationSec": 59.092,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.593,
+      "endSec": 6.593,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.593,
+      "startSec": 6.593,
+      "end": 14.883,
+      "endSec": 14.883,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.883,
+      "startSec": 14.883,
+      "end": 34.969,
+      "endSec": 34.969,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.969,
+      "startSec": 34.969,
+      "end": 59.092,
+      "endSec": 59.092,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.593,
+      "endSec": 6.593,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.593,
+      "startSec": 6.593,
+      "end": 14.883,
+      "endSec": 14.883,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.883,
+      "startSec": 14.883,
+      "end": 34.969,
+      "endSec": 34.969,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.969,
+      "startSec": 34.969,
+      "end": 59.092,
+      "endSec": 59.092,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-03-01-1",
+      "atSec": 14.38,
+      "triggerSec": 14.38,
+      "ratio": 0.2433,
+      "title": "CSS 语法结构",
+      "conceptTag": "CSS 语法结构",
+      "question": "以下哪一段 CSS 规则书写完全符合规范？",
+      "options": [
+        "h1 { color: red; font-size: 24px; }",
+        "h1 ( color = red; font-size = 24px )",
+        "h1 { color: red font-size: 24 }"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "眼力极佳！花括号、冒号、分号与 px 单位缺一不可。",
+      "praise": "眼力极佳！花括号、冒号、分号与 px 单位缺一不可。",
+      "wrongHint": "点拨：CSS 必须用花括号 {}，键值用冒号 :，声明末尾加分号 ;，字号非零必须带单位 px。",
+      "hint": "点拨：CSS 必须用花括号 {}，键值用冒号 :，声明末尾加分号 ;，字号非零必须带单位 px。",
+      "sandboxFile": "chapter03/example01.html"
+    },
+    {
+      "id": "cp-03-01-2",
+      "atSec": 25.93,
+      "triggerSec": 25.93,
+      "ratio": 0.4388,
+      "title": "CSS 注释",
+      "conceptTag": "CSS 注释",
+      "question": "在 CSS 样式代码中添加解释性注释，正确的符号是？",
+      "options": [
+        "<!-- 注释 -->",
+        "/* 注释 */",
+        "# 注释"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "稳！CSS 里只有 /* ... */ 这一种合法注释语法。",
+      "praise": "稳！CSS 里只有 /* ... */ 这一种合法注释语法。",
+      "wrongHint": "点拨：<!-- --> 是 HTML 注释，CSS 中必须使用 /* 注释内容 */。",
+      "hint": "点拨：<!-- --> 是 HTML 注释，CSS 中必须使用 /* 注释内容 */。",
+      "sandboxFile": "chapter03/example01.html"
+    },
+    {
+      "id": "cp-03-01-3",
+      "atSec": 37.97,
+      "triggerSec": 37.97,
+      "ratio": 0.6426,
+      "title": "结构表现分离",
+      "conceptTag": "结构表现分离",
+      "question": "关于 CSS 的核心作用，下列说法正确的是？",
+      "options": [
+        "CSS 专门负责网页外观样式与排版，实现结构与表现分离",
+        "学了 CSS 之后就不再需要写 HTML 文件了",
+        "CSS 只能修改文字颜色，不能调整排版"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "彻底理解！HTML 与 CSS 是黄金搭档，结构表现分离让整站改版事半功倍。",
+      "praise": "彻底理解！HTML 与 CSS 是黄金搭档，结构表现分离让整站改版事半功倍。",
+      "wrongHint": "点拨：CSS 必须依附 HTML 文档工作，且掌管颜色、字体、间距、盒模型、布局与动画全部视觉表现。",
+      "hint": "点拨：CSS 必须依附 HTML 文档工作，且掌管颜色、字体、间距、盒模型、布局与动画全部视觉表现。",
+      "sandboxFile": "chapter03/example01.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_03_01_hook_01",
+      "start": 0.35,
+      "end": 6.463,
+      "summary": "同一份 HTML 代码，为什么大佬做出来像高定画册，素颜打开却像黑白说明书？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_03_01_analogy_02",
+      "start": 6.743,
+      "end": 14.693,
+      "summary": "CSS 就是一份极简装修清单：花括号前面点名“给谁装修”，花括号里面写“刷什么色、字号多大”。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_03_01_demo_03",
+      "start": 15.033,
+      "end": 22.124,
+      "summary": "看这三条声明：改掉文字颜色、拉开字距、再补一条赤陶底线，原书素颜标题一秒变高级。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_03_01_demo_detail",
+      "start": 22.444,
+      "end": 34.799,
+      "summary": "拆解原书实操细节：纯 HTML 网页黑字白底像毛坯房；CSS（层叠样式表）负责把字体、颜色、间距、布局抽离出来统一控制，改一套样式全站换肤。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_03_01_pitfall_check",
+      "start": 35.119,
+      "end": 49.54,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“把字体颜色直接塞进 HTML 属性里，改个主题色要翻遍几百行”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_03_01_modern_04",
+      "start": 49.88,
+      "end": 57.612,
+      "summary": "永远用英文冒号加分号结尾，把样式从 HTML 里抽离出来，改一行就能换全站皮肤。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-03-01-1",
+      "time_sec": 14.38,
+      "title": "CSS 语法结构",
+      "prompt": "以下哪一段 CSS 规则书写完全符合规范？",
+      "filename": "chapter03/example01.html",
+      "code_before": "<h2>未来信息学院</h2> <!-- 纯黑宋体素颜 -->",
+      "code_after": "<style>\n  h2 {\n    color: #DFA867;\n    letter-spacing: 2px;\n    border-bottom: 2px solid #E85D4A;\n  }\n</style>",
+      "highlight_lines": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "CSS RULE · SELECTOR + DECL ✓"
+    },
+    {
+      "id": "cp-03-01-2",
+      "time_sec": 25.93,
+      "title": "CSS 注释",
+      "prompt": "在 CSS 样式代码中添加解释性注释，正确的符号是？",
+      "filename": "chapter03/example01.html",
+      "code_before": "<h2>未来信息学院</h2> <!-- 纯黑宋体素颜 -->",
+      "code_after": "<style>\n  h2 {\n    color: #DFA867;\n    letter-spacing: 2px;\n    border-bottom: 2px solid #E85D4A;\n  }\n</style>",
+      "highlight_lines": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "CSS RULE · SELECTOR + DECL ✓"
+    },
+    {
+      "id": "cp-03-01-3",
+      "time_sec": 37.97,
+      "title": "结构表现分离",
+      "prompt": "关于 CSS 的核心作用，下列说法正确的是？",
+      "filename": "chapter03/example01.html",
+      "code_before": "<h2>未来信息学院</h2> <!-- 纯黑宋体素颜 -->",
+      "code_after": "<style>\n  h2 {\n    color: #DFA867;\n    letter-spacing: 2px;\n    border-bottom: 2px solid #E85D4A;\n  }\n</style>",
+      "highlight_lines": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "verify_badge": "CSS RULE · SELECTOR + DECL ✓"
+    }
+  ]
+}

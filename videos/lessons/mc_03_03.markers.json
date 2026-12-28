@@ -1,0 +1,361 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_03_03",
+  "lessonId": "mc_03_03",
+  "code": "微课 3-3",
+  "title": "微课 3-3 · CSS常用选择器",
+  "task_number": 3,
+  "section": "3.2.3",
+  "page": 46,
+  "theme_id": "t03",
+  "theme_name": "色谱激光靶场",
+  "hall_name": "渡桥小轩",
+  "verify_badge": "SPECIFICITY · (1,0,0) > (0,1,0) > (0,0,1) ✓",
+  "video_file": "mc_03_03.mp4",
+  "vtt_file": "mc_03_03.vtt",
+  "poster_file": "/videos/posters/mc_03_03.jpg",
+  "duration_sec": 66.615,
+  "durationSec": 66.615,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.704,
+      "endSec": 7.704,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 核心原理多巴胺剧场",
+      "short_label": "核心原理",
+      "title": "核心原理",
+      "start": 7.704,
+      "startSec": 7.704,
+      "end": 18.619,
+      "endSec": 18.619,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 原书源码动态演播",
+      "short_label": "动态演播",
+      "title": "动态演播",
+      "start": 18.619,
+      "startSec": 18.619,
+      "end": 47.161,
+      "endSec": 47.161,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04",
+        "b05"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与核验收官",
+      "short_label": "排雷收官",
+      "title": "排雷收官",
+      "start": 47.161,
+      "startSec": 47.161,
+      "end": 66.615,
+      "endSec": 66.615,
+      "color": "#10B981",
+      "beats": [
+        "b06",
+        "b07"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.704,
+      "endSec": 7.704,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 核心原理多巴胺剧场",
+      "short_label": "核心原理",
+      "title": "核心原理",
+      "start": 7.704,
+      "startSec": 7.704,
+      "end": 18.619,
+      "endSec": 18.619,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 原书源码动态演播",
+      "short_label": "动态演播",
+      "title": "动态演播",
+      "start": 18.619,
+      "startSec": 18.619,
+      "end": 47.161,
+      "endSec": 47.161,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04",
+        "b05"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与核验收官",
+      "short_label": "排雷收官",
+      "title": "排雷收官",
+      "start": 47.161,
+      "startSec": 47.161,
+      "end": 66.615,
+      "endSec": 66.615,
+      "color": "#10B981",
+      "beats": [
+        "b06",
+        "b07"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-03-03-1",
+      "atSec": 18.12,
+      "triggerSec": 18.12,
+      "ratio": 0.272,
+      "title": "类选择器前缀",
+      "conceptTag": "类选择器前缀",
+      "question": "HTML 中写了 <p class=\"hot\">，在 CSS 中精准选中它应该写？",
+      "options": [
+        ".hot",
+        "#hot",
+        "hot"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "稳准狠！点号 . 对应 class，井号 # 才对应 id。",
+      "praise": "稳准狠！点号 . 对应 class，井号 # 才对应 id。",
+      "wrongHint": "点拨：类选择器在 CSS 中以英文句点 . 开头，# 匹配 id，不加符号会去找 <hot> 标签。",
+      "hint": "点拨：类选择器在 CSS 中以英文句点 . 开头，# 匹配 id，不加符号会去找 <hot> 标签。",
+      "sandboxFile": "chapter03/example04.html"
+    },
+    {
+      "id": "cp-03-03-2",
+      "atSec": 29.46,
+      "triggerSec": 29.46,
+      "ratio": 0.4422,
+      "title": "ID 唯一性",
+      "conceptTag": "ID 唯一性",
+      "question": "关于类选择器（.class）和 ID 选择器（#id）的使用区别，正确的是？",
+      "options": [
+        "同一个 class 可被多个元素复用，同一个 id 在页面中应唯一",
+        "id 可以随便给十个元素重复使用，class 只能用一次",
+        "两者完全一样，没有任何区别"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "概念满分！记住“class 是班服人人可穿，id 是身份证一人一号”。",
+      "praise": "概念满分！记住“class 是班服人人可穿，id 是身份证一人一号”。",
+      "wrongHint": "点拨：类选择器主打跨元素复用，ID 选择器强调页面唯一标识且权重极高。",
+      "hint": "点拨：类选择器主打跨元素复用，ID 选择器强调页面唯一标识且权重极高。",
+      "sandboxFile": "chapter03/example04.html"
+    },
+    {
+      "id": "cp-03-03-3",
+      "atSec": 42.02,
+      "triggerSec": 42.02,
+      "ratio": 0.6308,
+      "title": "交集 vs 后代",
+      "conceptTag": "交集 vs 后代",
+      "question": "p.special（无空格）与 p .special（有空格）的含义区别是？",
+      "options": [
+        "没有区别，空格只是为了好看",
+        "p.special 选“带 special 类的 p 本身”；p .special 选“p 内部带 special 类的后代”",
+        "p.special 会报错，CSS 不允许连写"
+      ],
+      "correctIndex": 1,
+      "correctFeedback": "一眼看穿一个空格的巨大威力！这是最容易丢分的细节，你稳稳拿下了。",
+      "praise": "一眼看穿一个空格的巨大威力！这是最容易丢分的细节，你稳稳拿下了。",
+      "wrongHint": "点拨：紧挨在一起是交集（同时满足两个条件）；中间有空格是后代（在前面元素的肚子里面）。",
+      "hint": "点拨：紧挨在一起是交集（同时满足两个条件）；中间有空格是后代（在前面元素的肚子里面）。",
+      "sandboxFile": "chapter03/example04.html"
+    },
+    {
+      "id": "cp-03-03-4",
+      "atSec": 54.94,
+      "triggerSec": 54.94,
+      "ratio": 0.8247,
+      "title": "并集选择器",
+      "conceptTag": "并集选择器",
+      "question": "要把 h1、h2 和 p 三个标签同时设为深蓝色字体，最简洁规范的写法是？",
+      "options": [
+        "h1, h2, p { color: #1E3A8A; }",
+        "h1 + h2 + p { color: #1E3A8A; }",
+        "h1 h2 p { color: #1E3A8A; }"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "高效干练！用英文逗号连成并集选择器，一份代码管三类元素。",
+      "praise": "高效干练！用英文逗号连成并集选择器，一份代码管三类元素。",
+      "wrongHint": "点拨：并集选择器用英文逗号 , 隔开；空格是后代关系，+ 是相邻兄弟关系。",
+      "hint": "点拨：并集选择器用英文逗号 , 隔开；空格是后代关系，+ 是相邻兄弟关系。",
+      "sandboxFile": "chapter03/example04.html"
+    }
+  ],
+  "checkpointCount": 4,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "start": 0.35,
+      "end": 7.564,
+      "summary": "明明给段落写了醒目金色，刷新一看它竟然纹丝不动？不是电脑坏了，是选择器权重打架输了！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 2,
+      "start": 7.844,
+      "end": 18.419,
+      "summary": "记住教室点名法则：标记选择器 p 是喊全班，类选择器点号是喊兴趣小组，ID 井号就像直接念身份证号，谁越精准谁说了算！"
+    },
+    {
+      "beat_id": "b03",
+      "act": 3,
+      "start": 18.759,
+      "end": 27.852,
+      "summary": "看原书 3.2.3 第一招标记选择器：直接写 p 花括号，一秒统一整页所有段落的字号和底色，省事但没法做差异化。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 3,
+      "start": 28.152,
+      "end": 37.774,
+      "summary": "想让某条重点新闻单独变红？切第二招类选择器：CSS 写点 hot，HTML 贴上 class=\"hot\"，一张卡片想贴几个就能复用几次。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "start": 38.074,
+      "end": 46.981,
+      "summary": "第三招 ID 选择器井号 hero 专攻全页唯一头条，再加空格写 .card span 后代选择器，像激光一样只打卡片里面的小字！"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "start": 47.301,
+      "end": 56.059,
+      "summary": "扫一眼右侧权重计分仪：ID 占 100 分，类占 10 分，标签只有 1 分！所以刚才 1 分的 p 怎么写都压不住 100 分的 #hero。"
+    },
+    {
+      "beat_id": "b07",
+      "act": 4,
+      "start": 56.399,
+      "end": 65.116,
+      "summary": "一线工程师秘诀：样式全用 .class 类选择器，干净可控可复用，彻底告别权重泥潭。激光靶场全中！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-03-03-1",
+      "time_sec": 18.12,
+      "title": "类选择器前缀",
+      "prompt": "HTML 中写了 <p class=\"hot\">，在 CSS 中精准选中它应该写？",
+      "filename": "chapter03/example04.html",
+      "code_before": "p { color: #DFA867; } /* 权重(0,0,1) 被覆盖! */\n#hero { color: #888; } /* 权重(1,0,0) 碾压胜出 */",
+      "code_after": "/* 1. 标记选择器：全员底色 (0,0,1) */\np { color: #B8B0A4; font-size: 16px; }\n/* 2. 类选择器：点号开头，精准标红 (0,1,0) */\n.hot { color: #E85D4A; font-weight: 700; }\n/* 3. ID 选择器：井号开头，最高唯一 (1,0,0) */\n#hero { color: #DFA867; border-left: 4px solid #DFA867; padding-left: 10px; }\n/* 4. 后代选择器：只改 .card 里的 span */\n.card span { color: #67C5A8; }",
+      "highlight_lines": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "verify_badge": "SPECIFICITY · (1,0,0) > (0,1,0) > (0,0,1) ✓"
+    },
+    {
+      "id": "cp-03-03-2",
+      "time_sec": 29.46,
+      "title": "ID 唯一性",
+      "prompt": "关于类选择器（.class）和 ID 选择器（#id）的使用区别，正确的是？",
+      "filename": "chapter03/example04.html",
+      "code_before": "p { color: #DFA867; } /* 权重(0,0,1) 被覆盖! */\n#hero { color: #888; } /* 权重(1,0,0) 碾压胜出 */",
+      "code_after": "/* 1. 标记选择器：全员底色 (0,0,1) */\np { color: #B8B0A4; font-size: 16px; }\n/* 2. 类选择器：点号开头，精准标红 (0,1,0) */\n.hot { color: #E85D4A; font-weight: 700; }\n/* 3. ID 选择器：井号开头，最高唯一 (1,0,0) */\n#hero { color: #DFA867; border-left: 4px solid #DFA867; padding-left: 10px; }\n/* 4. 后代选择器：只改 .card 里的 span */\n.card span { color: #67C5A8; }",
+      "highlight_lines": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "verify_badge": "SPECIFICITY · (1,0,0) > (0,1,0) > (0,0,1) ✓"
+    },
+    {
+      "id": "cp-03-03-3",
+      "time_sec": 42.02,
+      "title": "交集 vs 后代",
+      "prompt": "p.special（无空格）与 p .special（有空格）的含义区别是？",
+      "filename": "chapter03/example04.html",
+      "code_before": "p { color: #DFA867; } /* 权重(0,0,1) 被覆盖! */\n#hero { color: #888; } /* 权重(1,0,0) 碾压胜出 */",
+      "code_after": "/* 1. 标记选择器：全员底色 (0,0,1) */\np { color: #B8B0A4; font-size: 16px; }\n/* 2. 类选择器：点号开头，精准标红 (0,1,0) */\n.hot { color: #E85D4A; font-weight: 700; }\n/* 3. ID 选择器：井号开头，最高唯一 (1,0,0) */\n#hero { color: #DFA867; border-left: 4px solid #DFA867; padding-left: 10px; }\n/* 4. 后代选择器：只改 .card 里的 span */\n.card span { color: #67C5A8; }",
+      "highlight_lines": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "verify_badge": "SPECIFICITY · (1,0,0) > (0,1,0) > (0,0,1) ✓"
+    },
+    {
+      "id": "cp-03-03-4",
+      "time_sec": 54.94,
+      "title": "并集选择器",
+      "prompt": "要把 h1、h2 和 p 三个标签同时设为深蓝色字体，最简洁规范的写法是？",
+      "filename": "chapter03/example04.html",
+      "code_before": "p { color: #DFA867; } /* 权重(0,0,1) 被覆盖! */\n#hero { color: #888; } /* 权重(1,0,0) 碾压胜出 */",
+      "code_after": "/* 1. 标记选择器：全员底色 (0,0,1) */\np { color: #B8B0A4; font-size: 16px; }\n/* 2. 类选择器：点号开头，精准标红 (0,1,0) */\n.hot { color: #E85D4A; font-weight: 700; }\n/* 3. ID 选择器：井号开头，最高唯一 (1,0,0) */\n#hero { color: #DFA867; border-left: 4px solid #DFA867; padding-left: 10px; }\n/* 4. 后代选择器：只改 .card 里的 span */\n.card span { color: #67C5A8; }",
+      "highlight_lines": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "verify_badge": "SPECIFICITY · (1,0,0) > (0,1,0) > (0,0,1) ✓"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_08_03",
+  "lessonId": "mc_08_03",
+  "code": "微课 8-3",
+  "title": "微课 8-3 · textarea控件",
+  "task_number": 8,
+  "section": "8.2.3",
+  "page": 131,
+  "theme_id": "t08",
+  "theme_name": "工业控件控制台",
+  "hall_name": "登云中门",
+  "verify_badge": "TEXTAREA · RESIZE VERTICAL ✓",
+  "video_file": "mc_08_03.mp4",
+  "vtt_file": "mc_08_03.vtt",
+  "poster_file": "/videos/posters/mc_08_03.jpg",
+  "duration_sec": 40.535,
+  "durationSec": 40.535,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.878,
+      "endSec": 6.878,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.878,
+      "startSec": 6.878,
+      "end": 15.113,
+      "endSec": 15.113,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.113,
+      "startSec": 15.113,
+      "end": 33.775,
+      "endSec": 33.775,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.775,
+      "startSec": 33.775,
+      "end": 40.535,
+      "endSec": 40.535,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.878,
+      "endSec": 6.878,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.878,
+      "startSec": 6.878,
+      "end": 15.113,
+      "endSec": 15.113,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.113,
+      "startSec": 15.113,
+      "end": 33.775,
+      "endSec": 33.775,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.775,
+      "startSec": 33.775,
+      "end": 40.535,
+      "endSec": 40.535,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-08-03-1",
+      "atSec": 14.61,
+      "triggerSec": 14.61,
+      "ratio": 0.3604,
+      "title": "多行文本框标签",
+      "conceptTag": "多行文本框标签",
+      "question": "制作需要用户输入多行文字的“课程建议/留言板”，应当使用哪个 HTML 标记？",
+      "options": [
+        "<textarea></textarea>",
+        "<input type=\"multiline\">",
+        "<text>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "准确无误！<textarea> 是专门的多行文本域双标记，注意它不是 input。",
+      "praise": "准确无误！<textarea> 是专门的多行文本域双标记，注意它不是 input。",
+      "wrongHint": "点拨：HTML 中没有 multiline 这种 input 类型，多行输入必须用 <textarea>...</textarea>。",
+      "hint": "点拨：HTML 中没有 multiline 这种 input 类型，多行输入必须用 <textarea>...</textarea>。",
+      "sandboxFile": "chapter08/example02.html"
+    },
+    {
+      "id": "cp-08-03-2",
+      "atSec": 25.38,
+      "triggerSec": 25.38,
+      "ratio": 0.6261,
+      "title": "textarea 坑点",
+      "conceptTag": "textarea 坑点",
+      "question": "为什么写成 <textarea>\n    </textarea>（中间换行带缩进）会导致输入框里莫名其妙充满空格、placeholder 不显示？",
+      "options": [
+        "<textarea> 标签夹在中间的一切字符都会被当成默认输入值",
+        "HTML 不允许 textarea 写两行",
+        "placeholder 不能用在 textarea 上"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "实战老司机才懂的细节！无默认内容时务必紧贴写成 <textarea ...></textarea>。",
+      "praise": "实战老司机才懂的细节！无默认内容时务必紧贴写成 <textarea ...></textarea>。",
+      "wrongHint": "点拨：textarea 的初始值不是靠 value 属性，而是直接取双标签之间的纯文本，连空格换行都会算进去。",
+      "hint": "点拨：textarea 的初始值不是靠 value 属性，而是直接取双标签之间的纯文本，连空格换行都会算进去。",
+      "sandboxFile": "chapter08/example02.html"
+    },
+    {
+      "id": "cp-08-03-3",
+      "atSec": 36.03,
+      "triggerSec": 36.03,
+      "ratio": 0.8889,
+      "title": "禁止横向拉变形",
+      "conceptTag": "禁止横向拉变形",
+      "question": "为了防止用户把多行文本框向右无限拖拽撑破页面布局，可以添加哪句 CSS？",
+      "options": [
+        "resize: vertical;",
+        "overflow: visible;",
+        "float: none;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "细节打磨满分！resize: vertical 允许按需上下拉长，同时锁死水平宽度不破坏版面。",
+      "praise": "细节打磨满分！resize: vertical 允许按需上下拉长，同时锁死水平宽度不破坏版面。",
+      "wrongHint": "点拨：CSS 的 resize 属性专门控制 textarea 拖拽方向：none（禁止）、vertical（仅竖向）、horizontal（仅横向）。",
+      "hint": "点拨：CSS 的 resize 属性专门控制 textarea 拖拽方向：none（禁止）、vertical（仅竖向）、horizontal（仅横向）。",
+      "sandboxFile": "chapter08/example02.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_08_03_hook_01",
+      "start": 0.35,
+      "end": 6.748,
+      "summary": "多行建议框里明明写了提示语，打开却一片空白，右下角还被用户一拉把网页撑歪了？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_08_03_analogy_02",
+      "start": 7.028,
+      "end": 14.923,
+      "summary": "textarea 是双标签，夹在中间的任何空格回车都会被当成真实输入文字，所以空框必须紧贴着闭合！"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_03_demo_03",
+      "start": 15.263,
+      "end": 22.358,
+      "summary": "用 placeholder 放灰色引导语，再加一句 CSS resize: vertical，只允许上下拉高，绝不允许拉宽撑破页面。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_03_demo_detail",
+      "start": 22.678,
+      "end": 33.605,
+      "summary": "拆解原书实操细节：<input type=\"text\"> 永远只能单行输入；写个人简介、课程建议必须用双标记 <textarea>...</textarea>，支持回车多行输入！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_08_03_modern_04",
+      "start": 33.925,
+      "end": 39.055,
+      "summary": "这个微小细节区分了小白和职业前端，留言板立马体面又抗造。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-08-03-1",
+      "time_sec": 14.61,
+      "title": "多行文本框标签",
+      "prompt": "制作需要用户输入多行文字的“课程建议/留言板”，应当使用哪个 HTML 标记？",
+      "filename": "chapter08/example02.html",
+      "code_before": "<textarea rows=\"4\" cols=\"40\">   多余空白</textarea>",
+      "code_after": "<textarea name=\"advice\" rows=\"4\" placeholder=\"请写下对学院教学的建议...\" style=\"resize: vertical;\"></textarea>",
+      "highlight_lines": [
+        1
+      ],
+      "verify_badge": "TEXTAREA · RESIZE VERTICAL ✓"
+    },
+    {
+      "id": "cp-08-03-2",
+      "time_sec": 25.38,
+      "title": "textarea 坑点",
+      "prompt": "为什么写成 <textarea>\n    </textarea>（中间换行带缩进）会导致输入框里莫名其妙充满空格、placeholder 不显示？",
+      "filename": "chapter08/example02.html",
+      "code_before": "<textarea rows=\"4\" cols=\"40\">   多余空白</textarea>",
+      "code_after": "<textarea name=\"advice\" rows=\"4\" placeholder=\"请写下对学院教学的建议...\" style=\"resize: vertical;\"></textarea>",
+      "highlight_lines": [
+        1
+      ],
+      "verify_badge": "TEXTAREA · RESIZE VERTICAL ✓"
+    },
+    {
+      "id": "cp-08-03-3",
+      "time_sec": 36.03,
+      "title": "禁止横向拉变形",
+      "prompt": "为了防止用户把多行文本框向右无限拖拽撑破页面布局，可以添加哪句 CSS？",
+      "filename": "chapter08/example02.html",
+      "code_before": "<textarea rows=\"4\" cols=\"40\">   多余空白</textarea>",
+      "code_after": "<textarea name=\"advice\" rows=\"4\" placeholder=\"请写下对学院教学的建议...\" style=\"resize: vertical;\"></textarea>",
+      "highlight_lines": [
+        1
+      ],
+      "verify_badge": "TEXTAREA · RESIZE VERTICAL ✓"
+    }
+  ]
+}

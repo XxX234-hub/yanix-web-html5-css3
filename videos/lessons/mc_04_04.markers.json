@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_04_04",
+  "lessonId": "mc_04_04",
+  "code": "微课 4-4",
+  "title": "微课 4-4 · 不透明度属性",
+  "task_number": 4,
+  "section": "4.2.4",
+  "page": 80,
+  "theme_id": "t04",
+  "theme_name": "Figma 像素标尺室",
+  "hall_name": "盒模型四水归堂",
+  "verify_badge": "OPACITY 0.3 -> 1.0 HOVER ✓",
+  "video_file": "mc_04_04.mp4",
+  "vtt_file": "mc_04_04.vtt",
+  "poster_file": "/videos/posters/mc_04_04.jpg",
+  "duration_sec": 40.323,
+  "durationSec": 40.323,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.218,
+      "endSec": 6.218,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.218,
+      "startSec": 6.218,
+      "end": 14.884,
+      "endSec": 14.884,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.884,
+      "startSec": 14.884,
+      "end": 33.387,
+      "endSec": 33.387,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.387,
+      "startSec": 33.387,
+      "end": 40.323,
+      "endSec": 40.323,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.218,
+      "endSec": 6.218,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.218,
+      "startSec": 6.218,
+      "end": 14.884,
+      "endSec": 14.884,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.884,
+      "startSec": 14.884,
+      "end": 33.387,
+      "endSec": 33.387,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 33.387,
+      "startSec": 33.387,
+      "end": 40.323,
+      "endSec": 40.323,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-04-04-1",
+      "atSec": 14.38,
+      "triggerSec": 14.38,
+      "ratio": 0.3566,
+      "title": "opacity 区间",
+      "conceptTag": "opacity 区间",
+      "question": "CSS 的 opacity 属性中，以下哪个数值代表“完全不透明（100% 清晰）”？",
+      "options": [
+        "0",
+        "0.5",
+        "1"
+      ],
+      "correctIndex": 2,
+      "correctFeedback": "很清晰！0 完全隐身，1 完全不透明，中间小数表示半透明程度。",
+      "praise": "很清晰！0 完全隐身，1 完全不透明，中间小数表示半透明程度。",
+      "wrongHint": "点拨：opacity 的中文是“不透明度”，数值越大越不透明，1 代表完全实心可见。",
+      "hint": "点拨：opacity 的中文是“不透明度”，数值越大越不透明，1 代表完全实心可见。",
+      "sandboxFile": "chapter04/example07.html"
+    },
+    {
+      "id": "cp-04-04-2",
+      "atSec": 25.06,
+      "triggerSec": 25.06,
+      "ratio": 0.6215,
+      "title": "opacity vs rgba",
+      "conceptTag": "opacity vs rgba",
+      "question": "想在风景图底部放一个半透明黑色遮罩条，同时让遮罩上的白色标题文字保持 100% 纯白清晰，应该用？",
+      "options": [
+        "background: rgba(0, 0, 0, 0.5);",
+        "background: #000; opacity: 0.5;",
+        "display: none;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "避坑大成功！rgba() 只透明背景，绝不连累里面的文字变灰暗。",
+      "praise": "避坑大成功！rgba() 只透明背景，绝不连累里面的文字变灰暗。",
+      "wrongHint": "点拨：opacity 会连同所有子元素文字一起变透明；只有 rgba() 能精准控制背景色透明。",
+      "hint": "点拨：opacity 会连同所有子元素文字一起变透明；只有 rgba() 能精准控制背景色透明。",
+      "sandboxFile": "chapter04/example07.html"
+    },
+    {
+      "id": "cp-04-04-3",
+      "atSec": 35.81,
+      "triggerSec": 35.81,
+      "ratio": 0.8881,
+      "title": "悬停交互",
+      "conceptTag": "悬停交互",
+      "question": "原书例 4-7 实现“平时图片半透明、鼠标移上去变清晰”效果，用到的伪类选择器是？",
+      "options": [
+        "img:hover",
+        "img:focus",
+        "img:active"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "精准匹配！:hover 负责捕捉鼠标指针悬停在元素上的状态。",
+      "praise": "精准匹配！:hover 负责捕捉鼠标指针悬停在元素上的状态。",
+      "wrongHint": "点拨：鼠标悬停对应的 CSS 伪类是 :hover，点击按下瞬间才是 :active。",
+      "hint": "点拨：鼠标悬停对应的 CSS 伪类是 :hover，点击按下瞬间才是 :active。",
+      "sandboxFile": "chapter04/example07.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_04_04_hook_01",
+      "start": 0.35,
+      "end": 6.088,
+      "summary": "给卡片加了半透明 opacity: 0.4，背景是透了，怎么连里面的白字也变模糊了？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_04_04_analogy_02",
+      "start": 6.368,
+      "end": 14.694,
+      "summary": "opacity 是 0 到 1 的整块隐身衣，会连子元素一起变透；只想让背景半透、文字清晰，就该用 rgba 背景色。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_04_04_demo_03",
+      "start": 15.034,
+      "end": 22.983,
+      "summary": "给图片做悬停交互正是 opacity 的主场：平时 0.3 朦胧，配合 img:hover 切到 1，鼠标一划红柿瞬间点亮。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_04_04_demo_detail",
+      "start": 23.303,
+      "end": 33.217,
+      "summary": "拆解原书实操细节：opacity 控制元素整体的不透明度：0 表示完全透明看不见，0.3 表示朦胧半透，1 表示 100% 实心清晰。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_04_04_modern_04",
+      "start": 33.537,
+      "end": 38.843,
+      "summary": "补一行 transition 过渡，硬切立刻变呼吸渐显，精致感拉满。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-04-04-1",
+      "time_sec": 14.38,
+      "title": "opacity 区间",
+      "prompt": "CSS 的 opacity 属性中，以下哪个数值代表“完全不透明（100% 清晰）”？",
+      "filename": "chapter04/example07.html",
+      "code_before": ".card { opacity: 0.35; } /* 里面文字跟着糊了 */",
+      "code_after": "img {\n  opacity: 0.35;\n  transition: opacity 0.35s ease;\n}\nimg:hover {\n  opacity: 1;\n}",
+      "highlight_lines": [
+        2,
+        5,
+        6
+      ],
+      "verify_badge": "OPACITY 0.3 -> 1.0 HOVER ✓"
+    },
+    {
+      "id": "cp-04-04-2",
+      "time_sec": 25.06,
+      "title": "opacity vs rgba",
+      "prompt": "想在风景图底部放一个半透明黑色遮罩条，同时让遮罩上的白色标题文字保持 100% 纯白清晰，应该用？",
+      "filename": "chapter04/example07.html",
+      "code_before": ".card { opacity: 0.35; } /* 里面文字跟着糊了 */",
+      "code_after": "img {\n  opacity: 0.35;\n  transition: opacity 0.35s ease;\n}\nimg:hover {\n  opacity: 1;\n}",
+      "highlight_lines": [
+        2,
+        5,
+        6
+      ],
+      "verify_badge": "OPACITY 0.3 -> 1.0 HOVER ✓"
+    },
+    {
+      "id": "cp-04-04-3",
+      "time_sec": 35.81,
+      "title": "悬停交互",
+      "prompt": "原书例 4-7 实现“平时图片半透明、鼠标移上去变清晰”效果，用到的伪类选择器是？",
+      "filename": "chapter04/example07.html",
+      "code_before": ".card { opacity: 0.35; } /* 里面文字跟着糊了 */",
+      "code_after": "img {\n  opacity: 0.35;\n  transition: opacity 0.35s ease;\n}\nimg:hover {\n  opacity: 1;\n}",
+      "highlight_lines": [
+        2,
+        5,
+        6
+      ],
+      "verify_badge": "OPACITY 0.3 -> 1.0 HOVER ✓"
+    }
+  ]
+}

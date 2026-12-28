@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_08",
+  "lessonId": "mc_11_08",
+  "code": "微课 11-8",
+  "title": "微课 11-8 · 制作友情链接和版权信息部分",
+  "task_number": 11,
+  "section": "11.4",
+  "page": 192,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 制作友情链接和版权信息部分 ✓",
+  "video_file": "mc_11_08.mp4",
+  "vtt_file": "mc_11_08.vtt",
+  "poster_file": "/videos/posters/mc_11_08.jpg",
+  "duration_sec": 47.958,
+  "durationSec": 47.958,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.105,
+      "endSec": 5.105,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.105,
+      "startSec": 5.105,
+      "end": 18.433,
+      "endSec": 18.433,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 18.433,
+      "startSec": 18.433,
+      "end": 40.83,
+      "endSec": 40.83,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 40.83,
+      "startSec": 40.83,
+      "end": 47.958,
+      "endSec": 47.958,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.105,
+      "endSec": 5.105,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.105,
+      "startSec": 5.105,
+      "end": 18.433,
+      "endSec": 18.433,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 18.433,
+      "startSec": 18.433,
+      "end": 40.83,
+      "endSec": 40.83,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 40.83,
+      "startSec": 40.83,
+      "end": 47.958,
+      "endSec": 47.958,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-08-1",
+      "atSec": 17.93,
+      "triggerSec": 17.93,
+      "ratio": 0.3739,
+      "title": "去末尾分隔线",
+      "conceptTag": "去末尾分隔线",
+      "question": "给友情链接的每个 <a> 写了 border-right: 1px solid #CCC; 作为竖线分隔，如何优雅去掉最后一个链接右边多余的竖线？",
+      "options": [
+        ".friend-links a:last-child { border-right: none; }",
+        "把最后一个链接删掉",
+        ".friend-links a { border: none; }"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "精致细节满分！:last-child 专门收尾处理最后一项的边界特例。",
+      "praise": "精致细节满分！:last-child 专门收尾处理最后一项的边界特例。",
+      "wrongHint": "点拨：结构伪类 :last-child 能精准选中同组最后一个子元素并单独取消它的右边框。",
+      "hint": "点拨：结构伪类 :last-child 能精准选中同组最后一个子元素并单独取消它的右边框。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-08-2",
+      "atSec": 30.75,
+      "triggerSec": 30.75,
+      "ratio": 0.6412,
+      "title": "深底浅字对比",
+      "conceptTag": "深底浅字对比",
+      "question": "在深蓝色 #0B4EA2 背景的 <footer> 页脚中，为了确保版权信息清晰易读，文字颜色最适合设为？",
+      "options": [
+        "浅白或极浅灰（如 #E2E8F0）",
+        "纯黑色 #000000",
+        "深蓝色 #0A3D82"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "无障碍高对比度达标！深底配浅字，阅读轻松零费力。",
+      "praise": "无障碍高对比度达标！深底配浅字，阅读轻松零费力。",
+      "wrongHint": "点拨：深蓝底上写黑字或深蓝字会糊在一起看不清，必须选用高明度浅白/极浅灰文字。",
+      "hint": "点拨：深蓝底上写黑字或深蓝字会糊在一起看不清，必须选用高明度浅白/极浅灰文字。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-08-3",
+      "atSec": 43.32,
+      "triggerSec": 43.32,
+      "ratio": 0.9033,
+      "title": "版权字符实体",
+      "conceptTag": "版权字符实体",
+      "question": "在页脚版权声明中输出规范的版权圆圈符号 ©，正确的 HTML 实体写法是？",
+      "options": [
+        "&copy;",
+        "&copyright;",
+        "(c)"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "首尾呼应，从第 2 章一直牢记到第 11 章！",
+      "praise": "首尾呼应，从第 2 章一直牢记到第 11 章！",
+      "wrongHint": "点拨：HTML 标准版权字符实体是 &copy;（别忘末尾分号）。",
+      "hint": "点拨：HTML 标准版权字符实体是 &copy;（别忘末尾分号）。",
+      "sandboxFile": "chapter11/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_08_hook_01",
+      "start": 0.35,
+      "end": 4.975,
+      "summary": "官网底部草草塞一行灰色小字？精致页脚决定整站的收尾气场！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_08_analogy_02",
+      "start": 5.255,
+      "end": 18.243,
+      "summary": "通栏深色稳重底座：友链横排管Flex wrap 优雅换行，分割细线管rgba(255,255,255,0.12)，版权与校址负责深暖炭通栏收底。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_08_demo_03",
+      "start": 18.583,
+      "end": 29.714,
+      "summary": "主页最后一块拼图是友情链接和版权页脚：用深色通栏托底，上面用 Flex 排开友情链接，一条极细暗金线下面居中落版权声明，整站稳重收尾。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_08_demo_detail",
+      "start": 30.054,
+      "end": 40.66,
+      "summary": "拆解原书实操细节：高校官网底部常带“教育部 | 省教育厅 | 校图书馆”友情链接带；用 border-right 画分隔线，再用 :last-child 抹掉最后一条多余竖线！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_08_modern_04",
+      "start": 40.98,
+      "end": 46.458,
+      "summary": "深色通栏底座 + 清爽居中友链与版权声明，给学院主页画上稳重句号。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-08-1",
+      "time_sec": 17.93,
+      "title": "去末尾分隔线",
+      "prompt": "给友情链接的每个 <a> 写了 border-right: 1px solid #CCC; 作为竖线分隔，如何优雅去掉最后一个链接右边多余的竖线？",
+      "filename": "chapter11/index.html",
+      "code_before": "<p>版权所有</p>",
+      "code_after": "<footer class=\"site-footer\">\n  <div class=\"inner\">\n    <div class=\"links\">教育部 | 省教育厅 | 职教集团 | 校企合作</div>\n    <p class=\"copy\">© 2026 未来信息学院 · 保留所有权利</p>\n  </div>\n</footer>",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "TASK 11 · 制作友情链接和版权信息部分 ✓"
+    },
+    {
+      "id": "cp-11-08-2",
+      "time_sec": 30.75,
+      "title": "深底浅字对比",
+      "prompt": "在深蓝色 #0B4EA2 背景的 <footer> 页脚中，为了确保版权信息清晰易读，文字颜色最适合设为？",
+      "filename": "chapter11/index.html",
+      "code_before": "<p>版权所有</p>",
+      "code_after": "<footer class=\"site-footer\">\n  <div class=\"inner\">\n    <div class=\"links\">教育部 | 省教育厅 | 职教集团 | 校企合作</div>\n    <p class=\"copy\">© 2026 未来信息学院 · 保留所有权利</p>\n  </div>\n</footer>",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "TASK 11 · 制作友情链接和版权信息部分 ✓"
+    },
+    {
+      "id": "cp-11-08-3",
+      "time_sec": 43.32,
+      "title": "版权字符实体",
+      "prompt": "在页脚版权声明中输出规范的版权圆圈符号 ©，正确的 HTML 实体写法是？",
+      "filename": "chapter11/index.html",
+      "code_before": "<p>版权所有</p>",
+      "code_after": "<footer class=\"site-footer\">\n  <div class=\"inner\">\n    <div class=\"links\">教育部 | 省教育厅 | 职教集团 | 校企合作</div>\n    <p class=\"copy\">© 2026 未来信息学院 · 保留所有权利</p>\n  </div>\n</footer>",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "TASK 11 · 制作友情链接和版权信息部分 ✓"
+    }
+  ]
+}

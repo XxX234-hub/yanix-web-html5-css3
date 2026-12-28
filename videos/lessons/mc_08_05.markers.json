@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_08_05",
+  "lessonId": "mc_08_05",
+  "code": "微课 8-5",
+  "title": "微课 8-5 · 使用CSS定义表单样式",
+  "task_number": 8,
+  "section": "8.2.4",
+  "page": 133,
+  "theme_id": "t08",
+  "theme_name": "工业控件控制台",
+  "hall_name": "登云中门",
+  "verify_badge": "FORM UI · FOCUS RING OK ✓",
+  "video_file": "mc_08_05.mp4",
+  "vtt_file": "mc_08_05.vtt",
+  "poster_file": "/videos/posters/mc_08_05.jpg",
+  "duration_sec": 41.613,
+  "durationSec": 41.613,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.419,
+      "endSec": 6.419,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.419,
+      "startSec": 6.419,
+      "end": 14.997,
+      "endSec": 14.997,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.997,
+      "startSec": 14.997,
+      "end": 34.337,
+      "endSec": 34.337,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.337,
+      "startSec": 34.337,
+      "end": 41.613,
+      "endSec": 41.613,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.419,
+      "endSec": 6.419,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.419,
+      "startSec": 6.419,
+      "end": 14.997,
+      "endSec": 14.997,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 14.997,
+      "startSec": 14.997,
+      "end": 34.337,
+      "endSec": 34.337,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.337,
+      "startSec": 34.337,
+      "end": 41.613,
+      "endSec": 41.613,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-08-05-1",
+      "atSec": 14.5,
+      "triggerSec": 14.5,
+      "ratio": 0.3484,
+      "title": "标签对齐",
+      "conceptTag": "标签对齐",
+      "question": "表单左侧提示文字字数不一（如“姓名”“电子邮箱”），想让右侧所有输入框左缘严格垂直对齐，最常用做法是？",
+      "options": [
+        "给 label 设 display: inline-block; 固定 width 和 text-align: right;",
+        "在“姓名”中间打 10 个空格",
+        "把字体改成斜体"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "像素强迫症福音！定宽右对齐让任何字数的标签都能整齐划一。",
+      "praise": "像素强迫症福音！定宽右对齐让任何字数的标签都能整齐划一。",
+      "wrongHint": "点拨：label 默认是行内元素不能设宽，转为 inline-block 定宽右对齐就能把所有输入框对齐成直线。",
+      "hint": "点拨：label 默认是行内元素不能设宽，转为 inline-block 定宽右对齐就能把所有输入框对齐成直线。",
+      "sandboxFile": "chapter08/login.html"
+    },
+    {
+      "id": "cp-08-05-2",
+      "atSec": 25.63,
+      "triggerSec": 25.63,
+      "ratio": 0.6159,
+      "title": "聚焦伪类",
+      "conceptTag": "聚焦伪类",
+      "question": "想让用户把光标点进文本输入框准备打字时，输入框边框自动亮起电光蓝，应使用哪个伪类？",
+      "options": [
+        "input:focus",
+        "input:visited",
+        "input:checked"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "交互细节满分！:focus 专门响应输入框获得键盘焦点的状态。",
+      "praise": "交互细节满分！:focus 专门响应输入框获得键盘焦点的状态。",
+      "wrongHint": "点拨：visited 只用于超链接，checked 用于勾选框，光标点进输入框获得焦点是 :focus。",
+      "hint": "点拨：visited 只用于超链接，checked 用于勾选框，光标点进输入框获得焦点是 :focus。",
+      "sandboxFile": "chapter08/login.html"
+    },
+    {
+      "id": "cp-08-05-3",
+      "atSec": 36.88,
+      "triggerSec": 36.88,
+      "ratio": 0.8863,
+      "title": "按钮手势反馈",
+      "conceptTag": "按钮手势反馈",
+      "question": "用 CSS 自定义美化了登录按钮后，想让鼠标移上去时指针变成“可点击小手”，需要设置？",
+      "options": [
+        "cursor: pointer;",
+        "pointer-events: none;",
+        "text-align: center;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "商业手感立显！cursor: pointer 给用户清晰的可点击心理预期。",
+      "praise": "商业手感立显！cursor: pointer 给用户清晰的可点击心理预期。",
+      "wrongHint": "点拨：cursor 控制鼠标指针形状，pointer 是小手；pointer-events: none 反而会让按钮点不动。",
+      "hint": "点拨：cursor 控制鼠标指针形状，pointer 是小手；pointer-events: none 反而会让按钮点不动。",
+      "sandboxFile": "chapter08/login.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_08_05_hook_01",
+      "start": 0.35,
+      "end": 6.289,
+      "summary": "浏览器原生的输入框又窄又灰，怎么三行 CSS 就把它改造成 App 级别的精致控件？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_08_05_analogy_02",
+      "start": 6.569,
+      "end": 14.807,
+      "summary": "好表单像汽车中控按键：一要尺寸宽裕好点，二要聚焦有灯光反馈，让你一眼知道光标停在哪。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_05_demo_03",
+      "start": 15.147,
+      "end": 23.212,
+      "summary": "给输入框加 10 像素内边距和 8 像素圆角，再用 :focus 伪类点亮一圈青绿光环，输入体验立刻拉满。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_05_demo_detail",
+      "start": 23.532,
+      "end": 34.167,
+      "summary": "拆解原书实操细节：中文标签有的 2 个字、有的 4 个字，直接排会让输入框歪七扭八！给 <label> 设 inline-block 固定宽 + text-align: right，一秒齐刷刷！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_08_05_modern_04",
+      "start": 34.487,
+      "end": 40.133,
+      "summary": "最后给提交按钮加上 cursor: pointer 小手指针，高定工业感表单皮肤就位！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-08-05-1",
+      "time_sec": 14.5,
+      "title": "标签对齐",
+      "prompt": "表单左侧提示文字字数不一（如“姓名”“电子邮箱”），想让右侧所有输入框左缘严格垂直对齐，最常用做法是？",
+      "filename": "chapter08/login.html",
+      "code_before": "input { } /* 浏览器原生灰扁框 */",
+      "code_after": "input, select, textarea {\n  padding: 10px 14px;\n  border: 1.5px solid #3A424A;\n  border-radius: 8px;\n  outline: none;\n}\ninput:focus { border-color: #3EBF9B; box-shadow: 0 0 0 3px rgba(62,191,155,0.2); }",
+      "highlight_lines": [
+        2,
+        4,
+        7
+      ],
+      "verify_badge": "FORM UI · FOCUS RING OK ✓"
+    },
+    {
+      "id": "cp-08-05-2",
+      "time_sec": 25.63,
+      "title": "聚焦伪类",
+      "prompt": "想让用户把光标点进文本输入框准备打字时，输入框边框自动亮起电光蓝，应使用哪个伪类？",
+      "filename": "chapter08/login.html",
+      "code_before": "input { } /* 浏览器原生灰扁框 */",
+      "code_after": "input, select, textarea {\n  padding: 10px 14px;\n  border: 1.5px solid #3A424A;\n  border-radius: 8px;\n  outline: none;\n}\ninput:focus { border-color: #3EBF9B; box-shadow: 0 0 0 3px rgba(62,191,155,0.2); }",
+      "highlight_lines": [
+        2,
+        4,
+        7
+      ],
+      "verify_badge": "FORM UI · FOCUS RING OK ✓"
+    },
+    {
+      "id": "cp-08-05-3",
+      "time_sec": 36.88,
+      "title": "按钮手势反馈",
+      "prompt": "用 CSS 自定义美化了登录按钮后，想让鼠标移上去时指针变成“可点击小手”，需要设置？",
+      "filename": "chapter08/login.html",
+      "code_before": "input { } /* 浏览器原生灰扁框 */",
+      "code_after": "input, select, textarea {\n  padding: 10px 14px;\n  border: 1.5px solid #3A424A;\n  border-radius: 8px;\n  outline: none;\n}\ninput:focus { border-color: #3EBF9B; box-shadow: 0 0 0 3px rgba(62,191,155,0.2); }",
+      "highlight_lines": [
+        2,
+        4,
+        7
+      ],
+      "verify_badge": "FORM UI · FOCUS RING OK ✓"
+    }
+  ]
+}

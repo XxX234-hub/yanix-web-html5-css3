@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_08_06",
+  "lessonId": "mc_08_06",
+  "code": "微课 8-6",
+  "title": "微课 8-6 · 任务实现：学生问卷调查表单 + 5行JS彩蛋",
+  "task_number": 8,
+  "section": "8.3",
+  "page": 135,
+  "theme_id": "t08",
+  "theme_name": "工业控件控制台",
+  "hall_name": "登云中门",
+  "verify_badge": "SURVEY + 5-LINE JS LIVE ✓",
+  "video_file": "mc_08_06.mp4",
+  "vtt_file": "mc_08_06.vtt",
+  "poster_file": "/videos/posters/mc_08_06.jpg",
+  "duration_sec": 42.631,
+  "durationSec": 42.631,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.646,
+      "endSec": 7.646,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 7.646,
+      "startSec": 7.646,
+      "end": 17.028,
+      "endSec": 17.028,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.028,
+      "startSec": 17.028,
+      "end": 35.151,
+      "endSec": 35.151,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.151,
+      "startSec": 35.151,
+      "end": 42.631,
+      "endSec": 42.631,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.646,
+      "endSec": 7.646,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 7.646,
+      "startSec": 7.646,
+      "end": 17.028,
+      "endSec": 17.028,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 17.028,
+      "startSec": 17.028,
+      "end": 35.151,
+      "endSec": 35.151,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.151,
+      "startSec": 35.151,
+      "end": 42.631,
+      "endSec": 42.631,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-08-06-1",
+      "atSec": 16.53,
+      "triggerSec": 16.53,
+      "ratio": 0.3877,
+      "title": "HTML5 日期控件",
+      "conceptTag": "HTML5 日期控件",
+      "question": "在学生问卷中想让浏览器自动弹出原生年月日日历选择器供勾选，<input> 的 type 应设为？",
+      "options": [
+        "date",
+        "calendar",
+        "day"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "高效运用 HTML5 新能力！type=\"date\" 零代码自带跨平台日历控件。",
+      "praise": "高效运用 HTML5 新能力！type=\"date\" 零代码自带跨平台日历控件。",
+      "wrongHint": "点拨：HTML5 提供了 date（日期）、number（数字）、email（邮箱）、tel（电话）等语义化输入框。",
+      "hint": "点拨：HTML5 提供了 date（日期）、number（数字）、email（邮箱）、tel（电话）等语义化输入框。",
+      "sandboxFile": "chapter08/survey.html"
+    },
+    {
+      "id": "cp-08-06-2",
+      "atSec": 27.0,
+      "triggerSec": 27.0,
+      "ratio": 0.6333,
+      "title": "必填防空提交",
+      "conceptTag": "必填防空提交",
+      "question": "不写任何 JavaScript 代码，想阻止用户没填“姓名”就直接提交问卷，只需给姓名输入框加上哪个 HTML5 属性？",
+      "options": [
+        "required",
+        "readonly",
+        "checked"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "原生防空护盾启动！required 会在空填点击提交时自动拦截并弹出提示。",
+      "praise": "原生防空护盾启动！required 会在空填点击提交时自动拦截并弹出提示。",
+      "wrongHint": "点拨：readonly 是禁止修改，checked 是默认勾选，强制必填的属性是 required。",
+      "hint": "点拨：readonly 是禁止修改，checked 是默认勾选，强制必填的属性是 required。",
+      "sandboxFile": "chapter08/survey.html"
+    },
+    {
+      "id": "cp-08-06-3",
+      "atSec": 37.77,
+      "triggerSec": 37.77,
+      "ratio": 0.886,
+      "title": "JS 表单拦截",
+      "conceptTag": "JS 表单拦截",
+      "question": "在前端提交事件 onsubmit 中调用 e.preventDefault(); 的作用是？",
+      "options": [
+        "阻止表单提交后默认刷新或跳转页面，由前端脚本接管反馈",
+        "清空所有已经填写好的数据",
+        "把密码改成明文"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "成功敲开 JavaScript 交互大门！这是现代单页应用提交表单的核心基石。",
+      "praise": "成功敲开 JavaScript 交互大门！这是现代单页应用提交表单的核心基石。",
+      "wrongHint": "点拨：preventDefault 字面意思就是“阻止默认行为”，防止传统表单把整个网页刷白跳转。",
+      "hint": "点拨：preventDefault 字面意思就是“阻止默认行为”，防止传统表单把整个网页刷白跳转。",
+      "sandboxFile": "chapter08/survey.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_08_06_hook_01",
+      "start": 0.35,
+      "end": 7.516,
+      "summary": "填满整页学生问卷，一点提交竟然唰地白屏清空？今天配完问卷再送你 5 行 JS，让网页真的开口回你话！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_08_06_analogy_02",
+      "start": 7.796,
+      "end": 16.838,
+      "summary": "如果说 HTML 和 CSS 建好了柜台，这 5 行 JavaScript 就是坐镇柜台的客服：拦住刷新、核对姓名、当场递回执。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_06_demo_03",
+      "start": 17.178,
+      "end": 24.601,
+      "summary": "把原书单选、多选、下拉和意见箱整齐装进居中卡片，末尾补上这 5 行 submit 监听，填完点击立刻弹出暖绿回执。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_06_demo_detail",
+      "start": 24.921,
+      "end": 34.981,
+      "summary": "拆解原书实操细节：姓名 text、手机 tel、性别 radio、年龄 number、日期 date、专业 select、兴趣 checkbox、建议 textarea 一网打尽！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_08_06_modern_04",
+      "start": 35.301,
+      "end": 41.151,
+      "summary": "恭喜你刚刚写下了人生第一段真实交互脚本，前端三剑客至此全部会师！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-08-06-1",
+      "time_sec": 16.53,
+      "title": "HTML5 日期控件",
+      "prompt": "在学生问卷中想让浏览器自动弹出原生年月日日历选择器供勾选，<input> 的 type 应设为？",
+      "filename": "chapter08/survey.html",
+      "code_before": "<form><button>提交</button></form> <!-- 一点就刷新白屏 -->",
+      "code_after": "form.addEventListener('submit', (e) => {\n  e.preventDefault(); // 阻止整页刷新\n  const name = document.querySelector('#stu').value.trim();\n  msg.textContent = name ? `感谢 ${name}，问卷已收到！` : '请先填写姓名';\n});",
+      "highlight_lines": [
+        1,
+        2,
+        4
+      ],
+      "verify_badge": "SURVEY + 5-LINE JS LIVE ✓"
+    },
+    {
+      "id": "cp-08-06-2",
+      "time_sec": 27.0,
+      "title": "必填防空提交",
+      "prompt": "不写任何 JavaScript 代码，想阻止用户没填“姓名”就直接提交问卷，只需给姓名输入框加上哪个 HTML5 属性？",
+      "filename": "chapter08/survey.html",
+      "code_before": "<form><button>提交</button></form> <!-- 一点就刷新白屏 -->",
+      "code_after": "form.addEventListener('submit', (e) => {\n  e.preventDefault(); // 阻止整页刷新\n  const name = document.querySelector('#stu').value.trim();\n  msg.textContent = name ? `感谢 ${name}，问卷已收到！` : '请先填写姓名';\n});",
+      "highlight_lines": [
+        1,
+        2,
+        4
+      ],
+      "verify_badge": "SURVEY + 5-LINE JS LIVE ✓"
+    },
+    {
+      "id": "cp-08-06-3",
+      "time_sec": 37.77,
+      "title": "JS 表单拦截",
+      "prompt": "在前端提交事件 onsubmit 中调用 e.preventDefault(); 的作用是？",
+      "filename": "chapter08/survey.html",
+      "code_before": "<form><button>提交</button></form> <!-- 一点就刷新白屏 -->",
+      "code_after": "form.addEventListener('submit', (e) => {\n  e.preventDefault(); // 阻止整页刷新\n  const name = document.querySelector('#stu').value.trim();\n  msg.textContent = name ? `感谢 ${name}，问卷已收到！` : '请先填写姓名';\n});",
+      "highlight_lines": [
+        1,
+        2,
+        4
+      ],
+      "verify_badge": "SURVEY + 5-LINE JS LIVE ✓"
+    }
+  ]
+}

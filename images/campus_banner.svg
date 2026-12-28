@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="220" viewBox="0 0 800 220">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A33"/>
+      <stop offset="55%" stop-color="#366357"/>
+      <stop offset="100%" stop-color="#4A7C6F"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(244,245,242,0.1)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="220" fill="url(#sky)"/>
+  <rect width="800" height="220" fill="url(#grid)"/>
+  <!-- 抽象校园教学楼建筑线稿 -->
+  <g stroke="#DCE8E3" stroke-width="1.5" fill="rgba(244,245,242,0.08)">
+    <rect x="490" y="72" width="110" height="148"/>
+    <rect x="615" y="48" width="135" height="172"/>
+    <rect x="435" y="110" width="45" height="110"/>
+    <line x1="615" y1="78" x2="750" y2="78"/>
+    <line x1="615" y1="108" x2="750" y2="108"/>
+    <line x1="615" y1="138" x2="750" y2="138"/>
+    <line x1="615" y1="168" x2="750" y2="168"/>
+  </g>
+  <circle cx="670" cy="40" r="18" fill="none" stroke="#E85D4A" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="44" y="88" fill="#E85D4A" font-family="Consolas,monospace" font-size="12" letter-spacing="2">EDITORIAL CAMPUS ARCHIVE · 04</text>
+  <text x="44" y="132" fill="#F4F5F2" font-family="'Noto Serif SC','Microsoft YaHei',serif" font-size="34" font-weight="700">未来信息学院 · 学院概况</text>
+  <text x="44" y="166" fill="#C4DBD3" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15">厚德博学 · 笃行致远 · 数字工坊与前沿计算实训基地</text>
+</svg>

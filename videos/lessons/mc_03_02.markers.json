@@ -1,0 +1,298 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_03_02",
+  "lessonId": "mc_03_02",
+  "code": "微课 3-2",
+  "title": "微课 3-2 · 引入CSS样式",
+  "task_number": 3,
+  "section": "3.2.2",
+  "page": 42,
+  "theme_id": "t03",
+  "theme_name": "色谱激光靶场",
+  "hall_name": "渡桥小轩",
+  "verify_badge": "EXTERNAL CSS · LINK REL ✓",
+  "video_file": "mc_03_02.mp4",
+  "vtt_file": "mc_03_02.vtt",
+  "poster_file": "/videos/posters/mc_03_02.jpg",
+  "duration_sec": 58.753,
+  "durationSec": 58.753,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.648,
+      "endSec": 7.648,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 核心原理多巴胺剧场",
+      "short_label": "核心原理",
+      "title": "核心原理",
+      "start": 7.648,
+      "startSec": 7.648,
+      "end": 21.113,
+      "endSec": 21.113,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 原书源码动态演播",
+      "short_label": "动态演播",
+      "title": "动态演播",
+      "start": 21.113,
+      "startSec": 21.113,
+      "end": 45.989,
+      "endSec": 45.989,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与核验收官",
+      "short_label": "排雷收官",
+      "title": "排雷收官",
+      "start": 45.989,
+      "startSec": 45.989,
+      "end": 58.753,
+      "endSec": 58.753,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.648,
+      "endSec": 7.648,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 核心原理多巴胺剧场",
+      "short_label": "核心原理",
+      "title": "核心原理",
+      "start": 7.648,
+      "startSec": 7.648,
+      "end": 21.113,
+      "endSec": 21.113,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 原书源码动态演播",
+      "short_label": "动态演播",
+      "title": "动态演播",
+      "start": 21.113,
+      "startSec": 21.113,
+      "end": 45.989,
+      "endSec": 45.989,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与核验收官",
+      "short_label": "排雷收官",
+      "title": "排雷收官",
+      "start": 45.989,
+      "startSec": 45.989,
+      "end": 58.753,
+      "endSec": 58.753,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-03-02-1",
+      "atSec": 20.61,
+      "triggerSec": 20.61,
+      "ratio": 0.3508,
+      "title": "内部样式表位置",
+      "conceptTag": "内部样式表位置",
+      "question": "在 HTML 文档中，使用 <style> 编写内部样式表或用 <link> 引入外部样式表，标准位置应在？",
+      "options": [
+        "<head> 标记内部",
+        "<footer> 标记内部",
+        "<title> 标记内部"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "规范满分！样式表统一放在 <head> 内，保证页面一渲染就带妆出场。",
+      "praise": "规范满分！样式表统一放在 <head> 内，保证页面一渲染就带妆出场。",
+      "wrongHint": "点拨：把 <style> 和 <link> 放进 <head> 内部，浏览器就能在绘制正文前提前加载好样式。",
+      "hint": "点拨：把 <style> 和 <link> 放进 <head> 内部，浏览器就能在绘制正文前提前加载好样式。",
+      "sandboxFile": "chapter03/example03.html"
+    },
+    {
+      "id": "cp-03-02-2",
+      "atSec": 34.79,
+      "triggerSec": 34.79,
+      "ratio": 0.5921,
+      "title": "外部样式表优势",
+      "conceptTag": "外部样式表优势",
+      "question": "大型多页网站首选外部样式表（.css 文件）的最大优势是？",
+      "options": [
+        "一个外部 CSS 可被多个网页共享，修改一处全站同步更新",
+        "外部样式表不需要写选择器",
+        "浏览器只能识别外部样式表"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "直击核心！这就是前端工程化“一次编写、全站复用”的威力。",
+      "praise": "直击核心！这就是前端工程化“一次编写、全站复用”的威力。",
+      "wrongHint": "点拨：三种引入浏览器都支持，但只有外部样式表能被全站几十个页面共享维护。",
+      "hint": "点拨：三种引入浏览器都支持，但只有外部样式表能被全站几十个页面共享维护。",
+      "sandboxFile": "chapter03/example03.html"
+    },
+    {
+      "id": "cp-03-02-3",
+      "atSec": 48.99,
+      "triggerSec": 48.99,
+      "ratio": 0.8338,
+      "title": "link 标签属性",
+      "conceptTag": "link 标签属性",
+      "question": "使用 <link> 标签链入外部 css/style.css 时，漏写哪个关键属性会导致样式完全不生效？",
+      "options": [
+        "rel=\"stylesheet\"",
+        "alt=\"css\"",
+        "target=\"_blank\""
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "排雷精准！rel=\"stylesheet\" 告诉浏览器“链接进来的是样式表”，绝不能省。",
+      "praise": "排雷精准！rel=\"stylesheet\" 告诉浏览器“链接进来的是样式表”，绝不能省。",
+      "wrongHint": "点拨：<link> 可链接图标、字体、样式表等多种资源，必须靠 rel=\"stylesheet\" 声明它是 CSS。",
+      "hint": "点拨：<link> 可链接图标、字体、样式表等多种资源，必须靠 rel=\"stylesheet\" 声明它是 CSS。",
+      "sandboxFile": "chapter03/example03.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "start": 0.35,
+      "end": 7.508,
+      "summary": "学院网站写了 20 个页面，突然要把所有红标题改成深蓝色，难道要打开 20 个文件逐行手动改到天亮？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 2,
+      "start": 7.788,
+      "end": 20.913,
+      "summary": "看原书 3.2.2 三种 CSS 引入方式同台 PK：例 3-1 行内 style 只管单个标签；例 3-2 内部 style 只管当前一页；真正一改管全站的王者，是例 3-3 外部样式表！"
+    },
+    {
+      "beat_id": "b03",
+      "act": 3,
+      "start": 21.253,
+      "end": 36.525,
+      "summary": "盯紧双文件光缆分屏！左边是原书 example03.html，右边是全书首个独立外链文件 css/style.css，在 head 里放一条 link 光缆把两份文件瞬间连通。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 3,
+      "start": 36.825,
+      "end": 45.829,
+      "summary": "光束抵达的一瞬，下方浏览器里的学院简介立刻居中亮起经典红字 #F00，正文精准落定 16 像素深灰，结构与样式彻底解耦！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "start": 46.129,
+      "end": 57.393,
+      "summary": "避坑记住两条：<link> 必须带 href 和 rel=\"stylesheet\"，绝不能写成 src；外部样式表多页共享，一份 css/style.css 掌控整座学院官网！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-03-02-1",
+      "time_sec": 20.61,
+      "title": "内部样式表位置",
+      "prompt": "在 HTML 文档中，使用 <style> 编写内部样式表或用 <link> 引入外部样式表，标准位置应在？",
+      "filename": "chapter03/example03.html",
+      "code_before": "<h2 style=\"color:red\">逐个手写行内样式</h2>",
+      "code_after": "<head>\n  <meta charset=\"utf-8\">\n  <link rel=\"stylesheet\" href=\"css/style.css\">\n</head>",
+      "highlight_lines": [
+        3
+      ],
+      "verify_badge": "EXTERNAL CSS · LINK REL ✓"
+    },
+    {
+      "id": "cp-03-02-2",
+      "time_sec": 34.79,
+      "title": "外部样式表优势",
+      "prompt": "大型多页网站首选外部样式表（.css 文件）的最大优势是？",
+      "filename": "chapter03/example03.html",
+      "code_before": "<h2 style=\"color:red\">逐个手写行内样式</h2>",
+      "code_after": "<head>\n  <meta charset=\"utf-8\">\n  <link rel=\"stylesheet\" href=\"css/style.css\">\n</head>",
+      "highlight_lines": [
+        3
+      ],
+      "verify_badge": "EXTERNAL CSS · LINK REL ✓"
+    },
+    {
+      "id": "cp-03-02-3",
+      "time_sec": 48.99,
+      "title": "link 标签属性",
+      "prompt": "使用 <link> 标签链入外部 css/style.css 时，漏写哪个关键属性会导致样式完全不生效？",
+      "filename": "chapter03/example03.html",
+      "code_before": "<h2 style=\"color:red\">逐个手写行内样式</h2>",
+      "code_after": "<head>\n  <meta charset=\"utf-8\">\n  <link rel=\"stylesheet\" href=\"css/style.css\">\n</head>",
+      "highlight_lines": [
+        3
+      ],
+      "verify_badge": "EXTERNAL CSS · LINK REL ✓"
+    }
+  ]
+}

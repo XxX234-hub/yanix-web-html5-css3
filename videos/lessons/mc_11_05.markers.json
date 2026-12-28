@@ -1,0 +1,316 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_11_05",
+  "lessonId": "mc_11_05",
+  "code": "微课 11-5",
+  "title": "微课 11-5 · 制作主体部分第二行",
+  "task_number": 11,
+  "section": "11.4",
+  "page": 185,
+  "theme_id": "t11",
+  "theme_name": "暗金大成总装殿",
+  "hall_name": "巅峰大成书院",
+  "verify_badge": "TASK 11 · 制作主体部分第二行 ✓",
+  "video_file": "mc_11_05.mp4",
+  "vtt_file": "mc_11_05.vtt",
+  "poster_file": "/videos/posters/mc_11_05.jpg",
+  "duration_sec": 46.416,
+  "durationSec": 46.416,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.507,
+      "endSec": 5.507,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.507,
+      "startSec": 5.507,
+      "end": 16.371,
+      "endSec": 16.371,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 16.371,
+      "startSec": 16.371,
+      "end": 37.983,
+      "endSec": 37.983,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 37.983,
+      "startSec": 37.983,
+      "end": 46.416,
+      "endSec": 46.416,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 5.507,
+      "endSec": 5.507,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 5.507,
+      "startSec": 5.507,
+      "end": 16.371,
+      "endSec": 16.371,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 16.371,
+      "startSec": 16.371,
+      "end": 37.983,
+      "endSec": 37.983,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 37.983,
+      "startSec": 37.983,
+      "end": 46.416,
+      "endSec": 46.416,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-11-05-1",
+      "atSec": 15.87,
+      "triggerSec": 15.87,
+      "ratio": 0.3419,
+      "title": "组件化复用",
+      "conceptTag": "组件化复用",
+      "question": "主体第 2 行有三个视觉风格相同的栏目卡片（通知/教研/专题），最优雅的 CSS 组织方式是？",
+      "options": [
+        "抽象公共类名 .panel 和 .panel-hd 供三张卡片复用",
+        "给三张卡分别写 #box1、#box2、#box3 并复制粘贴三遍相同样式",
+        "全部写成行内 style 属性"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "组件化思维上线！抽象公共类不仅代码少三分之二，而且全站风格永远统一。",
+      "praise": "组件化思维上线！抽象公共类不仅代码少三分之二，而且全站风格永远统一。",
+      "wrongHint": "点拨：类选择器最大的威力就是跨元素复用，避免用 ID 重复复制粘贴样式。",
+      "hint": "点拨：类选择器最大的威力就是跨元素复用，避免用 ID 重复复制粘贴样式。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-05-2",
+      "atSec": 28.26,
+      "triggerSec": 28.26,
+      "ratio": 0.6088,
+      "title": "防错位对齐",
+      "conceptTag": "防错位对齐",
+      "question": "主页第 1 行、第 2 行、第 3 行都应套用相同的 .container（width: 1200px; margin: 0 auto;），目的是？",
+      "options": [
+        "保证整页左右外边缘像装订好的书页一样笔直对齐",
+        "让网页变成单行显示",
+        "让图片自动变黑白"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "排版网格感极佳！对齐是平面与网页设计四大原则之首。",
+      "praise": "排版网格感极佳！对齐是平面与网页设计四大原则之首。",
+      "wrongHint": "点拨：统一的版心宽度与居中规则让整张长页面的左右视觉边界贯穿一致。",
+      "hint": "点拨：统一的版心宽度与居中规则让整张长页面的左右视觉边界贯穿一致。",
+      "sandboxFile": "chapter11/index.html"
+    },
+    {
+      "id": "cp-11-05-3",
+      "atSec": 40.93,
+      "triggerSec": 40.93,
+      "ratio": 0.8818,
+      "title": "微组件配色",
+      "conceptTag": "微组件配色",
+      "question": "制作日期徽章时，上层白底蓝字、下层蓝底白字，这种设计主要运用了哪项视觉原理？",
+      "options": [
+        "强对比度与品牌色呼应，快速抓住访客眼球",
+        "降低对比度让人看不清日期",
+        "随机混搭七种霓虹色"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "审美在线！用品牌主色做正反对比，既吸睛又不破坏全站和谐。",
+      "praise": "审美在线！用品牌主色做正反对比，既吸睛又不破坏全站和谐。",
+      "wrongHint": "点拨：使用主色调做明暗反色搭配，能在不引入杂色的前提下制造醒目视觉焦点。",
+      "hint": "点拨：使用主色调做明暗反色搭配，能在不引入杂色的前提下制造醒目视觉焦点。",
+      "sandboxFile": "chapter11/index.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_11_05_hook_01",
+      "start": 0.35,
+      "end": 5.377,
+      "summary": "教务通知、学术讲座、招生动态三栏并列，怎么避免信息挤成一团？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_11_05_analogy_02",
+      "start": 5.657,
+      "end": 16.181,
+      "summary": "三栏均分信息矩阵：repeat(3, 1fr)管三列精确等宽，红金眉线管顶部细线区分栏目，日期徽章负责月/日方块凸显时效。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_05_demo_03",
+      "start": 16.521,
+      "end": 27.602,
+      "summary": "继续拼接第二行三栏模块：一行 repeat 3 个 1 fr 精准均分教务通知、学术讲座和招生动态，配合顶栏细线和日期标签，信息再多也不挤。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_11_05_demo_detail",
+      "start": 27.942,
+      "end": 37.813,
+      "summary": "拆解原书实操细节：主体第 2 行采用 1200px 三列均衡排布（如通知公告、教研动态、专题入口），公共栏头样式 .panel-hd 写一份、三栏共用！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_11_05_modern_04",
+      "start": 38.133,
+      "end": 44.916,
+      "summary": "repeat(3, 1fr) 一行精确均分三列，配 20px 呼吸槽，信息再密也条理分明。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-11-05-1",
+      "time_sec": 15.87,
+      "title": "组件化复用",
+      "prompt": "主体第 2 行有三个视觉风格相同的栏目卡片（通知/教研/专题），最优雅的 CSS 组织方式是？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 三个 33.3% 浮动盒算错边距掉第三栏 -->",
+      "code_after": ".row-2 {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 20px;\n}",
+      "highlight_lines": [
+        2,
+        3
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第二行 ✓"
+    },
+    {
+      "id": "cp-11-05-2",
+      "time_sec": 28.26,
+      "title": "防错位对齐",
+      "prompt": "主页第 1 行、第 2 行、第 3 行都应套用相同的 .container（width: 1200px; margin: 0 auto;），目的是？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 三个 33.3% 浮动盒算错边距掉第三栏 -->",
+      "code_after": ".row-2 {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 20px;\n}",
+      "highlight_lines": [
+        2,
+        3
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第二行 ✓"
+    },
+    {
+      "id": "cp-11-05-3",
+      "time_sec": 40.93,
+      "title": "微组件配色",
+      "prompt": "制作日期徽章时，上层白底蓝字、下层蓝底白字，这种设计主要运用了哪项视觉原理？",
+      "filename": "chapter11/index.html",
+      "code_before": "<!-- 三个 33.3% 浮动盒算错边距掉第三栏 -->",
+      "code_after": ".row-2 {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 20px;\n}",
+      "highlight_lines": [
+        2,
+        3
+      ],
+      "verify_badge": "TASK 11 · 制作主体部分第二行 ✓"
+    }
+  ]
+}

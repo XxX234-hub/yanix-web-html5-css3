@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_08_01",
+  "lessonId": "mc_08_01",
+  "code": "微课 8-1",
+  "title": "微课 8-1 · 表单及表单标记",
+  "task_number": 8,
+  "section": "8.2.1 / 8.2.2",
+  "page": 128,
+  "theme_id": "t08",
+  "theme_name": "工业控件控制台",
+  "hall_name": "登云中门",
+  "verify_badge": "FORM ENVELOPE · POST READY ✓",
+  "video_file": "mc_08_01.mp4",
+  "vtt_file": "mc_08_01.vtt",
+  "poster_file": "/videos/posters/mc_08_01.jpg",
+  "duration_sec": 41.93,
+  "durationSec": 41.93,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.291,
+      "endSec": 6.291,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.291,
+      "startSec": 6.291,
+      "end": 16.085,
+      "endSec": 16.085,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 16.085,
+      "startSec": 16.085,
+      "end": 32.65,
+      "endSec": 32.65,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.65,
+      "startSec": 32.65,
+      "end": 41.93,
+      "endSec": 41.93,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.291,
+      "endSec": 6.291,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.291,
+      "startSec": 6.291,
+      "end": 16.085,
+      "endSec": 16.085,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 16.085,
+      "startSec": 16.085,
+      "end": 32.65,
+      "endSec": 32.65,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 32.65,
+      "startSec": 32.65,
+      "end": 41.93,
+      "endSec": 41.93,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-08-01-1",
+      "atSec": 15.59,
+      "triggerSec": 15.59,
+      "ratio": 0.3718,
+      "title": "form 标记作用",
+      "conceptTag": "form 标记作用",
+      "question": "在 HTML 中，用来定义表单域、包裹所有输入控件并向服务器提交数据的容器标记是？",
+      "options": [
+        "<form>",
+        "<input>",
+        "<fieldset>"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "基础扎实！<form> 是表单域总容器，action 管发往哪，method 管怎么发。",
+      "praise": "基础扎实！<form> 是表单域总容器，action 管发往哪，method 管怎么发。",
+      "wrongHint": "点拨：原书习题 8 判断第 1 题知识点：<form> 定义表单域，用来收集并传递用户信息。",
+      "hint": "点拨：原书习题 8 判断第 1 题知识点：<form> 定义表单域，用来收集并传递用户信息。",
+      "sandboxFile": "chapter08/example01.html"
+    },
+    {
+      "id": "cp-08-01-2",
+      "atSec": 25.2,
+      "triggerSec": 25.2,
+      "ratio": 0.601,
+      "title": "GET 与 POST 选择",
+      "conceptTag": "GET 与 POST 选择",
+      "question": "制作包含账号密码的登录表单时，method 属性应当设置为？",
+      "options": [
+        "post",
+        "get",
+        "head"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "安全意识满分！POST 不会把密码明文暴露在网址栏里。",
+      "praise": "安全意识满分！POST 不会把密码明文暴露在网址栏里。",
+      "wrongHint": "点拨：GET 会把所有表单内容直接拼在网址 URL 末尾，密码和隐私问卷必须使用 POST。",
+      "hint": "点拨：GET 会把所有表单内容直接拼在网址 URL 末尾，密码和隐私问卷必须使用 POST。",
+      "sandboxFile": "chapter08/example01.html"
+    },
+    {
+      "id": "cp-08-01-3",
+      "atSec": 35.65,
+      "triggerSec": 35.65,
+      "ratio": 0.8502,
+      "title": "label 绑定",
+      "conceptTag": "label 绑定",
+      "question": "使用 <label for=\"stuName\">姓名：</label> 关联 id=\"stuName\" 的输入框后，会带来什么好体验？",
+      "options": [
+        "点击“姓名：”文字时，光标会自动跳进对应输入框",
+        "输入框会自动变成只读不可修改",
+        "表单会自动隐藏"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "交互体验极佳！特别是单选框/复选框，套上 label 后点文字就能勾中，手机上超好用。",
+      "praise": "交互体验极佳！特别是单选框/复选框，套上 label 后点文字就能勾中，手机上超好用。",
+      "wrongHint": "点拨：label 的 for 属性与控件 id 绑定后，点击提示文字就相当于点击控件本身。",
+      "hint": "点拨：label 的 for 属性与控件 id 绑定后，点击提示文字就相当于点击控件本身。",
+      "sandboxFile": "chapter08/example01.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_08_01_hook_01",
+      "start": 0.35,
+      "end": 6.161,
+      "summary": "画好输入框和提交按钮，一点提交数据却石沉大海？因为你忘了套上最外层的 form 大信封！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_08_01_analogy_02",
+      "start": 6.441,
+      "end": 15.895,
+      "summary": "form 就像寄件信封：action 写收件服务器地址，method 决定寄法——get 像明信片直接暴露在网址栏，post 像密封信封更安全。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_01_demo_03",
+      "start": 16.235,
+      "end": 22.961,
+      "summary": "每个输入框都要起好 name 名字，服务器收件时才能对号入座，加上 required 还能原生防空提交。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_08_01_demo_detail",
+      "start": 23.281,
+      "end": 32.48,
+      "summary": "拆解原书实操细节：登录注册、搜索框、问卷调查都离不开表单：<form> 就像一只信封，把里面的所有输入框数据打包发给服务器。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_08_01_modern_04",
+      "start": 32.8,
+      "end": 40.45,
+      "summary": "登录和隐私信息一律用 post，把控件稳稳装进 form，网页就真正具备了与用户对话的能力。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-08-01-1",
+      "time_sec": 15.59,
+      "title": "form 标记作用",
+      "prompt": "在 HTML 中，用来定义表单域、包裹所有输入控件并向服务器提交数据的容器标记是？",
+      "filename": "chapter08/example01.html",
+      "code_before": "<input type=\"text\"><button>提交</button> <!-- 没装进 form! -->",
+      "code_after": "<form action=\"/submit\" method=\"post\">\n  <label for=\"stu\">姓名：</label>\n  <input id=\"stu\" name=\"username\" type=\"text\" required>\n  <button type=\"submit\">提交问卷</button>\n</form>",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "FORM ENVELOPE · POST READY ✓"
+    },
+    {
+      "id": "cp-08-01-2",
+      "time_sec": 25.2,
+      "title": "GET 与 POST 选择",
+      "prompt": "制作包含账号密码的登录表单时，method 属性应当设置为？",
+      "filename": "chapter08/example01.html",
+      "code_before": "<input type=\"text\"><button>提交</button> <!-- 没装进 form! -->",
+      "code_after": "<form action=\"/submit\" method=\"post\">\n  <label for=\"stu\">姓名：</label>\n  <input id=\"stu\" name=\"username\" type=\"text\" required>\n  <button type=\"submit\">提交问卷</button>\n</form>",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "FORM ENVELOPE · POST READY ✓"
+    },
+    {
+      "id": "cp-08-01-3",
+      "time_sec": 35.65,
+      "title": "label 绑定",
+      "prompt": "使用 <label for=\"stuName\">姓名：</label> 关联 id=\"stuName\" 的输入框后，会带来什么好体验？",
+      "filename": "chapter08/example01.html",
+      "code_before": "<input type=\"text\"><button>提交</button> <!-- 没装进 form! -->",
+      "code_after": "<form action=\"/submit\" method=\"post\">\n  <label for=\"stu\">姓名：</label>\n  <input id=\"stu\" name=\"username\" type=\"text\" required>\n  <button type=\"submit\">提交问卷</button>\n</form>",
+      "highlight_lines": [
+        1,
+        3,
+        4
+      ],
+      "verify_badge": "FORM ENVELOPE · POST READY ✓"
+    }
+  ]
+}

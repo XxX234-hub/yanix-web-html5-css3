@@ -1,0 +1,316 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_06_02",
+  "lessonId": "mc_06_02",
+  "code": "微课 6-2",
+  "title": "微课 6-2 · 块元素间的外边距",
+  "task_number": 6,
+  "section": "6.2.2",
+  "page": 104,
+  "theme_id": "t06",
+  "theme_name": "报刊浮力实验室",
+  "hall_name": "东麓长廊馆",
+  "verify_badge": "MARGIN COLLAPSE · RESOLVED ✓",
+  "video_file": "mc_06_02.mp4",
+  "vtt_file": "mc_06_02.vtt",
+  "poster_file": "/videos/posters/mc_06_02.jpg",
+  "duration_sec": 42.304,
+  "durationSec": 42.304,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 8.105,
+      "endSec": 8.105,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 8.105,
+      "startSec": 8.105,
+      "end": 16.122,
+      "endSec": 16.122,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 16.122,
+      "startSec": 16.122,
+      "end": 34.28,
+      "endSec": 34.28,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.28,
+      "startSec": 34.28,
+      "end": 42.304,
+      "endSec": 42.304,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 8.105,
+      "endSec": 8.105,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 8.105,
+      "startSec": 8.105,
+      "end": 16.122,
+      "endSec": 16.122,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 16.122,
+      "startSec": 16.122,
+      "end": 34.28,
+      "endSec": 34.28,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.28,
+      "startSec": 34.28,
+      "end": 42.304,
+      "endSec": 42.304,
+      "color": "#10B981",
+      "beats": [
+        "b05"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-06-02-1",
+      "atSec": 15.62,
+      "triggerSec": 15.62,
+      "ratio": 0.3692,
+      "title": "垂直外边距合并",
+      "conceptTag": "垂直外边距合并",
+      "question": "上下相邻的两个标准流块元素，上块 margin-bottom: 10px;，下块 margin-top: 30px;，两者实际间距是？",
+      "options": [
+        "30px（合并取较大值）",
+        "40px（两者相加）",
+        "20px（取平均值）"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "稳稳拿分！垂直外边距会塌陷合并，10 和 30 相遇只留较大的 30px。",
+      "praise": "稳稳拿分！垂直外边距会塌陷合并，10 和 30 相遇只留较大的 30px。",
+      "wrongHint": "点拨：记住口诀“竖着取大值，横着直接加”！上下垂直方向取 max(10, 30) = 30px。",
+      "hint": "点拨：记住口诀“竖着取大值，横着直接加”！上下垂直方向取 max(10, 30) = 30px。",
+      "sandboxFile": "chapter06/example04.html"
+    },
+    {
+      "id": "cp-06-02-2",
+      "atSec": 26.11,
+      "triggerSec": 26.11,
+      "ratio": 0.6172,
+      "title": "水平外边距相加",
+      "conceptTag": "水平外边距相加",
+      "question": "左右相邻的两个左浮动块元素，左块 margin-right: 10px;，右块 margin-left: 30px;，两者实际水平间距是？",
+      "options": [
+        "40px（两者相加）",
+        "30px（取较大值）",
+        "10px（取较小值）"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "毫秒不差！水平方向不会合并，10 + 30 = 40px。",
+      "praise": "毫秒不差！水平方向不会合并，10 + 30 = 40px。",
+      "wrongHint": "点拨：水平外边距绝不合并，直接把左块的右外边距与右块的左外边距相加得到 40px。",
+      "hint": "点拨：水平外边距绝不合并，直接把左块的右外边距与右块的左外边距相加得到 40px。",
+      "sandboxFile": "chapter06/example04.html"
+    },
+    {
+      "id": "cp-06-02-3",
+      "atSec": 37.09,
+      "triggerSec": 37.09,
+      "ratio": 0.8767,
+      "title": "现代 gap 间距",
+      "conceptTag": "现代 gap 间距",
+      "question": "使用 Flexbox 横排三张新闻卡片时，既想卡片间统一间隔 20px 又不想最右侧多出 20px 空白，最优雅的写法是？",
+      "options": [
+        "给父容器设 gap: 20px;",
+        "给每张卡设 margin: 20px;",
+        "给父容器设 padding: 20px;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "现代写法一步到位！gap 只作用于卡片间隙，边缘严丝合缝。",
+      "praise": "现代写法一步到位！gap 只作用于卡片间隙，边缘严丝合缝。",
+      "wrongHint": "点拨：gap 是 Flex/Grid 专用的轨道间隙属性，精准隔开元素却不污染首尾外缘。",
+      "hint": "点拨：gap 是 Flex/Grid 专用的轨道间隙属性，精准隔开元素却不污染首尾外缘。",
+      "sandboxFile": "chapter06/example04.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_06_02_hook_01",
+      "start": 0.35,
+      "end": 7.975,
+      "summary": "上面盒子的下外边距写 30，下面盒子的上外边距写 20，拿尺子一量，中间怎么只有 30 不是 50？"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_06_02_analogy_02",
+      "start": 8.255,
+      "end": 15.932,
+      "summary": "就像两人各自要求离对方至少两米和三米，最终站三米远就同时满足了——这叫垂直外边距合并，只取较大值。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_06_02_demo_03",
+      "start": 16.272,
+      "end": 23.082,
+      "summary": "而左右浮动盒子的水平外边距是老老实实相加的；平时写垂直列表，统一只设 margin-bottom 最不容易算懵。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_06_02_demo_detail",
+      "start": 23.402,
+      "end": 34.11,
+      "summary": "拆解原书实操细节：在标准垂直流中，上方块的 margin-bottom 与下方块的 margin-top 会发生“外边距合并（塌陷）”，最终间距只取两者中较大的那个值！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_06_02_modern_04",
+      "start": 34.43,
+      "end": 40.824,
+      "summary": "更省心的现代方案是用 Flex 或 Grid 的 gap 属性，上下左右说多少像素就是多少像素。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-06-02-1",
+      "time_sec": 15.62,
+      "title": "垂直外边距合并",
+      "prompt": "上下相邻的两个标准流块元素，上块 margin-bottom: 10px;，下块 margin-top: 30px;，两者实际间距是？",
+      "filename": "chapter06/example04.html",
+      "code_before": ".top { margin-bottom: 30px; }\n.bottom { margin-top: 20px; } /* 实测间距 30px 非 50px */",
+      "code_after": "/* 最佳实践：单向统一 margin-bottom，间距永远可控 */\n.item { margin-bottom: 24px; }\n.row { display: flex; gap: 24px; }",
+      "highlight_lines": [
+        2,
+        3
+      ],
+      "verify_badge": "MARGIN COLLAPSE · RESOLVED ✓"
+    },
+    {
+      "id": "cp-06-02-2",
+      "time_sec": 26.11,
+      "title": "水平外边距相加",
+      "prompt": "左右相邻的两个左浮动块元素，左块 margin-right: 10px;，右块 margin-left: 30px;，两者实际水平间距是？",
+      "filename": "chapter06/example04.html",
+      "code_before": ".top { margin-bottom: 30px; }\n.bottom { margin-top: 20px; } /* 实测间距 30px 非 50px */",
+      "code_after": "/* 最佳实践：单向统一 margin-bottom，间距永远可控 */\n.item { margin-bottom: 24px; }\n.row { display: flex; gap: 24px; }",
+      "highlight_lines": [
+        2,
+        3
+      ],
+      "verify_badge": "MARGIN COLLAPSE · RESOLVED ✓"
+    },
+    {
+      "id": "cp-06-02-3",
+      "time_sec": 37.09,
+      "title": "现代 gap 间距",
+      "prompt": "使用 Flexbox 横排三张新闻卡片时，既想卡片间统一间隔 20px 又不想最右侧多出 20px 空白，最优雅的写法是？",
+      "filename": "chapter06/example04.html",
+      "code_before": ".top { margin-bottom: 30px; }\n.bottom { margin-top: 20px; } /* 实测间距 30px 非 50px */",
+      "code_after": "/* 最佳实践：单向统一 margin-bottom，间距永远可控 */\n.item { margin-bottom: 24px; }\n.row { display: flex; gap: 24px; }",
+      "highlight_lines": [
+        2,
+        3
+      ],
+      "verify_badge": "MARGIN COLLAPSE · RESOLVED ✓"
+    }
+  ]
+}

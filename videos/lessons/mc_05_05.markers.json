@@ -1,0 +1,334 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_05_05",
+  "lessonId": "mc_05_05",
+  "code": "微课 5-5",
+  "title": "微课 5-5 · 任务实现：学院网站横向导航条",
+  "task_number": 5,
+  "section": "5.3",
+  "page": 94,
+  "theme_id": "t05",
+  "theme_name": "瑞士网格导航台",
+  "hall_name": "观澜六角亭",
+  "verify_badge": "NAVBAR · HORIZONTAL ALIGN ✓",
+  "video_file": "mc_05_05.mp4",
+  "vtt_file": "mc_05_05.vtt",
+  "poster_file": "/videos/posters/mc_05_05.jpg",
+  "duration_sec": 57.955,
+  "durationSec": 57.955,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.059,
+      "endSec": 6.059,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.059,
+      "startSec": 6.059,
+      "end": 15.273,
+      "endSec": 15.273,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.273,
+      "startSec": 15.273,
+      "end": 35.472,
+      "endSec": 35.472,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.472,
+      "startSec": 35.472,
+      "end": 57.955,
+      "endSec": 57.955,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 6.059,
+      "endSec": 6.059,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 6.059,
+      "startSec": 6.059,
+      "end": 15.273,
+      "endSec": 15.273,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 15.273,
+      "startSec": 15.273,
+      "end": 35.472,
+      "endSec": 35.472,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 35.472,
+      "startSec": 35.472,
+      "end": 57.955,
+      "endSec": 57.955,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-05-05-1",
+      "atSec": 14.77,
+      "triggerSec": 14.77,
+      "ratio": 0.2549,
+      "title": "通栏版心架构",
+      "conceptTag": "通栏版心架构",
+      "question": "制作 5.3 学院水平导航条时，希望蓝色背景铺满全屏、但 10 个菜单居中在 1200px 内，正确做法是？",
+      "options": [
+        "外层 <nav> 设 100% 宽度与蓝底，内层 <ul> 设 width: 1200px; margin: 0 auto;",
+        "直接给 <nav> 设 width: 1200px 并在两边手动贴蓝纸",
+        "把每个按钮设成 500px 宽"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "商业级架构思维！外通栏 + 内版心是全网网站顶栏的通用标准。",
+      "praise": "商业级架构思维！外通栏 + 内版心是全网网站顶栏的通用标准。",
+      "wrongHint": "点拨：如果外层就定死 1200px，大显示器左右两侧会露白；外 100% 铺底色、内 1200px 居中才完美。",
+      "hint": "点拨：如果外层就定死 1200px，大显示器左右两侧会露白；外 100% 铺底色、内 1200px 居中才完美。",
+      "sandboxFile": "chapter05/nav.html"
+    },
+    {
+      "id": "cp-05-05-2",
+      "atSec": 26.38,
+      "triggerSec": 26.38,
+      "ratio": 0.4552,
+      "title": "掉行排雷",
+      "conceptTag": "掉行排雷",
+      "question": "1200px 的导航栏放 10 个 120px 宽的浮动 <li>，若不小心给每个 <li> 又加了 1px 右边框（未设 border-box），会发生什么？",
+      "options": [
+        "总宽变成 1210px 挤不下，最后一个菜单掉到下一行",
+        "边框会自动隐身",
+        "导航栏自动变长到 1210px"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "前后贯通！把第 4 章盒模型和第 5 章导航栏完美联动起来了！",
+      "praise": "前后贯通！把第 4 章盒模型和第 5 章导航栏完美联动起来了！",
+      "wrongHint": "点拨：10×(120+1)=1210px 超过了父容器 1200px，最后一个浮动项就会被迫换行掉下去。",
+      "hint": "点拨：10×(120+1)=1210px 超过了父容器 1200px，最后一个浮动项就会被迫换行掉下去。",
+      "sandboxFile": "chapter05/nav.html"
+    },
+    {
+      "id": "cp-05-05-3",
+      "atSec": 38.47,
+      "triggerSec": 38.47,
+      "ratio": 0.6638,
+      "title": "Flex 等分升级",
+      "conceptTag": "Flex 等分升级",
+      "question": "采用现代 Flexbox 改造水平导航栏时，如何让任意数量的 <li> 菜单自动等宽铺满整条导航栏？",
+      "options": [
+        "父级 ul 设 display: flex;，子项 li 设 flex: 1;",
+        "父级 ul 设 display: block;，子项 li 设 width: 100%;",
+        "子项 li 设 position: fixed;"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "优雅至极！display: flex 配 flex: 1 让 8 个、10 个还是 12 个菜单都自动严丝合缝。",
+      "praise": "优雅至极！display: flex 配 flex: 1 让 8 个、10 个还是 12 个菜单都自动严丝合缝。",
+      "wrongHint": "点拨：在 Flex 弹性容器中，给每个子项写 flex: 1 就能让它们自动平分 100% 宽度。",
+      "hint": "点拨：在 Flex 弹性容器中，给每个子项写 flex: 1 就能让它们自动平分 100% 宽度。",
+      "sandboxFile": "chapter05/nav.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_05_05_hook_01",
+      "start": 0.35,
+      "end": 5.929,
+      "summary": "现在把本章三招合体，亲手装配出未来信息学院官网的横排主导航条！"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_05_05_analogy_02",
+      "start": 6.209,
+      "end": 15.083,
+      "summary": "只需三步：ul 清黑点、列表项横向排齐、a 铺满整格加悬停高亮，像瑞士列车时刻表一样严丝合缝。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_05_demo_03",
+      "start": 15.423,
+      "end": 23.424,
+      "summary": "原书用 inline-block 或左浮动把 li 拉横，我们顺手对照现代 display: flex 加 justify-content: center，居中一步到位。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_05_05_demo_detail",
+      "start": 23.744,
+      "end": 35.302,
+      "summary": "拆解原书实操细节：大屏幕下，蓝色通栏背景需要从屏幕最左无缝延伸到最右（100%），而 10 个菜单按钮要齐整地居中在 1200px 版心里（10 × 120px）！"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_05_05_pitfall_check",
+      "start": 35.622,
+      "end": 50.522,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“传统 float 导航容易塌陷换行，用 Flex/inline-block 稳如轨道”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_05_05_modern_04",
+      "start": 50.862,
+      "end": 56.475,
+      "summary": "一条专业官网导航栏正式通车，接下来去任务六攻克经典的新闻双栏排版！"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-05-05-1",
+      "time_sec": 14.77,
+      "title": "通栏版心架构",
+      "prompt": "制作 5.3 学院水平导航条时，希望蓝色背景铺满全屏、但 10 个菜单居中在 1200px 内，正确做法是？",
+      "filename": "chapter05/nav.html",
+      "code_before": "<ul><li>首页</li><li>学院概况</li><li>新闻中心</li></ul>",
+      "code_after": ".nav {\n  background: #1B2A4A;\n  display: flex;\n  justify-content: center;\n}\n.nav a {\n  display: block; padding: 0 26px;\n  height: 50px; line-height: 50px;\n  color: #FFF; text-decoration: none;\n}\n.nav a:hover { background: #D94E2A; }",
+      "highlight_lines": [
+        3,
+        4,
+        7,
+        11
+      ],
+      "verify_badge": "NAVBAR · HORIZONTAL ALIGN ✓"
+    },
+    {
+      "id": "cp-05-05-2",
+      "time_sec": 26.38,
+      "title": "掉行排雷",
+      "prompt": "1200px 的导航栏放 10 个 120px 宽的浮动 <li>，若不小心给每个 <li> 又加了 1px 右边框（未设 border-box），会发生什么？",
+      "filename": "chapter05/nav.html",
+      "code_before": "<ul><li>首页</li><li>学院概况</li><li>新闻中心</li></ul>",
+      "code_after": ".nav {\n  background: #1B2A4A;\n  display: flex;\n  justify-content: center;\n}\n.nav a {\n  display: block; padding: 0 26px;\n  height: 50px; line-height: 50px;\n  color: #FFF; text-decoration: none;\n}\n.nav a:hover { background: #D94E2A; }",
+      "highlight_lines": [
+        3,
+        4,
+        7,
+        11
+      ],
+      "verify_badge": "NAVBAR · HORIZONTAL ALIGN ✓"
+    },
+    {
+      "id": "cp-05-05-3",
+      "time_sec": 38.47,
+      "title": "Flex 等分升级",
+      "prompt": "采用现代 Flexbox 改造水平导航栏时，如何让任意数量的 <li> 菜单自动等宽铺满整条导航栏？",
+      "filename": "chapter05/nav.html",
+      "code_before": "<ul><li>首页</li><li>学院概况</li><li>新闻中心</li></ul>",
+      "code_after": ".nav {\n  background: #1B2A4A;\n  display: flex;\n  justify-content: center;\n}\n.nav a {\n  display: block; padding: 0 26px;\n  height: 50px; line-height: 50px;\n  color: #FFF; text-decoration: none;\n}\n.nav a:hover { background: #D94E2A; }",
+      "highlight_lines": [
+        3,
+        4,
+        7,
+        11
+      ],
+      "verify_badge": "NAVBAR · HORIZONTAL ALIGN ✓"
+    }
+  ]
+}

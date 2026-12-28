@@ -1,0 +1,328 @@
+{
+  "schema_version": "3.0",
+  "video_id": "mc_03_05",
+  "lessonId": "mc_03_05",
+  "code": "微课 3-5",
+  "title": "微课 3-5 · CSS的高级特性",
+  "task_number": 3,
+  "section": "3.2.5",
+  "page": 55,
+  "theme_id": "t03",
+  "theme_name": "色谱激光靶场",
+  "hall_name": "渡桥小轩",
+  "verify_badge": "CASCADE & INHERITANCE ✓",
+  "video_file": "mc_03_05.mp4",
+  "vtt_file": "mc_03_05.vtt",
+  "poster_file": "/videos/posters/mc_03_05.jpg",
+  "duration_sec": 56.061,
+  "durationSec": 56.061,
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "resolution": "1920x1080",
+  "acts": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.608,
+      "endSec": 7.608,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 7.608,
+      "startSec": 7.608,
+      "end": 16.121,
+      "endSec": 16.121,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 16.121,
+      "startSec": 16.121,
+      "end": 34.182,
+      "endSec": 34.182,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.182,
+      "startSec": 34.182,
+      "end": 56.061,
+      "endSec": 56.061,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "act-1",
+      "act": 1,
+      "code": "01",
+      "label": "第 1 幕 · 5 秒真实翻车钩子",
+      "short_label": "翻车钩子",
+      "title": "翻车钩子",
+      "start": 0.0,
+      "startSec": 0.0,
+      "end": 7.608,
+      "endSec": 7.608,
+      "color": "#F43F5E",
+      "beats": [
+        "b01"
+      ]
+    },
+    {
+      "id": "act-2",
+      "act": 2,
+      "code": "02",
+      "label": "第 2 幕 · 生活大白话神比喻",
+      "short_label": "生活神比喻",
+      "title": "生活神比喻",
+      "start": 7.608,
+      "startSec": 7.608,
+      "end": 16.121,
+      "endSec": 16.121,
+      "color": "#F59E0B",
+      "beats": [
+        "b02"
+      ]
+    },
+    {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · 中文 VS Code × 实时渲染演播",
+      "short_label": "代码实操",
+      "title": "代码实操",
+      "start": 16.121,
+      "startSec": 16.121,
+      "end": 34.182,
+      "endSec": 34.182,
+      "color": "#2563EB",
+      "beats": [
+        "b03",
+        "b04"
+      ]
+    },
+    {
+      "id": "act-4",
+      "act": 4,
+      "code": "04",
+      "label": "第 4 幕 · 排雷对决与现代升维",
+      "short_label": "排雷升维",
+      "title": "排雷升维",
+      "start": 34.182,
+      "startSec": 34.182,
+      "end": 56.061,
+      "endSec": 56.061,
+      "color": "#10B981",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "cp-03-05-1",
+      "atSec": 15.62,
+      "triggerSec": 15.62,
+      "ratio": 0.2786,
+      "title": "CSS 继承性",
+      "conceptTag": "CSS 继承性",
+      "question": "给父元素 <div> 设置了以下三个属性，哪一个会自动被内部 <p> 子元素继承？",
+      "options": [
+        "color",
+        "border",
+        "padding"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "判断准确！字体和颜色等文本属性会继承，border 和 padding 这类盒子属性绝不继承。",
+      "praise": "判断准确！字体和颜色等文本属性会继承，border 和 padding 这类盒子属性绝不继承。",
+      "wrongHint": "点拨：想想如果给页面外框加个 border，子元素也继承的话满屏就全是框了！只有文本类属性会继承。",
+      "hint": "点拨：想想如果给页面外框加个 border，子元素也继承的话满屏就全是框了！只有文本类属性会继承。",
+      "sandboxFile": "chapter03/example11.html"
+    },
+    {
+      "id": "cp-03-05-2",
+      "atSec": 26.05,
+      "triggerSec": 26.05,
+      "ratio": 0.4647,
+      "title": "优先级比较",
+      "conceptTag": "优先级比较",
+      "question": "同一个元素 <p id=\"p1\" class=\"hot\"> 同时被以下三个选择器设置了不同颜色，最终胜出的是？",
+      "options": [
+        "p { color: blue; }",
+        ".hot { color: orange; }",
+        "#p1 { color: red; }"
+      ],
+      "correctIndex": 2,
+      "correctFeedback": "裁判公正！ID 选择器 #p1 权重 (0,1,0,0) 轻松压制类选择器与标记选择器。",
+      "praise": "裁判公正！ID 选择器 #p1 权重 (0,1,0,0) 轻松压制类选择器与标记选择器。",
+      "wrongHint": "点拨：牢记优先级阶梯：行内样式 > ID 选择器 (#) > 类选择器 (.) > 标记选择器。",
+      "hint": "点拨：牢记优先级阶梯：行内样式 > ID 选择器 (#) > 类选择器 (.) > 标记选择器。",
+      "sandboxFile": "chapter03/example11.html"
+    },
+    {
+      "id": "cp-03-05-3",
+      "atSec": 37.18,
+      "triggerSec": 37.18,
+      "ratio": 0.6632,
+      "title": "层叠叠加",
+      "conceptTag": "层叠叠加",
+      "question": "两条规则都命中同一个 <p>：规则一设 color: red;，规则二设 font-size: 20px;，最终效果是？",
+      "options": [
+        "既变红又变 20px，两条不冲突属性同时生效",
+        "只有后写的 font-size 生效，颜色会失效",
+        "两条规则互相抵消都不生效"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "彻底悟透层叠性！不冲突就叠加，只有改同一个属性时才会打架比权重。",
+      "praise": "彻底悟透层叠性！不冲突就叠加，只有改同一个属性时才会打架比权重。",
+      "wrongHint": "点拨：CSS 的“层叠”指不同属性会叠加融合，只有同一属性（如都设 color）才发生覆盖。",
+      "hint": "点拨：CSS 的“层叠”指不同属性会叠加融合，只有同一属性（如都设 color）才发生覆盖。",
+      "sandboxFile": "chapter03/example11.html"
+    }
+  ],
+  "checkpointCount": 3,
+  "code_anchors": [
+    {
+      "beat_id": "b01",
+      "act": 1,
+      "prosody": "hook",
+      "visual_type": "hook",
+      "scene": "mc_03_05_hook_01",
+      "start": 0.35,
+      "end": 7.478,
+      "summary": "只给 body 写了字体和颜色，满页的段落怎么全都跟着变了？这就是 CSS 名字里“层叠”二字的真相。"
+    },
+    {
+      "beat_id": "b02",
+      "act": 1,
+      "prosody": "analogy",
+      "visual_type": "analogy",
+      "scene": "mc_03_05_analogy_02",
+      "start": 7.758,
+      "end": 15.931,
+      "summary": "三条家规秒记：文字样式像家族基因会遗传给孩子；同样身份谁写在后面听谁的；身份不同永远听权重高的。"
+    },
+    {
+      "beat_id": "b03",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_03_05_demo_03",
+      "start": 16.271,
+      "end": 22.808,
+      "summary": "所以全局字体统一写在 body 上最省力，个别高亮再用类选择器覆盖，代码干净一半。"
+    },
+    {
+      "beat_id": "b04",
+      "act": 2,
+      "prosody": "demo",
+      "visual_type": "demo",
+      "scene": "mc_03_05_demo_detail",
+      "start": 23.128,
+      "end": 34.012,
+      "summary": "拆解原书实操细节：给 body 设置 font-family 和 color，里面的段落与标题会自动继承，省去逐个手写；但边框、背景、内外边距等盒模型属性绝不继承。"
+    },
+    {
+      "beat_id": "b05",
+      "act": 3,
+      "prosody": "punch",
+      "visual_type": "pitfall",
+      "scene": "mc_03_05_pitfall_check",
+      "start": 34.332,
+      "end": 48.453,
+      "summary": "最后做个三秒红绿排雷：切忌踩中“不理解 CSS 继承性、层叠性与优先级三大底层规律”这个高频暗坑，对照规范正解动手验证：暂停试一试：在右侧把关键属性改成目标值，观察实时画面变化。"
+    },
+    {
+      "beat_id": "b06",
+      "act": 4,
+      "prosody": "punch",
+      "visual_type": "modern",
+      "scene": "mc_03_05_modern_04",
+      "start": 48.793,
+      "end": 54.581,
+      "summary": "避坑提醒：border 边框和 padding 间距不会继承，需要给哪个盒子加就明确写给谁。"
+    }
+  ],
+  "interactive_checkpoints": [
+    {
+      "id": "cp-03-05-1",
+      "time_sec": 15.62,
+      "title": "CSS 继承性",
+      "prompt": "给父元素 <div> 设置了以下三个属性，哪一个会自动被内部 <p> 子元素继承？",
+      "filename": "chapter03/example11.html",
+      "code_before": "p { color: #DFA867; }\np { color: #E85D4A; } /* 后面覆盖前面 */",
+      "code_after": "body { color: #EAE0D2; font-family: sans-serif; }\n/* 段落自动继承 body 字体与颜色 */\n.notice { color: #DFA867; } /* 权重(0,1,0)胜出 */",
+      "highlight_lines": [
+        1,
+        3
+      ],
+      "verify_badge": "CASCADE & INHERITANCE ✓"
+    },
+    {
+      "id": "cp-03-05-2",
+      "time_sec": 26.05,
+      "title": "优先级比较",
+      "prompt": "同一个元素 <p id=\"p1\" class=\"hot\"> 同时被以下三个选择器设置了不同颜色，最终胜出的是？",
+      "filename": "chapter03/example11.html",
+      "code_before": "p { color: #DFA867; }\np { color: #E85D4A; } /* 后面覆盖前面 */",
+      "code_after": "body { color: #EAE0D2; font-family: sans-serif; }\n/* 段落自动继承 body 字体与颜色 */\n.notice { color: #DFA867; } /* 权重(0,1,0)胜出 */",
+      "highlight_lines": [
+        1,
+        3
+      ],
+      "verify_badge": "CASCADE & INHERITANCE ✓"
+    },
+    {
+      "id": "cp-03-05-3",
+      "time_sec": 37.18,
+      "title": "层叠叠加",
+      "prompt": "两条规则都命中同一个 <p>：规则一设 color: red;，规则二设 font-size: 20px;，最终效果是？",
+      "filename": "chapter03/example11.html",
+      "code_before": "p { color: #DFA867; }\np { color: #E85D4A; } /* 后面覆盖前面 */",
+      "code_after": "body { color: #EAE0D2; font-family: sans-serif; }\n/* 段落自动继承 body 字体与颜色 */\n.notice { color: #DFA867; } /* 权重(0,1,0)胜出 */",
+      "highlight_lines": [
+        1,
+        3
+      ],
+      "verify_badge": "CASCADE & INHERITANCE ✓"
+    }
+  ]
+}

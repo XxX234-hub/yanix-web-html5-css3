@@ -1,0 +1,1214 @@
+{
+  "task_number": 9,
+  "task_id": "task09",
+  "title": "任务9 制作学院风景墙页面",
+  "short_title": "制作学院风景墙页面（过渡与变形）",
+  "book_info": {
+    "book_title": "Web前端开发案例教程（HTML5+CSS3）（项目式微课版）",
+    "authors": "李志云、董文华 主编",
+    "publisher": "人民邮电出版社"
+  },
+  "page_range": {
+    "start": 141,
+    "end": 156
+  },
+  "source_pages": [
+    {
+      "page": 141,
+      "file": "ab6e049de5bbac5a819a987b70fa1b95.jpg",
+      "summary": "任务9扉页：情景导入、学习及素养目标"
+    },
+    {
+      "page": 142,
+      "file": "2dd5545fd20fcc027cd7beb79dca69cb.jpg",
+      "summary": "9.1 任务描述（图9-1学院风景墙6图交互）、9.2 知识准备、9.2.1 过渡属性（含微课9-1）"
+    },
+    {
+      "page": 143,
+      "file": "48ba95ddcd019e1f913f9387127da2fc.jpg",
+      "summary": "表9-1 过渡属性说明、例9-1（example01.html 背景颜色过渡）完整代码"
+    },
+    {
+      "page": 144,
+      "file": "658e26b695663d1ab18e16222a50ccde.jpg",
+      "summary": "图9-2/9-3、transition 简写说明、例9-2（example02.html 多种过渡效果）开头"
+    },
+    {
+      "page": 145,
+      "file": "a655cc678b93235e98ef6ebfb387c554.jpg",
+      "summary": "例9-2结尾与图9-4/9-5、例9-3（example03.html 图像过渡效果）完整代码"
+    },
+    {
+      "page": 146,
+      "file": "28c34058fd178c3b6a1eae8f0a6c1b89.jpg",
+      "summary": "图9-6/9-7、例9-4（example04.html 图片遮罩效果，含微课9-2）代码开头"
+    },
+    {
+      "page": 147,
+      "file": "5cecb188eedc6def0ba86c7fb9d0aa4f.jpg",
+      "summary": "例9-4结尾（hgroup 与 :nth-child）、图9-8/9-9 遮罩效果前后对比"
+    },
+    {
+      "page": 148,
+      "file": "a9b12bf38824cc2c34e4c77374befd69.jpg",
+      "summary": "9.2.2 变形属性（含微课9-3）、translate 平移、例9-5（example05.html）与图9-10、scale 缩放开头"
+    },
+    {
+      "page": 149,
+      "file": "19c4c526fec92e5a761006bacbcecb0a.jpg",
+      "summary": "scale 续、例9-6（example06.html）与图9-11、skew 倾斜、rotate 旋转开头"
+    },
+    {
+      "page": 150,
+      "file": "95762750548e68eb960cde6416fc0050.jpg",
+      "summary": "rotate 续、例9-7（example07.html）与图9-12、例9-8（example08.html 淘宝图片放大）开头"
+    },
+    {
+      "page": 151,
+      "file": "9a8abee5450d463db0de2b2b0b2723ce.jpg",
+      "summary": "例9-8结尾与图9-13/9-14、9.3 任务实现（含微课9-4）、9.3.1 photos.html 结构开头"
+    },
+    {
+      "page": 152,
+      "file": "151fd580d2ce295a9da343302ef320cc.jpg",
+      "summary": "9.3.1 photos.html 结构结尾与图9-15、9.3.2 photos.html CSS 样式开头"
+    },
+    {
+      "page": 153,
+      "file": "f113196476ce7415fa5fa3986e32a854.jpg",
+      "summary": "9.3.2 样式结尾（6张图各自悬停动画）、图9-16、任务小结开头"
+    },
+    {
+      "page": 154,
+      "file": "f8988623819b1b02e9deb5a34432f7f0.jpg",
+      "summary": "图9-17 任务9主要知识点导图、习题9（单选5题+判断3题）"
+    },
+    {
+      "page": 155,
+      "file": "587064561340237d9eff433ca74974e6.jpg",
+      "summary": "实训9（含二维码9-5、图9-18图片平移居中、图9-19/9-20导航条翻转效果）"
+    },
+    {
+      "page": 156,
+      "file": "64296afee6e7aac560caf17b65478929.jpg",
+      "summary": "实训总结、扩展阅读：HTML5 的 canvas 元素（含 2D 绘制矩形示例）"
+    }
+  ],
+  "scenario_intro": "为了展示学院的美丽风光，李华想制作一个学院风景墙页面，他来请教张老师，张老师告诉他可以使用 CSS3 的过渡、变形等属性来制作炫丽的展示效果。本任务我们和李华一起来学习过渡和变形等属性，完成学院风景墙页面的制作。通过本任务，同学们可以掌握使用 CSS3 实现图片动画效果的各种方法。",
+  "learning_objectives": [
+    "掌握通过过渡属性 transition 生成过渡动画的方法；",
+    "掌握通过变形属性 transform 实现 2D 变形的方法；",
+    "培养创新思维、激发学习内驱力。"
+  ],
+  "fresh_analogy": {
+    "title": "定格动画补帧师（transition） + 照片手工变形术（transform）",
+    "analogy": "没有 transition 的 :hover 就像突然拉电闸，方块“啪”地一下从红闪变蓝、从方闪变圆，生硬得吓人；加上 transition 就像请来一位专业动画补帧师，让元素在 0.5 秒内优雅地渐进变形！而 transform 则是四大照片变形手法：translate（平移挪位置）、scale（放大镜缩放）、rotate（转盘旋转）、skew（斜拉变平行四边形）——把二者搭在一起，几行纯 CSS 就能做出丝滑的电商放大镜和照片墙！",
+    "plain_summary": "transform 管“变成什么样”（平移、缩放、旋转、倾斜），transition 管“用多长时间、按什么节奏丝滑变过去”；记住把 transition 写在默认常态选择器里，这样鼠标移入和移出都有来回动画！",
+    "key_mapping": [
+      {
+        "concept": "transition",
+        "life_object": "丝滑补帧变速器",
+        "explanation": "把生硬瞬移变成平滑渐变：按「属性 + 时长 + 节奏曲线 + 延迟」顺序写，如 transition: all 0.5s ease;"
+      },
+      {
+        "concept": "translate(x, y)",
+        "life_object": "在桌面上平推照片",
+        "explanation": "向右/向下为正值，向左/向上为负值，不影响周围其他盒子的正常占位。"
+      },
+      {
+        "concept": "scale(x, y)",
+        "life_object": "放大镜 / 缩小镜",
+        "explanation": "数值无单位：1 是原大，1.2 是放大 1.2 倍，0.5 是缩小一半；给父框加 overflow: hidden 就是淘宝框内放大镜！"
+      },
+      {
+        "concept": "rotate(deg)",
+        "life_object": "照片原地转圈",
+        "explanation": "单位是 deg（度）：正数顺时针转（如 360deg 转一整圈），负数逆时针转（如 -60deg）。"
+      },
+      {
+        "concept": "skew(x, y)",
+        "life_object": "把矩形拉斜成菱形",
+        "explanation": "单位是 deg，用来做酷炫的斜切动感卡片或斜体徽章。"
+      }
+    ]
+  },
+  "key_takeaways": [
+    "transition 复合简写顺序不可乱：过渡属性 + 过渡时间 + 速度曲线（默认 ease） + 延迟时间（默认 0s）；出现两个时间时，第 1 个永远是持续时间，第 2 个才是延迟！",
+    "transition 一定要写在元素的常态规则里（如 .photos img），不要只写在 :hover 里，否则鼠标离开时会生硬闪回。",
+    "2D 变形四大函数：translate(x,y) 平移、scale(x,y) 缩放（无单位）、rotate(deg) 旋转（正顺负逆）、skew(deg) 倾斜。",
+    "做“淘宝商品框内放大不撑破布局”只需黄金三件套：父盒子 overflow: hidden + 图片 transition: all 0.5s + 悬停 transform: scale(1.3)。",
+    "遮罩滑出技巧：父盒子 position: relative; overflow: hidden;，半透明遮罩 position: absolute; 先藏在框外（top: -250px），悬停时拉回 top: 0！"
+  ],
+  "micro_courses": [
+    {
+      "code": "微课 9-1",
+      "title": "过渡属性",
+      "type": "video",
+      "page": 142,
+      "file": "2dd5545fd20fcc027cd7beb79dca69cb.jpg",
+      "section": "9.2.1 过渡属性"
+    },
+    {
+      "code": "微课 9-2",
+      "title": "遮罩效果",
+      "type": "video",
+      "page": 146,
+      "file": "28c34058fd178c3b6a1eae8f0a6c1b89.jpg",
+      "section": "9.2.1 过渡属性（图片遮罩实战）"
+    },
+    {
+      "code": "微课 9-3",
+      "title": "变形属性",
+      "type": "video",
+      "page": 148,
+      "file": "a9b12bf38824cc2c34e4c77374befd69.jpg",
+      "section": "9.2.2 变形属性"
+    },
+    {
+      "code": "微课 9-4",
+      "title": "任务实现",
+      "type": "video",
+      "page": 151,
+      "file": "9a8abee5450d463db0de2b2b0b2723ce.jpg",
+      "section": "9.3 任务实现"
+    },
+    {
+      "code": "9-5",
+      "title": "实训 9 参考步骤",
+      "type": "practice_guide_qr",
+      "page": 155,
+      "file": "587064561340237d9eff433ca74974e6.jpg",
+      "section": "实训 9"
+    }
+  ],
+  "required_assets": [
+    {
+      "path": "images/pic1.jpg",
+      "used_in": [
+        "example03.html (例9-3)"
+      ],
+      "description": "悬停切换过渡演示用风景图 1（湖光落日，300×300px）",
+      "recommended_size": "300x300px"
+    },
+    {
+      "path": "images/pic2.jpg",
+      "used_in": [
+        "example03.html (例9-3)"
+      ],
+      "description": "悬停切换过渡演示用风景图 2（湖畔大树，300×300px）",
+      "recommended_size": "300x300px"
+    },
+    {
+      "path": "images/shuiguo.png",
+      "used_in": [
+        "example04.html (例9-4)"
+      ],
+      "description": "一品水果（泰国黑金刚莲雾）产品底图（266×250px）",
+      "recommended_size": "266x250px"
+    },
+    {
+      "path": "images/jiantou.png",
+      "used_in": [
+        "example04.html (例9-4)"
+      ],
+      "description": "遮罩层白色圆形向下箭头小图标（26×26px 透明 PNG）",
+      "recommended_size": "26x26px"
+    },
+    {
+      "path": "images/anniu.png",
+      "used_in": [
+        "example04.html (例9-4)"
+      ],
+      "description": "遮罩层底部“♥ 关注”小按钮图标（75×22px 透明 PNG）",
+      "recommended_size": "75x22px"
+    },
+    {
+      "path": "images/clothes.jpg",
+      "used_in": [
+        "example08.html (例9-8)"
+      ],
+      "description": "电商服装模特展示图（200×200px，演示悬停 1.3 倍框内放大）",
+      "recommended_size": "400x400px"
+    },
+    {
+      "path": "images/photo1.jpg",
+      "used_in": [
+        "photos.html (9.3 任务实现)"
+      ],
+      "description": "未来信息学院风景墙第 1 张：教学楼（240×240px）",
+      "recommended_size": "480x480px"
+    },
+    {
+      "path": "images/photo2.jpg",
+      "used_in": [
+        "photos.html (9.3 任务实现)"
+      ],
+      "description": "未来信息学院风景墙第 2 张：水映霞光（240×240px）",
+      "recommended_size": "480x480px"
+    },
+    {
+      "path": "images/photo3.jpg",
+      "used_in": [
+        "photos.html (9.3 任务实现)"
+      ],
+      "description": "未来信息学院风景墙第 3 张：餐厅（240×240px）",
+      "recommended_size": "480x480px"
+    },
+    {
+      "path": "images/photo4.jpg",
+      "used_in": [
+        "photos.html (9.3 任务实现)"
+      ],
+      "description": "未来信息学院风景墙第 4 张：学生公寓（240×240px）",
+      "recommended_size": "480x480px"
+    },
+    {
+      "path": "images/photo5.jpg",
+      "used_in": [
+        "photos.html (9.3 任务实现)"
+      ],
+      "description": "未来信息学院风景墙第 5 张：秋（校园林荫大道，240×240px）",
+      "recommended_size": "480x480px"
+    },
+    {
+      "path": "images/photo6.jpg",
+      "used_in": [
+        "photos.html (9.3 任务实现)"
+      ],
+      "description": "未来信息学院风景墙第 6 张：篮球场（240×240px）",
+      "recommended_size": "480x480px"
+    }
+  ],
+  "book_errata": [
+    {
+      "page": 146,
+      "location": "例9-4 (example04.html) 第 146–147 页 4 处 CSS 选择器",
+      "original_text": ". box hgroup h2:nth-child(1) { ... }",
+      "corrected_text": ".box hgroup h2:nth-child(1) { ... }",
+      "note": "原书第 146–147 页连续四处将类选择器 `.box` 误印成了带空格的 `. box`！CSS 中点号 `.` 与类名之间绝对不能有空格，否则这 4 条规则会全部失效。此外，例 9-4 把 `transition` 写在了 `:hover` 中导致鼠标移出无回退动画，移到 `.box hgroup` 基础态可实现双向平滑过渡。"
+    },
+    {
+      "page": 143,
+      "location": "表9-1 transition-timing-function → cubic-bezier 描述",
+      "original_text": "特殊的立方贝塞尔曲线过渡效果，它的值为 0～1",
+      "corrected_text": "cubic-bezier(x1, y1, x2, y2)：x1、x2 必须在 0～1 之间，y1、y2 可超出 0～1（如 1.35）以制作弹性过冲效果",
+      "note": "原书表述偏简化，补充说明以便同学们调出 Q 弹回弹的现代微交互手感。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "9.1",
+      "title": "9.1 任务描述",
+      "page": 142,
+      "book_text": "创建学院风景墙页面，实现风景图片变形效果。当鼠标指针移动到风景图片上时，每张风景图片实现不同的变形效果，网页浏览效果如图 9-1 所示，具体要求如下：\n（1）在页面中放入 6 张图片，图片大小为 240px×240px。鼠标指针移动到图片上时，显示相应的动画效果。\n（2）鼠标指针移动到第一张图片上时，将图片变为圆形。\n（3）鼠标指针移动到第二张图片上时，将图片逆时针旋转 60°。\n（4）鼠标指针移动到第三张图片上时，将图片顺时针旋转 360°。\n（5）鼠标指针移动到第四张图片上时，给图片添加阴影并且将照片逆时针旋转 10°。\n（6）鼠标指针移动到第五张图片上时，将图片逆时针旋转 360°。\n（7）鼠标指针移动到第六张图片上时，将图片放大 1.2 倍。",
+      "figures": [
+        {
+          "id": "图9-1",
+          "caption": "学院风景墙",
+          "detail": "地址栏 127.0.0.1:8848/chapter09/photos.html，2 行 3 列共 6 张校园风景照（教学楼、水映霞光、餐厅、学生公寓、秋、篮球场），其中偶数位 2/4/6 张默认微微顺时针倾斜 10°，下方自动浮现标题文字，每张悬停均有专属过渡变形动画。"
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "title": "9.2 知识准备",
+      "page": 142,
+      "subsections": [
+        {
+          "id": "9.2.1",
+          "title": "9.2.1 过渡属性",
+          "pages": [
+            142,
+            143,
+            144,
+            145,
+            146,
+            147
+          ],
+          "summary": "CSS3 动画三大核心属性是 transition（过渡）、transform（变形）和 animation（关键帧动画），可大量替代传统 JavaScript 或已淘汰的 Flash 动画。transition 是复合属性，包含 4 个子属性。",
+          "table_9_1": [
+            {
+              "property": "transition-property",
+              "values": "none | all | 指定属性名（逗号分隔）",
+              "desc": "指定哪些 CSS 属性参与平滑过渡（常用 all 表示所有发生变化的属性）"
+            },
+            {
+              "property": "transition-duration",
+              "values": "time（默认 0，单位 s 或 ms）",
+              "desc": "过渡动画总共花多长时间完成（如 0.5s 或 500ms）"
+            },
+            {
+              "property": "transition-timing-function",
+              "values": "ease（默认）| linear | ease-in | ease-out | ease-in-out | cubic-bezier()",
+              "desc": "速度曲线：ease 慢-快-慢，linear 匀速，ease-in 慢起步加速，ease-out 慢刹车，ease-in-out 两头慢"
+            },
+            {
+              "property": "transition-delay",
+              "values": "time（默认 0，单位 s 或 ms）",
+              "desc": "触发后先等多久才开始动"
+            },
+            {
+              "property": "transition",
+              "values": "property duration timing-function delay",
+              "desc": "综合简写：一行搞定，参数顺序不可颠倒！后两个参数可省略（默认 ease 与 0s）。"
+            }
+          ],
+          "key_notes": [
+            "利用 position: relative + overflow: hidden 搭配绝对定位遮罩层与 transition，可以零 JS 做出精美的鼠标滑入图文遮罩卡片（例 9-4）。"
+          ],
+          "figures": [
+            {
+              "id": "图9-2",
+              "caption": "鼠标指针未经过块元素时的预览效果"
+            },
+            {
+              "id": "图9-3",
+              "caption": "鼠标指针经过块元素时的预览效果"
+            },
+            {
+              "id": "图9-4",
+              "caption": "鼠标指针未经过块元素时的预览效果（多种过渡）"
+            },
+            {
+              "id": "图9-5",
+              "caption": "鼠标指针经过块元素时的预览效果（变圆加阴影）"
+            },
+            {
+              "id": "图9-6",
+              "caption": "鼠标指针未经过块元素时的效果（图像过渡）"
+            },
+            {
+              "id": "图9-7",
+              "caption": "鼠标指针经过块元素时的效果（换图变圆）"
+            },
+            {
+              "id": "图9-8",
+              "caption": "鼠标指针未经过图片时的效果（遮罩）"
+            },
+            {
+              "id": "图9-9",
+              "caption": "鼠标指针经过图片时的效果（遮罩滑出）"
+            }
+          ]
+        },
+        {
+          "id": "9.2.2",
+          "title": "9.2.2 变形属性",
+          "pages": [
+            148,
+            149,
+            150,
+            151
+          ],
+          "summary": "transform（改变、转换）支持对元素进行 2D 或 3D 变形。本章重点掌握 4 种核心 2D 变形函数，并与 transition 强强联合制作电商框内放大效果。",
+          "key_points": [
+            {
+              "term": "（1）translate(x, y) — 平移",
+              "desc": "按水平 x、垂直 y 重新定位元素（px 或 %），正数向右/下，负数向左/上；省略 y 默认为 0；也可单独写 translateX(x) / translateY(y)。"
+            },
+            {
+              "term": "（2）scale(x, y) — 缩放",
+              "desc": "纯数字倍数不加单位：>1 放大，0~1 缩小，负数会先翻转再缩放；省略 y 默认等于 x（等比例缩放）；也可单独写 scaleX(x) / scaleY(y)。"
+            },
+            {
+              "term": "（3）skew(x, y) — 倾斜",
+              "desc": "单位 deg（角度），正负表示不同斜拉方向；省略 y 默认 0；也可单独写 skewX(x) / skewY(y)。"
+            },
+            {
+              "term": "（4）rotate(angle) — 旋转",
+              "desc": "单位 deg（角度），正数顺时针旋转，负数逆时针旋转。"
+            }
+          ],
+          "figures": [
+            {
+              "id": "图9-10",
+              "caption": "通过translate()函数实现平移"
+            },
+            {
+              "id": "图9-11",
+              "caption": "通过scale()函数实现缩放"
+            },
+            {
+              "id": "图9-12",
+              "caption": "通过rotate()函数实现旋转"
+            },
+            {
+              "id": "图9-13",
+              "caption": "初始效果（淘宝图片放大）"
+            },
+            {
+              "id": "图9-14",
+              "caption": "鼠标指针移动到图片上时的放大效果"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "title": "9.3 任务实现",
+      "pages": [
+        151,
+        152,
+        153
+      ],
+      "subsections": [
+        {
+          "id": "9.3.1",
+          "title": "9.3.1 搭建学院风景墙页面结构",
+          "pages": [
+            151,
+            152
+          ],
+          "summary": "在 chapter09 新建 photos.html，用无序列表 <ul class=\"photos\"> 包裹 6 个 <li>，每个 <li> 放一个带 title 属性的 <a> 与对应图片（class 分别为 img1~img6）。巧用 title 属性，下一步在 CSS 中通过 a:after { content: attr(title); } 自动在照片下方生成说明文字！",
+          "figures": [
+            {
+              "id": "图9-15",
+              "caption": "照片墙页面结构"
+            }
+          ]
+        },
+        {
+          "id": "9.3.2",
+          "title": "9.3.2 定义学院风景墙页面 CSS 样式",
+          "pages": [
+            152,
+            153
+          ],
+          "summary": "让 6 个 240×240 的 <li> 左浮动组成 2 行 3 列（外框宽 880px，3×(240+40)=840px 留出右边距余量）；用 :nth-child(even) 让第 2、4、6 张照片默认旋转 10° 营造随意贴墙感；统一给 .photos img 加 transition: all 0.5s ease;，再分别为 .img1~.img6 编写 6 种风格各异的 :hover 变形与阴影效果！",
+          "figures": [
+            {
+              "id": "图9-16",
+              "caption": "鼠标指针移动到第二张图片上的效果"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "example_id": "example01",
+      "book_label": "例9-1 背景颜色过渡（子属性拆写与简写）",
+      "project_folder": "chapter09",
+      "filename": "example01.html",
+      "pages": [
+        143,
+        144
+      ],
+      "description": "分别用 4 个子属性设置 0.5 秒缓入缓出背景色过渡（红 #f00 → 蓝 #00f），并在 p144 演示等价的 1 行 transition 简写。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\" />\n\t<title>背景颜色过渡</title>\n\t<style type=\"text/css\">\n\t\t.box{\n\t\t\twidth:300px;\n\t\t\theight:300px;\n\t\t\tbackground-color:#f00;\n\t\t\tmargin:50px auto;\n\t\t\ttransition-property:background;          /* 设置应用过渡效果的属性 */\n\t\t\ttransition-duration:0.5s;                /* 过渡效果花费的时间 */\n\t\t\ttransition-timing-function:ease-in-out;  /* 过渡效果 */\n\t\t\ttransition-delay:0s;                     /* 过渡效果的延迟时间 */\n\t\t}\n\t\t.box:hover{                                  /* 设置鼠标指针移动到块元素上时的状态 */\n\t\t\tbackground:#00f;                         /* 改变背景颜色 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"box\">过渡属性</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 12,
+          "code": "\t\t\ttransition-property:background;",
+          "comment": "指定只对背景色变化做过渡补帧。"
+        },
+        {
+          "line": 13,
+          "code": "\t\t\ttransition-duration:0.5s;",
+          "comment": "变色过程花费 0.5 秒完成。"
+        },
+        {
+          "line": 14,
+          "code": "\t\t\ttransition-timing-function:ease-in-out;",
+          "comment": "两头慢、中间快的丝滑节奏曲线。"
+        },
+        {
+          "line": 15,
+          "code": "\t\t\ttransition-delay:0s;",
+          "comment": "鼠标一碰立刻触发，0 秒延迟（简写为 transition: background 0.5s ease-in-out; 可省略 0s）。"
+        }
+      ],
+      "variants": [
+        {
+          "label": "p144 一行简写变体",
+          "note": "把 4 行子属性合并为一句 `transition: background 0.5s ease-in-out;`（末尾 0s 默认可省）。"
+        }
+      ],
+      "code_number": "例 9-1",
+      "section_code": "9.2.1",
+      "title": "背景颜色过渡",
+      "file_name": "example01.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example02",
+      "book_label": "例9-2 多种过渡效果（方变圆+换色+阴影）",
+      "project_folder": "chapter09",
+      "filename": "example02.html",
+      "pages": [
+        144,
+        145
+      ],
+      "description": "使用 transition: all 1s ease-in; 在悬停时同步丝滑过渡边框色、背景色、圆角（150px 变正圆）与盒子阴影。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>多种过渡效果</title>\n\t<style type=\"text/css\">\n\t\t.box{\n\t\t\twidth:300px;\n\t\t\theight:300px;\n\t\t\tbackground-color:#FF0000;\n\t\t\tborder:3px #0f0 solid;\n\t\t\tmargin:50px auto;\n\t\t\ttransition:all 1s ease-in;  /* 设置应用过渡效果的是所有属性，花费的时间为 1s，过渡效果是慢速开始、逐渐加快的 */\n\t\t}\n\t\t.box:hover{\n\t\t\tborder:3px solid #f00;\n\t\t\tbackground-color:#0f0;\n\t\t\tborder-radius:150px;\n\t\t\tbox-shadow:5px 5px 10px #000;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"box\"></div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 13,
+          "code": "\t\t\ttransition:all 1s ease-in;",
+          "comment": "all 表示只要 :hover 里发生变化的属性，全部一起在 1 秒内慢启加速过渡！"
+        },
+        {
+          "line": 18,
+          "code": "\t\t\tborder-radius:150px;",
+          "comment": "300×300 正方形配 150px（50%）圆角，悬停时从正方形丝滑滚成大绿圆！"
+        }
+      ],
+      "code_number": "例 9-2",
+      "section_code": "9.2.1",
+      "title": "多种过渡效果",
+      "file_name": "example02.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example03",
+      "book_label": "例9-3 图像的过渡效果（悬停换图变圆）",
+      "project_folder": "chapter09",
+      "filename": "example03.html",
+      "pages": [
+        145,
+        146
+      ],
+      "description": "悬停时同步切换背景图（pic1.jpg → pic2.jpg）、边框改黄色并切为 50% 圆形。",
+      "required_assets": [
+        "images/pic1.jpg",
+        "images/pic2.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>图像的过渡效果</title>\n\t<style type=\"text/css\">\n\t\t.photo{\n\t\t\twidth:300px;\n\t\t\theight:300px;\n\t\t\tborder:3px solid #FF0000;\n\t\t\tmargin:50px auto;\n\t\t\tbackground: url(images/pic1.jpg) no-repeat center center;\n\t\t\ttransition:all 0.5s ease-in-out;  /* 过渡效果 */\n\t\t}\n\t\t.photo:hover{\n\t\t\tbackground: url(images/pic2.jpg) no-repeat center center;\n\t\t\tborder:3px solid #ff0;\n\t\t\tborder-radius:50%;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"photo\"></div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 13,
+          "code": "\t\t\ttransition:all 0.5s ease-in-out;",
+          "comment": "0.5 秒双向丝滑切换圆角、边框与背景图。"
+        },
+        {
+          "line": 18,
+          "code": "\t\t\tborder-radius:50%;",
+          "comment": "用 50% 替代写死 150px，不管图片改成多大都能完美变正圆！"
+        }
+      ],
+      "code_number": "例 9-3",
+      "section_code": "9.2.1",
+      "title": "图像的过渡效果",
+      "file_name": "example03.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example04",
+      "book_label": "例9-4 图片遮罩效果（含勘误修正 .box 选择器）",
+      "project_folder": "chapter09",
+      "filename": "example04.html",
+      "pages": [
+        146,
+        147
+      ],
+      "description": "父盒子相对定位+overflow:hidden 裁切，半透明黑色遮罩初始藏在顶部框外（top:-250px），鼠标悬停丝滑垂落显示文字和关注按钮。（已修正原书 p146–147 印刷空格勘误 `. box` → `.box`）",
+      "required_assets": [
+        "images/shuiguo.png",
+        "images/jiantou.png",
+        "images/anniu.png"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>图片遮罩效果</title>\n\t<style type=\"text/css\">\n\t\t.box {\n\t\t\twidth: 266px;\n\t\t\theight: 250px;\n\t\t\tborder: 1px solid #ccc;\n\t\t\tbackground: url(images/shuiguo.png) 0 0 no-repeat;\n\t\t\tmargin: 20px auto;\n\t\t\tposition: relative;               /* 相对定位 */\n\t\t\toverflow: hidden;                 /* 隐藏溢出的内容 */\n\t\t}\n\t\t.box hgroup {                         /* 定义遮罩属性 */\n\t\t\tposition: absolute;               /* 绝对定位 */\n\t\t\tleft: 0;\n\t\t\ttop: -250px;                      /* 在块元素的上方，不可见 */\n\t\t\twidth: 266px;\n\t\t\theight: 250px;\n\t\t\tbackground: rgba(0, 0, 0, 0.5);   /* 半透明 */\n\t\t\ttransition: all 0.5s ease-in;     /* 放在常态可让移入和移出都有平滑动画 */\n\t\t}\n\t\t.box:hover hgroup {\n\t\t\tposition: absolute;               /* 绝对定位 */\n\t\t\tleft: 0;\n\t\t\ttop: 0;\n\t\t\ttransition: all 0.5s ease-in;     /* 过渡效果 */\n\t\t}\n\t\t.box hgroup h2:nth-child(1) {         /* 设置第一个 h2 元素的样式（已修正原书 . box 空格勘误） */\n\t\t\tfont-size: 22px;\n\t\t\ttext-align: center;\n\t\t\tcolor: #fff;\n\t\t\tfont-weight: normal;\n\t\t\tmargin-top: 58px;\n\t\t}\n\t\t.box hgroup h2:nth-child(2) {         /* 设置第二个 h2 元素的样式 */\n\t\t\tfont-size: 14px;\n\t\t\ttext-align: center;\n\t\t\tcolor: #fff;\n\t\t\tfont-weight: normal;\n\t\t\tmargin-top: 15px;\n\t\t}\n\t\t.box hgroup h2:nth-child(3) {         /* 设置第三个 h2 元素的样式 */\n\t\t\twidth: 26px;\n\t\t\theight: 26px;\n\t\t\tmargin-left: 120px;\n\t\t\tmargin-top: 15px;\n\t\t\tbackground: url(images/jiantou.png) 0 0 no-repeat;\n\t\t}\n\t\t.box hgroup h2:nth-child(4) {         /* 设置第四个 h2 元素的样式 */\n\t\t\twidth: 75px;\n\t\t\theight: 22px;\n\t\t\tmargin-left: 95px;\n\t\t\tmargin-top: 25px;\n\t\t\tbackground: url(images/anniu.png) 0 0 no-repeat;\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div class=\"box\">\n\t\t<hgroup>\n\t\t\t<h2>一品水果 唇齿留香</h2>\n\t\t\t<h2>泰国黑金刚莲雾</h2>\n\t\t\t<h2></h2>\n\t\t\t<h2></h2>\n\t\t</hgroup>\n\t</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 13,
+          "code": "\t\t\tposition: relative; overflow: hidden;",
+          "comment": "黄金遮罩母体：relative 给子遮罩当坐标原点，overflow: hidden 把藏在框外的遮罩剪掉看不见！"
+        },
+        {
+          "line": 19,
+          "code": "\t\t\ttop: -250px;",
+          "comment": "初始把 250px 高的遮罩正好藏在盒子正上方隐身待命。"
+        },
+        {
+          "line": 22,
+          "code": "\t\t\tbackground: rgba(0, 0, 0, 0.5);",
+          "comment": "50% 半透明黑纱，既看得清下面水果，又衬托白色文字。"
+        },
+        {
+          "line": 28,
+          "code": "\t\t\ttop: 0;",
+          "comment": "鼠标移入 .box 时，遮罩垂直下拉到 top: 0 完整盖住卡片！"
+        },
+        {
+          "line": 31,
+          "code": "\t\t.box hgroup h2:nth-child(1) {",
+          "comment": "【勘误提示】原书 p146–147 印成了 `. box`（多了空格会失效），这里已修正为 `.box`。"
+        }
+      ],
+      "code_number": "例 9-4",
+      "section_code": "9.2.1",
+      "title": "图片遮罩效果",
+      "file_name": "example04.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example05",
+      "book_label": "例9-5 2D 平移效果 translate(x, y)",
+      "project_folder": "chapter09",
+      "filename": "example05.html",
+      "pages": [
+        148
+      ],
+      "description": "使用 transform: translate(100px, 30px) 将第二个 100×100 方块向右平移 100px、向下平移 30px。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>平移效果</title>\n\t<style type=\"text/css\">\n\t\tdiv {\n\t\t\twidth: 100px;\n\t\t\theight: 100px;\n\t\t\tbackground-color: lightcoral;\n\t\t}\n\t\t#box2{\n\t\t\ttransform: translate(100px,30px);  /* 设置水平向右移动 100px，垂直向下移动 30px */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div id=\"box1\">原始效果</div>\n\t<div id=\"box2\">平移效果</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 13,
+          "code": "\t\t\ttransform: translate(100px,30px);",
+          "comment": "第 1 个值管左右（正右负左），第 2 个值管上下（正下负上）。"
+        }
+      ],
+      "code_number": "例 9-5",
+      "section_code": "9.2.2",
+      "title": "2D 平移效果 translate()",
+      "file_name": "example05.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example06",
+      "book_label": "例9-6 2D 缩放效果 scale(x, y)",
+      "project_folder": "chapter09",
+      "filename": "example06.html",
+      "pages": [
+        149
+      ],
+      "description": "通过 scale(2, 1.2) 将红块非等比放大，通过 scale(0.5) 将蓝块等比缩小为原来的一半。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>缩放效果</title>\n\t<style type=\"text/css\">\n\t\tdiv {\n\t\t\twidth: 100px;\n\t\t\theight: 100px;\n\t\t\tbackground-color:rgba(255,0,0,0.5);\n\t\t}\n\t\t#box2{\n\t\t\tposition: absolute;\n\t\t\tleft: 100px;\n\t\t\ttop: 150px;\n\t\t\tbackground-color: red;\n\t\t\ttransform: scale(2,1.2);  /* 设置宽度放大 2 倍，高度放大 1.2 倍 */\n\t\t}\n\t\t#box3{\n\t\t\tposition: absolute;\n\t\t\tleft: 260px;\n\t\t\ttop: 150px;\n\t\t\tbackground-color: blue;\n\t\t\ttransform: scale(0.5);    /* 宽度和高度均缩小为原来的一半 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div id=\"box1\">原始效果</div>\n\t<div id=\"box2\">放大效果</div>\n\t<div id=\"box3\">缩小效果</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 17,
+          "code": "\t\t\ttransform: scale(2,1.2);",
+          "comment": "宽变 2 倍、高变 1.2 倍（注意倍数绝对不写 px 等单位！）。"
+        },
+        {
+          "line": 24,
+          "code": "\t\t\ttransform: scale(0.5);",
+          "comment": "只写 1 个数时宽高同时等比缩小到 0.5 倍。"
+        }
+      ],
+      "code_number": "例 9-6",
+      "section_code": "9.2.2",
+      "title": "2D 缩放效果 scale()",
+      "file_name": "example06.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example07",
+      "book_label": "例9-7 2D 旋转效果 rotate(angle)",
+      "project_folder": "chapter09",
+      "filename": "example07.html",
+      "pages": [
+        150
+      ],
+      "description": "使用 transform: rotate(45deg) 将第二个方块顺时针旋转 45 度变成菱形。",
+      "required_assets": [],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>旋转效果</title>\n\t<style type=\"text/css\">\n\t\tdiv {\n\t\t\twidth: 100px;\n\t\t\theight: 100px;\n\t\t\tbackground-color: lightcoral;\n\t\t}\n\t\t#box2{\n\t\t\ttransform: rotate(45deg);  /* 顺时针旋转 45° */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div id=\"box1\">原始效果</div>\n\t<div id=\"box2\">旋转效果</div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 13,
+          "code": "\t\t\ttransform: rotate(45deg);",
+          "comment": "旋转角度必须写单位 deg；正数顺时针，负数（如 -45deg）逆时针。"
+        }
+      ],
+      "code_number": "例 9-7",
+      "section_code": "9.2.2",
+      "title": "2D 旋转效果 rotate()",
+      "file_name": "example07.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "example08",
+      "book_label": "例9-8 淘宝衣服图片框内放大效果",
+      "project_folder": "chapter09",
+      "filename": "example08.html",
+      "pages": [
+        150,
+        151
+      ],
+      "description": "将 overflow: hidden、transition 与 transform: scale(1.3) 三剑合璧，实现电商网站最经典的鼠标悬停图片框内平滑放大。",
+      "required_assets": [
+        "images/clothes.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"UTF-8\">\n\t<title>淘宝衣服图片放大效果</title>\n\t<style>\n\t\t* {\n\t\t\tmargin: 0;\n\t\t\tpadding: 0;\n\t\t\tborder:0;\n\t\t}\n\t\tdiv {\n\t\t\twidth: 200px;\n\t\t\theight:200px;\n\t\t\tmargin: 50px auto;\n\t\t\toverflow: hidden;\n\t\t}\n\t\tdiv img {\n\t\t\ttransition: all 1s;      /* 设置过渡效果 */\n\t\t}\n\t\tdiv:hover img {\n\t\t\ttransform: scale(1.3);   /* 图片放大 1.3 倍 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<div><a href=\"\"><img src=\"images/clothes.jpg\" width=\"200\" height=\"200\" alt=\"\"></a></div>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 16,
+          "code": "\t\t\toverflow: hidden;",
+          "comment": "电商放大镜灵魂！把放大超出 200×200 相框的部分裁掉，画面看起来就像镜头推近特写一样高级！"
+        },
+        {
+          "line": 19,
+          "code": "\t\t\ttransition: all 1s;",
+          "comment": "写在常态 div img 上，移入 1 秒放大、移出 1 秒缩回，来回都顺滑！"
+        },
+        {
+          "line": 22,
+          "code": "\t\t\ttransform: scale(1.3);",
+          "comment": "悬停时图片放大到 1.3 倍。"
+        }
+      ],
+      "code_number": "例 9-8",
+      "section_code": "9.2.2",
+      "title": "淘宝衣服图片框内放大效果",
+      "file_name": "example08.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    },
+    {
+      "example_id": "photos",
+      "book_label": "9.3 任务实现：制作学院风景墙页面（核心主案例）",
+      "project_folder": "chapter09",
+      "filename": "photos.html",
+      "pages": [
+        151,
+        152,
+        153
+      ],
+      "description": "任务 9 最终成品：2 行 3 列 6 张学院风景照，偶数照片默认俏皮倾斜 10°，伪元素 attr(title) 自动渲染照片标题，每张照片悬停拥有独立 CSS3 过渡与变形特效。",
+      "required_assets": [
+        "images/photo1.jpg",
+        "images/photo2.jpg",
+        "images/photo3.jpg",
+        "images/photo4.jpg",
+        "images/photo5.jpg",
+        "images/photo6.jpg"
+      ],
+      "source_code": "<!DOCTYPE html>\n<html>\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>学院风景墙</title>\n\t<style type=\"text/css\">\n\t\tbody,ul,li,img {\n\t\t\tpadding: 0;\n\t\t\tborder: 0;\n\t\t\tmargin: 0;\n\t\t}\n\t\tul,li {\n\t\t\tlist-style: none;\n\t\t}\n\t\t.photos {                                    /* ul 的样式 */\n\t\t\twidth: 880px;\n\t\t\theight: 520px;\n\t\t\tmargin: 50px auto;\n\t\t}\n\t\t.photos li {\n\t\t\tfloat: left;\n\t\t\twidth: 240px;\n\t\t\theight: 240px;\n\t\t\tmargin-left: 40px;\n\t\t\tmargin-bottom: 40px;\n\t\t}\n\t\t.photos li a {\n\t\t\tdisplay: inline-block;                   /* 转换为行内块元素 */\n\t\t\twidth: 240px;\n\t\t\theight: 240px;\n\t\t\tcolor: #333;\n\t\t\ttext-align: center;\n\t\t\ttext-decoration: none;\n\t\t}\n\t\t.photos a:after {\n\t\t\tcontent: attr(title);                    /* 把 title 属性值显示到超链接的后面 */\n\t\t}\n\t\t.photos li:nth-child(even) a {               /* 第偶数个元素的样式 */\n\t\t\ttransform: rotate(10deg);                /* 顺时针旋转 10° */\n\t\t}\n\t\t.photos img {\n\t\t\twidth: 240px;\n\t\t\theight: 240px;\n\t\t\ttransition: all 0.5s ease;               /* 过渡效果 */\n\t\t}\n\t\t.photos li:hover .img1 {\n\t\t\tborder-radius: 50%;                      /* 第一张图片变为圆形 */\n\t\t}\n\t\t.photos li:hover .img2 {\n\t\t\tborder: 3px solid #ff0;\n\t\t\ttransform: rotate(-60deg);               /* 第二张图片逆时针旋转 60° */\n\t\t}\n\t\t.photos li:hover .img3 {\n\t\t\ttransform: rotate(360deg);               /* 第三张图片顺时针旋转 360° */\n\t\t}\n\t\t.photos li:hover .img4 {\n\t\t\tbox-shadow: 10px 10px 10px #333;         /* 第四张图片添加阴影 */\n\t\t\ttransform: rotate(-10deg);               /* 第四张图片逆时针旋转 10° */\n\t\t}\n\t\t.photos li:hover .img5 {\n\t\t\ttransform: rotate(-360deg);              /* 第五张图片逆时针旋转 360° */\n\t\t}\n\t\t.photos li:hover .img6 {\n\t\t\ttransform: scale(1.2);                   /* 第六张图片放大 1.2 倍 */\n\t\t}\n\t</style>\n</head>\n<body>\n\t<ul class=\"photos\">\n\t\t<li><a href=\"images/photo1.jpg\" title=\" 教学楼\"><img src=\"images/photo1.jpg\" alt=\"教学楼\" class=\"img1\"></a></li>\n\t\t<li><a href=\"images/photo2.jpg\" title=\"水映霞光\"><img src=\"images/photo2.jpg\" alt=\"水映霞光\" class=\"img2\"></a></li>\n\t\t<li><a href=\"images/photo3.jpg\" title=\"餐厅\"><img src=\"images/photo3.jpg\" alt=\"餐厅\" class=\"img3\"></a></li>\n\t\t<li><a href=\"images/photo4.jpg\" title=\" 学生公寓\"><img src=\"images/photo4.jpg\" alt=\"学生公寓\" class=\"img4\"></a></li>\n\t\t<li><a href=\"images/photo5.jpg\" title=\" 秋 \"><img src=\"images/photo5.jpg\" alt=\"秋\" class=\"img5\"></a></li>\n\t\t<li><a href=\"images/photo6.jpg\" title=\" 篮球场 \"><img src=\"images/photo6.jpg\" alt=\"篮球场\" class=\"img6\"></a></li>\n\t</ul>\n</body>\n</html>",
+      "annotated_lines": [
+        {
+          "line": 36,
+          "code": "\t\t.photos a:after { content: attr(title); }",
+          "comment": "妙招！伪元素 a:after 自动读取 <a> 的 title 属性文字，不用额外写 6 个 <p> 标签就能在照片底下显示地名！"
+        },
+        {
+          "line": 39,
+          "code": "\t\t.photos li:nth-child(even) a { transform: rotate(10deg); }",
+          "comment": "选中第 2、4、6 张偶数卡片，默认歪 10° 贴在墙上，像手工拍立得照片墙！"
+        },
+        {
+          "line": 44,
+          "code": "\t\t\ttransition: all 0.5s ease;",
+          "comment": "统一给全部 6 张图片装上 0.5 秒丝滑变速器，后面每张图的 hover 变化全自动带动画！"
+        },
+        {
+          "line": 47,
+          "code": "\t\t.photos li:hover .img1 { border-radius: 50%; }",
+          "comment": "图1 悬停：变圆形。"
+        },
+        {
+          "line": 51,
+          "code": "\t\t\ttransform: rotate(-60deg);",
+          "comment": "图2 悬停：加黄框并逆时针转 60°。"
+        },
+        {
+          "line": 54,
+          "code": "\t\t.photos li:hover .img3 { transform: rotate(360deg); }",
+          "comment": "图3 悬停：顺时针旋转一整圈 360°！"
+        },
+        {
+          "line": 58,
+          "code": "\t\t\tbox-shadow: 10px 10px 10px #333; transform: rotate(-10deg);",
+          "comment": "图4 悬停：加立体阴影并逆时针回正 10°（抵消外层 +10° 倾斜）！"
+        },
+        {
+          "line": 64,
+          "code": "\t\t.photos li:hover .img6 { transform: scale(1.2); }",
+          "comment": "图6 悬停：放大 1.2 倍扑面而来。"
+        }
+      ],
+      "auto_check_rules": [
+        {
+          "id": "has_transition",
+          "label": "为 .photos img 设置平滑过渡 transition",
+          "check": "img transitionDuration > 0"
+        },
+        {
+          "id": "has_six_photos",
+          "label": "包含 6 张风景照片（.img1 ~ .img6）",
+          "check": ".photos img length === 6"
+        },
+        {
+          "id": "has_attr_title",
+          "label": "使用 :after 与 attr(title) 自动渲染照片标题",
+          "check": "css includes attr(title)"
+        },
+        {
+          "id": "has_hover_transforms",
+          "label": "定义旋转（rotate）、缩放（scale）与圆角（border-radius）悬停特效",
+          "check": "css includes rotate && scale && 50%"
+        }
+      ],
+      "code_number": "任务 9.3 实现",
+      "section_code": "9.3",
+      "title": "制作学院风景墙页面",
+      "file_name": "photos.html",
+      "has_external_css": false,
+      "css_file_name": "",
+      "css_source_code": ""
+    }
+  ],
+  "lab_config": {
+    "lab_type": "transition-transform-playground",
+    "title": "过渡曲线与 2D 变形照片墙操场",
+    "subtitle": "实时拨动旋转角度、缩放倍数与过渡时长，直观对比 ease / linear / cubic-bezier 弹性手感",
+    "default_preset_id": "task09-book-photos",
+    "presets": [
+      {
+        "id": "task09-book-photos",
+        "example_id": "photos",
+        "name": "原书 P151–153 · photos.html（6 图学院风景墙）",
+        "file_name": "photos.html",
+        "css_file_name": "",
+        "description": "把鼠标依次扫过 6 张学院风景照体验 6 种变形特效，再拖滑块自定义过渡秒数和偶数照片倾斜角！",
+        "default_xray_on": false,
+        "has_box_sizing_toggle": false,
+        "assets_included": [
+          "photo1.jpg",
+          "photo2.jpg",
+          "photo3.jpg",
+          "photo4.jpg",
+          "photo5.jpg",
+          "photo6.jpg"
+        ],
+        "sliders": [
+          {
+            "id": "photo-duration",
+            "label": "过渡时长 (transition-duration)",
+            "cssProperty": "transition-duration",
+            "cssSelector": ".photos img",
+            "unit": "s",
+            "min": 0.1,
+            "max": 2.0,
+            "step": 0.1,
+            "defaultValue": 0.5,
+            "plainTip": "调到 0.1s 像闪电快闪，0.5s 最顺眼，1.5s 变电影慢动作",
+            "highlightKeyword": "transition:"
+          },
+          {
+            "id": "photo-size",
+            "label": "照片边长 (img width/height)",
+            "cssProperty": "width",
+            "cssSelector": ".photos img",
+            "unit": "px",
+            "min": 140,
+            "max": 260,
+            "step": 10,
+            "defaultValue": 240,
+            "plainTip": "调节每张风景照的大小",
+            "highlightKeyword": "width:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t9-transition",
+            "label": "在常态 .photos img 中保留 transition 过渡属性",
+            "hint": "transition: all 0.5s ease;",
+            "type": "source-contains",
+            "expected": "transition:"
+          },
+          {
+            "id": "t9-rotate",
+            "label": "包含 rotate() 旋转变形函数",
+            "hint": "如 transform: rotate(360deg);",
+            "type": "source-contains",
+            "expected": "rotate("
+          },
+          {
+            "id": "t9-scale",
+            "label": "包含 scale() 缩放变形函数",
+            "hint": "如 transform: scale(1.2);",
+            "type": "source-contains",
+            "expected": "scale("
+          },
+          {
+            "id": "t9-six",
+            "label": "完整展示 6 张学院风景卡片",
+            "hint": "保留 6 个 <li>",
+            "type": "tag-exists",
+            "selector": ".img6"
+          }
+        ],
+        "has_external_css": false
+      },
+      {
+        "id": "task09-book-ex08",
+        "example_id": "example08",
+        "name": "原书例 9-8 · example08.html（淘宝框内放大镜）",
+        "file_name": "example08.html",
+        "css_file_name": "",
+        "description": "试试删掉 overflow: hidden 看看图片撑破相框有多尴尬，再恢复它感受专业电商质感！",
+        "default_xray_on": false,
+        "has_box_sizing_toggle": false,
+        "assets_included": [
+          "clothes.jpg"
+        ],
+        "sliders": [
+          {
+            "id": "ex08-dur",
+            "label": "放大过渡时长",
+            "cssProperty": "transition-duration",
+            "cssSelector": "div img",
+            "unit": "s",
+            "min": 0.2,
+            "max": 2.0,
+            "step": 0.1,
+            "defaultValue": 1.0,
+            "plainTip": "推荐 0.4s~0.6s 手感最利落",
+            "highlightKeyword": "transition:"
+          }
+        ],
+        "challenge_rules": [
+          {
+            "id": "t9-overflow",
+            "label": "父盒子启用 overflow: hidden 裁切溢出",
+            "hint": "overflow: hidden;",
+            "type": "css-exact",
+            "selector": "div",
+            "property": "overflow",
+            "expected": "hidden"
+          }
+        ],
+        "has_external_css": false
+      }
+    ]
+  },
+  "task_summary": {
+    "pages": [
+      153,
+      154
+    ],
+    "text": "本任务介绍了 CSS3 中制作动画的过渡属性和变形属性，利用这些属性能制作过渡、变形等动画效果。",
+    "mindmap": {
+      "root": "任务9 制作学院风景墙页面",
+      "branches": [
+        {
+          "name": "过渡属性",
+          "items": [
+            "transition: 过渡属性 过渡时间 速度曲线 延迟时间"
+          ]
+        },
+        {
+          "name": "变形属性 — transform",
+          "items": [
+            "translate(x,y): 平移",
+            "scale(x,y): 缩放",
+            "skew(x,y): 倾斜",
+            "rotate(angle): 旋转"
+          ]
+        }
+      ]
+    }
+  },
+  "exercises": {
+    "pages": [
+      154
+    ],
+    "single_choice": [
+      {
+        "number": 1,
+        "question": "transition-timing-function 属性定义过渡效果的速度曲线，其默认值为（ ）。",
+        "options": {
+          "A": "ease",
+          "B": "linear",
+          "C": "ease-in",
+          "D": "ease-out"
+        },
+        "answer": "A",
+        "explanation": "默认值是 ease（慢速起步、中间变快、最后慢速刹车），比全程匀速的 linear 更贴近自然界物体的真实运动规律。"
+      },
+      {
+        "number": 2,
+        "question": "在 2D 变形中，指定元素顺时针旋转 18° 的函数是（ ）。",
+        "options": {
+          "A": "rotateX()",
+          "B": "rotateY()",
+          "C": "rotate(18deg)",
+          "D": "rotate(-18deg)"
+        },
+        "answer": "C",
+        "explanation": "2D 平面旋转函数是 rotate(角度)，正数代表顺时针，负数代表逆时针；rotateX/Y 是 3D 立体翻转函数。"
+      },
+      {
+        "number": 3,
+        "question": "用于定义过渡开始前将会延迟 2s，然后才开始执行的代码是（ ）。",
+        "options": {
+          "A": "transition-duration:2s;",
+          "B": "transition-timing-function:2s;",
+          "C": "transition-delay:2s;",
+          "D": "transition-property:2s;"
+        },
+        "answer": "C",
+        "explanation": "delay 就是“延迟/推迟”的意思；duration 是动画一共播多久（持续时间），别和 delay 搞混了！"
+      },
+      {
+        "number": 4,
+        "question": "设定应用过渡效果的属性是 border、过渡时间是 2s、速度曲线是 ease、延迟时间是 1s 的代码为（ ）。",
+        "options": {
+          "A": "transition:border 2s ease 1s;",
+          "B": "transition: 2s border ease 1s;",
+          "C": "transition: ease 1s border 2s;",
+          "D": "以上都可以;"
+        },
+        "answer": "A",
+        "explanation": "按原书 p143–144 规范，transition 简写严格遵循「属性 → 过渡时间 → 速度曲线 → 延迟时间」的顺序：border 2s ease 1s！尤其注意第一个时间 2s 是持续时间、第二个时间 1s 才是延迟时间，C 把 1s 放前面变成了持续 1s 延迟 2s。"
+      },
+      {
+        "number": 5,
+        "question": "下列选项中，用于定义变形效果是放大为原来的 1.3 倍的代码是（ ）。",
+        "options": {
+          "A": "scale(1.3);",
+          "B": "translate(1.3);",
+          "C": "skew(1.3);",
+          "D": "rotate(1.3);"
+        },
+        "answer": "A",
+        "explanation": "scale 负责缩放且直接填纯倍数 1.3（不需要写单位）；translate 要写长度单位，skew 和 rotate 要写 deg 角度单位。"
+      }
+    ],
+    "true_false": [
+      {
+        "number": 1,
+        "statement": "CSS3 变形是一系列效果的集合，如平移、旋转、缩放和倾斜等，每个效果都被称作变形效果。",
+        "answer": true,
+        "explanation": "正确！transform 属性可以通过不同的变形函数组合实现平移、旋转、缩放、倾斜等丰富视觉变化。"
+      },
+      {
+        "number": 2,
+        "statement": "利用 transition 属性可以同时设置元素的过渡属性、过渡时间、速度曲线和延迟时间。",
+        "answer": true,
+        "explanation": "正确！transition 是一个复合属性，一行就能把四个子属性全部配齐。"
+      },
+      {
+        "number": 3,
+        "statement": "利用 transform 属性的 translate() 函数可以实现元素的平移效果。",
+        "answer": true,
+        "explanation": "正确！translate(x, y) 专门控制元素在水平和垂直方向上的位移。"
+      }
+    ]
+  },
+  "practice": {
+    "id": "实训9",
+    "pages": [
+      155,
+      156
+    ],
+    "qr_code_label": "9-5: 实训9参考步骤",
+    "objectives": [
+      "掌握过渡属性、变形属性的使用。",
+      "熟练使用 CSS 相关属性创建动画效果。"
+    ],
+    "tasks": [
+      "创建网页（图 9-18，chapter09/exercise01.html），在大图像的中心位置显示小图像：大盒子包小盒子，分别设背景图，利用 transform 的 translate() 平移效果将圆形小盒子移到大盒子正中心。",
+      "利用 transition 属性和 transform 属性实现导航条翻转效果（图 9-19、图 9-20，chapter09/exercise02.html）：包含“UI设计培训、PHP培训、网络营销培训、前端开发培训、C++培训、iOS培训、Android培训、云计算培训”8 个导航项，鼠标悬停时导航项平滑旋转/翻转高亮。"
+    ],
+    "summary_questions": [
+      {
+        "q": "写出使用过渡属性的格式和变形属性的常用函数。",
+        "a": "过渡属性格式：`transition: property duration timing-function delay;`（如 `transition: all 0.5s ease 0s;`）。变形属性 `transform` 的 4 个常用 2D 函数：`translate(x, y)` 平移、`scale(x, y)` 缩放、`rotate(angle)` 旋转、`skew(x, y)` 倾斜。"
+      }
+    ],
+    "starter_filename": "exercise02.html",
+    "reference_code": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n\t<meta charset=\"utf-8\">\n\t<title>翻转导航条</title>\n\t<style type=\"text/css\">\n\t\tbody, ul, li { margin: 0; padding: 0; list-style: none; }\n\t\t.nav {\n\t\t\twidth: 880px;\n\t\t\tmargin: 60px auto;\n\t\t\toverflow: hidden;\n\t\t\tborder-radius: 6px;\n\t\t\tbackground: #d9d9d9;\n\t\t}\n\t\t.nav li {\n\t\t\tfloat: left;\n\t\t\twidth: 110px;\n\t\t\theight: 42px;\n\t\t\tline-height: 42px;\n\t\t\ttext-align: center;\n\t\t\tfont-family: \"微软雅黑\", sans-serif;\n\t\t\tfont-size: 13px;\n\t\t}\n\t\t.nav li a {\n\t\t\tdisplay: block;\n\t\t\tcolor: #333;\n\t\t\ttext-decoration: none;\n\t\t\ttransition: all 0.5s ease;\n\t\t}\n\t\t.nav li a:hover {\n\t\t\tbackground: #4a6b5d;\n\t\t\tcolor: #fff;\n\t\t\ttransform: rotateY(360deg);\n\t\t}\n\t</style>\n</head>\n<body>\n\t<ul class=\"nav\">\n\t\t<li><a href=\"#\">UI设计培训</a></li>\n\t\t<li><a href=\"#\">PHP培训</a></li>\n\t\t<li><a href=\"#\">网络营销培训</a></li>\n\t\t<li><a href=\"#\">前端开发培训</a></li>\n\t\t<li><a href=\"#\">C++培训</a></li>\n\t\t<li><a href=\"#\">iOS培训</a></li>\n\t\t<li><a href=\"#\">Android培训</a></li>\n\t\t<li><a href=\"#\">云计算培训</a></li>\n\t</ul>\n</body>\n</html>",
+    "acceptance_checklist": [
+      "第 1 题用 transform: translate(...) 把小图盒子精准平移到大图盒子正中",
+      "第 2 题导航条同时配置 transition（写在常态 a 上）和 hover 时的 transform 翻转效果",
+      "鼠标移入和移出均流畅不生硬"
+    ]
+  },
+  "extended_reading": {
+    "title": "HTML5 的 canvas 元素",
+    "pages": [
+      156
+    ],
+    "summary": "canvas 是 HTML5 新增的“网页画布”元素，配合 JavaScript 的 2D API 可以在网页上自由绘制路径、矩形、圆形、图表、动画甚至实时视频处理。canvas 本身只是一块空白画板，所有落笔画图动作都必须通过 JavaScript 获取 `getContext(\"2d\")` 绘图环境后完成。",
+    "rules": [
+      "第一步（HTML 搭画板）：`<canvas id=\"myCanvas\" width=\"200\" height=\"100\"></canvas>` 规定画布 id 与宽高。",
+      "第二步（JS 拿画笔）：`var c = document.getElementById(\"myCanvas\"); var cxt = c.getContext(\"2d\");`。",
+      "第三步（选颜色画矩形）：`cxt.fillStyle = \"#FF0000\"; cxt.fillRect(0, 0, 150, 75);` 在左上角画出 150×75 红色实心矩形。"
+    ]
+  },
+  "common_pitfalls": [
+    {
+      "id": "pitfall_09_transition_in_hover",
+      "title": "鼠标移上去很丝滑，一移开瞬间“啪”地弹回原状！",
+      "bad_code": ".card:hover {\n  transform: scale(1.2);\n  transition: all 0.5s;\n} /* transition 错写在了 :hover 里！ */",
+      "good_code": ".card {\n  transition: all 0.5s ease;\n}\n.card:hover {\n  transform: scale(1.2);\n}",
+      "symptom": "进场动画很优雅，退出动画完全消失，画面生硬闪跳。",
+      "fix_tip": "永远把 `transition` 写在元素本身（常态）里！这样无论是进入 `:hover` 还是离开恢复常态，补帧师都会全程上班。"
+    },
+    {
+      "id": "pitfall_09_multiple_transform_overwrite",
+      "title": "写了两个 transform，结果前面那个被后面的吞掉了！",
+      "bad_code": ".img:hover {\n  transform: rotate(15deg);\n  transform: scale(1.2); /* 覆盖了上面的旋转！ */ \n}",
+      "good_code": ".img:hover {\n  transform: rotate(15deg) scale(1.2);\n}",
+      "symptom": "想让图片边放大边旋转，结果只放大了根本没转。",
+      "fix_tip": "同一条规则里写两次 `transform` 后者会直接覆盖前者！多种变形要写在同一行里，用空格隔开即可叠加！"
+    },
+    {
+      "id": "pitfall_09_scale_overflow",
+      "title": "图片放大 1.3 倍后，直接盖住了旁边的文字和邻居图片！",
+      "bad_code": ".card { width: 200px; height: 200px; }\n.card:hover img { transform: scale(1.3); }",
+      "good_code": ".card { width: 200px; height: 200px; overflow: hidden; }\n.card:hover img { transform: scale(1.3); }",
+      "symptom": "放大后的图片超出卡片边界到处乱挡，破坏整体美观。",
+      "fix_tip": "做电商框内放大效果，一定要给包着 `<img>` 的父容器加上 `overflow: hidden;` 当画框边界！"
+    },
+    {
+      "id": "pitfall_09_dot_space_typo",
+      "title": "类选择器点号后面不小心多敲了空格（如原书 p146 `. box`）",
+      "bad_code": ". box hgroup { top: 0; } /* 点号后有空格，整条规则报废！ */",
+      "good_code": ".box hgroup { top: 0; }",
+      "symptom": "怎么改 CSS 属性都完全不起作用，F12 里连这条规则都看不到。",
+      "fix_tip": "类选择器 `.box` 和 ID 选择器 `#box` 的符号必须紧挨着名字，中间绝不能有空格！"
+    }
+  ],
+  "modern_extensions": [
+    {
+      "id": "css_grid_photo_wall",
+      "category": "现代布局升维",
+      "title": "用 3 行 CSS Grid 取代 `float` 照片墙，电脑 3 列手机自动变 1 列！",
+      "summary": "原书 `photos.html` 靠固定 `width: 880px` + `float: left` 排 6 张图，在手机上会被切掉一半。现代 CSS Grid 只需一句 `grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))` + `gap: 28px`，大屏 3 列、平板 2 列、手机 1 列全自动排齐！",
+      "code": ".photos {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\n  gap: 28px;\n  max-width: 880px;\n  margin: 40px auto;\n}"
+    },
+    {
+      "id": "gpu_smooth_animation",
+      "category": "60fps 性能优化",
+      "title": "告别卡顿：为什么现代动效只过渡 `transform` 和 `opacity`？",
+      "summary": "原书例 9-4 过渡的是 `top: -250px → 0`，会触发浏览器每帧重新计算布局（重排）；现代做法改用 `transform: translateY(-100%) → translateY(0)` 搭配 `transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)`，直接走显卡 GPU 合成层，丝滑满帧不掉帧！",
+      "code": ".box hgroup {\n  transform: translateY(-100%);\n  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);\n}\n.box:hover hgroup {\n  transform: translateY(0);\n}"
+    },
+    {
+      "id": "reduced_motion_care",
+      "category": "现代无障碍细节",
+      "title": "尊重晕动症用户：`prefers-reduced-motion`",
+      "summary": "大幅度 360° 旋转动画对少数容易晕屏的同学不太友好。商业网站通常在 CSS 末尾加一段媒体查询，当用户系统开启“减弱动态效果”时自动关闭旋转过渡，体现专业工程温度。",
+      "code": "@media (prefers-reduced-motion: reduce) {\n  .photos img { transition: none; }\n}"
+    },
+    {
+      "id": "ai_mindset_task09",
+      "category": "AI 时代前端心法",
+      "title": "精准调教 AI 微交互的 3 个专业词",
+      "summary": "别只对 AI 说“帮我加个高级一点的悬停动画”，直接说“给图片卡片加 0.35s ease-out 过渡，悬停时框内 overflow:hidden 放大 scale(1.08) 并抬升 translateY(-4px) 加柔和阴影”——AI 一秒就能输出顶级大厂手感！"
+    }
+  ]
+}
