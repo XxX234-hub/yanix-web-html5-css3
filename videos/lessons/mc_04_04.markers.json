@@ -1,70 +1,70 @@
 {
   "lesson_id": "mc_04_04",
   "title": "不透明度属性",
-  "duration_sec": 44.899,
+  "duration_sec": 40.942,
   "chapters": [
     {
       "id": "act1",
-      "title": "痛点钩子 · 卡片鬼影",
+      "title": "反直觉钩子 · 隐身弹卡尺",
       "start_sec": 0.0,
-      "end_sec": 9.218,
+      "end_sec": 11.391,
       "time": 0.0,
-      "label": "痛点钩子 · 卡片鬼影"
+      "label": "反直觉钩子 · 隐身弹卡尺"
     },
     {
       "id": "act2",
-      "title": "核心原理 · 0.0–1.0",
-      "start_sec": 9.218,
-      "end_sec": 20.911,
-      "time": 9.218,
-      "label": "核心原理 · 0.0–1.0"
+      "title": "光栅透射 · 0.0–1.0",
+      "start_sec": 11.391,
+      "end_sec": 17.221,
+      "time": 11.391,
+      "label": "光栅透射 · 0.0–1.0"
     },
     {
       "id": "act3",
-      "title": "例 4-7 · 悬停唤醒",
-      "start_sec": 20.911,
-      "end_sec": 32.766,
-      "time": 20.911,
-      "label": "例 4-7 · 悬停唤醒"
+      "title": "例 4-7 · 轻碰唤醒",
+      "start_sec": 17.221,
+      "end_sec": 28.855,
+      "time": 17.221,
+      "label": "例 4-7 · 轻碰唤醒"
     },
     {
       "id": "act4",
-      "title": "避坑升维 · opacity vs rgba",
-      "start_sec": 32.766,
-      "end_sec": 44.899,
-      "time": 32.766,
-      "label": "避坑升维 · opacity vs rgba"
+      "title": "连坐惨案 vs 毛玻璃",
+      "start_sec": 28.855,
+      "end_sec": 40.942,
+      "time": 28.855,
+      "label": "连坐惨案 vs 毛玻璃"
     }
   ],
   "checkpoints": [
     {
       "id": "cp_04_04_q1",
-      "atSec": 20.761,
-      "atMs": 20761,
-      "ratio": 0.4624,
-      "time": 20.761,
-      "question": "想让一张图片在网页中完全隐形但仍占位置，opacity 应设为多少？",
+      "atSec": 17.101,
+      "atMs": 17101,
+      "ratio": 0.4177,
+      "time": 17.101,
+      "question": "把一张图片设为 opacity: 0 后，它在网页里会发生什么？",
       "options": [
-        "0",
-        "0.5",
-        "1",
-        "100"
+        "完全隐形，但仍占着排版位置",
+        "彻底删除，后面元素立刻补位",
+        "只是变暗一点，依然看得见",
+        "只隐藏边框，图片正常显示"
       ],
       "correctIndex": 0,
       "answerIndex": 0,
-      "explanation": "opacity 取值范围是 0.0 到 1.0，设为 0 时元素完全透明隐形，但仍保留原有排版占位。",
-      "explain": "opacity 取值范围是 0.0 到 1.0，设为 0 时元素完全透明隐形，但仍保留原有排版占位。",
+      "explanation": "opacity: 0 只改变视觉不透明度，元素依然占据原本的盒子位置，就像一块隐形玻璃。",
+      "explain": "opacity: 0 只改变视觉不透明度，元素依然占据原本的盒子位置，就像一块隐形玻璃。",
       "conceptTag": "opacity",
       "praise": "判断精准，已经摸透 opacity 核心机制！",
-      "hint": "opacity 取值范围是 0.0 到 1.0，设为 0 时元素完全透明隐形，但仍保留原有排版占位。"
+      "hint": "opacity: 0 只改变视觉不透明度，元素依然占据原本的盒子位置，就像一块隐形玻璃。"
     },
     {
       "id": "cp_04_04_q2",
-      "atSec": 42.299,
-      "atMs": 42299,
-      "ratio": 0.9421,
-      "time": 42.299,
-      "question": "只想让卡片背景半透明而内部文字 100% 清晰，应该使用？",
+      "atSec": 38.842,
+      "atMs": 38842,
+      "ratio": 0.9487,
+      "time": 38.842,
+      "question": "想要卡片背景半透明、里面的文字依然锐利清晰，应该用？",
       "options": [
         "background: rgba(...)",
         "opacity: 0.3",
@@ -73,11 +73,11 @@
       ],
       "correctIndex": 0,
       "answerIndex": 0,
-      "explanation": "opacity 会让容器和所有子元素一起半透明；rgba 仅作用于背景色通道，文字依然锐利。",
-      "explain": "opacity 会让容器和所有子元素一起半透明；rgba 仅作用于背景色通道，文字依然锐利。",
+      "explanation": "opacity 会让容器和所有子元素全家连坐透明；rgba 只作用于背景色通道，文字保持 100% 清晰。",
+      "explain": "opacity 会让容器和所有子元素全家连坐透明；rgba 只作用于背景色通道，文字保持 100% 清晰。",
       "conceptTag": "opacity",
       "praise": "判断精准，已经摸透 opacity 核心机制！",
-      "hint": "opacity 会让容器和所有子元素一起半透明；rgba 仅作用于背景色通道，文字依然锐利。"
+      "hint": "opacity 会让容器和所有子元素全家连坐透明；rgba 只作用于背景色通道，文字保持 100% 清晰。"
     }
   ]
 }
