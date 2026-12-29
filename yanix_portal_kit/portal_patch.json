@@ -1,0 +1,55 @@
+{
+  "targetSite": "https://yanix.top",
+  "sourceRepo": "https://github.com/XxX234-hub/yanix-web-html5-css3",
+  "livePreviewUrl": "https://xxx234-hub.github.io/yanix-web-html5-css3/",
+  "mountSubpath": "./books/web-html5-css3/",
+  "bookshelfEntry": {
+    "id": "web-html5-css3",
+    "liveBookId": "web5",
+    "title": "Web 前端开发案例教程（HTML5 + CSS3）（项目式微课版）",
+    "shortTitle": "Web 前端开发（HTML5 + CSS3）",
+    "subtitle": "“十四五”职业教育国家规划教材 · 11 大设计任务、57 节可交互微课、3D 实时联动教具、23 张原书交互表鉴与动态全息闯关",
+    "authors": "李志云 · 董文华 主编",
+    "publisher": "人民邮电出版社",
+    "category": "frontend",
+    "categoryLabel": "Web 前端",
+    "status": "live",
+    "chapterCount": 11,
+    "readyChapters": 11,
+    "totalUnits": 57,
+    "tags": [
+      "HTML5",
+      "CSS3",
+      "57 节交互微课",
+      "3D 联动教具",
+      "23 张原书表鉴",
+      "动态全息闯关"
+    ],
+    "coverImage": "./media/books/3d/web_html5_css3.webp",
+    "flatCoverImage": "./media/books/web_html5_css3.webp",
+    "coverPalette": ["#4A7C6F", "#355E53", "#224038"],
+    "foilColor": "#E9C46A",
+    "motif": "web"
+  },
+  "portalEntry": {
+    "id": "web-html5-css3",
+    "theme": "webstudio",
+    "transitionMode": "blueprint-prism",
+    "bgUrl": "./media/portals/imax_web_html5_bg.webp",
+    "eyebrow": "HTML5 + CSS3 · 11 TASKS · 57 INTERACTIVE LESSONS",
+    "storySubtitle": "“十四五”职业教育国家规划教材 · 57 节纯代码物理动效微课、3D 盒模型教具与 23 张原书交互表鉴",
+    "ctaLabel": "点亮画布 · 进入 Web 前端开发手册",
+    "ctaHint": "点击推开多巴胺实训工坊 · 或按 Enter 键启程",
+    "accentHex": "#F59E0B"
+  },
+  "topbarAndThemeMaps": {
+    "bookShortBadge": {
+      "web-html5-css3": "HTML5 + CSS3"
+    },
+    "bookAccentColor": {
+      "web-html5-css3": "#F59E0B"
+    },
+    "topbarSubtitleWhenActive": "HTML5 + CSS3 · 3D 教具与交互沙盒",
+    "topbarTitlePrefixWhenActive": "Web 前端开发（HTML5 + CSS3）"
+  }
+}
