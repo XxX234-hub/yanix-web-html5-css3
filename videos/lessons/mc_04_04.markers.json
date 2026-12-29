@@ -1,48 +1,48 @@
 {
   "lesson_id": "mc_04_04",
   "title": "不透明度属性",
-  "duration_sec": 40.942,
+  "duration_sec": 46.233,
   "chapters": [
     {
       "id": "act1",
-      "title": "反直觉钩子 · 隐身弹卡尺",
+      "title": "鬼影惨案 · 隐身占坑弹卡尺",
       "start_sec": 0.0,
-      "end_sec": 11.391,
+      "end_sec": 12.933,
       "time": 0.0,
-      "label": "反直觉钩子 · 隐身弹卡尺"
+      "label": "鬼影惨案 · 隐身占坑弹卡尺"
     },
     {
       "id": "act2",
-      "title": "光栅透射 · 0.0–1.0",
-      "start_sec": 11.391,
-      "end_sec": 17.221,
-      "time": 11.391,
-      "label": "光栅透射 · 0.0–1.0"
+      "title": "清透三档 · 0.0 / 0.3 / 1.0",
+      "start_sec": 12.933,
+      "end_sec": 19.027,
+      "time": 12.933,
+      "label": "清透三档 · 0.0 / 0.3 / 1.0"
     },
     {
       "id": "act3",
-      "title": "例 4-7 · 轻碰唤醒",
-      "start_sec": 17.221,
-      "end_sec": 28.855,
-      "time": 17.221,
-      "label": "例 4-7 · 轻碰唤醒"
+      "title": "例 4-7 唤醒 · transition 彩蛋",
+      "start_sec": 19.027,
+      "end_sec": 34.935,
+      "time": 19.027,
+      "label": "例 4-7 唤醒 · transition 彩蛋"
     },
     {
       "id": "act4",
-      "title": "连坐惨案 vs 毛玻璃",
-      "start_sec": 28.855,
-      "end_sec": 40.942,
-      "time": 28.855,
-      "label": "连坐惨案 vs 毛玻璃"
+      "title": "首尾呼应 · rgba 毛玻璃破案",
+      "start_sec": 34.935,
+      "end_sec": 46.233,
+      "time": 34.935,
+      "label": "首尾呼应 · rgba 毛玻璃破案"
     }
   ],
   "checkpoints": [
     {
       "id": "cp_04_04_q1",
-      "atSec": 17.101,
-      "atMs": 17101,
-      "ratio": 0.4177,
-      "time": 17.101,
+      "atSec": 18.927,
+      "atMs": 18927,
+      "ratio": 0.4094,
+      "time": 18.927,
       "question": "把一张图片设为 opacity: 0 后，它在网页里会发生什么？",
       "options": [
         "完全隐形，但仍占着排版位置",
@@ -60,10 +60,10 @@
     },
     {
       "id": "cp_04_04_q2",
-      "atSec": 38.842,
-      "atMs": 38842,
-      "ratio": 0.9487,
-      "time": 38.842,
+      "atSec": 44.383,
+      "atMs": 44383,
+      "ratio": 0.96,
+      "time": 44.383,
       "question": "想要卡片背景半透明、里面的文字依然锐利清晰，应该用？",
       "options": [
         "background: rgba(...)",
