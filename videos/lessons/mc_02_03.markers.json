@@ -1,22 +1,23 @@
 {
-  "schema_version": "3.0",
+  "schema_version": "6.5",
   "video_id": "mc_02_03",
   "lessonId": "mc_02_03",
   "code": "微课 2-3",
-  "title": "微课 2-3 · HTML列表标记",
+  "title": "微课 2-3 · 网页里 80% 的新闻和导航栏，底层竟然都在这条活字分拣线上跑！",
   "task_number": 2,
   "section": "2.2.4",
   "page": 22,
   "theme_id": "t02",
-  "theme_name": "新中式松墨卷轴",
-  "hall_name": "临水听书斋",
-  "verify_badge": "LIST SEMANTICS · UL/OL/DL ✓",
+  "theme_name": "Yanix Vibe 6.5 · 纸墨活版印刷工坊",
+  "hall_name": "活版书房",
+  "verify_badge": "VIBE 6.5 · REMOTION 4 · CH02 LETTERPRESS",
+  "engine": "remotion-4.0.552+three.js+motion-blur+rea-video",
   "video_file": "mc_02_03.mp4",
   "vtt_file": "mc_02_03.vtt",
   "poster_file": "/videos/posters/mc_02_03.jpg",
-  "duration_sec": 53.445,
-  "durationSec": 53.445,
-  "fps": 60,
+  "duration_sec": 72.227,
+  "durationSec": 72.227,
+  "fps": 60.0,
   "width": 1920,
   "height": 1080,
   "resolution": "1920x1080",
@@ -25,283 +26,241 @@
       "id": "act-1",
       "act": 1,
       "code": "01",
-      "label": "第 1 幕 · 5 秒真实翻车钩子",
-      "short_label": "翻车钩子",
-      "title": "翻车钩子",
+      "label": "第 1 幕 · 80% 网页导航与新闻，底层都是活字列表流水线",
+      "short_label": "分拣破冰",
+      "title": "分拣破冰",
       "start": 0.0,
       "startSec": 0.0,
-      "end": 7.032,
-      "endSec": 7.032,
-      "color": "#F43F5E",
+      "end": 11.429,
+      "endSec": 11.429,
+      "color": "#E14B32",
       "beats": [
-        "b01"
+        "b01",
+        "b02"
       ]
     },
     {
       "id": "act-2",
       "act": 2,
       "code": "02",
-      "label": "第 2 幕 · 核心原理多巴胺剧场",
-      "short_label": "核心原理",
-      "title": "核心原理",
-      "start": 7.032,
-      "startSec": 7.032,
-      "end": 21.345,
-      "endSec": 21.345,
-      "color": "#F59E0B",
-      "beats": [
-        "b02"
-      ]
-    },
-    {
-      "id": "act-3",
-      "act": 3,
-      "code": "03",
-      "label": "第 3 幕 · 原书源码动态演播",
-      "short_label": "动态演播",
-      "title": "动态演播",
-      "start": 21.345,
-      "startSec": 21.345,
-      "end": 41.461,
-      "endSec": 41.461,
-      "color": "#2563EB",
+      "label": "第 2 幕 · 例 2-8 / 2-9：ul 磁吸圆点盘 vs ol 齿轮计步器",
+      "short_label": "无序与有序",
+      "title": "无序与有序",
+      "start": 11.429,
+      "startSec": 11.429,
+      "end": 23.077,
+      "endSec": 23.077,
+      "color": "#D99B26",
       "beats": [
         "b03",
         "b04"
       ]
     },
     {
+      "id": "act-3",
+      "act": 3,
+      "code": "03",
+      "label": "第 3 幕 · ul/ol 里面只准住 li 孩子！违规裸字当场弹飞",
+      "short_label": "铁律排雷",
+      "title": "铁律排雷",
+      "start": 23.077,
+      "startSec": 23.077,
+      "end": 34.866,
+      "endSec": 34.866,
+      "color": "#2563EB",
+      "beats": [
+        "b05",
+        "b06"
+      ]
+    },
+    {
       "id": "act-4",
       "act": 4,
       "code": "04",
-      "label": "第 4 幕 · 排雷对决与核验收官",
-      "short_label": "排雷收官",
-      "title": "排雷收官",
-      "start": 41.461,
-      "startSec": 41.461,
-      "end": 53.445,
-      "endSec": 53.445,
+      "label": "第 4 幕 · 例 2-10：把二级子列表稳稳塞进父级 li 抽屉里",
+      "short_label": "抽屉嵌套",
+      "title": "抽屉嵌套",
+      "start": 34.866,
+      "startSec": 34.866,
+      "end": 46.967,
+      "endSec": 46.967,
       "color": "#10B981",
       "beats": [
-        "b05"
+        "b07",
+        "b08"
+      ]
+    },
+    {
+      "id": "act-5",
+      "act": 5,
+      "code": "05",
+      "label": "第 5 幕 · 例 2-11：dl / dt / dd 术语与自动缩进说明翻页机",
+      "short_label": "双联翻页",
+      "title": "双联翻页",
+      "start": 46.967,
+      "startSec": 46.967,
+      "end": 58.312,
+      "endSec": 58.312,
+      "color": "#7C3AED",
+      "beats": [
+        "b09",
+        "b10"
+      ]
+    },
+    {
+      "id": "act-6",
+      "act": 6,
+      "code": "06",
+      "label": "第 6 幕 · 三大列表场景速配与 Emmet 效率彩蛋",
+      "short_label": "三兄弟列队",
+      "title": "三兄弟列队",
+      "start": 58.312,
+      "startSec": 58.312,
+      "end": 72.227,
+      "endSec": 72.227,
+      "color": "#0EA5E9",
+      "beats": [
+        "b11",
+        "b12"
       ]
     }
   ],
   "chapters": [
     {
-      "id": "act-1",
-      "act": 1,
-      "code": "01",
-      "label": "第 1 幕 · 5 秒真实翻车钩子",
-      "short_label": "翻车钩子",
-      "title": "翻车钩子",
-      "start": 0.0,
+      "id": "ch-1",
+      "actLabel": "分拣破冰",
+      "title": "分拣破冰",
+      "summary": "80% 网页导航与新闻，底层都是活字列表流水线",
       "startSec": 0.0,
-      "end": 7.032,
-      "endSec": 7.032,
-      "color": "#F43F5E",
-      "beats": [
-        "b01"
-      ]
+      "endSec": 11.429,
+      "color": "#E14B32"
     },
     {
-      "id": "act-2",
-      "act": 2,
-      "code": "02",
-      "label": "第 2 幕 · 核心原理多巴胺剧场",
-      "short_label": "核心原理",
-      "title": "核心原理",
-      "start": 7.032,
-      "startSec": 7.032,
-      "end": 21.345,
-      "endSec": 21.345,
-      "color": "#F59E0B",
-      "beats": [
-        "b02"
-      ]
+      "id": "ch-2",
+      "actLabel": "无序与有序",
+      "title": "无序与有序",
+      "summary": "例 2-8 / 2-9：ul 磁吸圆点盘 vs ol 齿轮计步器",
+      "startSec": 11.429,
+      "endSec": 23.077,
+      "color": "#D99B26"
     },
     {
-      "id": "act-3",
-      "act": 3,
-      "code": "03",
-      "label": "第 3 幕 · 原书源码动态演播",
-      "short_label": "动态演播",
-      "title": "动态演播",
-      "start": 21.345,
-      "startSec": 21.345,
-      "end": 41.461,
-      "endSec": 41.461,
-      "color": "#2563EB",
-      "beats": [
-        "b03",
-        "b04"
-      ]
+      "id": "ch-3",
+      "actLabel": "铁律排雷",
+      "title": "铁律排雷",
+      "summary": "ul/ol 里面只准住 li 孩子！违规裸字当场弹飞",
+      "startSec": 23.077,
+      "endSec": 34.866,
+      "color": "#2563EB"
     },
     {
-      "id": "act-4",
-      "act": 4,
-      "code": "04",
-      "label": "第 4 幕 · 排雷对决与核验收官",
-      "short_label": "排雷收官",
-      "title": "排雷收官",
-      "start": 41.461,
-      "startSec": 41.461,
-      "end": 53.445,
-      "endSec": 53.445,
-      "color": "#10B981",
-      "beats": [
-        "b05"
-      ]
+      "id": "ch-4",
+      "actLabel": "抽屉嵌套",
+      "title": "抽屉嵌套",
+      "summary": "例 2-10：把二级子列表稳稳塞进父级 li 抽屉里",
+      "startSec": 34.866,
+      "endSec": 46.967,
+      "color": "#10B981"
+    },
+    {
+      "id": "ch-5",
+      "actLabel": "双联翻页",
+      "title": "双联翻页",
+      "summary": "例 2-11：dl / dt / dd 术语与自动缩进说明翻页机",
+      "startSec": 46.967,
+      "endSec": 58.312,
+      "color": "#7C3AED"
+    },
+    {
+      "id": "ch-6",
+      "actLabel": "三兄弟列队",
+      "title": "三兄弟列队",
+      "summary": "三大列表场景速配与 Emmet 效率彩蛋",
+      "startSec": 58.312,
+      "endSec": 72.227,
+      "color": "#0EA5E9"
     }
   ],
   "checkpoints": [
     {
       "id": "cp-02-03-1",
-      "atSec": 20.84,
-      "triggerSec": 20.84,
-      "ratio": 0.3899,
-      "title": "列表子项规范",
-      "conceptTag": "列表子项规范",
-      "question": "在无序列表 <ul> 和有序列表 <ol> 内部，用来定义每一个具体列表项的标签是？",
+      "atSec": 22.87,
+      "triggerSec": 22.87,
+      "ratio": 0.3166,
+      "title": "无序与有序列表",
+      "conceptTag": "无序与有序列表",
+      "question": "在无序列表 <ul> 和有序列表 <ol> 内部，用来包裹每一行具体列表条目的统一标签是？",
       "options": [
         "<li>",
         "<dt>",
         "<item>"
       ],
       "correctIndex": 0,
-      "correctFeedback": "很稳！ul 和 ol 里的每一行条目都用 <li> 包裹。",
-      "praise": "很稳！ul 和 ol 里的每一行条目都用 <li> 包裹。",
-      "wrongHint": "点拨：li 是 list item 的缩写，专属于 ul 和 ol；dt 属于自定义列表 dl。",
-      "hint": "点拨：li 是 list item 的缩写，专属于 ul 和 ol；dt 属于自定义列表 dl。",
-      "sandboxFile": "chapter02/example10.html"
+      "correctFeedback": "稳稳记住！ul 与 ol 的每一条列表项统一都用 <li> 包裹。",
+      "praise": "稳稳记住！ul 与 ol 的每一条列表项统一都用 <li> 包裹。",
+      "wrongHint": "点拨：对应原书例 2-8 与例 2-9，li 是 list item 缩写；<dt> 属于自定义列表 <dl>。",
+      "hint": "点拨：对应原书例 2-8 与例 2-9，li 是 list item 缩写；<dt> 属于自定义列表 <dl>。",
+      "sandboxFile": "chapter02/example01.html"
     },
     {
       "id": "cp-02-03-2",
-      "atSec": 32.41,
-      "triggerSec": 32.41,
-      "ratio": 0.6064,
-      "title": "列表嵌套排雷",
-      "conceptTag": "列表嵌套排雷",
-      "question": "如果要在一个无序列表的某一项下面嵌套二级有序列表，内层 <ol> 应该放在哪里？",
+      "atSec": 28.37,
+      "triggerSec": 28.37,
+      "ratio": 0.3928,
+      "title": "ul规范排雷",
+      "conceptTag": "ul规范排雷",
+      "question": "在 <ul>...</ul> 内部直接裸写一行“学院新闻”而不套 <li>，这种写法符合 HTML 规范吗？",
       "options": [
-        "放在父级 <li> 与 </li> 内部",
-        "放在父级 </ul> 的外面",
-        "放在 <head> 里面"
+        "符合，想写什么都能直接放",
+        "不符合，<ul> 内部只能直接嵌套 <li>，标题应写在 <ul> 外面",
+        "只有有序列表 <ol> 才要求写 <li>"
       ],
-      "correctIndex": 0,
-      "correctFeedback": "规范意识满分！子列表必须包裹在父级 <li> 内部才是合法的 HTML 结构。",
-      "praise": "规范意识满分！子列表必须包裹在父级 <li> 内部才是合法的 HTML 结构。",
-      "wrongHint": "点拨：ul 的直接子标签只能是 li，所以二级列表必须放进某一个父级 <li> 内部。",
-      "hint": "点拨：ul 的直接子标签只能是 li，所以二级列表必须放进某一个父级 <li> 内部。",
-      "sandboxFile": "chapter02/example10.html"
+      "correctIndex": 1,
+      "correctFeedback": "排雷精准！<ul> 与 <ol> 的直接子元素只允许是 <li>，绝不裸塞文字。",
+      "praise": "排雷精准！<ul> 与 <ol> 的直接子元素只允许是 <li>，绝不裸塞文字。",
+      "wrongHint": "点拨：复习原书 P22 说明，<ul> 内部只允许直接放 <li>，标题放列表外并用 <h2> 包裹。",
+      "hint": "点拨：复习原书 P22 说明，<ul> 内部只允许直接放 <li>，标题放列表外并用 <h2> 包裹。",
+      "sandboxFile": "chapter02/example01.html"
     },
     {
       "id": "cp-02-03-3",
-      "atSec": 44.46,
-      "triggerSec": 44.46,
-      "ratio": 0.8319,
-      "title": "自定义列表",
-      "conceptTag": "自定义列表",
-      "question": "自定义列表 <dl> 内部，用来写“术语标题”和“解释说明”的成对搭档标签分别是？",
+      "atSec": 46.76,
+      "triggerSec": 46.76,
+      "ratio": 0.6474,
+      "title": "列表嵌套位置",
+      "conceptTag": "列表嵌套位置",
+      "question": "像原书例 2-10《今天的课程表》那样嵌套二级有序子列表时，内层 <ol> 必须写在？",
+      "options": [
+        "父级 <li> 和 </li> 内部",
+        "父级 </ul> 的后面",
+        "<head> 标签内部"
+      ],
+      "correctIndex": 0,
+      "correctFeedback": "结构严谨！把二级列表严严实实塞进父级 <li> 抽屉内部，层级才会工整缩进。",
+      "praise": "结构严谨！把二级列表严严实实塞进父级 <li> 抽屉内部，层级才会工整缩进。",
+      "wrongHint": "点拨：<li> 本身是容器，嵌套的 <ul> 或 <ol> 必须写在父级 <li> 与 </li> 之间。",
+      "hint": "点拨：<li> 本身是容器，嵌套的 <ul> 或 <ol> 必须写在父级 <li> 与 </li> 之间。",
+      "sandboxFile": "chapter02/example01.html"
+    },
+    {
+      "id": "cp-02-03-4",
+      "atSec": 58.1,
+      "triggerSec": 58.1,
+      "ratio": 0.8044,
+      "title": "自定义列表dl-dt-dd",
+      "conceptTag": "自定义列表dl-dt-dd",
+      "question": "制作原书例 2-11 专业介绍自定义列表 <dl> 时，分别写“专业术语标题”和“自动缩进解释”的一对搭档是？",
       "options": [
         "<th> 和 <td>",
         "<dt> 和 <dd>",
         "<ul> 和 <li>"
       ],
       "correctIndex": 1,
-      "correctFeedback": "全中！dt 标题、dd 描述，记成“抬头 dt、底下说明 dd”绝不会忘。",
-      "praise": "全中！dt 标题、dd 描述，记成“抬头 dt、底下说明 dd”绝不会忘。",
-      "wrongHint": "点拨：th/td 是表格标签；自定义列表 <dl> 里用的是 <dt>（标题）和 <dd>（说明）。",
-      "hint": "点拨：th/td 是表格标签；自定义列表 <dl> 里用的是 <dt>（标题）和 <dd>（说明）。",
-      "sandboxFile": "chapter02/example10.html"
-    }
-  ],
-  "checkpointCount": 3,
-  "code_anchors": [
-    {
-      "beat_id": "b01",
-      "act": 1,
-      "start": 0.35,
-      "end": 6.892,
-      "summary": "还在用段落手打 1、2、3 排课程表？中间删掉一门课，后面序号全乱套，一条条手改到怀疑人生！"
-    },
-    {
-      "beat_id": "b02",
-      "act": 2,
-      "start": 7.172,
-      "end": 21.145,
-      "summary": "HTML 早就备好了列表三兄弟！左卡无序列表 <ul> 配小圆点，中卡有序列表 <ol> 自动顺排 1 2 3 4，右卡自定义列表 <dl> 用 <dt> 写专业名、<dd> 自动缩进写简介。"
-    },
-    {
-      "beat_id": "b03",
-      "act": 3,
-      "start": 21.485,
-      "end": 31.577,
-      "summary": "看原书例 2-10 今天的课程表：想在上午课程里嵌套二级清单，子 <ul> 必须完整落进父级 <li> 和 </li> 怀抱里，上午无序、下午有序一目了然。"
-    },
-    {
-      "beat_id": "b04",
-      "act": 3,
-      "start": 31.897,
-      "end": 41.281,
-      "summary": "红灯排雷注意！<ul> 和 <ol> 的直系子元素只能是 <li>，把 <p> 或标题直接塞进 <ul> 缝隙里立刻触发违规警报，必须装进 <li> 盒子里！"
-    },
-    {
-      "beat_id": "b05",
-      "act": 4,
-      "start": 41.601,
-      "end": 52.085,
-      "summary": "选型口诀一秒记牢：导航新闻选 <ul>，榜单步骤选 <ol>，术语名片选 <dl>，纯 HTML 单文件把信息分拣得整整齐齐！"
-    }
-  ],
-  "interactive_checkpoints": [
-    {
-      "id": "cp-02-03-1",
-      "time_sec": 20.84,
-      "title": "列表子项规范",
-      "prompt": "在无序列表 <ul> 和有序列表 <ol> 内部，用来定义每一个具体列表项的标签是？",
-      "filename": "chapter02/example10.html",
-      "code_before": "<p>• 1. 学院开学典礼</p>\n<p>• 2. 技能大赛获奖</p>",
-      "code_after": "<ul>\n  <li>学院举办春季开学典礼</li>\n  <li>学子斩获全国技能大赛一等奖</li>\n  <li>校企合作实训中心正式揭牌</li>\n</ul>",
-      "highlight_lines": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "verify_badge": "LIST SEMANTICS · UL/OL/DL ✓"
-    },
-    {
-      "id": "cp-02-03-2",
-      "time_sec": 32.41,
-      "title": "列表嵌套排雷",
-      "prompt": "如果要在一个无序列表的某一项下面嵌套二级有序列表，内层 <ol> 应该放在哪里？",
-      "filename": "chapter02/example10.html",
-      "code_before": "<p>• 1. 学院开学典礼</p>\n<p>• 2. 技能大赛获奖</p>",
-      "code_after": "<ul>\n  <li>学院举办春季开学典礼</li>\n  <li>学子斩获全国技能大赛一等奖</li>\n  <li>校企合作实训中心正式揭牌</li>\n</ul>",
-      "highlight_lines": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "verify_badge": "LIST SEMANTICS · UL/OL/DL ✓"
-    },
-    {
-      "id": "cp-02-03-3",
-      "time_sec": 44.46,
-      "title": "自定义列表",
-      "prompt": "自定义列表 <dl> 内部，用来写“术语标题”和“解释说明”的成对搭档标签分别是？",
-      "filename": "chapter02/example10.html",
-      "code_before": "<p>• 1. 学院开学典礼</p>\n<p>• 2. 技能大赛获奖</p>",
-      "code_after": "<ul>\n  <li>学院举办春季开学典礼</li>\n  <li>学子斩获全国技能大赛一等奖</li>\n  <li>校企合作实训中心正式揭牌</li>\n</ul>",
-      "highlight_lines": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "verify_badge": "LIST SEMANTICS · UL/OL/DL ✓"
+      "correctFeedback": "全中！记住口诀“抬头 dt、底下缩进说明 dd”，专业介绍与 FAQ 随手就来。",
+      "praise": "全中！记住口诀“抬头 dt、底下缩进说明 dd”，专业介绍与 FAQ 随手就来。",
+      "wrongHint": "点拨：对应原书 P25 例 2-11，<dl> 内由 <dt>（术语名）与 <dd>（解释描述）成组搭配。",
+      "hint": "点拨：对应原书 P25 例 2-11，<dl> 内由 <dt>（术语名）与 <dd>（解释描述）成组搭配。",
+      "sandboxFile": "chapter02/example01.html"
     }
   ]
 }
